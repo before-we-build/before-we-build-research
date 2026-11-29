@@ -1967,3 +1967,9 @@ Updated the scientific-narrative skill and architecture reference to require six
 ## [2026-11-25] editorial | Main Idea and Four-Level Compatibility Architecture
 
 - Edited both EN/RU/UK groups for clarity. Kept the relocation example, links, claim statuses, the limits of the typological hypotheses, and the priority of safety.
+
+## [2026-11-29] editorial | SNIL Pilot on composite-intertype-combinatorics and 217-triad roadmap
+
+- Rewrote `wiki/concepts/composite-intertype-combinatorics-{en,ru,uk}.md` (`semantic_version: 2`) in popular-science prose via the full 6-role SNIL collegium (Waves A, B, and C, with Wave C re-verification on `v2-final-r2`). Kept all combinatorics (`9,216`, `84,934,656`, `42,471,936`, `42,462,720`, `8,064`, `2.55 billion`), explicit analogy failure boundaries, the 5-step BWB inference separation, and the universal-core vs applied-track distinction.
+- Published the 9-section Stage 0 SNIL pilot report in `reports/snil-pilot-composite-intertype-combinatorics-2026-11-29.md` and the complete 217-triad (651-page) 8-phase roadmap in `reports/wiki-popular-science-snil-roadmap-2026-11-29.md` (with Stage 0 marked complete).
+- Verified index/inventory regeneration and the full `.github/workflows/wiki-quality.yml` and unit-test suite.

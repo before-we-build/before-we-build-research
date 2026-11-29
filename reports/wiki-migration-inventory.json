@@ -363,7 +363,7 @@
         },
         {
           "source": "wiki/concepts/composite-intertype-combinatorics-en.md",
-          "line": 80,
+          "line": 108,
           "raw_target": "adequate-compromise-relations-all-typologies-en",
           "resolved": "wiki/concepts/adequate-compromise-relations-all-typologies-en.md",
           "ambiguous": []
@@ -438,7 +438,7 @@
         },
         {
           "source": "wiki/concepts/composite-intertype-combinatorics-ru.md",
-          "line": 80,
+          "line": 108,
           "raw_target": "adequate-compromise-relations-all-typologies-ru",
           "resolved": "wiki/concepts/adequate-compromise-relations-all-typologies-ru.md",
           "ambiguous": []
@@ -513,7 +513,7 @@
         },
         {
           "source": "wiki/concepts/composite-intertype-combinatorics-uk.md",
-          "line": 80,
+          "line": 108,
           "raw_target": "adequate-compromise-relations-all-typologies-uk",
           "resolved": "wiki/concepts/adequate-compromise-relations-all-typologies-uk.md",
           "ambiguous": []
@@ -4014,7 +4014,7 @@
         },
         {
           "source": "wiki/concepts/composite-intertype-combinatorics-en.md",
-          "line": 80,
+          "line": 108,
           "raw_target": "compatibility-level-boundaries-en",
           "resolved": "wiki/concepts/compatibility-level-boundaries-en.md",
           "ambiguous": []
@@ -4827,7 +4827,7 @@
         },
         {
           "source": "wiki/concepts/composite-intertype-combinatorics-ru.md",
-          "line": 80,
+          "line": 108,
           "raw_target": "compatibility-level-boundaries-ru",
           "resolved": "wiki/concepts/compatibility-level-boundaries-ru.md",
           "ambiguous": []
@@ -5640,7 +5640,7 @@
         },
         {
           "source": "wiki/concepts/composite-intertype-combinatorics-uk.md",
-          "line": 80,
+          "line": 108,
           "raw_target": "compatibility-level-boundaries-uk",
           "resolved": "wiki/concepts/compatibility-level-boundaries-uk.md",
           "ambiguous": []
@@ -6900,7 +6900,7 @@
         },
         {
           "source": "wiki/concepts/composite-intertype-combinatorics-en.md",
-          "line": 80,
+          "line": 108,
           "raw_target": "compatibility-measurement-roadmap-en",
           "resolved": "wiki/concepts/compatibility-measurement-roadmap-en.md",
           "ambiguous": []
@@ -7082,7 +7082,7 @@
         },
         {
           "source": "wiki/concepts/composite-intertype-combinatorics-ru.md",
-          "line": 80,
+          "line": 108,
           "raw_target": "compatibility-measurement-roadmap-ru",
           "resolved": "wiki/concepts/compatibility-measurement-roadmap-ru.md",
           "ambiguous": []
@@ -7257,7 +7257,7 @@
         },
         {
           "source": "wiki/concepts/composite-intertype-combinatorics-uk.md",
-          "line": 80,
+          "line": 108,
           "raw_target": "compatibility-measurement-roadmap-uk",
           "resolved": "wiki/concepts/compatibility-measurement-roadmap-uk.md",
           "ambiguous": []
@@ -7734,13 +7734,13 @@
     },
     {
       "path": "wiki/concepts/composite-intertype-combinatorics-en.md",
-      "title": "Combinatorics of Composite Intertype Structures",
+      "title": "How Many Profile and Relation Combinations Do Three Typologies Produce?",
       "lang": "en",
       "translation_group": "composite-intertype-combinatorics",
       "document_status": "active",
       "page_role": "research-appendix",
-      "semantic_version": 1,
-      "reviewed_semantic_version": 1,
+      "semantic_version": 2,
+      "reviewed_semantic_version": 2,
       "claim_status": [
         "research-hypothesis"
       ],
@@ -7768,6 +7768,20 @@
           "ambiguous": []
         },
         {
+          "source": "wiki/concepts/composite-intertype-combinatorics-ru.md",
+          "line": 21,
+          "raw_target": "composite-intertype-combinatorics-en",
+          "resolved": "wiki/concepts/composite-intertype-combinatorics-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/composite-intertype-combinatorics-uk.md",
+          "line": 21,
+          "raw_target": "composite-intertype-combinatorics-en",
+          "resolved": "wiki/concepts/composite-intertype-combinatorics-en.md",
+          "ambiguous": []
+        },
+        {
           "source": "wiki/concepts/composite-quadra-tetrad-names-en.md",
           "line": 112,
           "raw_target": "composite-intertype-combinatorics-en",
@@ -7778,21 +7792,35 @@
       "outbound_links": [
         {
           "source": "wiki/concepts/composite-intertype-combinatorics-en.md",
-          "line": 80,
+          "line": 21,
+          "raw_target": "composite-intertype-combinatorics-ru",
+          "resolved": "wiki/concepts/composite-intertype-combinatorics-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/composite-intertype-combinatorics-en.md",
+          "line": 21,
+          "raw_target": "composite-intertype-combinatorics-uk",
+          "resolved": "wiki/concepts/composite-intertype-combinatorics-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/composite-intertype-combinatorics-en.md",
+          "line": 108,
           "raw_target": "adequate-compromise-relations-all-typologies-en",
           "resolved": "wiki/concepts/adequate-compromise-relations-all-typologies-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/composite-intertype-combinatorics-en.md",
-          "line": 80,
+          "line": 108,
           "raw_target": "compatibility-level-boundaries-en",
           "resolved": "wiki/concepts/compatibility-level-boundaries-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/composite-intertype-combinatorics-en.md",
-          "line": 80,
+          "line": 108,
           "raw_target": "compatibility-measurement-roadmap-en",
           "resolved": "wiki/concepts/compatibility-measurement-roadmap-en.md",
           "ambiguous": []
@@ -7801,13 +7829,13 @@
     },
     {
       "path": "wiki/concepts/composite-intertype-combinatorics-ru.md",
-      "title": "Комбинаторика составных интертипных структур",
+      "title": "Сколько комбинаций профилей и отношений дают три типологии",
       "lang": "ru",
       "translation_group": "composite-intertype-combinatorics",
       "document_status": "active",
       "page_role": "research-appendix",
-      "semantic_version": 1,
-      "reviewed_semantic_version": 1,
+      "semantic_version": 2,
+      "reviewed_semantic_version": 2,
       "claim_status": [
         "research-hypothesis"
       ],
@@ -7835,6 +7863,20 @@
           "ambiguous": []
         },
         {
+          "source": "wiki/concepts/composite-intertype-combinatorics-en.md",
+          "line": 21,
+          "raw_target": "composite-intertype-combinatorics-ru",
+          "resolved": "wiki/concepts/composite-intertype-combinatorics-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/composite-intertype-combinatorics-uk.md",
+          "line": 21,
+          "raw_target": "composite-intertype-combinatorics-ru",
+          "resolved": "wiki/concepts/composite-intertype-combinatorics-ru.md",
+          "ambiguous": []
+        },
+        {
           "source": "wiki/concepts/composite-quadra-tetrad-names-ru.md",
           "line": 112,
           "raw_target": "composite-intertype-combinatorics-ru",
@@ -7845,21 +7887,35 @@
       "outbound_links": [
         {
           "source": "wiki/concepts/composite-intertype-combinatorics-ru.md",
-          "line": 80,
+          "line": 21,
+          "raw_target": "composite-intertype-combinatorics-en",
+          "resolved": "wiki/concepts/composite-intertype-combinatorics-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/composite-intertype-combinatorics-ru.md",
+          "line": 21,
+          "raw_target": "composite-intertype-combinatorics-uk",
+          "resolved": "wiki/concepts/composite-intertype-combinatorics-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/composite-intertype-combinatorics-ru.md",
+          "line": 108,
           "raw_target": "adequate-compromise-relations-all-typologies-ru",
           "resolved": "wiki/concepts/adequate-compromise-relations-all-typologies-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/composite-intertype-combinatorics-ru.md",
-          "line": 80,
+          "line": 108,
           "raw_target": "compatibility-level-boundaries-ru",
           "resolved": "wiki/concepts/compatibility-level-boundaries-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/composite-intertype-combinatorics-ru.md",
-          "line": 80,
+          "line": 108,
           "raw_target": "compatibility-measurement-roadmap-ru",
           "resolved": "wiki/concepts/compatibility-measurement-roadmap-ru.md",
           "ambiguous": []
@@ -7868,13 +7924,13 @@
     },
     {
       "path": "wiki/concepts/composite-intertype-combinatorics-uk.md",
-      "title": "Комбінаторика складених інтертипних структур",
+      "title": "Скільки комбінацій профілів і відносин дають три типології",
       "lang": "uk",
       "translation_group": "composite-intertype-combinatorics",
       "document_status": "active",
       "page_role": "research-appendix",
-      "semantic_version": 1,
-      "reviewed_semantic_version": 1,
+      "semantic_version": 2,
+      "reviewed_semantic_version": 2,
       "claim_status": [
         "research-hypothesis"
       ],
@@ -7902,6 +7958,20 @@
           "ambiguous": []
         },
         {
+          "source": "wiki/concepts/composite-intertype-combinatorics-en.md",
+          "line": 21,
+          "raw_target": "composite-intertype-combinatorics-uk",
+          "resolved": "wiki/concepts/composite-intertype-combinatorics-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/composite-intertype-combinatorics-ru.md",
+          "line": 21,
+          "raw_target": "composite-intertype-combinatorics-uk",
+          "resolved": "wiki/concepts/composite-intertype-combinatorics-uk.md",
+          "ambiguous": []
+        },
+        {
           "source": "wiki/concepts/composite-quadra-tetrad-names-uk.md",
           "line": 112,
           "raw_target": "composite-intertype-combinatorics-uk",
@@ -7912,21 +7982,35 @@
       "outbound_links": [
         {
           "source": "wiki/concepts/composite-intertype-combinatorics-uk.md",
-          "line": 80,
+          "line": 21,
+          "raw_target": "composite-intertype-combinatorics-en",
+          "resolved": "wiki/concepts/composite-intertype-combinatorics-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/composite-intertype-combinatorics-uk.md",
+          "line": 21,
+          "raw_target": "composite-intertype-combinatorics-ru",
+          "resolved": "wiki/concepts/composite-intertype-combinatorics-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/composite-intertype-combinatorics-uk.md",
+          "line": 108,
           "raw_target": "adequate-compromise-relations-all-typologies-uk",
           "resolved": "wiki/concepts/adequate-compromise-relations-all-typologies-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/composite-intertype-combinatorics-uk.md",
-          "line": 80,
+          "line": 108,
           "raw_target": "compatibility-level-boundaries-uk",
           "resolved": "wiki/concepts/compatibility-level-boundaries-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/composite-intertype-combinatorics-uk.md",
-          "line": 80,
+          "line": 108,
           "raw_target": "compatibility-measurement-roadmap-uk",
           "resolved": "wiki/concepts/compatibility-measurement-roadmap-uk.md",
           "ambiguous": []
