@@ -8,3 +8,4 @@ This directory contains empirical case studies, research instruments, and academ
 - **`instruments/`**: Validated measurement and exploration instruments (e.g. `pilot-question-bank.md`).
 - **`literature/`**: Research reviews and their documented search records. See the [emotion-processing review and Psychosophy evidence assessment](literature/emotion-processing-review-2026-11-22-ru.md).
 - **`outreach/`**: Academic outreach packs, researcher target mappings, and readiness evaluations.
+- [English readability and source checks across nine GitHub collections](literature/reading-2026-12-15/README.md) — a pilot comparison with pinned inputs, replication code and a separate review of scientific claims (Russian report).

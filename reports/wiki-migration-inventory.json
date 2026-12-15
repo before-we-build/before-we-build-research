@@ -15093,6 +15093,13 @@
           "ambiguous": []
         },
         {
+          "source": "research/literature/reading-2026-12-15/README.md",
+          "line": 35,
+          "raw_target": "../../../wiki/concepts/michelangelo-phenomenon-en.md",
+          "resolved": "wiki/concepts/michelangelo-phenomenon-en.md",
+          "ambiguous": []
+        },
+        {
           "source": "wiki/concepts/sociological-compatibility-analogues-en.md",
           "line": 225,
           "raw_target": "michelangelo-phenomenon-en",
@@ -31208,6 +31215,13 @@
           "source": "index.md",
           "line": 236,
           "raw_target": "wiki/concepts/typology-disambiguation-guide-en.md",
+          "resolved": "wiki/concepts/typology-disambiguation-guide-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "research/literature/reading-2026-12-15/README.md",
+          "line": 36,
+          "raw_target": "../../../wiki/concepts/typology-disambiguation-guide-en.md",
           "resolved": "wiki/concepts/typology-disambiguation-guide-en.md",
           "ambiguous": []
         }
@@ -77471,6 +77485,13 @@
           "source": "index.md",
           "line": 189,
           "raw_target": "wiki/start-here-en.md",
+          "resolved": "wiki/start-here-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "research/literature/reading-2026-12-15/README.md",
+          "line": 21,
+          "raw_target": "../../../wiki/start-here-en.md",
           "resolved": "wiki/start-here-en.md",
           "ambiguous": []
         },
