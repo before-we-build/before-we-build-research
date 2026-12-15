@@ -3,7 +3,7 @@ title: ESI — Ethical Sensory Introvert (Dreiser)
 type: entity
 tags: [socionics, gamma-quadra, isfj, esi, ethical, sensory, introvert]
 created: 2026-04-15
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources: ["raw/socionics/what-is-socionics.md", "raw/socionics/model-a.md", "wiki/entities/socionics-overview-en.md", "wiki/concepts/socionics-reality-modeling-en.md", "wiki/concepts/compatibility-level-boundaries-en.md", "wiki/concepts/test-result-reading-guide-en.md"]
 translation_group: esi-ethical-sensory-introvert
@@ -24,7 +24,9 @@ caveat_ids: [not-personality-type, not-ability-profile, context-required, innate
 English · [[esi-ethical-sensory-introvert-ru|Русский]] · [[esi-ethical-sensory-introvert-uk|Українська]]
 
 <!-- section:definition -->
-This page records a **Socionics tactical-level hypothesis** about positioned operations for building partial, correctable representations of one shared world. It is not an MBTI type, diagnosis, ability profile, full personality portrait, or deterministic relation verdict.
+In Socionics, **ESI** denotes an arrangement of aspects in Model A. Before We Build uses it as a tactical hypothesis about how someone builds and corrects a partial picture of the world we share. Each position suggests how a particular operation might be used.
+
+The code has no diagnostic use here. It does not identify an MBTI type, provide an ability profile or describe a person’s entire personality, or determine how a relationship will turn out.
 
 <!-- section:code -->
 ## Compact reference
@@ -36,8 +38,10 @@ This page records a **Socionics tactical-level hypothesis** about positioned ope
 <!-- section:process-map -->
 ## Eight-position process map
 
-| Position | Aspect | Proposed aspect operation | Proposed position mode | Verification question | Rival explanations |
-|---:|---|---|---|---|---|
+In the first entry, **Fi** names the aspect. The digit gives its position in Model A. Read the other entries the same way.
+
+| Position | Aspect | Proposed operation | How the operation may be used | What to check |
+|---:|---|---|---|---|
 | 1 | Fi | represent stable subjective relations: attraction, significance, need, distance, and acceptability | stable foreground framing | Does later interaction fit the represented significance and distance? | expertise, task cues, role, language, health, stress, or familiarity |
 | 2 | Se | estimate present force, form, boundaries, resistance, and direct impact | flexible situational production | What evidence changes the estimate of capacity, boundary, or resistance? | expertise, task cues, role, language, health, stress, or familiarity |
 | 3 | Ti | construct objective structural relations, comparisons, classifications, constraints, and invariants | norm-guided, effortful application | Does the structure preserve its rules without contradiction? | expertise, task cues, role, language, health, stress, or familiarity |
@@ -47,22 +51,29 @@ This page records a **Socionics tactical-level hypothesis** about positioned ope
 | 7 | Fe | track internal dynamics of activation and state through expressed reactions and their spread | background monitoring | Which expressed-state transition or propagation was detected or missed? | expertise, task cues, role, language, health, stress, or familiarity |
 | 8 | Si | integrate simultaneous conditions and their effects on state, quality, and environmental fit | automatic background production | Does the represented condition match experienced or observed state? | expertise, task cues, role, language, health, stress, or familiarity |
 
+**Rival explanations apply to every row.** The same observation may reflect expertise, cues in the task, the person’s role, language, health, stress or familiarity with the situation.
+
 <!-- section:reading -->
 ## How to read it
 
-Read each row as aspect operation × position mode. Use the page as a comparison prompt, not an identity label. Aspect evidence and position evidence must be gathered separately before the whole stack is preferred.
+Each row links an **aspect operation** to a **position mode**. For Fi, ask separately what the person does with the information and whether this operation consistently sets the main frame of reference. Evidence for one does not establish the other.
+
+Gather both kinds of evidence separately for each row before deciding whether the whole arrangement fits better than competing hypotheses. Use the comparison to test the code. It cannot define someone’s identity.
 
 <!-- section:caveat -->
 ## Important
 
-The hypothesis does not determine ability, innateness, morality, dignity, spiritual maturity, profession, safety, or relationship outcome. Positions 1/2/7/8 are not guaranteed strengths, and 3/4/5/6 are not diagnosed deficits.
+This hypothesis cannot establish abilities or whether a pattern is innate. It does not determine morality, dignity, spiritual maturity, profession, safety or relationship outcomes.
+
+Positions 1/2/7/8 do not guarantee strengths. Positions 3/4/5/6 do not diagnose deficits.
 
 <!-- section:questions -->
 ## Questions for verification
 
-- What is selected, preserved after compression, inferred, and updated after feedback?
-- Does the proposed position mode recur across comparable tasks?
-- What evidence distinguishes this code from its nearest alternatives and rival explanations?
+- Which details does the person select? What survives when they condense the information?
+- What conclusions do they draw, and what do they revise after feedback?
+- Does the proposed position mode recur in comparable tasks?
+- What evidence distinguishes this code from its closest alternatives and other explanations?
 
 <!-- section:see-also -->
 ## See also

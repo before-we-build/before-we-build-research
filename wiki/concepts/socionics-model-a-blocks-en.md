@@ -3,7 +3,7 @@ title: Socionics Model A Blocks
 type: concept
 tags: [socionics, model-a, blocks, function-groups, tactical-level]
 created: 2026-04-25
-updated: 2026-08-30
+updated: 2026-12-15
 sources: [raw/socionics/model-a.md, wiki/sources/socionics-function-dichotomies-en.md, wiki/concepts/socionics-reality-modeling-en.md]
 lang: en
 translation_group: socionics-model-a-blocks
@@ -27,7 +27,7 @@ English · [[socionics-model-a-blocks-ru|Русский]] · [[socionics-model-a
 <!-- section:overview -->
 ## Overview
 
-Model A groups eight positions into four two-position blocks. In BWB, a block is an attributed school structure and a research hypothesis about coordinated use of two aspect operations. It is not a pair of cognitive abilities, brain modules, or fixed character traits. See [[socionics-reality-modeling-en]].
+Model A groups eight positions into four pairs called blocks. BWB takes this structure from the Socionics tradition and asks how the two aspect operations in each block might work together. This research hypothesis does not identify pairs of cognitive abilities, brain modules or fixed character traits. See [[socionics-reality-modeling-en]].
 
 <!-- section:block-map -->
 ## Block map
@@ -64,7 +64,7 @@ Positions 7 and 8 propose background monitoring paired with automatic background
 <!-- section:block-logic-and-function-cooperation -->
 ## Paired-operation hypothesis
 
-Each block pairs an accepting and a producing position. BWB treats this as a candidate sequence between two operations: what one representation registers and what the paired operation produces or updates. The sequence must be operationalized and tested rather than assumed from a type code.
+Each block pairs an accepting position with a producing position. BWB asks whether the two operations might follow a sequence. What does the first representation register? What does the paired operation then produce or update? Researchers must define how to observe and test this sequence. A type code alone cannot establish it.
 
 <!-- section:observations-and-alternatives -->
 ## Observations and alternatives

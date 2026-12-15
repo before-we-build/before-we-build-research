@@ -3,7 +3,7 @@ title: Temporistics Eternity Position — Altruism Hypothesis
 type: source
 tags: [temporistics, eternity, altruism, collectivism, individualism, hypothesis]
 created: 2026-04-16
-updated: 2026-04-16
+updated: 2026-12-15
 sources: [user observation, web research]
 lang: en
 translation_group: temporistics-eternity-altruism-hypothesis
@@ -18,14 +18,14 @@ caveat_ids: []
 
 # Temporistics Eternity Position — Altruism Hypothesis
 
-> **Status:** Hypothesis for testing — This document records a user-originated hypothesis about whether Eternity positions in Temporistics correlate with social value orientation.
+> **Status:** A user proposed this question for testing. Does the position of Eternity in Temporistics correlate with social value orientation?
 
 ---
 
 <!-- section:hypothesized-pattern -->
 ## Hypothesized Pattern
 
-This page proposes a possible relationship between Eternity position (1E-4E) in Temporistics and social orientation:
+Could social orientation vary with the position of Eternity (1E-4E) in Temporistics? The table sets out the proposed relationship.
 
 | Position | Type Name | Reasoning Direction | Predicted Orientation |
 |-----------|----------|---------------------|---------------------|
@@ -216,22 +216,22 @@ The page proposes that different Eternity positions might relate to different fo
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-The supporting evidence comes from general time-perspective, prosociality, personality, and cultural research; none of it directly tests Temporistics Eternity positions.
+The cited research concerns time perspective, prosocial behavior, personality and culture. None of these studies directly tests the Eternity positions in Temporistics.
 
 <!-- section:source-limitations -->
 ### Limitations
 
-The bridge is indirect, values and context are major confounds, altruism has multiple definitions, and type measurement is not validated.
+The evidence is indirect. Values and context could account for much of an apparent association. Definitions of altruism vary, and the way type is measured has yet to be validated.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
 
-BWB accepts the proposal only as a falsifiable research hypothesis with rival explanations and explicit non-moral interpretation.
+BWB treats this proposal only as a hypothesis that evidence could disprove. It requires considering rival explanations and rules out moral judgments.
 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open
 
-The direction, size, mechanism, cultural moderation, and even existence of the proposed association remain open.
+We do not yet know whether the association exists. If it does, we still need to establish its direction, size and mechanism, and how it varies across cultures.
 
 <!-- section:bwb-rejected-or-historical -->
 ### Rejected or Historical-Only

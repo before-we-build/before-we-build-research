@@ -3,7 +3,7 @@ title: Typology Test Design Protocol
 type: concept
 tags: [methodology, psychometrics, validation, typology-tests, socionics, psychosophy, temporistics]
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-15
 sources: [wiki/concepts/validation-program-en.md, wiki/concepts/compatibility-measurement-roadmap-en.md, wiki/sources/psychosophy-typing-methods-en.md, .agent-learning/proposals/2026-04-25-typology-test-evaluation-protocol.md]
 lang: en
 translation_group: typology-test-design-protocol
@@ -25,7 +25,7 @@ This protocol defines how Before We Build should design, review, validate, and i
 
 The target “type” is a model hypothesis about perception and experience organization, not a personality type. A proposed natural predisposition is a separate unvalidated hypothesis. See [[typology-reconceptualization-en]].
 
-It exists because typology tests can easily become overconfident: a questionnaire may look precise while measuring social desirability, community stereotypes, verbal style, mood, or prior self-typing rather than the intended construct.
+A questionnaire can look precise and still measure the wrong thing. The answers may reflect social desirability, community stereotypes, verbal style, mood or an earlier self-typing. That apparent precision can lead people to trust the result too much.
 
 The goal is to build instruments that translate typological hypotheses into measurable constructs while preserving empirical caution.
 
@@ -43,7 +43,7 @@ This protocol applies to:
 
 It does not assume that traditional type categories are already valid. Validation must occur at the level of constructs, scales, profiles, and decision rules.
 
-A score produced by an individual typology instrument is not a compatibility score for a pair. It may summarize response evidence for a construct or type hypothesis only; it cannot be converted into a pair verdict without a separately defined and validated outcome model, which Before We Build does not currently have.
+An individual test score can only summarize what one person's answers suggest about a construct or a type hypothesis. It cannot measure compatibility between two people. To draw conclusions about a pair, researchers would need to define and validate a separate model for the outcome of interest. Before We Build has no such model at present.
 
 <!-- section:before-we-build-construct-frame -->
 ## Before We Build Construct Frame
@@ -56,7 +56,7 @@ All test design should preserve the project's three-system framing:
 
 These mappings are working hypotheses, not established psychological facts.
 
-Socionics instruments must keep aspect-operation evidence separate from Model A position-mode evidence, cover selection, compression, inference, and updating, and treat self-report as auxiliary. The system-specific design is defined in [[socionics-test-specification-en]] and [[socionics-reality-modeling-en]].
+Socionics instruments must gather separate evidence for aspect operations and for the modes of use proposed by Model A positions. They must cover selection, compression, inference and updating. Self-report can only supplement these data. For the design, see [[socionics-test-specification-en]] and [[socionics-reality-modeling-en]].
 
 <!-- section:recommended-expert-routing -->
 ## Recommended Expert Routing

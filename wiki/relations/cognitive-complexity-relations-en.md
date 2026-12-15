@@ -3,7 +3,7 @@ title: Cognitive Complexity and Intelligence-Level Relations
 type: relation
 tags: [intelligence, cognitive-complexity, relations, capacity, psychometrics, developmental-stages]
 created: 2026-08-21
-updated: 2026-08-30
+updated: 2026-12-15
 sources: [raw/general/scientific-validation-plan.md, wiki/concepts/compatibility-level-boundaries-en.md]
 lang: en
 translation_group: cognitive-complexity-relations
@@ -18,12 +18,12 @@ caveat_ids: []
 
 # Cognitive Complexity and Intelligence-Level Relations
 
-This page considers how general cognitive ability and complexity of reasoning may affect mutual understanding. This is an **orthogonal context**, not a fifth Before We Build level and not a typology of human worth.
+Does the person who uses more complex reasoning always understand the other person better? General cognitive ability and complexity of reasoning may affect mutual understanding at any of the four levels. This **context cuts across levels**. It adds no fifth level to Before We Build and tells us nothing about human worth.
 
 <!-- section:overview -->
 ## Overview
 
-Socionics, Psychosophy, and Temporistics model horizontal modes of information processing, action organization, and temporal framing. Psychometric intelligence, knowledge, education, and the ability to coordinate abstractions may affect the available scale of a conversation. They do not determine morality, spiritual maturity, safety, or a person's right to respect.
+Socionics, Psychosophy and Temporistics describe different ways of processing information, organizing action and framing time. How abstract a conversation can be may depend on intelligence as measured by psychometric tests, knowledge, education and the ability to connect abstract ideas. These factors do not determine morality, spiritual maturity, safety or a person’s right to respect.
 
 <!-- section:theoretical-foundations-and-evidence-boundary -->
 ## Theoretical Foundations and Evidence Boundary
@@ -36,7 +36,9 @@ Socionics, Psychosophy, and Temporistics model horizontal modes of information p
 <!-- section:principle-of-possible-asymmetry-in-understanding -->
 ## Principle of Possible Asymmetry in Understanding
 
-More complex reasoning may sometimes include a simpler model as a special case, but this does not mean that a particular “higher” person necessarily understands a particular “lower” person. Empathy, subject knowledge, language, status, motivation, and explanatory skill can change the direction or even the presence of an asymmetry.
+A complex model can sometimes include a simpler one as a special case. That alone cannot tell us which person understands the other better.
+
+Imagine that one person knows the subject better and the other can explain it more clearly. Who understands whom more easily? Language, status, motivation and empathy may change the answer. The difference may even disappear.
 
 <!-- section:qualitative-difference-patterns -->
 ## Qualitative Difference Patterns
@@ -44,7 +46,7 @@ More complex reasoning may sometimes include a simpler model as a special case, 
 | Pattern | Possible resource | Possible friction | Rival explanations | What to check |
 |---|---|---|---|---|
 | Similar available level | rapid exchange of complex models | shared blind spots and competition | common education or jargon | whether both people can explain and test an idea |
-| Moderate difference | learning, scaffolding, translation between scales | covert mentoring or dependence | difference in experience rather than general capacity | whether the roles are consensual and influence is reciprocal |
+| Moderate difference | learning, step-by-step support (scaffolding), moving between levels of detail | covert mentoring or dependence | difference in experience rather than general capacity | whether the roles are consensual and influence is reciprocal |
 | Large functional difference | clear division of some tasks | translation fatigue, shame, or isolation | language, culture, neurodivergence, stress, or domain knowledge | whether the pattern recurs across tasks and under better conditions |
 | Parity within a formal hierarchy | collaborative decision-making | struggle over authority | unclear roles or poor management | whether the problem concerns ability, mandate, or decision process |
 
@@ -72,7 +74,7 @@ Prioritizing Future is not the same as being able to plan complex long-term syst
 ## Ethics, Safeguards, and Prohibited Inferences
 
 1. Intelligence and complexity do not determine dignity, honesty, love, or moral maturity.
-2. A typological type or position cannot be inferred from IQ or a developmental stage.
+2. Neither IQ nor a developmental stage tells us a person’s type or position in a typology.
 3. Neither person may automatically be assigned the role of teacher, leader, or “higher” human being.
 4. A difference in test results is not a relationship verdict.
 5. Any conclusion requires valid measurement, context, uncertainty, and rival explanations.

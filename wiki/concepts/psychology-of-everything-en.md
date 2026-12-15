@@ -3,12 +3,12 @@ title: Psychology of Everything
 type: concept
 tags: [psychology, unified-psychology, metatheory, integrative-psychology, consilience, cognitive-science]
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-15
 sources: [wiki/sources/psychology-of-everything-synthesis-en.md]
 lang: en
 translation_group: psychology-of-everything
-semantic_version: 3
-reviewed_semantic_version: 3
+semantic_version: 4
+reviewed_semantic_version: 4
 document_status: active
 page_role: explanation
 claim_status: [project-definition, research-hypothesis]
@@ -34,12 +34,12 @@ The closest established search terms are:
 - **unified theories of cognition**
 
 <!-- section:main-intellectual-clusters -->
-## Main intellectual clusters
+## Main approaches
 
 <!-- section:unified-psychology-and-metatheory -->
 ### Unified psychology and metatheory
 
-Unified psychology projects try to reduce fragmentation across psychological subfields by proposing higher-level organizing principles. They often ask how cognition, personality, emotion, behavior, development, society, and culture can be described in one coherent framework.
+Can one framework describe cognition, personality, emotion, behaviour, development, society and culture together? Researchers in unified psychology look for general principles that could connect these often separate areas of study.
 
 <!-- section:cognitive-architectures -->
 ### Cognitive architectures
@@ -49,7 +49,7 @@ Frameworks such as ACT-R and SOAR attempt to model cognition as an integrated ar
 <!-- section:predictive-processing-and-active-inference -->
 ### Predictive processing and active inference
 
-Predictive processing and active inference are broad neurocognitive frameworks that describe perception, action, attention, interoception, and learning through prediction and error minimization. They are useful as mechanism-adjacent context, but they should not be treated as direct validation of typology.
+Predictive processing and active inference are two broad approaches to how the brain works. Both use predictions and the reduction of prediction errors to explain perception, action, attention, interoception (sensing internal bodily states) and learning. They help frame questions about possible mechanisms. They do not directly validate typologies.
 
 <!-- section:global-workspace-and-consciousness-frameworks -->
 ### Global workspace and consciousness frameworks
@@ -68,12 +68,12 @@ Before We Build shares several motivations with unified psychology:
 
 - it tries to explain surface behavior through hidden processes;
 - it uses multiple levels of analysis;
-- it treats isolated typological labels as insufficient;
+- it considers a typological label alone insufficient for an explanation;
 - it tries to build bridges between personality, compatibility, and roles.
 
 In Before We Build’s current formula:
 
-- **Socionics → latent processes of selecting, compressing, inferring from, and updating partial models of one shared reality**
+- **Socionics → latent processes of selecting, compressing, organizing, inferring from, and updating partial information models of one shared reality**
 - **Psychosophy → latent processes of synthesis and analysis in action**
 - **Temporistics → latent processes of abduction, induction, and deduction in temporal/existential experience**
 

@@ -3,7 +3,7 @@ title: Psychosophy Type EFVL
 type: entity
 tags: [psychosophy, operational-level, type-hypothesis, efvl]
 created: 2026-04-26
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources: ["wiki/entities/psychosophy-overview-en.md", "wiki/concepts/compatibility-level-boundaries-en.md", "wiki/concepts/test-result-reading-guide-en.md"]
 translation_group: psychosophy-type-efvl
@@ -20,10 +20,12 @@ caveat_ids: []
 English · [[psychosophy-type-efvl-ru|Русский]] · [[psychosophy-type-efvl-uk|Українська]]
 
 <!-- section:definition -->
-This page records a **Psychosophy type hypothesis** at the operational joint-action level. The code is a compact model of a possible pattern of perceiving or organizing experience. It is not an observable entity, a complete person, a diagnosis, or a deterministic verdict.
+In Psychosophy, **EFVL** is a hypothesis about how someone perceives or organizes the experience of working with others. This is the operational level of the model. You can observe what people do. The pattern is an interpretation. The code cannot describe a whole person, provide a diagnosis or settle the outcome in advance.
 
 <!-- section:code -->
 ## Code decomposition
+
+Read the code from left to right. Each letter names an aspect. The number gives its position in this order.
 
 - 1E — Emotion
 - 2F — Physics
@@ -33,22 +35,24 @@ This page records a **Psychosophy type hypothesis** at the operational joint-act
 <!-- section:reading -->
 ## How to read the positions
 
-- 1: an autonomous organizing frame
-- 2: a collaborative and adaptive process
-- 3: a sensitive error-monitoring and revision zone
-- 4: a receptive or externally supported frame
+- **1. Emotion** — a person may independently set the frame for organizing experience in this area.
+- **2. Physics** — a person may work out an approach with others and adapt it as they go.
+- **3. Will** — a person may be particularly sensitive to possible errors here, checking for them and revising their approach.
+- **4. Logic** — a person may accept a proposed frame or rely on outside support to maintain it.
 
 <!-- section:caveat -->
 ## Important
 
-A result is provisional. Check it against repeated situations, counterexamples, alternative results, role, skill, stress, health, culture, and context. The code does not determine character, morality, dignity, safety, profession, or relationship outcome.
+Treat this result as provisional. Compare it with other possible results and look for both recurring examples and counterexamples. Consider the person’s role, skills, stress, health and culture, as well as the circumstances of each episode.
+
+The code does not determine character, morality, dignity, safety, profession, or relationship outcome.
 
 <!-- section:questions -->
 ## Questions for verification
 
-- Which repeated observations support this ordering?
-- Which situations contradict it or suggest another code?
-- Could role, learning, pressure, or circumstance explain the pattern better?
+- What have you observed repeatedly that supports this order of aspects?
+- Which situations contradict it or suggest a different code?
+- Could the person’s role, learning, pressure or circumstances explain the pattern better?
 
 <!-- section:see-also -->
 ## See also

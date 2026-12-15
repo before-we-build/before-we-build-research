@@ -3,7 +3,7 @@ title: ESCO and Typology — Research Boundary
 type: concept
 tags: [esco, occupational-taxonomy, typology, careers, research-boundary]
 created: 2026-04-24
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 translation_group: esco-typology-mapping
 semantic_version: 2
@@ -29,17 +29,19 @@ English · [[esco-typology-mapping-ru|Русский]] · [[esco-typology-mappin
 <!-- section:in-brief -->
 ## In brief
 
-ESCO can organize occupations, skills, and work activities. The three typologies are unvalidated heuristic models of proposed latent processes. BWB does not currently map a type to occupational fit, rank jobs for a person, or use typology for hiring, exclusion, military selection, or assignment.
+ESCO helps organize information about occupations, skills, and work activities. The three typologies offer ways to explore possible latent processes, but their validity has yet to be established.
+
+BWB does not currently use a type to judge occupational fit or rank jobs for anyone. It does not use typology for hiring, exclusion, military selection, or assignment.
 
 <!-- section:legitimate-taxonomy-use -->
 ## Legitimate use of an occupational taxonomy
 
-A role can be translated into observable requirements such as qualifications, tasks, tools, physical conditions, schedule, authority, coordination, mobility, risk, and performance criteria. A person can be described through verified training, work samples, experience, preferences, constraints, and outcomes. Comparing those two evidence sets is useful without typology.
+Start with the job. List the qualifications, tasks, tools, physical conditions, schedule, authority, coordination needs, mobility, risks, and performance criteria. Then compare those requirements with the person’s verified training, work samples, experience, preferences, constraints, and results. This comparison is useful on its own, even without typology.
 
 <!-- section:research-question -->
 ## The narrower research question
 
-A future study may ask whether predefined indicators from Socionics, Psychosophy, or Temporistics add reproducible information after established predictors are included. This is a question about incremental validity, not permission to assume that a type prefers technical work, tolerates pressure, communicates well, or sustains a time horizon.
+A future study could ask whether predefined indicators from Socionics, Psychosophy, or Temporistics consistently add information beyond established predictors. This is the question of **incremental validity**. A type alone gives no grounds to assume that someone prefers technical work, tolerates pressure, communicates well, or keeps a particular time horizon in mind.
 
 <!-- section:study-order -->
 ## Safe study order

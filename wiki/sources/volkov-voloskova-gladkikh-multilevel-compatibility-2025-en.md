@@ -3,7 +3,7 @@ title: "The influence of psychological compatibility in professional groups on t
 type: source
 tags: [compatibility, multilevel, psychology, professional-groups, socio-psychological-climate, academic]
 created: 2026-08-18
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources: [https://humanization.ru/wp-content/uploads/2026/04/%D0%93%D0%9E-4-2025.pdf#page=41]
 translation_group: volkov-voloskova-gladkikh-multilevel-compatibility-2025
@@ -26,7 +26,7 @@ caveat_ids: []
 <!-- section:key-point-for-before-we-build -->
 ## Key Point for Before We Build
 
-The authors describe psychological compatibility as a multilevel phenomenon. This supplies an **external academic analogy** for BWB's resistance to a single flat score. It does not validate BWB's particular four levels or its mappings to Temporistics, Psychosophy, and Socionics.
+The authors describe psychological compatibility at several levels. Their account offers an **external academic analogy** for why BWB avoids reducing compatibility to one score. The study does not validate BWB’s specific four levels or their links to Temporistics, Psychosophy, and Socionics.
 
 <!-- section:main-content-of-the-article -->
 ## Main Content of the Article
@@ -34,7 +34,11 @@ The authors describe psychological compatibility as a multilevel phenomenon. Thi
 <!-- section:1-traditional-levels-in-academic-psychology -->
 ### 1. Traditional levels in academic psychology
 
-The article organizes prior literature into psychophysiological factors (tempo, nervous-system and sensorimotor differences), psychological/personality factors (motives, behavior, cognitive styles), and socio-psychological factors (values, meanings, attitudes, and role expectations).
+The authors group factors from earlier studies into three categories.
+
+- **Psychophysiological** factors include differences in pace, nervous system functioning, and sensorimotor responses.
+- **Psychological and personality** factors include motives, behavior, and cognitive styles.
+- **Social psychological** factors include values, meanings, attitudes, and role expectations.
 
 <!-- section:2-similarity-versus-complementarity -->
 ### 2. Similarity versus complementarity
@@ -44,7 +48,7 @@ The authors associate similarity more strongly with goals, values, and norms, an
 <!-- section:3-team-climate -->
 ### 3. Team climate
 
-The article links compatibility with trust, perceived safety, support, satisfaction, conflict, and productivity. Its scope is professional-group climate; causal direction, measurement quality, and transfer to couples require separate evaluation.
+The article links compatibility with trust, perceived safety, support, satisfaction, conflict, and productivity. The authors focus on the climate in professional groups. Three questions need separate study. Which way does causation run? How good are the measures? Do the findings apply to couples?
 
 <!-- section:relevance-to-before-we-build -->
 ## Relevance to Before We Build
@@ -87,7 +91,7 @@ The summary records the publication's conceptual model, attributed arguments, an
 <!-- section:source-limitations -->
 ### Limitations
 
-Terminology and level boundaries differ from BWB, evidence may be conceptual or preliminary, and analogy does not identify the same latent constructs.
+The authors use different terms and draw the boundaries between levels differently from BWB. The evidence may be conceptual or preliminary. Similar descriptions alone cannot show that the two models refer to the same latent constructs.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts

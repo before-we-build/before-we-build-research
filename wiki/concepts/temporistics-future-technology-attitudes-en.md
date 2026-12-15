@@ -3,7 +3,7 @@ title: Attitudes Toward Technology and Future Positions in Temporistics
 type: concept
 tags: [temporistics, future, technology, techno-enthusiasm, techno-skepticism, research-hypothesis, en]
 created: 2026-09-04
-updated: 2026-09-04
+updated: 2026-12-15
 lang: en
 sources: ["raw/temporistics", "wiki/entities/temporistics-overview-en.md", "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-en.md", "wiki/concepts/compatibility-level-boundaries-en.md"]
 translation_group: temporistics-future-technology-attitudes
@@ -23,7 +23,7 @@ English · [[temporistics-future-technology-attitudes-ru|Русский]] · [[t
 <!-- section:in-90-seconds -->
 ## Summary in 90 Seconds
 
-This page articulates a Before We Build research hypothesis linking the positional modes of the "Future" aspect in Temporistics to baseline attitudes toward technological progress:
+Could our underlying attitudes toward technological progress be related to the position of the "Future" aspect in Temporistics? Before We Build proposes a research hypothesis about how these attitudes might vary with the mode of each position.
 
 - **1st Future (1F / Captain): Projective techno-enthusiasm.** Technology is perceived as an active instrument for constructing a desired reality, scaling intention, and overcoming environmental constraints.
 - **4th Future (4F / Passenger): Delegating techno-optimism.** Technology is viewed as the objective march of progress; trusting automation and algorithms removes the burden of personal scenario planning.
@@ -37,7 +37,7 @@ This is an exploratory hypothesis about strategic temporal framing, not a diagno
 
 Within Before We Build, Temporistics operates at the **strategic level of compatibility**, modeling latent processes of scenario-based, prognostic temporal structuring.
 
-The **Future (F)** aspect addresses trajectory, openness of options, probabilistic forecasting, and directional transformation ("Where are we heading?"). Technological innovations (automation, artificial intelligence, biotechnology) act as prominent external catalysts demanding an interpretive stance toward the temporal horizon.
+The **Future (F)** aspect asks "Where are we heading?" Which options remain open, how likely is each scenario and in what direction are things changing? Advances in automation, artificial intelligence and biotechnology are major external changes that call for a view of what lies ahead.
 
 **Scope boundaries:**
 1. **Separation from the value-moral foundation:** The ethical legitimacy of technologies, human dignity, and non-negotiable safety boundaries are normative questions belonging to the foundational level, not temporistics.

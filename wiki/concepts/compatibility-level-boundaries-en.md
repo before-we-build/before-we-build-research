@@ -3,7 +3,7 @@ title: Compatibility Level Boundaries
 type: concept
 tags: [compatibility, boundaries, disambiguation]
 created: 2026-07-26
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 translation_group: compatibility-level-boundaries
 semantic_version: 2
@@ -27,7 +27,7 @@ English · [[compatibility-level-boundaries-ru|Русский]] · [[compatibili
 <!-- section:in-90-seconds -->
 ## In 90 seconds
 
-A level is identified by the question being answered, not by a keyword. “Future,” “will,” “emotion,” or “communication” can appear in several levels. Classify the claim by its function and evidence.
+To choose a level, ask what question the statement answers and what evidence supports it. A keyword alone cannot tell you. “Future,” “will,” “emotion” and “communication” can each appear at several levels.
 
 <!-- section:definition-and-scope -->
 ## Definition and scope
@@ -44,7 +44,12 @@ Context and safety remain explicit alongside this classification.
 <!-- section:shared-example -->
 ## Shared example
 
-“We promised to care for a parent” is foundational. “We imagine the next ten years differently” is strategic. “Neither knows who will arrange care” is operational. “We did not share the medical facts” is tactical. One relocation conflict may contain all four.
+One disagreement about moving can involve all four levels.
+
+- **Foundation** — “We promised to care for a parent”
+- **Strategic** — “We imagine the next ten years differently”
+- **Operational** — “Neither knows who will arrange care”
+- **Tactical** — “We did not share the medical facts”
 
 <!-- section:observations -->
 ## What can be observed
@@ -54,7 +59,7 @@ Identify the sentence, decision, behaviour, and outcome before assigning a level
 <!-- section:hypotheses -->
 ## What remains a hypothesis
 
-The claim that these boundaries isolate distinct latent mechanisms is testable but not established. The boundary scheme is currently a disciplined vocabulary.
+For now, these boundaries give us a consistent way to describe different questions. Whether each level reflects a distinct underlying mechanism is a hypothesis we can test. It remains unproven.
 
 <!-- section:alternatives -->
 ## Alternative explanations

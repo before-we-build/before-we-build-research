@@ -3,12 +3,12 @@ title: Historical Exploratory Note on Brain Regions and Typology Systems
 type: source
 tags: [brain, neuroscience, typology, psychology]
 created: 2026-04-16
-updated: 2026-04-25
-sources: [dario-nardi-neuroscience-of-personality, katherine-benziger-physiology-jung, nature-time-perception-2025, neuroscience-emotion-pfc]
+updated: 2026-12-15
+sources: [https://www.jungpage.org/learn/articles/analytical-psychology/29-the-physiology-of-psychological-type-part-ii?showall=1, https://books.google.com/books/about/Neuroscience_of_Personality.html?id=t-AhMwEACAAJ, https://pubmed.ncbi.nlm.nih.gov/17126370/, https://pubmed.ncbi.nlm.nih.gov/17700624/, https://www.sciencedirect.com/science/article/pii/S2352154618301232, https://pubmed.ncbi.nlm.nih.gov/23507394/, https://github.com/before-we-build/before-we-build-research/blob/c1bd86afd157f8b281a90b379163cbb24053715a/wiki/sources/brain-typology-neuroscience-en.md]
 lang: en
 translation_group: brain-typology-neuroscience
-semantic_version: 1
-reviewed_semantic_version: 1
+semantic_version: 2
+reviewed_semantic_version: 2
 document_status: active
 page_role: source-summary
 claim_status: [source-attribution]
@@ -18,9 +18,9 @@ caveat_ids: []
 
 # Historical Exploratory Note on Brain Regions and Typology Systems
 
-This page is a **historical exploratory note**. It records early candidate analogies between typological constructs and neuroscience topics, but it should not be read as a validated brain-type map.
+This **historical exploratory note** records early attempts to compare typological concepts with findings about the brain. The comparisons do not establish a map from types to brain regions.
 
-Current Before We Build policy: neuroscience is an external context layer for mechanism hypotheses, measurement design, and safety caveats. Do not infer typological type from brain regions, and do not infer brain pathology from typological type.
+Before We Build draws on neuroscience to frame hypotheses about mechanisms, design measurements and identify safety limits. Brain activity cannot tell us a person's type, and a type description cannot establish brain pathology.
 
 <!-- section:jung-s-cognitive-functions-and-brain-region-claims -->
 ## Jung's Cognitive Functions and Brain-Region Claims
@@ -29,12 +29,14 @@ Some authors, including Katherine Benziger and Dario Nardi, have proposed correl
 
 | Source claim | Proposed broad area | Status |
 |--------------|---------------------|--------|
-| Thinking-language claims | Left frontal areas | Historical/speculative source claim |
-| Feeling-language claims | Right posterior areas | Historical/speculative source claim |
-| Sensing-language claims | Left posterior areas | Historical/speculative source claim |
-| Intuition-language claims | Right frontal areas | Historical/speculative source claim |
+| Thinking | Left frontal areas | Historical/speculative source claim |
+| Feeling | Right posterior areas | Historical/speculative source claim |
+| Sensing | Left posterior areas | Historical/speculative source claim |
+| Intuition | Right frontal areas | Historical/speculative source claim |
 
-Sources: Benziger (2013), Nardi (2020)
+Benziger’s proposed pairings (2013). Nardi (2011) is listed separately for background.
+
+The [earlier English note](https://github.com/before-we-build/before-we-build-research/blob/c1bd86afd157f8b281a90b379163cbb24053715a/wiki/sources/brain-typology-neuroscience-en.md) lists proposed links between regions, mental processes and traits. Its broad source labels do not identify evidence for each pairing.
 
 <!-- section:extraversion-vs-introversion -->
 ### Extraversion vs Introversion
@@ -49,43 +51,16 @@ This section is retained only as source-history context.
 <!-- section:time-processing-and-brain-networks -->
 ## Time Processing and Brain Networks
 
-The brain has distinct systems for processing past, present, and future:
+Remembering an event, noticing one’s current state and imagining a future event involve distinct processes in distributed networks. Researchers also study how people construct abstract meaning. These distinctions do not place the Temporistics aspects Past, Present, Future or Eternity in specific regions.
 
-**Past (Episodic Memory)**
-- **Hippocampus** — binds details into cohesive episodic memories
-- **Posterior cingulate cortex (PCC)** — retrieves autobiographical memories
-- **Medial temporal lobe** — pattern separation for memory encoding
-
-**Present (Current State)**
-- **Somatosensory cortex** — body-based "here and now" awareness
-- **Anterior cingulate cortex (ACC)** — monitors ongoing actions
-- **Precuneus** — self-awareness in current moment
-
-**Future (Prospection)**
-- **Ventromedial prefrontal cortex (vmPFC)** — constructs future scenarios
-- **Default Mode Network (DMN)** — internally-generated simulation
-- **Lateral prefrontal cortex** — prospective planning
-
-**Meaning-Making and Abstract Orientation**
-- **Default Mode Network** — self-projection across time
-- **Medial prefrontal cortex** — meaning-making, values
-- **Dorsolateral PFC** — abstract reasoning
-
-Sources: Frontiers in Temporal Cognition (2025), Nature Scientific Reports (2025)
+The earlier note discusses the hippocampus, medial temporal lobe, posterior and anterior cingulate cortices, prefrontal cortex and default mode network. Several regions can contribute to the same task, and a region can contribute to several tasks.
 
 <!-- section:emotion-processing-and-brain-regions -->
 ## Emotion Processing and Brain Regions
 
-Emotion-related typology language may be compared cautiously with general affective-neuroscience constructs. This does not mean Psychosophy's Emotion aspect, or any type position, is identical to these circuits.
+Affective neuroscience distinguishes how emotions arise, how people regulate them, how they assign value and how they experience social emotions. These processes involve overlapping networks. Any comparison with typology calls for caution. Neither Psychosophy’s Emotion aspect nor its position can be equated with these circuits.
 
-| Process | Brain Regions | Role |
-|---------|---------------|------|
-| **Emotion Generation** | Amygdala, Ventral Striatum | Reactive emotional response |
-| **Emotion Regulation** | Ventromedial PFC, ACC | Top-down regulation |
-| **Value Computation** | Orbitofrontal Cortex (OFC) | Reward/punishment valuation |
-| **Social Emotion** | Anterior Insula, pgACC | Interpersonal resonance |
-
-Sources: Nature Reviews Neuroscience (2015), Cortex (2017)
+The overlapping networks discussed in the earlier note include the amygdala, striatum, prefrontal cortex, anterior cingulate cortex and insula.
 
 <!-- section:removed-mapping-table -->
 ## Removed Mapping Table
@@ -95,18 +70,9 @@ An earlier version of this page contained a typology-to-brain-domain table. That
 <!-- section:big-five-brain-networks -->
 ## Big Five → Brain Networks
 
-Research by Jung & Chohan (2019) links Big Five to brain networks:
+Jung and Chohan (2019) discuss how personality, creativity and intelligence might relate to brain networks. Their review does not establish every association proposed in the earlier note.
 
-| Trait | Brain Network | Key Regions |
-|-------|--------------|-------------|
-| **Openness/Intellect** | Cognitive Control Network | DLPFC, ACC |
-| **Openness/Creativity** | Default Mode Network | PCC, mPFC |
-| **Conscientiousness** | Fronto-Striatal | DLPFC, Pre-SMA |
-| **Extraversion** | Reward Networks | Ventral Striatum, OFC |
-| **Agreeableness** | Emotion/Social Networks | Anterior Insula, pgACC |
-| **Neuroticism** | Limbic Networks | Amygdala, Hippocampus |
-
-Source: "Three Individual Difference Constructs, One Converging Concept" (2019)
+That note proposed links between Big Five traits and networks involved in cognitive control, default mode activity, reward and social and emotional processing. Even a correlation in a group would not establish a diagnostic marker for an individual or validate BWB typologies.
 
 <!-- section:methodological-notes -->
 ## Methodological Notes
@@ -120,12 +86,12 @@ Source: "Three Individual Difference Constructs, One Converging Concept" (2019)
 <!-- section:references -->
 ## References
 
-- Benziger, K. (2013). The Physiology of Jung's 4 Psychological Functions
-- Nardi, D. (2020). Neuroscience of Personality
-- Addis, D. et al. (2007). Constructing and Simulating the Self
-- Schacter, D. et al. (2007). The Prospection Brain
-- Jung, R. & Chohan, M. (2019). Adaptive Problem Solving in the Human Brain
-- Bartra, O. et al. (2013). The Valuation System (Meta-analysis)
+- Benziger, K. (2013). [The Physiology of Psychological Type, Part II](https://www.jungpage.org/learn/articles/analytical-psychology/29-the-physiology-of-psychological-type-part-ii?showall=1).
+- Nardi, D. (2011). [Neuroscience of Personality](https://books.google.com/books/about/Neuroscience_of_Personality.html?id=t-AhMwEACAAJ).
+- Addis, D. R. et al. (2007). [Remembering the past and imagining the future](https://pubmed.ncbi.nlm.nih.gov/17126370/).
+- Schacter, D. L. et al. (2007). [Remembering the past to imagine the future](https://pubmed.ncbi.nlm.nih.gov/17700624/).
+- Jung, R. E. & Chohan, M. O. (2019). [Three individual difference constructs, one converging concept: adaptive problem solving in the human brain](https://www.sciencedirect.com/science/article/pii/S2352154618301232).
+- Bartra, O. et al. (2013). [The valuation system](https://pubmed.ncbi.nlm.nih.gov/23507394/) (meta-analysis).
 
 <!-- section:source-assessment -->
 ## Source Assessment
@@ -143,7 +109,7 @@ The page attributes books, neuroscience papers, and meta-analyses; it contains n
 <!-- section:source-limitations -->
 ### Limitations
 
-Most cited findings are correlational and task-dependent, brain regions are multifunctional, and the typological constructs were not directly operationalized in the cited studies.
+Most findings describe correlations that depend on the task. A brain region can serve several functions. In the studies cited here, researchers did not define direct measures of the typological constructs.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
@@ -158,4 +124,4 @@ Any mapping from a BWB construct to a network, region, or causal process remains
 <!-- section:bwb-rejected-or-historical -->
 ### Rejected or Historical-Only
 
-BWB rejects brain-region typing, neurological diagnosis from a type description, and the removed one-to-one mapping table except as historical record.
+BWB rules out assigning a type from brain regions or making a neurological diagnosis from a type description. The former table pairing each construct with a single brain domain has historical value only.

@@ -3,7 +3,7 @@ title: Philistine (Obyvatel)
 type: entity
 tags: [temporistics, eternity, third-aspect, painful, temporistics-type]
 created: 2024-12-04
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources: ["raw/temporistics", "wiki/entities/temporistics-overview-en.md", "wiki/concepts/compatibility-level-boundaries-en.md", "wiki/concepts/test-result-reading-guide-en.md"]
 translation_group: philistine-obyvatel
@@ -20,17 +20,19 @@ caveat_ids: []
 English · [[philistine-obyvatel-ru|Русский]] · [[philistine-obyvatel-uk|Українська]]
 
 <!-- section:definition -->
-**3E** places **Eternity** in position 3 of Temporistics. This is a strategic temporal-existential hypothesis, not a diagnosis, spiritual status, personality essence, or prediction.
+In Temporistics, **3E** puts **Eternity** in position 3. This combination expresses a strategic hypothesis about how a person experiences time and interprets the meaning of events. It cannot diagnose anyone, establish spiritual status, define the essence of a person or predict what will happen.
 
 <!-- section:meaning -->
 ## Compact meaning
 
-**Philistine** is a traditional working alias for **3E / Eternity**. The position is modeled as a sensitive error-monitoring and revision zone. The alias is a mnemonic, not an observable kind of person.
+**Philistine** is the traditional working name for **3E / Eternity**. It helps you remember this combination. It does not identify an observable category of people.
+
+The model suggests that someone may be especially sensitive to possible errors here, checking for them and revising their approach.
 
 <!-- section:reading -->
 ## How to read it
 
-Compare the hypothesis with repeated decisions and stories, counterexamples, and alternative codes. Separate a stable pattern from role, crisis, culture, skill, health, and circumstance.
+Compare several decisions and stories. Look for recurring patterns and for counterexamples. Could another code fit better? Check whether the pattern persists when the person’s role, skills, health, culture or circumstances differ. A crisis may also explain what you see.
 
 <!-- section:caveat -->
 ## Important
@@ -40,9 +42,9 @@ The archetype does not determine morality, dignity, calling, profession, safety,
 <!-- section:questions -->
 ## Questions for verification
 
-- How does this temporal theme appear across different contexts?
-- What observation would favor another position?
-- Is the pattern stable outside pressure or a particular role?
+- How does the person’s attitude to questions of lasting meaning show up in different situations?
+- What would you have to observe to favor a different position?
+- Does the pattern persist when the pressure lifts or the person steps out of a particular role?
 
 <!-- section:see-also -->
 ## See also

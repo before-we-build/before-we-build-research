@@ -3,7 +3,7 @@ title: 41st IIS Conference Program — Selected Topics
 type: source
 tags: [socionics, iis, conference, mbti, big-five, typing, ai, hallucinations, source-note]
 created: 2026-04-30
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources: [raw/socionics/iis-41-conference-program-metadata.md]
 translation_group: iis-41-conference-program-topics
@@ -30,7 +30,7 @@ caveat_ids: []
 - **RU page:** https://socionic.info/ru/k/k41.htm
 - **UK page:** https://socionic.info/uk/k/k41.htm
 - **Accessed:** 2026-04-30
-- **Date caveat:** the Russian page gives 20–22 September 2025; the Ukrainian page says 20–22 September 2026 but also labels the page as 2025 in navigation. Treat the year as requiring verification for formal citation.
+- **Check the year before citing.** The Russian page gives 20–22 September 2025. The Ukrainian page gives 20–22 September 2026, but its navigation lists 2025.
 
 <!-- section:selected-topics-for-before-we-build -->
 ## Selected Topics for Before We Build
@@ -38,7 +38,7 @@ caveat_ids: []
 <!-- section:selected-talks-metadata -->
 ## Selected Talks Metadata
 
-These are the only conference-program items preserved in this note. They are included as bibliographic/event metadata with attribution, not as a reproduction of the full program.
+This note records only the selected talks below. It gives the speaker, original title, and link for each.
 
 | Speaker | Original talk title | Source links |
 |---|---|---|
@@ -54,21 +54,21 @@ These are the only conference-program items preserved in this note. They are inc
 
 The conference program lists a talk by **A. V. Bukalov** comparing Socionics, Jungian typology, MBTI, and Big Five in terms of claimed psychophysiological correlates.
 
-**Safe use:** cite this as evidence that IIS/Bukalov is discussing a comparative typology-and-baseline question. Do not cite the program as evidence that Socionics or MBTI have established psychophysiological correlates, or that Big Five lacks such correlates.
+**What the program establishes.** Bukalov proposed comparing typologies with a benchmark at an IIS conference. The listing cannot establish that Socionics or MBTI have psychophysiological correlates or that Big Five lacks them.
 
 <!-- section:before-we-build-summary-improving-typing-accuracy -->
 ### Before We Build summary: Improving Typing Accuracy
 
 The program lists a talk by **Yu. P. Minaev** on improving typing accuracy as practitioners master additional bipolar type traits.
 
-**Safe use:** cite this as evidence that typing accuracy and additional diagnostic traits are active topics in the IIS conference ecosystem. Do not cite the program as proof that any specific trait set improves accuracy without a separate article, method, dataset, or validation study.
+**What the program establishes.** IIS speakers are discussing how accurately practitioners identify types and whether additional traits help. To assess any gain in accuracy, look for a separate paper, a description of the method, a dataset, or a validation study.
 
 <!-- section:before-we-build-summary-ai-hallucinations-from-a-socionics-model-perspective -->
 ### Before We Build summary: AI Hallucinations from a Socionics Model Perspective
 
 The program lists a talk by **A. V. Bukalov** on the problem of AI hallucinations from the perspective of a Socionics model.
 
-**Safe use:** cite this as evidence that some Socionics authors are beginning to apply Socionics concepts to AI behavior and LLM reliability problems. Do not cite the program as evidence that Socionics explains AI hallucinations unless a substantive paper or dataset is available.
+**What the program establishes.** Some Socionics authors are exploring AI behavior and the reliability of large language models. To assess whether Socionics explains AI hallucinations, look for a substantive paper or dataset.
 
 <!-- section:before-we-build-relevance -->
 ## Before We Build Relevance
@@ -119,7 +119,7 @@ Conference inclusion is neither peer review nor validation, and abstracts or tit
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
 
-BWB accepts the program as provenance, a map of research claims, and a lead for locating primary materials.
+BWB uses the program to trace where claims came from, identify topics, and locate primary materials.
 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open

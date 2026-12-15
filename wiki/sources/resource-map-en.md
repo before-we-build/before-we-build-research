@@ -3,12 +3,12 @@ title: Internet Resource Map
 type: source
 tags: [resources, provenance, sources, internet, governance]
 created: 2026-04-29
-updated: 2026-06-07
+updated: 2026-12-15
 lang: en
 sources: []
 translation_group: resource-map
-semantic_version: 1
-reviewed_semantic_version: 1
+semantic_version: 2
+reviewed_semantic_version: 2
 document_status: active
 page_role: source-summary
 claim_status: [source-attribution]
@@ -18,7 +18,7 @@ caveat_ids: []
 
 # Internet Resource Map
 
-This page is a curated map of internet resources that may be useful for Before We Build research, source ingestion, and claim tracing.
+Use this map to find online material for Before We Build research, add sources to the wiki and trace claims back to their origins.
 
 It is **not** a list of endorsed authorities. A listed resource only means: “this resource may be useful to inspect.” Any theoretical claim still needs source-specific verification before it is used in the wiki.
 
@@ -32,7 +32,7 @@ The resource map helps maintainers:
 - distinguish primary sources from summaries and commentary;
 - avoid losing unstable web materials;
 - document language, school context, and reliability caveats;
-- route future source ingestion into `raw/`, `wiki/sources/`, and derived concept pages;
+- decide which materials belong in `raw/`, which in `wiki/sources/` and which on the concept pages that draw on them;
 - keep Before We Build’s own interpretations separate from what an external source actually says.
 
 <!-- section:source-type-labels -->
@@ -54,7 +54,7 @@ Use these labels consistently:
 <!-- section:reliability-labels -->
 ## Reliability Labels
 
-Reliability is separate from source type.
+Assess reliability separately from source type.
 
 | Label | Meaning |
 |------|---------|
@@ -201,7 +201,7 @@ Use this section for databases, forums, and theoretical frameworks that attempt 
 <!-- section:methodology-and-psychometrics -->
 ### Methodology and Psychometrics
 
-Use this section for resources on validation, reliability, construct validity, measurement invariance, personality assessment, compatibility outcomes, and baseline models such as Big Five or HEXACO.
+List resources on validation, reliability, construct validity and measurement invariance here. This section also covers personality assessment, compatibility outcomes and baseline models such as Big Five or HEXACO.
 
 | Resource | URL | Type | Language | Useful for Before We Build | Caveat |
 |---|---|---|---|---|---|
@@ -217,12 +217,12 @@ Use this section for resources on validation, reliability, construct validity, m
 | Pittenger — Measuring the MBTI... And Coming Up Short | https://web.archive.org/web/*/https://www.indiana.edu/~jobtalk/HRMWebsite/hrm/articles/develop/mbti.pdf | critique / archive | EN | Classic critique of reliability/validity and forced dichotomies | Older and MBTI-specific; use archived copies and verify the exact snapshot before formal citation |
 | Boyle — MBTI: Some Psychometric Limitations | https://doi.org/10.1111/j.1742-9544.1995.tb01750.x | critique | EN | Often-cited critique of psychometric limits of typological dichotomies | MBTI-specific; DOI may require publisher access and should be checked manually before citation |
 | Volkov, Voloskova, Gladkikh — Psychological Compatibility & Team Climate | https://humanization.ru/wp-content/uploads/2026/04/%D0%93%D0%9E-4-2025.pdf#page=41 | primary-source / psychology | RU | Academic validation: "psychological compatibility is a multilevel phenomenon" & impact on socio-psychological climate | Peer-reviewed journal article (Humanization of Education, 2025 №4); professional group focus |
-| Guo et al. — Acute Stress Impacts Executive-Social Function | https://doi.org/10.1002/brb3.70231 | primary-source / neuroscience | EN | Neuroimaging validation: dyadic stress couples executive control and social communication (fNIRS hyperscanning) | Laboratory dyadic task; does not prove typologies |
-| Joel et al. — Machine Learning Predictors of Relationship Quality | https://doi.org/10.1073/pnas.1917036117 | primary-source / empirical-benchmark | EN | Empirical benchmark across 11,196 couples: trait-matching explains ~0% of satisfaction; relationship processes predict ~45% | Self-report questionnaires; non-experimental longitudinal observational data |
+| Guo et al. — Acute Stress Impacts Executive-Social Function | https://doi.org/10.1002/brb3.71214 | primary-source / neuroscience | EN | Dyadic fNIRS observations are consistent with a possible link between cognitive flexibility and cooperation under stress | Laboratory dyadic task; does not prove typologies |
+| Joel et al. — Machine Learning Predictors of Relationship Quality | https://doi.org/10.1073/pnas.1917036117 | primary-source / empirical-benchmark | EN | Across 11,196 couples, people’s own relationship reports explained up to 45% of the variance in their baseline satisfaction. Other data added no detectable predictive value | Self-report questionnaires; non-experimental longitudinal observational data |
 | Butler — Temporal Interpersonal Emotion Systems (TIES) | https://doi.org/10.1177/1088868311411164 | primary-source / dynamical-systems | EN | Theoretical/methodological framework: emotional co-regulation as non-linear temporal dynamical coupling across channels | Dynamical theory synthesis; emotional linkage can amplify conflict as well as harmony |
-| Rossignac-Milon et al. — Merged Minds: Generalized Shared Reality | https://doi.org/10.1037/pspi0000266 | primary-source / social-cognition | EN | Empirical benchmark (9 studies): generalized shared reality predicts commitment and triggers compensatory repair under threat | Subjectively experienced epistemic commonality, not verified objective truth |
+| Rossignac-Milon et al. — Merged Minds: Generalized Shared Reality | https://doi.org/10.1037/pspi0000266 | primary-source / social-cognition | EN | In 9 studies, the authors examined links between shared reality and closeness and how partners reaffirmed shared reality when challenged | Subjectively experienced epistemic commonality, not verified objective truth |
 | Fitzsimons, Finkel & vanDellen — Transactive Goal Dynamics | https://doi.org/10.1037/a0039654 | primary-source / self-regulation | EN | Dyadic self-regulation framework: interdependent goal pursuit, volition pooling, and coordination costs | Theoretical model; task efficiency can coexist with individual burden or reduced agency |
-| Schaner — Intrahousehold Preference Heterogeneity & Savings | https://doi.org/10.1257/app.20130271 | primary-source / field-experiment | EN | Randomized field experiment: mismatch in spouses' intertemporal discount rates causes strategic mistrust and welfare loss | Monetary choices in rural developing economy; shaped by institutional bargaining and gender norms |
+| Schaner — Intrahousehold Preference Heterogeneity & Savings | https://doi.org/10.1257/app.20130271 | primary-source / field-experiment | EN | Spouses with less similar time preferences missed out on more interest. Researchers randomized the interest rates offered on the accounts | Monetary choices in rural developing economy; shaped by institutional bargaining and gender norms |
 
 
 <!-- section:theology-ethics-and-pastoral-boundaries -->
@@ -240,8 +240,8 @@ Use this section for resources that help separate typological heuristics from Ch
 <!-- section:claim-use-rules -->
 ## Claim-Use Rules
 
-1. A URL is not enough. Important claims need a specific source page, quoted passage or close paraphrase, and access date.
-2. Do not cite community resources for core theory claims unless a primary or stronger secondary source supports the same point.
+1. For each important claim, go beyond the URL. Identify the source page, quote or closely paraphrase the relevant passage and record the access date.
+2. Before citing community discussions on core theory, check that a primary or stronger secondary source supports the same claim.
 3. If Before We Build extends a source, label the extension as `project-hypothesis`.
 4. If sources disagree, document the disagreement instead of merging them into a false consensus.
 5. AI-generated summaries are not evidence. They can only help find sources that humans verify.
@@ -251,10 +251,10 @@ Use this section for resources that help separate typological heuristics from Ch
 ## Maintenance Rhythm
 
 - Add a resource card when a new web resource is found.
-- During source ingestion, promote verified materials into `raw/` and create or update a `wiki/sources/` page.
+- When adding a source, put verified materials in `raw/` and create or update the corresponding page in `wiki/sources/`.
 - Check high-value links quarterly or before major publication.
 - Mark dead links as `dead` and add an archive URL if available.
-- Keep this map navigational; detailed analysis belongs in dedicated source pages.
+- Use the map for navigation. Put detailed analysis on the page for each source.
 
 <!-- section:source-assessment -->
 ## Source Assessment
@@ -262,22 +262,22 @@ Use this section for resources that help separate typological heuristics from Ch
 <!-- section:source-claims -->
 ### What the Source Claims
 
-The resource map claims to catalog the main raw materials, wiki summaries, and research routes used by the repository.
+The map aims to list the repository’s main source materials, wiki summaries and paths for further research.
 
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-Its evidence is repository paths, source metadata, and links to maintained pages; it contains no independent empirical finding.
+You can trace entries through file paths, source metadata and links to maintained pages. The map provides no independent empirical findings.
 
 <!-- section:source-limitations -->
 ### Limitations
 
-Coverage can be incomplete or stale, categories are editorial, and the presence of a resource does not assess its quality.
+Editors choose the categories. The list may be incomplete or out of date, and a listing tells you nothing about a resource’s quality.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
 
-BWB accepts the map as navigation and provenance infrastructure.
+BWB uses the map to find sources and trace where information came from.
 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open

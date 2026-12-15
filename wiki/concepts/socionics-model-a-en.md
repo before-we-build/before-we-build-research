@@ -3,7 +3,7 @@ title: Socionics Model A
 type: concept
 tags: [socionics, model-a, information-metabolism, tactical-level, theory]
 created: 2026-04-15
-updated: 2026-08-30
+updated: 2026-12-15
 sources: [raw/socionics/model-a.md, raw/socionics/information-aspects.md, raw/socionics/augustinaviciute-information-metabolism-provenance.md, wiki/sources/socionics-function-dichotomies-en.md]
 lang: en
 translation_group: socionics-model-a
@@ -25,11 +25,11 @@ caveat_ids: [not-ability-ranking, not-neural-module, context-required]
 <!-- section:overview -->
 ## Overview
 
-Model A is the standard Socionics model for arranging eight information elements across eight function positions. When the positions are filled with concrete elements, the result is a type of information metabolism, or socionic type.
+In Socionics, Model A is the standard way to arrange eight information elements across eight function positions. Each specific arrangement defines a type of information metabolism, also called a socionic type.
 
 The model is named after Aušra Augustinavičiūtė, the founder of Socionics. In source Socionics, Model A is used to describe how a person receives, processes, produces, avoids, values, and background-processes different kinds of information.
 
-In Before We Build, Model A belongs to the **tactical compatibility layer**: it is used as a heuristic map of how partial-model operations might be used in moment-to-moment interaction. See [[socionics-reality-modeling-en]].
+Before We Build uses Model A to explore **tactical compatibility**. It helps researchers ask how people might use operations on partial models from one moment to the next as they interact. See [[socionics-reality-modeling-en]].
 
 <!-- section:before-we-build-interpretation -->
 ## Before We Build Interpretation
@@ -68,7 +68,7 @@ The same information element can appear in different positions for different typ
 <!-- section:function-properties -->
 ## Function Properties
 
-Socionics sources describe Model A functions through several property pairs. The table attributes school language; none of the pairs is a BWB ability measurement:
+The table lists the pairs of properties that Socionics schools use to describe Model A functions. BWB does not use these pairs to measure ability.
 
 | Property | Basic Meaning |
 |----------|---------------|

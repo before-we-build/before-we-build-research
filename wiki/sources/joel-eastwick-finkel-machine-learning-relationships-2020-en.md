@@ -3,12 +3,12 @@ title: "Machine learning uncovers the most robust self-report predictors of rela
 type: source
 tags: [machine-learning, relationship-quality, longitudinal, empirical, dyadic-prediction, academic]
 created: 2026-09-04
-updated: 2026-09-04
+updated: 2026-12-15
 lang: en
 sources: [https://doi.org/10.1073/pnas.1917036117, raw/general/joel-eastwick-finkel-machine-learning-relationships-2020.md]
 translation_group: joel-eastwick-finkel-machine-learning-relationships-2020
-semantic_version: 1
-reviewed_semantic_version: 1
+semantic_version: 2
+reviewed_semantic_version: 2
 document_status: active
 page_role: source-summary
 claim_status: [source-attribution]
@@ -26,7 +26,9 @@ caveat_ids: []
 <!-- section:key-point-for-before-we-build -->
 ## Key Point for Before We Build
 
-In a dataset of 11,196 couples, machine learning models demonstrated that individual trait profiles and trait-matching combinations explain virtually zero incremental variance in dyadic relationship satisfaction. Relationship-specific dynamic variables (perceived commitment, responsiveness, conflict handling) account for up to 45% of variance. This provides landmark empirical validation for BWB's total rejection of static compatibility scores and dating-matchmaker algorithms based on individual typological profiles.
+In data from 11,196 couples, a person's own reports about the relationship explained 45% of the variance in how satisfied they were at the start of the study. Predicting how their satisfaction would change proved much harder.
+
+BWB chooses to forgo fixed compatibility scores and automated matching by typological profile. The earlier project summary overstated the evidence when it described this study as validating that decision.
 
 <!-- section:main-content-of-the-article -->
 ## Main Content of the Article
@@ -34,33 +36,37 @@ In a dataset of 11,196 couples, machine learning models demonstrated that indivi
 <!-- section:1-relationship-variables-versus-individual-traits -->
 ### 1. Relationship Variables Versus Individual Traits
 
-The study applied Random Forest models to 43 longitudinal datasets with 2,278 self-report predictors. Relationship-specific variables—specifically perceived partner commitment, appreciation, sexual satisfaction, perceived partner responsiveness, and conflict frequency—predicted up to ~45% of baseline relationship satisfaction. Individual differences (Big Five traits, self-esteem, attachment styles) explained ~21% of an individual's own satisfaction and had near-zero predictive power for their partner's satisfaction.
+The researchers applied Random Forest models to 43 longitudinal datasets. The studies collected 2,413 measures at baseline, mostly through self-reports.
+
+The models predicted the same person's baseline satisfaction using different sets of information. Individual differences such as personality traits, self-esteem, and attachment accounted for 19% of the variance using the person's own responses, 5% using their partner's, and 21% using both.
+
+Reports about the relationship itself accounted for 45% using the person's responses and 15% using the partner's. These are separate estimates (Fig. 2). The relationship variables included perceived partner commitment, appreciation, sexual satisfaction, perceived partner satisfaction, and conflict.
 
 <!-- section:2-failure-of-trait-combination-algorithms -->
-### 2. Failure of Trait Combination Algorithms
+### 2. What do individual traits add?
 
-A central question was whether specific combinations of partners' traits predict relationship quality (the core assumption of algorithmic matchmaking). The models revealed that partner interaction terms and dyadic trait matching contributed negligible additional predictive value. Static personality compatibility formulas failed to predict who is happy with whom.
+Did combining both partners' reports improve prediction? The authors found no reliable gain from adding the other variables once the model included the person's own assessment of the relationship. The earlier summary confused this small additional contribution with the predictive value of partner reports used on their own. The study examined existing couples. It cannot tell us whom to match.
 
 <!-- section:3-unpredictability-of-longitudinal-change -->
 ### 3. Unpredictability of Longitudinal Change
 
-While current relationship satisfaction is substantially predictable from existing relationship dynamics, changes in relationship quality over time were largely unpredictable from baseline self-reports alone. Relational trajectories depend on emergent interactions, external stressors, and dynamic adaptations rather than static baseline variables.
+Baseline reports were much less useful for predicting change in satisfaction over time. BWB proposes examining how interactions unfold, what stresses partners face, and how they adapt together.
 
 <!-- section:relevance-to-before-we-build -->
 ## Relevance to Before We Build
 
-| Article Finding | BWB Architectural Stance | Epistemic Status |
+| How to read the finding | BWB's decision | Limits of the comparison |
 |---|---|---|
-| Trait-matching algorithms explain ~0% of dyadic satisfaction | Complete rejection of flat compatibility scores and algorithmic matchmaking verdicts | Strong empirical confirmation |
-| Relationship-specific processes explain up to 45% of variance | Focus on conversation maps, mutual repair, and observed conduct | Foundational empirical alignment |
-| Partner reports add little variance beyond actor's own perception | Foregrounding perceived responsiveness and mutual reality modeling | Key methodological alignment |
-| Trajectory changes are unpredictable from initial baseline | Relationships are built through ongoing coordination, not guaranteed by type | Core ontological premise |
+| The earlier summary used ~0% for the extra contribution of matching traits | BWB rules out fixed compatibility scores and automated verdicts | This figure does not describe models based on the partner's responses alone |
+| A person's own relationship reports explained 45% of the variance in baseline satisfaction | Use conversation maps and observe conduct and mutual repair | The study did not evaluate BWB's methods |
+| Partner reports added little to the person's own account of the relationship | Explore perceived responsiveness and how partners understand the same events | A methodological connection proposed by BWB |
+| Baseline reports predicted change poorly | Study how partners coordinate over time | Type cannot guarantee an outcome |
 
 <!-- section:research-conclusions -->
 ### Research Conclusions
 
-1. Compatibility cannot be measured as a static score derived from individual personality inventories.
-2. The empirical literature decisively favors process-oriented, conversational, and relational frameworks over trait-matching algorithms.
+1. BWB does not calculate a fixed compatibility score from individual personality questionnaires.
+2. The earlier summary treated the findings as decisive evidence for conversational approaches over matching by traits. This study did not test those approaches against each other.
 3. BWB typologies (Socionics, Psychosophy, Temporistics) must remain heuristic models of latent coordination processes, never used as predictive matchmaking filters.
 
 <!-- section:see-also -->
@@ -81,12 +87,12 @@ While current relationship satisfaction is substantially predictable from existi
 <!-- section:source-claims -->
 ### What the Source Claims
 
-The authors claim that relationship quality is primarily driven by relationship-specific constructs rather than individual traits, and that machine learning algorithms cannot identify viable partner-matching trait combinations.
+The authors found that a person's own reports about their relationship were the strongest predictors of its quality. Combining partners' individual traits offered little extra predictive value in these models.
 
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-Analysis of 43 longitudinal couple datasets comprising 11,196 couples across multiple countries, using cross-validated Random Forest models on 2,278 candidate predictors.
+The authors used cross-validated Random Forest models to analyze 43 longitudinal datasets from several countries, covering 11,196 couples.
 
 <!-- section:source-limitations -->
 ### Limitations
@@ -96,7 +102,7 @@ The study relied on self-report questionnaires rather than behavioral observatio
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
 
-BWB accepts that individual trait inventories do not predict dyadic compatibility, and that relationship quality emerges from relational processes, communication, and mutual commitment.
+BWB focuses on communication, reciprocity, and commitment. It does not use individual profiles to predict compatibility.
 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open
@@ -106,4 +112,4 @@ Whether qualitative, multi-level conversation mapping (such as BWB) can improve 
 <!-- section:bwb-rejected-or-historical -->
 ### Rejected or Historical-Only
 
-BWB rejects commercial matchmaking claims that calculate compatibility percentages from personality tests, treating such practices as empirically invalidated by this benchmark.
+BWB rejects commercial promises to calculate how well two people fit together as a percentage based on personality tests. The earlier summary went too far in saying this study alone disproved all such claims.

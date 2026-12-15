@@ -3,7 +3,7 @@ title: Operational Compatibility
 type: concept
 tags: [compatibility, operational, psychosophy]
 created: 2026-08-30
-updated: 2026-09-06
+updated: 2026-12-15
 lang: en
 translation_group: operational-compatibility
 semantic_version: 4
@@ -29,7 +29,7 @@ English · [[operational-compatibility-ru|Русский]] · [[operational-comp
 
 Agreeing to renovate an apartment does not yet settle who chooses materials, checks costs, or deals with delays. Operational compatibility concerns how two people turn an intention into everyday decisions and shared work.
 
-Before We Build uses Psychosophy to explore two possible processes in action. **Synthesis** brings parts together into a decision; **analysis** examines details and conditions. This is a research hypothesis about organizing action, not a measure of competence or moral character.
+Before We Build uses Psychosophy to ask how people combine two processes when they act. **Synthesis** brings the parts together into a decision. **Analysis** examines details and conditions. This account of how people organize action is a research hypothesis. It cannot measure competence or moral character.
 
 <!-- section:definition-and-scope -->
 ## Definition and scope
@@ -55,7 +55,14 @@ The project explores synthesis and analysis in four areas named by Psychosophy. 
 | Emotion | Forming an overall emotional tone | Distinguishing feelings and tone of voice |
 | Physics | Forming a view of comfort or budget | Checking costs, physical details, and ease of use |
 
-In a resource-based interpretation of Psychosophy, positions describe a proposed distribution of effort. Position 1 favours reaching a settled result with less analysis; position 2 allows discussion and revision in both modes; position 3 combines repeated detail-checking with difficulty settling on a result; position 4 leaves more processing to someone else's proposed solution. These descriptions remain hypotheses. They do not establish fixed abilities, deficits, or an innate allocation of mental resources.
+How much effort goes into each process? One interpretation of Psychosophy treats effort as a resource and proposes four ways of distributing it.
+
+- Position 1 favours settling on a result with less analysis.
+- Position 2 allows discussion and revision in both synthesis and analysis.
+- Position 3 combines repeated checks of details with difficulty settling on a result.
+- Position 4 relies more on a solution someone else has worked out.
+
+These descriptions remain hypotheses. They do not establish fixed abilities, deficits or an innate allocation of mental resources.
 
 A **Christian application** may interpret mutual help as part of the creationist idea that people are called to work together and meet one another's needs. This theological interpretation does not establish Psychosophy's proposed mechanisms and is not a premise required by the universal research core.
 
@@ -79,7 +86,7 @@ Across similar tasks, compare who usually makes the decision, explores options t
 <!-- section:interaction-mechanism -->
 ## How this may affect working together
 
-The proposed mechanism concerns different expectations about when to settle a decision and when to keep examining it. Psychosophy suggests several patterns to investigate, not established compatibility rules:
+When is it time to decide, and when should we keep checking? People may disagree about that point. The combinations below illustrate how the difference might play out. These are hypotheses from Psychosophy that still need testing. They do not establish rules of compatibility.
 
 - **1↔3:** a quick conclusion may feel dismissive to someone still checking details; those checks may feel like delay to the other. An agreed review step may give both a way forward.
 - **2↔3:** patient discussion may help someone organize doubts without pressure to accept a verdict.

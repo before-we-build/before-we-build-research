@@ -3,7 +3,7 @@ title: Tactical Compatibility
 type: concept
 tags: [compatibility, tactical, socionics]
 created: 2026-08-30
-updated: 2026-09-06
+updated: 2026-12-15
 lang: en
 translation_group: tactical-compatibility
 semantic_version: 2
@@ -48,7 +48,7 @@ Include attention, interpretation, information requests, compression, explanatio
 <!-- section:latent-construct -->
 ## What process might explain this?
 
-The hypothesis concerns how people select, compress, organize, infer from, and update partial information models of one shared reality. An information model is a selective account of a situation, not reality itself.
+An information model represents selected features of a situation. The model is distinct from reality itself. The hypothesis concerns how people select, compress and organize partial models of one shared reality, draw conclusions from them and update them.
 
 Keep four questions separate:
 
@@ -67,7 +67,7 @@ For the move, one partner shares a spreadsheet of costs while the other needs a 
 <!-- section:observations -->
 ## What can be observed
 
-Observe what information is requested, ignored, summarized, challenged, misunderstood, corrected, remembered, and used in a subsequent decision.
+What information do people ask for, ignore, summarize or challenge? What do they misunderstand and what do they correct? Track what they remember and what they use in the next decision.
 
 <!-- section:observable-indicators -->
 ## What to look for across situations

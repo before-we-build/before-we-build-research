@@ -3,7 +3,7 @@ title: "Compatibility studies: prediction and relationship interventions"
 type: source
 tags: [compatibility, research-catalog, prediction, interventions]
 created: 2026-09-06
-updated: 2026-09-06
+updated: 2026-12-15
 lang: en
 translation_group: compatibility-studies-prediction
 semantic_version: 1
@@ -21,7 +21,9 @@ sources: [https://doi.org/10.1177/0956797617714580, https://doi.org/10.1073/pnas
 <!-- section:orientation -->
 ## What these eight studies address
 
-Predicting an initial attraction, describing satisfaction, forecasting separation, and testing an intervention are different scientific tasks. These eight peer-reviewed publications illustrate those differences. They concern romantic relationships; transfer to friendship or teamwork requires new evidence. None validates BWB typologies. Intervention findings are research summaries, not individual treatment recommendations.
+Can we predict an initial attraction? Describe satisfaction today? Forecast separation? Test whether a program helps couples? These eight peer-reviewed papers show why each question calls for a different study.
+
+The findings concern romantic relationships. Extending them to friendship or teamwork would require new evidence. None of these studies validates BWB typologies. The intervention summaries offer no treatment recommendations for individual couples.
 
 Start with [[compatibility-research-catalog-en]] or return to [[human-compatibility-history-en]]. Search and access details: `research/compatibility-catalog/prediction-search.md`.
 
@@ -32,9 +34,13 @@ Start with [[compatibility-research-catalog-en]] or return to [[human-compatibil
 
 **Question and design:** Can questionnaires taken before meeting predict who will desire whom? Two speed-dating studies used more than 100 self-report measures and four-minute meetings between opposite-sex participants. The verified abstract does not give the participant count; it is not reconstructed here.
 
-**Finding in plain language:** Models could partly identify people who tended to desire others and people who tended to attract interest. They could not predict the additional attraction unique to a particular pairing from the available questionnaires. General popularity and a specific spark are different outcomes.
+**Finding in plain language:** Models could partly identify people who tended to desire others and people who tended to attract interest.
 
-**Limits:** This result concerns these measures, models and brief encounters. It establishes neither permanent unpredictability nor the impossibility of learning from subsequent interaction. Access: abstract.
+They could not predict the additional attraction unique to a particular pairing from the available questionnaires. General popularity and a specific spark are different outcomes.
+
+**Limits:** This result concerns these measures, models and brief encounters. It establishes neither permanent unpredictability nor the impossibility of learning from subsequent interaction.
+
+**Access checked.** Abstract.
 
 **BWB implication:** Any future prediction study should distinguish general actor and partner tendencies from a pair-specific contribution, then test that contribution on unseen data. This is a proposed methodological baseline, not typological validation.
 
@@ -45,9 +51,13 @@ Start with [[compatibility-research-catalog-en]] or return to [[human-compatibil
 
 **Question and design:** Which reports best predict relationship quality? Machine-learning analyses combined 43 longitudinal datasets covering 11,196 couples, with follow-up ranging from two to 48 months.
 
-**Finding in plain language:** People's reports about their existing relationship were more informative than individual characteristics. Perceived partner commitment, appreciation, sexual satisfaction, perceived partner satisfaction and conflict stood out. However, predicting whose satisfaction would improve or decline remained largely unsuccessful. Knowing how things feel now differs from forecasting their direction.
+**Finding.** People’s accounts of their relationships provided more information than their individual characteristics. Particularly informative were appreciation, sexual satisfaction, conflict and how committed and satisfied they thought their partner was.
 
-**Limits:** These are observational self-reports from established couples. Shared reporting and overlapping meanings can strengthen associations. The findings do not establish causal priorities or a method for matching strangers. Access: full text.
+The models largely failed to predict whose satisfaction would rise or fall. Describing the present and forecasting change require different evidence.
+
+**Limits:** These are observational self-reports from established couples. Shared reporting and overlapping meanings can strengthen associations. The findings do not establish causal priorities or a method for matching strangers.
+
+**Access checked.** Full text.
 
 **BWB implication:** A future study should compare proposed constructs with relationship-specific reports and separately evaluate present level, later level and change. These are different endpoints; success on one cannot substitute for validation on another.
 
@@ -58,9 +68,13 @@ Start with [[compatibility-research-catalog-en]] or return to [[human-compatibil
 
 **Question and design:** Does online dating improve romantic outcomes? This critical narrative review separates access to people, online communication and algorithmic matching. It has no single participant sample or pooled experimental effect.
 
-**Finding in plain language:** A service can help people meet without demonstrating that its algorithm selects unusually successful pairs. The authors found no compelling evidence, at the time, for commercial claims of superior matching outcomes. Profiles also leave much of real interaction unobserved.
+**Finding in plain language:** A service can help people meet without demonstrating that its algorithm selects unusually successful pairs. The authors found no compelling evidence, at the time, for commercial claims of superior matching outcomes.
 
-**Limits:** This is an assessment of evidence available in 2012, not a test of every later platform. Absence of convincing evidence then is not proof that all future algorithms must fail. Access: full text.
+Profiles also leave much of real interaction unobserved.
+
+**Limits:** This is an assessment of evidence available in 2012, not a test of every later platform. Absence of convincing evidence then is not proof that all future algorithms must fail.
+
+**Access checked.** Full text.
 
 **BWB implication:** Evaluate whether a conversation tool helps its users separately from any claim about selecting partners. A useful interface or a persuasive explanation cannot itself establish prediction accuracy, and this review supplies no validation of BWB's proposed type patterns.
 
@@ -73,7 +87,9 @@ Start with [[compatibility-research-catalog-en]] or return to [[human-compatibil
 
 **Finding in plain language:** Negative emotion during conflict was associated with earlier divorce, whereas scarce positive emotion was associated with later divorce. A quiet conversation and an affectionate conversation need not mean the same thing.
 
-**Limits:** The cohort and event count were small. The reported 93% classification accuracy is a result within this study, not an established success rate for new couples. It does not authorize an individual divorce forecast. Access: journal abstract and full-article excerpts; PDF extraction was incomplete.
+**Limits:** The cohort and event count were small. The reported 93% classification accuracy is a result within this study, not an established success rate for new couples. It does not authorize an individual divorce forecast.
+
+**Access checked.** Journal abstract and full-article excerpts; PDF extraction was incomplete.
 
 **BWB implication:** Record everyday connection as well as conflict, specify the forecast horizon, and require external validation. These methodological lessons do not confirm a typological mechanism.
 
@@ -84,9 +100,13 @@ Start with [[compatibility-research-catalog-en]] or return to [[human-compatibil
 
 **Question and design:** Would affective-process predictions from Gottman and colleagues' 1998 study generalize? Researchers studied 85 married or cohabiting couples with at-risk backgrounds, assessing interaction around age 21 and relationship outcomes about 2.5 years later.
 
-**Finding in plain language:** Major predictions did not replicate, including several proposed gender-specific pathways to separation. Discussion patterns also differed according to whose topic the couple discussed. An observation protocol can influence the very behavior being measured.
+**Finding in plain language:** Major predictions did not replicate, including several proposed gender-specific pathways to separation.
 
-**Limits:** This tests generalizability across a different population and task context. It neither refutes every finding about couple communication nor directly replicates the 2000 timing study above. Access: abstract; the PMC full-text route returned a browser challenge.
+Discussion patterns also differed according to whose topic the couple discussed. An observation protocol can influence the very behavior being measured.
+
+**Limits:** This tests generalizability across a different population and task context. It neither refutes every finding about couple communication nor directly replicates the 2000 timing study above.
+
+**Access checked.** Abstract; the PMC full-text route returned a browser challenge.
 
 **BWB implication:** Preserve unsuccessful tests alongside positive findings, vary discussion topics deliberately, and check portability across populations. A compelling narrative about a couple is not sufficient evidence that its proposed predictive mechanism travels to another setting.
 
@@ -97,9 +117,13 @@ Start with [[compatibility-research-catalog-en]] or return to [[human-compatibil
 
 **Question and design:** What changes follow couple therapy across different studies? A random-effects meta-analysis covered 58 studies representing 40 distinct samples and 2,092 couples.
 
-**Finding in plain language:** Relationship satisfaction improved substantially within treatment groups; the reported pre-to-post effect was Hedges' g = 1.12. Waitlist groups showed little average change. Communication and emotional intimacy also improved. People experiencing relationship distress therefore need not remain at the same measured level forever.
+**Finding.** Satisfaction rose substantially among couples in therapy. The authors reported a change from the start to the end of treatment of Hedges' g = 1.12. Couples on waiting lists reported little change on average.
 
-**Limits:** The headline effect is a within-group change, not the pooled difference against a randomized active treatment. The samples were exclusively opposite-sex couples, and dependencies between results could not be fully modeled. Access: abstract.
+Communication and emotional intimacy also improved. Couples’ measured distress can change over time.
+
+**Limits.** This effect measures change within the treatment groups. It does not estimate a pooled difference between treatments in trials that randomly assigned couples to different active therapies. Only opposite-sex couples participated. The analysis could not fully account for dependencies between results.
+
+**Access checked.** Abstract.
 
 **BWB implication:** Treat relationship outcomes as potentially changeable and record interventions during follow-up. Improvement after established therapy does not demonstrate that BWB conversations, automated guidance or typological interpretation will produce the same effects. This summary does not recommend a treatment for any particular couple.
 
@@ -110,9 +134,13 @@ Start with [[compatibility-research-catalog-en]] or return to [[human-compatibil
 
 **Question and design:** Do educational programs improve relationship quality and communication? The meta-analysis synthesized 117 studies from 86 reports, yielding more than 500 effect sizes.
 
-**Finding in plain language:** Experimental studies showed average benefits: relationship-quality effects ranged from d = .30 to .36 and communication effects from .43 to .45. Teaching interaction skills can change measured outcomes; a larger change in communication does not automatically mean a similarly large change in relationship quality.
+**Finding in plain language:** Experimental studies showed average benefits: relationship-quality effects ranged from d = .30 to .36 and communication effects from .43 to .45.
 
-**Limits:** Limited racial, ethnic and economic diversity constrained conclusions for disadvantaged couples. Stability and aggression were rarely measured. Some publication differences appeared for communication at follow-up. Access: abstract. The reported ranges are standardized effects, not percentages of couples helped.
+Teaching interaction skills can change measured outcomes; a larger change in communication does not automatically mean a similarly large change in relationship quality.
+
+**Limits:** Limited racial, ethnic and economic diversity constrained conclusions for disadvantaged couples. Stability and aggression were rarely measured. Some publication differences appeared for communication at follow-up. The reported ranges are standardized effects, not percentages of couples helped.
+
+**Access checked.** Abstract.
 
 **BWB implication:** Evaluate conversation skills and relationship outcomes separately, including follow-up rather than immediate impressions alone. This is a baseline for designing research on educational support, not evidence that BWB has achieved comparable benefits or that preserving a relationship is always a safe outcome.
 
@@ -123,16 +151,24 @@ Start with [[compatibility-research-catalog-en]] or return to [[human-compatibil
 
 **Question and design:** What did US federally supported relationship-education programs achieve? The meta-analysis examined 32 control-group studies and, separately, 19 single-group before-and-after studies in a policy initiative serving lower-income participants.
 
-**Finding in plain language:** Controlled effects were small for relationship quality (d = .114) and skills (.132). Effects on relationship stability, parenting and child well-being were not statistically significant. Before-and-after studies gave larger estimates. Feeling better after a program is therefore insufficient to show how much the program itself contributed.
+**Finding in plain language:** Controlled effects were small for relationship quality (d = .114) and skills (.132). Effects on relationship stability, parenting and child well-being were not statistically significant.
 
-**Limits:** Outcomes and studies were heterogeneous; the findings concern this program setting. A nonsignificant pooled effect does not prove exactly zero benefit for every subgroup. Access: abstract.
+Before-and-after studies gave larger estimates. Feeling better after a program is therefore insufficient to show how much the program itself contributed.
+
+**Limits:** Outcomes and studies were heterogeneous; the findings concern this program setting. A nonsignificant pooled effect does not prove exactly zero benefit for every subgroup.
+
+**Access checked.** Abstract.
 
 **BWB implication:** Compare any intervention with an appropriate control and report small or null effects openly. This paper is not a direct replication of the 2008 review, and differences between their estimates cannot be assigned to one cause without additional analysis.
 
 <!-- section:source-assessment -->
 ## What this evidence can support
 
-BWB accepts these publications as external research on distinct, context-specific outcomes. They offer baseline variables and design cautions: initial desire, actor and partner effects, satisfaction, commitment, observed interaction, relationship duration and intervention exposure. Associations, within-group improvements and controlled effects must remain separate. The papers do not test BWB's four-level architecture or validate Socionics, Psychosophy or Temporistics. Their evidence also cannot establish moral worth, consent or safety from a profile.
+**What to compare.** The papers suggest measuring initial desire, actor and partner effects, satisfaction, commitment, observed interaction, relationship duration and exposure to interventions. Each outcome belongs to a particular setting.
+
+**How to interpret the results.** Keep three kinds of evidence separate — associations, changes within a group and differences relative to a control group.
+
+These studies do not test BWB’s four-level architecture or validate Socionics, Psychosophy or Temporistics. They cannot establish moral worth, consent or safety from a profile.
 
 <!-- section:source-claims -->
 ### Attributed conclusions

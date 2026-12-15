@@ -3,7 +3,7 @@ title: Temporistics Test Specification
 type: concept
 tags: [methodology, psychometrics, typology-tests, temporistics]
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-15
 sources: [wiki/concepts/typology-test-design-protocol-en.md, wiki/concepts/temporistics-model-en.md, wiki/concepts/temporal-aspects-en.md]
 lang: en
 translation_group: temporistics-test-specification
@@ -18,14 +18,14 @@ caveat_ids: []
 
 # Temporistics Test Specification
 
-This page defines the first Before We Build draft test for Temporistics. It separates source-backed Temporistics structure from Before We Build's interpretive overlay.
+This is Before We Build’s first draft of a Temporistics test. It distinguishes the structure described in Temporistics sources from the way Before We Build interprets that structure.
 
 <!-- section:status -->
 ## Status
 
 **Draft / ready for expert review, not validated.**
 
-The test should produce a temporal-frame hypothesis, not a definitive statement about identity or destiny.
+The intended result is a hypothesis about someone's temporal frame, or how they organize their experience of time. The test cannot settle questions about identity or destiny.
 
 <!-- section:construct-frame -->
 ## Construct Frame

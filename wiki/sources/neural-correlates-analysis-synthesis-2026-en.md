@@ -3,7 +3,7 @@ title: Neural Correlates of Analysis and Integration — Research Note (2026)
 type: source
 tags: [neuroscience, fMRI, cognitive-control, emotion-regulation, decision-making, analysis, synthesis]
 created: 2026-07-26
-updated: 2026-07-26
+updated: 2026-12-15
 sources: [web-research-2026-07-26]
 lang: en
 translation_group: neural-correlates-analysis-synthesis-2026
@@ -21,16 +21,9 @@ caveat_ids: []
 <!-- section:purpose-and-evidence-boundary -->
 ## Purpose and evidence boundary
 
-This derived source note collects neuroimaging reviews and meta-analyses used
-by [[neural-correlates-analysis-synthesis-en]]. It does **not** establish a
-neural basis for Psychosophy, Socionics, Temporistics, or any position within
-them. The studies concern laboratory tasks, not typological types.
+What happens in the brain when people analyze or combine information in a laboratory task? The reviews and meta-analyses behind [[neural-correlates-analysis-synthesis-en]] address tasks like these. They **do not establish** a neural basis for Psychosophy, Socionics, Temporistics, or any position in those systems.
 
-In this note, *analysis* is a project shorthand for distinguishing and
-maintaining relevant elements, rules, constraints, or relations. *Synthesis*
-is a project shorthand for integrating them into a higher-order relation,
-valuation, interpretation, or action plan. These are not standard names for
-unitary brain modules.
+BWB uses *analysis* to mean distinguishing and keeping track of relevant elements, rules, constraints, or relations. *Synthesis* means combining them into a higher-order relation, a judgment of value, an interpretation, or a plan of action. Neither term names a single recognized brain module.
 
 <!-- section:evidence-ledger -->
 ## Evidence ledger
@@ -66,10 +59,7 @@ unitary brain modules.
 <!-- section:measurement-warning -->
 ## Measurement warning
 
-Task fMRI usually measures the BOLD signal: a delayed, indirect indicator of
-local blood oxygenation related to neural activity. It is not a direct image of
-a thought, a trait, a latent process, or ATP use. PET, EEG/MEG, lesions,
-behavior, and connectivity analyses answer different parts of the question.
+During a task, functional MRI usually records the BOLD signal. This delayed, indirect measure reflects local changes in blood oxygenation associated with neural activity. It cannot show a thought, trait, latent process, or ATP use directly. PET, EEG/MEG, lesion studies, behavioral observations, and connectivity analyses each address different questions.
 
 <!-- section:safe-project-use -->
 ## Safe project use
@@ -97,12 +87,12 @@ The page cites peer-reviewed studies and reviews with their reported tasks and n
 <!-- section:source-limitations -->
 ### Limitations
 
-Tasks and definitions vary, localization is many-to-many, and the cited studies did not directly measure Psychosophy or BWB operational constructs.
+Studies use different definitions and tasks. A task can recruit several brain areas, and the same area can contribute to many tasks. The cited studies did not directly measure Psychosophy or the operational constructs proposed by BWB.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
 
-BWB accepts the literature for candidate task operationalizations, observable indicators, and safeguards against simplistic localization.
+BWB uses these studies to design tasks, choose observable indicators, and avoid assigning a complex process to a single area.
 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open

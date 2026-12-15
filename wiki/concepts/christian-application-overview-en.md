@@ -3,7 +3,7 @@ title: Christian Before We Build Application
 type: concept
 tags: [christian, application, relationships, discernment]
 created: 2026-08-30
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 translation_group: christian-application-overview
 semantic_version: 1
@@ -27,7 +27,9 @@ English · [[christian-application-overview-ru|Русский]] · [[christian-a
 <!-- section:in-90-seconds -->
 ## In 90 seconds
 
-Christian Before We Build is the first developed specialization of the universal framework. It offers a weak-AI-supported conversation map for Christian discernment before serious shared decisions. It interprets the foundation through Christ, Scripture, observable fruit, church community, and mature counsel while retaining consent and safety gates.
+Christian Before We Build helps Christians think through a serious decision together. It is the first application developed from the universal framework. A limited form of AI (weak AI) helps organise the conversation.
+
+The application understands the value-moral foundation in light of Christ, Scripture, observable fruit, church community and mature counsel. Consent and safety remain essential.
 
 <!-- section:definition-and-scope -->
 ## Definition and scope
@@ -37,7 +39,12 @@ The application helps an individual or pair prepare questions, name disagreement
 <!-- section:shared-example -->
 ## Shared example
 
-For relocation, the application asks how biblical obligations to spouse, dependant, church, work, truth, and stewardship bear on the choice; how the pair understands vocation and time; how responsibilities will be carried; and whether information and consent are adequate.
+When two people consider moving, the application helps them ask these questions.
+
+- How do biblical duties to a spouse, dependants and the church affect the choice? What about work, truthfulness and stewardship of resources?
+- How do we each understand calling and time?
+- How will we meet our responsibilities?
+- Do we both have enough information and consent freely?
 
 <!-- section:observations -->
 ## What can be observed
@@ -47,7 +54,7 @@ The map can record stated beliefs, cited texts, advice received, decisions, cond
 <!-- section:hypotheses -->
 ## What remains a hypothesis
 
-The three typological lenses may help generate additional questions about direction, action, and information. Their interpretations remain optional research hypotheses subordinate to Scripture-grounded normative discernment and real evidence.
+The three typologies may suggest further questions about direction, action and information. Their interpretations are optional research hypotheses. In Christian discernment, biblical principles and actual evidence take priority over these hypotheses.
 
 <!-- section:alternatives -->
 ## Alternative explanations
@@ -70,7 +77,7 @@ No profile establishes faith, salvation, sanctification, calling, permission to 
 <!-- section:researcher-route -->
 ## For a researcher
 
-Keep theological validity, pastoral usefulness, psychological measurement, and product usability as distinct evaluation questions. Record harms and false confidence, not only engagement.
+Evaluate theological validity, pastoral usefulness, psychological measurement and ease of use separately. Record any harm and false confidence alongside engagement.
 
 <!-- section:next-reading -->
 ## Next reading

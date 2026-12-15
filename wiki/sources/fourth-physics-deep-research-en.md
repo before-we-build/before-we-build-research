@@ -3,7 +3,7 @@ title: Fourth Physics (4Ф) in Psychosophy — Deep Research
 type: source
 tags: [psychology, psychosophy, fourth-function, physics, deep-research]
 created: 2026-04-17
-updated: 2026-04-25
+updated: 2026-12-15
 sources: [raw/general/fourth-physics-deep-research.md, raw/psychosophy/fourth-function.md]
 lang: en
 translation_group: fourth-physics-deep-research
@@ -18,12 +18,12 @@ caveat_ids: []
 
 # Fourth Physics (4Ф) in Psychosophy
 
-Comprehensive research on the 4th position of Physics function in A.Yu. Afanasyev's Psychosophy.
+What does it mean to place Physics in the 4th position in A. Yu. Afanasyev's Psychosophy? This review traces how sources in that tradition describe the position.
 
 <!-- section:overview -->
 ## Overview
 
-Fourth Physics is described in Psychosophy sources as the "least significant" function in the psychotype. In Before We Build, these claims are treated as typological heuristics, not medical or psychiatric descriptions. It represents:
+Psychosophy sources call Fourth Physics the "least significant" function in a type. Before We Build uses these descriptions only to suggest questions. They cannot establish medical or psychiatric facts. The sources discuss the following themes.
 - Physical-priority patterns: low attention to bodily comfort, easy yielding on material preferences
 - Emotional-tone reports in sources: melancholy or passivity language, which must not be treated as diagnosis
 - Relationship style: Accepts others' preferences easily
@@ -79,7 +79,7 @@ Fourth Physics is described in Psychosophy sources as the "least significant" fu
 <!-- section:accentuations -->
 ## Accentuations
 
-Each 4Ф has one of three possible accentations that define how the function manifests:
+Some community sources distinguish three possible accentuations of 4Ф. They propose that each describes a different way the function might appear. These descriptions need separate verification.
 
 <!-- section:accuntation-1-unconsciousness-resultativity -->
 ### Accuntation 1: Unconsciousness (Resultativity)
@@ -93,7 +93,7 @@ Each 4Ф has one of three possible accentations that define how the function man
 <!-- section:accuntation-2-extroversion-non-principled -->
 ### Accuntation 2: Extroversion (Non-principled)
 
-- Most noticable: attention to others' needs
+- The most noticeable feature is attention to others' needs
 - Hard to walk past someone being uncomfortable
 - Interested in others' tastes and habits
 - Simply yields and accepts others' habits
@@ -112,7 +112,7 @@ Each 4Ф has one of three possible accentations that define how the function man
 <!-- section:support-recommendations -->
 ## Support Recommendations
 
-Any help must be consensual, checked against observable outcomes, and stopped at the person's request. A typology label does not justify supervision, coercion, military assignment, or ignoring symptoms.
+Offer help only with consent. Check what effect the help has and stop if the person asks. A typology label cannot justify supervision, coercion, military assignment, or ignoring symptoms.
 
 <!-- section:sources -->
 ## Sources
@@ -135,7 +135,7 @@ Psychosophy-school sources describe fourth-position Physics as low subjective pr
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-The page summarizes attributed school texts and community descriptions; it provides no clinical, physiological, or representative behavioral dataset.
+This page summarizes texts from the school and descriptions from the community. It provides no clinical or physiological data and no representative sample of behavior.
 
 <!-- section:source-limitations -->
 ### Limitations

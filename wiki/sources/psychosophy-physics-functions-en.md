@@ -3,7 +3,7 @@ title: Psychosophy Physics Functions — 1F, 2F, 3F, 4F
 type: source
 tags: [psychosophy, physics, body, material-life, operational-level, project-hypothesis]
 created: 2026-06-07
-updated: 2026-07-26
+updated: 2026-12-15
 lang: en
 sources: [wiki/sources/psychosophy-detailed-en.md, wiki/sources/fourth-physics-deep-research-en.md, raw/general/fourth-physics-deep-research.md, raw/psychosophy/what-is-psychosophy.md, raw/psychosophy/psychosophy-accentuations.md]
 translation_group: psychosophy-physics-functions
@@ -23,11 +23,11 @@ Languages: **English** | [[psychosophy-physics-functions-ru|Русский]] | [
 <!-- section:status-and-boundary -->
 ## Status and boundary
 
-This page is a **Before We Build research-layer synthesis** of the Physics aspect in Psychosophy across all four positions. It is not a medical, sexual, moral, or spiritual diagnosis.
+Who notices when it is time to rest? Who decides how to spend the money? Psychosophy calls the aspect concerning the body and material life **Physics**. This Before We Build research synthesis compares its four positions.
 
-In Before We Build, Psychosophy belongs to the **operational level**: it describes how a person organizes action, pressure, priorities, analysis, synthesis, and practical embodiment. Physics is the operational aspect that touches the body and material life.
+Psychosophy concerns the **operational level**. We ask how a person analyses a task, fits the pieces together, sets priorities and puts a decision into practice. We also ask how the person acts under pressure.
 
-Use the page as a map for questions and observation, not as a verdict about a person.
+Use the descriptions to guide questions and observations. They cannot support medical or sexual diagnoses or judgments about a person’s morality or spiritual life.
 
 <!-- section:what-physics-means-here -->
 ## What Physics means here
@@ -41,14 +41,14 @@ Use the page as a map for questions and observation, not as a verdict about a pe
 - sensual and bodily pleasure, including sexuality as one possible part of bodily life;
 - practical maintenance of the shared physical environment.
 
-Before We Build reads Physics not as “how strong the body is,” but as **how the person organizes the bodily-material sphere**: what they notice, what they prioritize, what they negotiate, what they avoid, what they outsource, and where they need support.
+Physics here tells us nothing about bodily strength. What does a person notice and prioritize in everyday life? What do they discuss or avoid? Which tasks do they delegate, and where do they need support?
 
 <!-- section:safety-and-interpretation-rules -->
 ## Safety and interpretation rules
 
 1. **Do not equate Physics position with health.** Sleep problems, illness, depression, trauma, medication, addiction, hormonal factors, neurological factors, poverty, war stress, or unsafe living conditions can override typological patterns.
-2. **Do not turn libido into a type verdict.** Some source descriptions link 4F with low priority of sexuality or weak libido, but Before We Build treats that as source-language to handle cautiously. Libido is affected by health, hormones, attachment, trauma, faith convictions, relationship safety, stress, shame, medication, and many other non-typological factors.
-3. **Distinguish priority from capacity.** A person can have strong physical capacity but low material self-prioritization, or high concern about the body while being physically ill or exhausted.
+2. **Do not turn libido into a type verdict.** Some source descriptions link 4F with low priority of sexuality or weak libido. Before We Build urges caution when interpreting these descriptions. Libido is affected by health, hormones, attachment, trauma, faith convictions, relationship safety, stress, shame, medication, and many other non-typological factors.
+3. **Distinguish priority from capacity.** A physically strong person may pay little attention to their bodily needs. Someone who worries a great deal about their body may also be ill or exhausted.
 4. **Distinguish body from morality.** Sexual restraint, faithfulness, modesty, greed, gluttony, laziness, self-control, care for spouse, and stewardship must not be reduced to Physics position.
 5. **Clinical and safety concerns come first.** Self-harm language, eating disorder signs, severe self-neglect, sexual coercion, abuse, addiction, or serious medical symptoms require human/clinical/pastoral support, not typological interpretation.
 
@@ -68,9 +68,9 @@ Before We Build reads Physics not as “how strong the body is,” but as **how 
 <!-- section:core-pattern -->
 ### Core pattern
 
-1F treats the bodily-material sphere as something that should be brought into a clear result. It can quickly see what is enough, what is wasteful, what is comfortable, what is practical, and what physical standard should be kept.
+The 1F hypothesis describes a person who wants a clear outcome in matters of the body and material life. They may quickly judge what is enough, wasteful, comfortable or practical and what standard to maintain.
 
-In Before We Build terms, 1F often performs **fast material synthesis**:
+Before We Build often describes this pattern in 1F as **fast material synthesis**.
 
 ```text
 notices material variables → selects a standard → builds a practical result → expects the result to hold
@@ -82,7 +82,7 @@ notices material variables → selects a standard → builds a practical result 
 - whether the room, food, clothes, tools, transport, money, or schedule are practically adequate;
 - whether resources are being wasted;
 - whether the household has a stable material order;
-- whether the body is fed, rested, warm, clean, and practically maintained;
+- whether people have enough food, rest, warmth, hygiene and practical care;
 - whether a purchase, repair, routine, or physical arrangement is “worth it.”
 
 <!-- section:strengths -->
@@ -144,7 +144,7 @@ notices material variables → selects a standard → builds a practical result 
 <!-- section:core-pattern-2 -->
 ### Core pattern
 
-2F treats the bodily-material sphere as a shared process. It tends to ask, adjust, compare needs, and build workable routines together.
+In the 2F hypothesis, people work out how to meet physical and material needs together. They tend to ask questions, compare needs and adjust routines until they work for everyone.
 
 Before We Build pattern:
 
@@ -220,7 +220,7 @@ notices own and others' needs → discusses options → adapts routine → keeps
 <!-- section:core-pattern-3 -->
 ### Core pattern
 
-3F treats the bodily-material sphere as important but vulnerable. It often processes the body, appearance, money, comfort, strength, health, sexuality, and adequacy with heightened sensitivity.
+The 3F hypothesis describes physical and material needs as important but sensitive matters. A person may be particularly sensitive to questions about their body, appearance, money, comfort, strength, health, sexuality and whether they measure up.
 
 Before We Build pattern:
 
@@ -240,7 +240,7 @@ notices material vulnerability → analyzes adequacy → fears judgment or insuf
 <!-- section:strengths-3 -->
 ### Strengths
 
-- can become very attentive to embodied life because it matters deeply;
+- may pay close attention to bodily needs because these matter deeply to them;
 - may notice subtle discomfort, shame, poverty signals, health anxieties, or physical insecurity;
 - can develop careful stewardship after receiving patient support;
 - may bring necessary seriousness to money, body, home, and intimacy questions;
@@ -296,7 +296,7 @@ notices material vulnerability → analyzes adequacy → fears judgment or insuf
 <!-- section:core-pattern-4 -->
 ### Core pattern
 
-4F treats the bodily-material sphere as low-priority until an external frame makes it concrete. It can adapt to existing conditions and may not initiate material self-care, household structure, money planning, comfort negotiation, or bodily routines unless the context requires it.
+In the 4F hypothesis, bodily and material needs may get little attention until outside circumstances make them concrete. A person may adjust to existing conditions. Unless the situation calls for it, they may take little initiative in caring for themselves, organizing the household, planning spending, discussing comfort or setting daily routines for physical care.
 
 Before We Build pattern:
 
@@ -335,7 +335,7 @@ minimal independent material analysis → accepts external frame → adapts to c
 <!-- section:libido-and-sexuality-caveat -->
 ### Libido and sexuality caveat
 
-Some raw source notes describe 4F as having low sexual priority or weak libido. Before We Build should translate this carefully:
+Some source notes associate 4F with a low priority for sexuality or a weak libido. Before We Build recommends careful wording when discussing this claim.
 
 - safe wording: “sexuality and bodily pleasure may be low-priority in some 4F descriptions”;
 - unsafe wording: “4F people have low libido”;
@@ -373,20 +373,13 @@ Libido belongs to a larger human context: health, hormones, sleep, stress, attac
 <!-- section:project-owner-observation-logistics-and-learning-from-1f -->
 ### Project-owner observation: logistics and learning from 1F
 
-The project owner reports a recurring pattern: **logistical tasks are difficult
-for 4F, and they become manageable when a 1F person helps by demonstrating a
-concrete example**. The strong version of the observation says that verbal
-explanation alone is insufficient: 4F needs to see how 1F turns a destination,
-time, transport, things, cost, and constraints into an executable sequence.
+The project owner reports a recurring observation. People tentatively described as 4F struggled with logistics such as planning a trip. The task became manageable when someone tentatively described as 1F demonstrated how to do it.
 
-Before We Build records this as a **project-owner observation and testable
-hypothesis**, not as an established fact about every 4F person. Testing should
-separate the effect of a specifically 1F model from the effects of any worked
-example, prior experience, a clear checklist, a navigation or taxi app,
-executive-function load, anxiety, money, health, and familiarity with the
-environment. Relevant observable markers are whether the person can initiate,
-sequence, execute, and revise a logistical plan before and after seeing the
-example.
+In the stronger version of this **hypothesis**, words alone are insufficient. The person described as 4F needs to see how someone described as 1F turns a destination, timing, transport, belongings, cost and constraints into practical steps.
+
+This observation cannot be generalized to everyone described as 4F. Compare what a person can do independently before and after the demonstration. Can they start planning, order the steps, carry out the plan and revise it as needed?
+
+Check whether it matters that the person demonstrating is described as 1F. Any worked example, prior experience, a clear checklist, a navigation app or a taxi app might help. Consider executive-function load, anxiety, money, health and familiarity with the area.
 
 <!-- section:helpful-questions-4 -->
 ### Helpful questions
@@ -402,9 +395,11 @@ example.
 <!-- section:source-status -->
 ### Source status
 
-Psychosophy accentuations are an **unofficial/community extension**, not the core Afanasyev doctrine. In Before We Build they should be treated as a weak second-layer hypothesis: first identify the aspect and position carefully, then ask which property of that function is most visible.
+The Psychosophy community proposed accentuations as an **unofficial extension** to Afanasyev’s core teaching. BWB treats this as a tentative second step with little support. Start by considering which aspect and position might fit.
 
-The accentuation layer says that every function has three properties, and one of them may be expressed more sharply than the others. For Physics, this means that two people with the same 1F, 2F, 3F, or 4F can still look different in bodily-material life.
+Then ask which of the function’s three properties stands out. Advocates use this idea to explain why two people with the same position may act differently.
+
+This applies to all four Physics positions (1F, 2F, 3F and 4F).
 
 <!-- section:position-properties-used-for-physics -->
 ### Position properties used for Physics
@@ -454,15 +449,15 @@ The accentuation layer says that every function has three properties, and one of
 **2F with process accent**
 
 - The person especially values discussing and adjusting material life together.
-- Gift: excellent negotiation around household, money, food, rest, sex, and comfort.
-- Risk: may over-process practical decisions and struggle to settle a final standard.
+- Gift: skill in negotiating decisions about household, money, food, rest, sex, and comfort.
+- Risk: discussion of practical details can drag on and make it hard to agree on a standard.
 - Example: “Let's keep checking whether this routine still works for both of us.”
 
 **2F with extraverted/unprincipled accent**
 
 - The person is especially oriented toward others' bodily-material states and adapts easily.
 - Gift: practical empathy and flexible care.
-- Risk: can over-adapt to others' preferences and lose their own material needs.
+- Risk: can over-adapt to others' preferences and lose sight of their own material needs.
 - Example: changes plans, meals, temperature, spending, or pace around the other person without noticing self-erasure.
 
 <!-- section:3f-accentuations -->
@@ -477,7 +472,7 @@ The accentuation layer says that every function has three properties, and one of
 
 **3F with process accent**
 
-- The person processes material questions continuously and needs time to clarify them.
+- The person keeps returning to practical questions and needs time to work them out.
 - Gift: careful attention to what is actually needed.
 - Risk: repeated loops around health, appearance, budget, comfort, or intimacy.
 - Example: revisits the same money/body/comfort concern many times before feeling settled.
@@ -496,7 +491,7 @@ The older 4F deep research page already names three accentuation variants: uncon
 
 **4F with weak/objective accent**
 
-- The person most clearly shows low material self-prioritization and can resemble 3F in visible vulnerability, but with less process around it.
+- The person gives their own material needs particularly low priority. They may look as vulnerable as someone described as 3F but spend less time working through these concerns.
 - Gift: simplicity and low demands.
 - Risk: self-neglect, passivity, dependence on external conditions, or accepting harmful discomfort.
 - Example: “If there is no hot water, no food plan, no normal bed, it is fine; I will manage.”
@@ -521,7 +516,7 @@ The older 4F deep research page already names three accentuation variants: uncon
 - Treat accentuation as a **fine-tuning question**, not a separate type verdict.
 - Do not type accentuation from one domain only: money, sex, food, body image, or health can each be distorted by life history.
 - Look for repeated patterns across several material domains: body, household, money, comfort, routine, rest, and shared practical responsibility.
-- If health, trauma, abuse, coercion, addiction, self-harm, or severe self-neglect appears, stop typological interpretation and use appropriate human support.
+- If health concerns, trauma, abuse, coercion, addiction, self-harm, or severe self-neglect appears, stop typological interpretation and use appropriate human support.
 
 <!-- section:pair-dynamics-around-physics -->
 ## Pair dynamics around Physics
@@ -534,17 +529,17 @@ Can work smoothly when 1F provides a practical frame and 4F accepts it. Risk app
 <!-- section:2f-3f -->
 ### 2F + 3F
 
-Often supportive when 2F helps 3F process body, money, comfort, and vulnerability without shame. Risk appears when 2F over-cares or 3F becomes dependent on reassurance.
+It often helps when 2F gives 3F room to discuss the body, money, comfort and vulnerability without shame. There is a risk that 2F may offer too much help or that 3F may come to depend on reassurance.
 
 <!-- section:1f-3f -->
 ### 1F + 3F
 
-Can be productive but sensitive. 1F wants a result; 3F may still be processing vulnerability. Risk: 1F pushes, 3F feels judged.
+A conversation can be productive and still touch a sensitive point. While 1F wants a result, 3F may still be working through what feels difficult. If 1F presses for a result, 3F may feel judged.
 
 <!-- section:2f-4f -->
 ### 2F + 4F
 
-Can be gentle and practical. 2F notices needs; 4F receives care. Risk: 2F carries all practical life and 4F never builds basic responsibility.
+Practical care can feel gentle when 2F notices needs and 4F accepts help. If 2F takes care of everything, 4F may never learn to take responsibility for basic tasks.
 
 <!-- section:1f-1f -->
 ### 1F + 1F
@@ -554,12 +549,12 @@ Both may have strong material standards. This can build a powerful household if 
 <!-- section:3f-3f -->
 ### 3F + 3F
 
-Both may understand vulnerability, but both may also amplify anxiety. Needs clear routines, outside practical counsel, and no shaming.
+Each may understand the other’s vulnerability. They may also heighten each other’s anxiety. Both need clear routines and practical advice from someone outside the pair, without shaming.
 
 <!-- section:4f-4f -->
 ### 4F + 4F
 
-Both may be undemanding, but practical life can lack structure. Needs explicit routines, budget, food/sleep systems, and external reminders.
+Neither person may ask for much, but daily life can lack structure. Both need clear routines, a budget, regular meals and sleep, and external reminders.
 
 <!-- section:before-we-build-translation-layer -->
 ## Before We Build translation layer

@@ -3,7 +3,7 @@ title: Third Present Exile Latent Process
 type: concept
 tags: [temporistics, present, third-aspect, exile, latent-processes]
 created: 2026-04-24
-updated: 2026-04-24
+updated: 2026-12-15
 sources: [raw/temporistics/izgnannik-exile.md, raw/temporistics/mystery-of-third-aspect.md, wiki/entities/exile-izgnannik-en.md, wiki/concepts/typology-code-conventions-en.md]
 lang: en
 translation_group: third-present-exile-latent-process
@@ -18,7 +18,7 @@ caveat_ids: []
 
 # Third Present Exile Latent Process
 
-This page deepens the meaning of **3rd Present / Изгнанник / Exile** in Temporistics. It should not be reduced to a generic dislike of chaos or real-time pressure.
+In Temporistics, **3rd Present / Изгнанник / Exile** concerns the painful question of whether you belong where you are now. A general dislike of chaos or the pressure to respond in real time does not capture that experience.
 
 **Status:** source-attributed interpretation and Before We Build research hypothesis. It is not an established psychological mechanism, diagnosis, or role-selection rule.
 
@@ -42,7 +42,7 @@ The source text describes the Exile through the phrase:
 
 > "Я дома... но хочу домой... а где дом?... А дома нет."
 
-The Exile often feels that what is happening, and where or with whom they currently are, is not the real or proper present in which they should be. Even in objectively good moments, they may feel separated from what is happening and ask what they are doing there.
+In the source account, the Exile often feels that the present they are living through is somehow wrong. What is happening, where they are or who they are with can seem at odds with the present they feel they ought to inhabit. Even when things are objectively going well, they may feel detached and wonder what they are doing there.
 
 The main pain is:
 

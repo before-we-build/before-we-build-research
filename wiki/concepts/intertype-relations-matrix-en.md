@@ -3,7 +3,7 @@ title: Intertype Relations Matrix
 type: concept
 tags: [socionics, relations, matrix]
 created: 2026-04-15
-updated: 2026-04-25
+updated: 2026-12-15
 sources: [raw/socionics/intertype-relations.md]
 lang: en
 translation_group: intertype-relations-matrix
@@ -21,7 +21,7 @@ caveat_ids: []
 <!-- section:overview -->
 ## Overview
 
-Reference page for Socionics intertype relation classes. This page is **not** an empirically calibrated compatibility-score table: relation labels describe theory-internal tactical information exchange, not guaranteed relationship outcomes.
+Use this matrix to look up what Socionics calls a relation between two types. Within the theory, each label describes how the two might exchange information at the tactical level. The matrix **does not provide empirically calibrated compatibility scores** or guarantee a relationship outcome.
 
 <!-- section:quick-reference-relation-classes-not-scores -->
 ## Quick Reference — Relation Classes, Not Scores
@@ -46,7 +46,7 @@ Reference page for Socionics intertype relation classes. This page is **not** an
 <!-- section:scoring-status -->
 ## Scoring Status
 
-No percentages are currently assigned here because Before We Build has not calibrated Socionics relation classes against observed dyadic outcomes. Any future score must specify:
+Before We Build has yet to calibrate these relation classes against observed outcomes for pairs. That is why the matrix gives no percentages. Any future score would need to specify all of the following.
 
 - outcome being predicted;
 - sample and typing reliability;

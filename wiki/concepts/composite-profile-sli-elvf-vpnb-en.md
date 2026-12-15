@@ -3,7 +3,7 @@ title: Core Composite Profile SLI + ELVF + EPNF
 type: concept
 tags: [composite-profile, core-profile, socionics, psychosophy, temporistics]
 created: 2026-04-24
-updated: 2026-08-30
+updated: 2026-12-15
 sources: [raw/socionics/model-a.md, raw/socionics/information-aspects.md, raw/socionics/augustinaviciute-information-metabolism-provenance.md, raw/psychosophy/aspects.md, raw/temporistics/guru.md, raw/temporistics/izgnannik-exile.md, raw/temporistics/theory-description.md]
 lang: en
 translation_group: composite-profile-sli-elvf-vpnb
@@ -27,20 +27,20 @@ Languages: **English** | [[composite-profile-sli-elvf-vpnb-ru|Русский]] |
 <!-- section:overview -->
 ## Overview
 
-This page defines the **core typological profile** used in the project:
+The project combines three codes to describe its **core typological profile**.
 
 - **Socionics:** SLI (RU: СЛИ; UK: СЛІ; legacy Socionics: ISTp; MBTI-like: ISTP, approximate only; Delta)
 - **Psychosophy:** ELVF (RU: ЭЛВФ; UK: ЕЛВФ)
 - **Temporistics:** EPNF (RU: ВПНБ; UK: Вч-Ми-Тп-Мб)
 
-The profile is treated as a **latent-process hypothesis**, not as a fixed destiny, a description of the whole person, or a job assignment. Every pattern below is a proposition to compare with observed behavior and alternative explanations. Applied profiling is separated into dedicated pages:
+Read the profile as a **hypothesis about latent processes**. Compare each proposed pattern with observed behaviour and consider other explanations. The profile cannot describe the whole person, determine their future, or assign them a job. The linked page discusses applications separately.
 
 - [[civilian-profile-sli-elvf-vpnb-en]] — civilian career profile
 
 <!-- section:research-goal -->
 ## Research Goal
 
-This page is a **reference profile**, not only a recommendation page. Its job is to:
+This **reference profile** serves four purposes.
 
 - separate Socionics, Psychosophy, and Temporistics cleanly
 - show which claims are source-backed and which are school-specific
@@ -74,7 +74,7 @@ Core pattern:
 - **1st Psychosophy sexta/quadra** points to structural clarification rather than status theater. This is an unofficial grouping, not an original Afanasyev term.
 - **Conductors tetra** points to meaning-bearing continuity rather than empty motion.
 
-Therefore the neutral core pattern is **meaningful reliability**: preference for useful systems, clear structure, continuity, and a visible reason why the work matters. Specific role translation is handled outside this core page.
+We call the proposed pattern **meaningful reliability**. It describes a possible preference for useful systems, clear structure, continuity, and an understanding of why the work matters. Applications to particular roles are discussed separately.
 
 <!-- section:system-boundaries -->
 ## System Boundaries
@@ -109,7 +109,7 @@ Practical rule:
 <!-- section:information-elements -->
 #### Information Elements
 
-In the BWB reconstruction, all eight aspects concern partial, revisable representations of one shared reality. An aspect proposes what distinctions are retained and what operation is performed; a Model A position proposes how that operation is used. See [[socionics-reality-modeling-en]].
+In BWB’s reconstruction, all eight aspects concern one shared reality. Each representation captures only part of it and can change. For each aspect, ask which distinctions the model retains and what operation it performs on them. A Model A position suggests how that operation is used. See [[socionics-reality-modeling-en]].
 
 - **Si** integrates simultaneous conditions and their effects on state, quality, and environmental fit.
 - **Te** connects actions and methods to observed changes and outcomes, revising procedures from feedback.
@@ -442,9 +442,9 @@ Applied consequences differ by context and are handled in:
 <!-- section:known-skill-history-devops -->
 ### Known Skill History: DevOps
 
-DevOps is recorded as known skill history, not as part of the type itself.
+The DevOps entry records skills from the person’s experience. It forms no part of the type.
 
-Use it only as an external evidence input in applied profiles:
+Use that experience only as external evidence in an applied profile.
 
 - [[civilian-profile-sli-elvf-vpnb-en]] asks how this background translates into civilian labor-market roles.
 

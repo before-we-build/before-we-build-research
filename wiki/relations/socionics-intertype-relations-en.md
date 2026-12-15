@@ -3,7 +3,7 @@ title: Socionics Intertype Relations
 type: relation
 tags: [socionics, relations, compatibility]
 created: 2026-04-15
-updated: 2026-08-30
+updated: 2026-12-15
 sources: [raw/socionics/intertype-relations.md, raw/socionics/model-a.md, raw/socionics/augustinaviciute-information-metabolism-provenance.md]
 lang: en
 translation_group: socionics-intertype-relations
@@ -22,19 +22,23 @@ caveat_ids: [no-relationship-fate, context-required, consent-required, not-abili
 
 # Socionics Intertype Relations
 
-A mechanism-first glossary of Socionics relation classes.
+Two people describe the same situation differently. What did each notice or miss, and how did they explain it to the other person? This glossary explores possible patterns of exchange in the terms of Model A.
 
 <!-- section:overview -->
 ## Overview
 
-Socionics commonly distinguishes **14 relation classes**. Benefit and Supervision are asymmetric, so their direction must be named. In Before We Build, these relations are hypotheses about contacts between partial-model operations used in different Model A position modes. They concern only **tactical information exchange**, not forecasts of relationship, career, or marriage success. See [[socionics-reality-modeling-en]].
+Socionics commonly distinguishes **14 relation classes**. Benefit and Supervision are asymmetric, so their direction must be named.
+
+Each person sees only part of what happens. Before We Build asks how two people select and connect information, and how they use these operations in different Model A positions. These hypotheses concern **tactical information exchange** alone. They cannot predict success in relationships, careers or marriage. See [[socionics-reality-modeling-en|how the model works]].
 
 <!-- section:relation-types -->
 ## Relation Types
 
-Each class below states a possible resource, possible friction, and what to check. A contact describes how two proposed ways of selecting and representing one situation may coordinate, translate, miss, or pressure each other; it is not a meeting of fixed personalities. Rival explanations across all classes include communication skill, shared knowledge, role, power, stress, culture, attachment, and task context.
+For each class, look for what may help, where tension may arise and how to check. People can align their accounts of the same event, explain their views to each other, talk past each other or feel pressured. These possibilities describe an exchange without fixing anyone’s personality.
 
-Terms such as `strong`, `weak`, `valued`, and `vulnerable` in the mechanisms below are attributed Model A shorthand. Read them through the position-mode map, never as abilities or deficits. Any apparent relation can also change with context and the roles currently being enacted.
+Before attributing an exchange to a relation class, consider other explanations. Communication skills, shared knowledge, roles, power, stress, culture, attachment and the task itself could all play a part.
+
+Terms such as `strong`, `weak`, `valued`, and `vulnerable` come from Model A. Use the map of position modes to interpret them. They do not describe abilities or deficits. The pattern you observe may change with the situation and the roles people take on.
 
 <!-- section:identity -->
 ### Identity

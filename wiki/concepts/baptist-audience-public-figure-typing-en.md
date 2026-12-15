@@ -3,7 +3,7 @@ title: Working Hypotheses About Public Figures Relevant to Ukraine's Baptist Aud
 type: concept
 tags: [case-studies, public-figures, baptist-audience, ukraine, socionics, psychosophy, temporistics, typing-hypotheses, en]
 created: 2026-06-21
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources:
   - wiki/sources/socionics-detailed-en.md
@@ -35,9 +35,11 @@ caveat_ids: []
 <!-- section:status-and-ethical-boundary -->
 ## Status and ethical boundary
 
-This is an internal historical snapshot of research hypotheses based on limited public material. It does not establish a “person's type,” provide a psychometric assessment, or evaluate faith, morality, pastoral fitness, or authority. Public office strongly confounds role and behaviour, so every code below remains a low-confidence candidate.
+This internal record preserves earlier research hypotheses based on limited public material. A public role strongly shapes what observers get to see. It is hard to separate the demands of the office from the person’s behaviour. **Confidence in every proposed code is low.**
 
-The page tests a method: can observation be separated from interpretation, alternatives retained, and a code withheld when evidence is insufficient? It is not intended for public ranking or trust decisions.
+The record neither establishes a “person's type” nor provides a psychometric assessment. It cannot assess faith, morality, pastoral fitness or authority.
+
+The aim is to test the method. Can we distinguish observation from interpretation, keep alternative explanations open and withhold a code when evidence is insufficient? Do not use this page to rank people publicly or decide whom to trust.
 
 <!-- section:source-base -->
 ## Source base
@@ -66,7 +68,9 @@ The codes name hypotheses within three distinct systems; they are not properties
 <!-- section:what-supports-and-weakens-the-table -->
 ## What supports and weakens the table
 
-Only recurring thematic traces provide support: organization, teaching, mission, historical continuity, work with a future generation, and church planting. Staged genres, website editing, common demands of church office, a small sample of spontaneous speech, and no self-report weaken every inference.
+Only recurring themes lend the hypotheses any support. These include organisation, teaching, mission, historical continuity, work with the next generation and church planting.
+
+Every inference is weaker because material may be staged or edited for a website, and church offices make similar demands on different people. There is little spontaneous speech to examine and no self-report.
 
 A topic must not substitute for a function: teaching does not establish Logic, a leadership office Volition, expressive preaching Emotion, or a mission project Future. Each code would require episodes of choice, error, conflict, role change, and decision revision.
 

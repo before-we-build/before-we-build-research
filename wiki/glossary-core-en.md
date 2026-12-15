@@ -3,7 +3,7 @@ title: Core Glossary
 type: concept
 tags: [glossary, terminology, universal-core]
 created: 2026-04-24
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 translation_group: glossary-core
 semantic_version: 5
@@ -31,23 +31,23 @@ English · [[glossary-core-ru|Русский]] · [[glossary-core-uk|Украї�
 <!-- section:in-90-seconds -->
 ## In 90 seconds
 
-This glossary fixes how active Before We Build pages use central terms. A definition can be a project convention even when the underlying psychological proposal remains unvalidated.
+This glossary explains how Before We Build uses its core terms. Agreeing on a definition does not validate the underlying psychological hypothesis.
 
 <!-- section:definition-and-scope -->
 ## Project and scope
 
-**Before We Build** — a universal research framework for how any two people may build, decide, coordinate, and sustain a relationship or shared task.
+**Before We Build** studies how any two people build a relationship or work together. How do they make decisions, coordinate their actions and sustain cooperation over time?
 
-**Universal core** — the ontology, four-level architecture, evidence rules, context and safety constraints, and validation programme that do not assume one application.
+The **universal core** covers the shared concepts and their relationships (the ontology), the four levels of compatibility and rules for weighing evidence. It also sets out safety boundaries, the role of context and a plan for validation. These foundations apply across domains and worldviews.
 
-**Application** — a named domain and worldview specialization with explicit normative sources, audience, and decision limits.
+An **application** adapts the framework to a specific domain and worldview. It identifies the audience, the sources of its norms and the limits of the decisions it can support.
 
-**Christian Before We Build** — the first developed application; it is not synonymous with the universal core.
+**Christian Before We Build** is the first developed application. The universal core has a wider scope.
 
 <!-- section:shared-example -->
 ## Running example
 
-**Relocation case** — the shared illustrative case used to distinguish obligation, direction, joint action, and information exchange. It is hypothetical evidence-training material, not a validated case study.
+**Relocation case** — imagine two people planning a move. What commitments do they already have? Where do they want to live? How will they share the work? Did they understand each other correctly? This hypothetical teaching example illustrates four different questions. It provides no evidence for the model.
 
 <!-- section:observations -->
 ## Evidence terms
@@ -65,9 +65,9 @@ This glossary fixes how active Before We Build pages use central terms. A defini
 
 **Typology** — a structured classification tradition used here as a source of testable hypotheses, not as proven personality science.
 
-**Type of perception and experience organization** — the plain-language BWB label for a model hypothesis about how a narrower process may select, order, interpret, or organize experience; not a personality type or a sensory-perception-only category.
+**Type of perception and experience organization** is BWB’s term for a hypothesis about how someone selects, orders, interprets or connects parts of experience. It concerns a specific process that can extend beyond sensory perception. The term does not designate a personality type.
 
-**Type pattern** — the technical label for a compact, revisable model-based summary of such a pattern; not a kind of person, the whole personality, or a directly observed object.
+A **type pattern** is a brief, revisable account of how a specific process might recur. It is part of the model. We cannot observe it directly, use it to describe a whole personality or sort people into categories.
 
 **Latent construct** — a proposed variable inferred from indicators.
 
@@ -102,7 +102,7 @@ This glossary fixes how active Before We Build pages use central terms. A defini
 
 The same observation may be explained by role, expertise, language, stress, health, culture, power, or a typological hypothesis. These alternatives must be compared rather than silently assigning the observation to a type.
 
-The three typology systems are non-equivalent and modelled separately. They are not assumed to be empirically independent. When a source uses a term differently from BWB, the source meaning must be attributed before the project definition is applied.
+BWB models the three typologies separately because they are not equivalent. Whether they are empirically independent is an open question. When a source uses a term differently, explain what the source means before applying the BWB definition.
 
 <!-- section:non-inferences -->
 ## Limits
@@ -111,7 +111,7 @@ The three typology systems are non-equivalent and modelled separately. They are 
 
 **Context** — cross-cutting conditions such as culture, health, resources, role, history, law, and power; not a fifth level.
 
-**Safety gate** — a condition such as coercion, violence, exploitation, or absence of meaningful consent that stops ordinary trade-off reasoning.
+**Safety gate** — a condition that rules out the usual weighing of pros and cons. Examples include coercion, violence, exploitation and the absence of meaningful consent.
 
 **Non-claim** — an explicit statement of what a model does not establish.
 
@@ -122,7 +122,7 @@ The three typology systems are non-equivalent and modelled separately. They are 
 
 **Friction** — a possible coordination difficulty to investigate, not a defect or verdict.
 
-**Repair** — action that acknowledges harm or error, accepts responsibility, and attempts appropriate restoration.
+**Repair** — acknowledging harm or a mistake, taking responsibility and trying to put things right in a way that fits the situation.
 
 **Rival hypothesis** — an alternative explanation capable of fitting some of the same evidence.
 

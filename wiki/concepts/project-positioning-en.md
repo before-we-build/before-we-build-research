@@ -3,7 +3,7 @@ title: Project Positioning
 type: concept
 tags: [orientation, universal-core, applications, epistemology]
 created: 2026-04-24
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 translation_group: project-positioning
 semantic_version: 2
@@ -27,7 +27,9 @@ English · [[project-positioning-ru|Русский]] · [[project-positioning-uk
 <!-- section:in-90-seconds -->
 ## In 90 seconds
 
-Before We Build is the universal research core. Christian Before We Build is its first developed worldview and relationship application. Cognitive Matchmaker is a possible later dating track. An application may specify commitments and language, but it must not silently redefine the core.
+Before We Build provides the universal research framework. Its first developed application, Christian Before We Build, explores relationships from a Christian perspective. A later project, Cognitive Matchmaker, may apply the framework to dating.
+
+Each application may specify its own commitments and vocabulary. It must make clear where these go beyond the shared framework.
 
 <!-- section:definition-and-scope -->
 ## Definition and scope
@@ -37,7 +39,9 @@ The core owns the ontology, four-level map, evidence rules, context and safety c
 <!-- section:shared-example -->
 ## Shared example
 
-In relocation research, the universal core asks how to distinguish obligation, direction, action, and information. A Christian application may additionally ask how Scripture, vocation, church community, and mature counsel inform the obligation. Those answers are explicit specialization, not universal premises.
+Consider two people deciding whether to move. What obligations do they have? Where are they headed? What will they do, and what information will they use? The universal framework helps researchers separate these questions.
+
+A Christian application may also ask how Scripture, vocation, church community and mature counsel help the pair understand their obligations. These sources belong to that particular application. The universal framework does not require them.
 
 <!-- section:observations -->
 ## What can be observed

@@ -3,7 +3,7 @@ title: Adequate Compromise
 type: concept
 tags: [compatibility, compromise, methodology, boundaries]
 created: 2026-05-22
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources: [raw/general/adekvatnyy-kompromiss-tipologii.md, wiki/concepts/compatibility-level-boundaries-en.md, applications/biblical-compatibility/themes/boundaries-and-distance.md]
 translation_group: adequate-compromise
@@ -18,7 +18,7 @@ caveat_ids: []
 
 # Adequate Compromise
 
-**Adequate compromise** is a BWB working term for a voluntary and feasible agreement that changes the form of joint action without violating essential duty, dignity, consent, or safety. It is not a canonical typology term or a way to calculate compatibility.
+In BWB, an **adequate compromise** is an agreement both people freely choose and can carry out. It changes how they work together while respecting essential duties, dignity, consent and safety. This working term falls outside standard typology terminology and offers no way to calculate compatibility.
 
 <!-- section:1-boundaries-before-form -->
 ## 1. Boundaries before form
@@ -31,7 +31,7 @@ Ordinary compromise is meaningful only after five checks:
 | Consent and safety | Can each person refuse freely without threat, violence, or punishment? | stop ordinary negotiation and seek safety |
 | Structure of shared life | Can the final requirements coexist in one undertaking? | acknowledge decision incompatibility |
 | Reciprocity | Are cost, responsibility, and review rights shared? | examine exploitation or capitulation |
-| Feasibility | Is there demonstrated capacity to perform and repair a breach? | do not rely on promises alone |
+| Feasibility | Have both shown they can keep the agreement and make amends if they break it? | do not rely on promises alone |
 
 Typological interpretation cannot override any of these boundaries.
 
@@ -54,19 +54,23 @@ A red zone does not necessarily mean one person is worse. It means no freely acc
 - **Operational:** who decides, bears the cost, acts, and revises the agreement?
 - **Tactical:** what information and explanatory form does each person need?
 
-Context—health, money, law, culture, power, and dependants—crosses every question.
+For each question, consider health, money, law, culture, power and anyone who depends on either person.
 
 <!-- section:4-observations-instead-of-a-typological-verdict -->
 ## 4. Observations instead of a typological verdict
 
-Record each proposal, ability to refuse, cost distribution, performance over time, breaches, and repair. A type pattern may suggest a conversational format; it does not establish an inner “structure,” vulnerability, or impossibility of a union.
+Record what each person proposed, whether each could refuse and how they shared the costs. Track how they kept the agreement over time, any breaches and what they did to repair them.
+
+A type pattern may suggest a way to talk. It cannot establish a person’s inner “structure” or vulnerability, or show that a union is impossible.
 
 Rival explanations include missing skill, an unclear agreement, fatigue, trauma, constrained resources, unequal power, or incorrect facts. Test them before a typological explanation.
 
 <!-- section:5-illustrative-example -->
 ## 5. Illustrative example
 
-For relocation, one person requests more scenarios while the other wants a decision before an offer expires. An adequate form might be a short list of required facts, a named research owner, and a review date. But if the move abandons a dependant or consent is obtained by threat, the problem is not decision style and cannot be repaired by a typological format.
+Two people are considering a move. One wants to explore more scenarios. The other wants to decide before an offer expires. They could list the few facts they need, agree who will gather them and set a date to reconsider.
+
+What if the move leaves a dependant without care, or someone agrees under threat? In either case the problem goes beyond decision style. Changing the discussion to suit a type cannot solve it.
 
 <!-- section:6-conversation-questions -->
 ## 6. Conversation questions

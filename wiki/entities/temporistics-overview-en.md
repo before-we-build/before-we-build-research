@@ -3,7 +3,7 @@ title: Temporistics Overview
 type: entity
 tags: [temporistics, strategic-level, overview]
 created: 2026-04-15
-updated: 2026-10-30
+updated: 2026-12-15
 claim_status: [project-definition, source-attribution, research-hypothesis]
 claims:
   - id: temporistics-strategic-model
@@ -28,43 +28,52 @@ page_role: entity
 ## Overview and Scope
 
 <!-- claim:temporistics-strategic-model -->
-Temporistics is a typological tradition attributed to Alexander Latyshev and Nika Sherman, drawing on temporal-existential ideas and the four-position structure used in Psychosophy. Before We Build uses it as a **heuristic hypothesis about strategic temporal and existential framing**: how people organize history, present location, direction, and meaning. It is not a value system, a complete theory of personality, or a predictor of relationship outcomes.
+How do people connect their past, their present situation and the direction they want to take? What gives that direction meaning? Before We Build (BWB) uses Temporistics to explore these questions through a working hypothesis about **how people frame time and meaning at the strategic level**.
 
-Its codes are compact models of proposed predispositions in abductive, inductive, and deductive structuring of temporal and existential experience, not personality types. Any natural basis is a further unvalidated hypothesis, with learning, role, culture, state, stress, and context as rivals.
+The tradition is attributed to Alexander Latyshev and Nika Sherman. It draws on ideas about time and existence and on the four positions of Psychosophy. It offers no system of values, complete account of personality or prediction of relationship outcomes.
+
+How does someone use abduction, induction and deduction to organize temporal and existential experience? Each code summarizes a hypothesis about a possible predisposition to do this in a particular way. The code does not define a personality type.
+
+Whether any such predisposition has a natural basis is a separate hypothesis that has yet to be validated. Learning, role, culture, current state, stress and context could also explain the pattern.
 
 <!-- section:core-constructs -->
 ## Core Constructs
 
-The school distinguishes four temporal aspects corresponding to baseline thinking processes. The descriptions below are research prompts and hypotheses, not established causal mechanisms.
+The school links each of four temporal aspects to a basic thinking process. The table gives research questions and hypotheses. The causal mechanisms remain unestablished.
 
 | Aspect | Reference question | Thinking process | Strategic hypothesis |
 |---|---|---|---|
-| Past (P) | What history or continuity matters here? (“Why?”) | causal reasoning (causal analysis) | organization of memory, identity continuity, precedent, and retrospective analysis of causes and origins |
-| Present / Now (N) | Where are we and what is the current position? (“What now?”) | situational-experiential reasoning (contact with the moment) | organization of place, current state, immediate resources, and situated conditions |
-| Future (F) | Where are we going? (“Where?”) | scenario-probabilistic reasoning (path modeling) | organization of direction, probabilistic scenarios, expectations, and trajectory |
-| Eternity (E) | What larger meaning or horizon frames this? (“To what end?”) | meaning-making and sense-making processes (teleology) | organization of existential meaning, meaning-making processes, overarching values, and durable significance |
+| Past (P) | What history or continuity matters here? (“Why?”) | causal reasoning (causal analysis) | how people organize memories, maintain continuity of identity, use precedents and look back at the causes and origins of events |
+| Present / Now (N) | Where are we and what is the current position? (“What now?”) | situational-experiential reasoning (contact with the moment) | how people relate their place and current state to resources at hand and the conditions around them |
+| Future (F) | Where are we going? (“Where?”) | scenario-probabilistic reasoning (path modeling) | how people set a direction, weigh possible scenarios and their probabilities, form expectations and trace a path |
+| Eternity (E) | What larger meaning or horizon frames this? (“To what end?”) | meaning-making and sense-making processes (teleology) | how people make sense of existence and connect that process with overarching values and what remains significant over time |
 
-Eternity concerns a proposed meaning frame and meaning-making processes. It does not measure morality, altruism, faith, human worth, or the truth of a worldview.
+Eternity refers to a proposed frame for meaning and the processes by which people make sense of experience. It cannot measure morality, altruism, faith, human worth or the truth of a worldview.
 
 <!-- section:position-structure -->
 ## Position Structure
 
 | Position | Common name | Cautious process hypothesis |
 |---|---|---|
-| 1st | Target | tends to set the primary temporal frame |
-| 2nd | Creative | tends to develop and translate the frame flexibly |
-| 3rd | Painful / Vulnerable | may monitor the domain closely and experience pressure there |
-| 4th | Blind / Low-priority | may accept external framing or invest less attention |
+| 1st | Target | tends to set the main temporal frame |
+| 2nd | Creative | tends to develop the frame flexibly and translate it |
+| 3rd | Painful / Vulnerable | may watch this area closely and feel pressure here |
+| 4th | Blind / Low-priority | may accept a frame from outside or give the area less attention |
 
-The source tradition also uses strong/weak and Berne-style analogies. BWB retains those only as attributed school language, not as proof of ability, pathology, or interpersonal stance. In BWB's research framing, positional modes are also compared with basic motivational axes of approach and inhibition. Position 1 is modeled as autonomous exploratory drive within the aspect's domain (analogous to Novelty Seeking / BAS). Position 3 is modeled as a zone of error monitoring and vulnerability (analogous to Harm Avoidance / BIS; see [[temporistics-cognitive-resource-routing-creation-model-en]]).
+The source tradition also uses the terms strong/weak and draws analogies with Berne’s model. BWB cites these as the school’s vocabulary. They do not establish ability, pathology or interpersonal stance.
+
+BWB also explores analogies between positions and the basic motivational dimensions of approach and inhibition.
+
+- Position 1 suggests an autonomous drive to explore the domain of the aspect (Novelty Seeking / BAS).
+- Position 3 suggests vulnerability and close monitoring for errors (Harm Avoidance / BIS, see [[temporistics-cognitive-resource-routing-creation-model-en]]).
 
 <!-- section:type-reference -->
 ## Type Reference
 
 <!-- claim:temporistics-reference-codes -->
-The standard reference catalog contains the 24 permutations of P, N, F, and E. A code such as `EPNF` means 1E, 2P, 3N, and 4F; it compactly models a proposed process predisposition, not a kind of human being.
+The standard catalog lists all 24 permutations of P, N, F and E. Read `EPNF` from left to right as 1E (Eternity), 2P (Past), 3N (Present) and 4F (Future). This order summarizes a hypothesis about how someone might organize experience. It does not define a category of people.
 
-The 16 names such as Author (`1P`), Host (`1N`), Captain (`1F`), and Guru (`1E`) are aspect-position archetype aliases, not additional full types. The six tetrads are also formal reference groupings:
+Each of the 16 archetype names refers to a single aspect in one position. Author (`1P`), Host (`1N`), Captain (`1F`) and Guru (`1E`) are examples. None adds another full type. The catalog also groups pairs of aspects into six tetrads.
 
 | Tetrad | Paired aspects |
 |---|---|
@@ -75,25 +84,32 @@ The 16 names such as Author (`1P`), Host (`1N`), Captain (`1F`), and Guru (`1E`)
 | Scouts | Present + Future |
 | Nomads | Past + Future |
 
-Tetrad and archetype names are mnemonics. They do not rank people or establish a shared destiny.
+Tetrad and archetype names help readers remember the groupings. They do not rank people or establish a shared destiny.
 
 <!-- section:observations-and-alternatives -->
 ## Observations and Alternative Explanations
 
-Direct observations include how a person uses history, describes the current situation, plans direction, revises a forecast, or frames meaning in a concrete decision. A Temporistics position is an interpretation of repeated indicators. Age, life stage, culture, worldview, trauma, role, resources, education, time perspective, stress, and the decision itself are rival explanations.
+Look at one decision. How does the person draw on history, describe the present situation, plan a direction, revise a forecast or explain what the decision means?
+
+A position is one interpretation of recurring observations. Age, life stage, culture, worldview, trauma, role, resources, education, time perspective, stress and the decision itself could also explain them.
 
 <!-- section:non-inferences -->
 ## What Must Not Be Inferred
 
 - A type does not determine values, morality, dignity, faith, safety, vocation, or destiny.
-- Strategic compatibility does not mean agreement on moral commitments; the value-moral foundation is separate.
+- Strategic compatibility does not mean agreement on moral commitments. The value-moral foundation is separate.
 - A position, archetype, or tetrad does not create a pair score, ranking, recommendation, or verdict.
 - Public-person typings and narrative aliases are hypotheses or historical attributions, not observed facts.
 
 <!-- section:bwb-use -->
 ## Use in Before We Build
 
-Temporistics supplies strategic questions: Which history should guide us? What is our present reality? What future are we committing to? What meaning makes the plan worth sustaining? Answers come from explicit commitments, observed decisions, context, and revision over time; a type code only organizes hypotheses.
+- Which parts of our history should guide us?
+- What is our situation now?
+- What future are we committing to?
+- What makes this plan worth sustaining?
+
+Look at explicit commitments, actual decisions, their context and how people revise them over time. The code only organizes hypotheses.
 
 <!-- section:sources -->
 ## Sources and Evidence Status
@@ -101,7 +117,7 @@ Temporistics supplies strategic questions: Which history should guide us? What i
 - `raw/temporistics/theory-description.md`
 - `raw/temporistics/types.md`
 
-These sources establish attributed school definitions, codes, archetypes, and tetrads. They do not by themselves establish psychometric reliability, construct validity, causal mechanisms, or pair outcomes.
+These sources document the definitions, codes, archetypes and tetrads used in Temporistics. On their own they cannot establish psychometric reliability, construct validity or causal mechanisms. They also cannot tell us how a particular pair will fare.
 
 <!-- section:next-reading -->
 ## Next Reading

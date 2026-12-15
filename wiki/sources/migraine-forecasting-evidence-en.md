@@ -3,7 +3,7 @@ title: Migraine, forecasting, and first Future — evidence review
 type: source
 tags: [migraine, temporistics, forecasting, evidence-review]
 created: 2026-10-01
-updated: 2026-10-01
+updated: 2026-12-15
 lang: en
 translation_group: migraine-forecasting-evidence
 semantic_version: 1
@@ -46,7 +46,9 @@ English · [[migraine-forecasting-evidence-ru|Русский]] · [[migraine-for
 <!-- section:scope -->
 ## Question and scope
 
-On 2026-10-01, a user reported an apparent association between migraine and strong forecasting abilities, described as “forecaster” and first Future in Temporistics. Numbers of cases, verified diagnoses, comparison cases, prospective forecasts, and independent position assessments were not supplied. This is a hypothesis-generating observation. The bounded search recorded in the source register found no direct test of migraine against objective forecasting or independently assessed 1F; it was not a systematic review.
+Does migraine have any connection to accurate forecasting? On 2026-10-01, a user reported noticing a possible link. They used the word “forecaster” and associated it with first Future in Temporistics.
+
+The report included no case count, verified diagnoses, comparison cases, forecasts recorded in advance, or independent assessments of the position. It suggests a question to test. The limited search documented in the source register found no direct test linking migraine to objective forecasting accuracy or independently assessed 1F. The search was not a systematic review.
 
 <!-- section:source-claims -->
 ## What the authors claim
@@ -70,14 +72,27 @@ Sedley proposes a predictive-processing account of migraine. Interoception studi
 <!-- section:source-limitations -->
 ## Limitations and rival explanations
 
-Samples, tasks, attack phases, and selection criteria differ. Koreki's questionnaire–performance discrepancy is not a measured neural prediction-error signal; subgroup significance did not survive false-discovery correction. Jones found an omnibus confidence difference, but no corrected pairwise significance. These findings do not establish a universal interoceptive deficit, enhancement, or causal mechanism.
+The studies differ in whom they recruited, how they selected participants, what tasks they used, and which phase of the attack they studied.
 
-Relevant alternatives include age, sex, sleep, stress, anxiety, medication, attack burden, occupation, forecasting practice, symptom awareness, retrospective reinterpretation, and selection of memorable examples. Knowing migraine status while assigning 1F can create the association being tested. Warning prediction also requires its own denominator: successful warnings and the proportion of all attacks warned about are different quantities.
+Koreki found a gap between questionnaire answers and task performance. This gap does not directly measure a neural prediction-error signal. The subgroup results lost statistical significance after correction for false discoveries. Jones found an overall difference in confidence across groups, but no pairwise comparison remained significant after correction.
+
+These results establish neither a universal deficit nor a universal advantage in sensing bodily signals. They also leave the causal mechanism open.
+
+Other possible explanations include age, sex, sleep, stress, anxiety, medication, attack burden, occupation, forecasting practice, symptom awareness, retrospective reinterpretation, and selection of memorable examples. Assessors who know a person's migraine status when assigning 1F could create the very association under study.
+
+To interpret warnings, check the denominator. Of all warnings, how many correctly predicted a headache? Of all attacks, how many came with a warning? These proportions answer different questions.
 
 <!-- section:bwb-accepts -->
 ## What BWB accepts
 
-Keep four constructs separate: objective accuracy of real-world forecasts; future orientation or a proposed 1F pattern; sensory/interoceptive predictive processing; and prediction of one's own attack. They require different measurements. For example, accurately anticipating one's headache from familiar fatigue does not demonstrate accurate forecasting of a project's outcome.
+Four questions need separate measurements.
+
+- How accurately does someone forecast real events?
+- Is there evidence of a future orientation or a proposed 1F pattern?
+- How does predictive processing work for sensory signals, including signals from inside the body (interoception)?
+- Can the person anticipate their own attack?
+
+For example, accurately anticipating one's headache from familiar fatigue does not demonstrate accurate forecasting of a project's outcome.
 
 BWB preserves the user's observation for testing and the papers as bounded evidence about their actual tasks. Temporistics remains a proposed model of latent processes of abduction, induction, and deduction in temporal/existential experience; a position is not an ability score.
 

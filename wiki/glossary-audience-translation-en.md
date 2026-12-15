@@ -3,7 +3,7 @@ title: Audience Terminology Map
 type: concept
 tags: [glossary, terminology, christianity, public-language, audience-translation]
 created: 2026-05-12
-updated: 2026-08-30
+updated: 2026-12-15
 sources: [wiki/glossary-core-en.md, wiki/glossary-extended-en.md, wiki/concepts/project-positioning-en.md, wiki/concepts/christian-application-overview-en.md, wiki/concepts/public-language-boundaries-en.md, wiki/concepts/biblical-grounding-policy-en.md]
 lang: en
 translation_group: glossary-audience-translation
@@ -21,12 +21,12 @@ caveat_ids: []
 <!-- section:purpose -->
 ## Purpose
 
-This page translates Before We Build research language for two public audiences:
+How would you introduce a Before We Build research term to someone hearing it for the first time? Choose words that fit your readers.
 
-1. a Christian audience, especially readers who expect Scripture-first and pastorally careful language;
-2. a general audience seeking responsible conversation, relationship, role, or team guidance.
+- Christian readers may expect an explanation grounded in Scripture and written with pastoral care.
+- A wider audience may want guidance on how to approach a conversation, a relationship, a role or teamwork responsibly.
 
-It does not replace [[glossary-core-en]] or [[glossary-extended-en]]. Those pages define research terms. This page governs the first public explanation of them.
+Use this guide for first explanations. For precise definitions, see the [[glossary-core-en|core glossary]] and the [[glossary-extended-en|extended glossary]].
 
 <!-- section:governing-rule -->
 ## Governing Rule
@@ -81,7 +81,7 @@ Context is a condition across all four levels. Safety is a mandatory constraint,
 
 | Research term | Christian public wording | General public wording | Boundary |
 |---|---|---|---|
-| typology | limited map of differences | typology; difference map | do not foreground in the first doorway |
+| typology | limited map of differences | typology; difference map | avoid leading with this term |
 | Socionics | questions about information exchange and communication | heuristic information-modeling schema | not all communication and not validated doctrine |
 | Psychosophy | questions about shared action and responsibility | heuristic action-organization schema | positions do not rank maturity or worth |
 | Temporistics | questions about direction, memory, hope, and meaning | heuristic temporal/existential-frame schema | “Eternity” is a research label, not a doctrinal conclusion |
@@ -116,7 +116,7 @@ Context is a condition across all four levels. Safety is a mandatory constraint,
 <!-- section:ai-boundary -->
 ## AI Boundary
 
-AI may assist only with low-authority support tasks such as:
+AI may only assist with the tasks below. People make the decisions.
 
 - summarizing material the user has chosen to provide;
 - organizing the user's own notes and questions;
@@ -145,10 +145,10 @@ Replace labels with questions whenever the label is not necessary:
 - What did we observe directly, and what are we interpreting?
 - What other explanations fit the same behavior?
 - Which level does this question belong to?
-- What context, power difference, consent, or safety issue changes the reading?
-- What should we ask the other person instead of predicting them?
+- How do the circumstances, differences in power, consent or safety concerns change our interpretation?
+- What could we ask the other person directly instead of predicting what they will do?
 - What evidence would weaken this hypothesis?
-- Which decision still belongs to the people involved, with appropriate counsel?
+- Which decision must the people involved make themselves, with appropriate advice?
 
 <!-- section:editorial-workflow -->
 ## Editorial Workflow
@@ -159,7 +159,7 @@ Replace labels with questions whenever the label is not necessary:
 4. If yes, define it briefly, name the source system, and state what cannot be inferred.
 5. Preserve the distinction between direct observation, interpretation, hypothesis, and normative guidance.
 6. Add Scripture grounding near Christian normative claims and request pastoral review where doctrine or church authority is implicated.
-7. Check that AI language stays within the low-authority boundary above.
+7. Check that the text limits AI to the supporting tasks listed above.
 
 <!-- section:strong-non-claims -->
 ## Strong Non-Claims

@@ -3,7 +3,7 @@ title: Proposed Temporistics Intertype Relations
 type: relation
 tags: [temporistics, intertype-relations, compatibility, strategic-level, temporal-frame, hypothesis]
 created: 2026-04-15
-updated: 2026-08-30
+updated: 2026-12-15
 sources: [raw/temporistics/types.md, raw/temporistics/theory-description.md, raw/temporistics/mystery-of-third-aspect.md, wiki/sources/temporistics-detailed-en.md, wiki/concepts/compatibility-level-boundaries-en.md]
 lang: en
 translation_group: temporistics-intertype-relations
@@ -18,7 +18,9 @@ caveat_ids: []
 
 # Proposed Temporistics Intertype Relations
 
-This is a provisional Before We Build reconstruction, not canonical Temporistics doctrine. Contact signatures can be derived from the structure of four temporal aspects and four positions, but their interpretation requires validation.
+Suppose you have two type codes. Each places four aspects of time in a particular order. Compare the position of each aspect in the two codes and you get a **contact signature**. The calculation is exact. What it tells us about real interactions still needs testing.
+
+This interpretation is a provisional Before We Build reconstruction outside the established teaching of Temporistics.
 
 <!-- section:1-executive-summary -->
 ## 1. Executive Summary
@@ -31,7 +33,7 @@ relation name = BWB explanatory label
 interaction claim = empirical hypothesis
 ```
 
-Structural confidence is limited to formal correctness; empirical confidence is low.
+Only the order of the positions follows from the calculation. Empirical support for claims about behaviour remains weak.
 
 <!-- section:2-source-map -->
 ## 2. Source Map
@@ -59,7 +61,7 @@ Structural confidence is limited to formal correctness; empirical confidence is 
 <!-- section:2-3-type-aliases -->
 ### 2.3 Type Aliases
 
-Narrative aliases such as Ideologist, Samurai, or Pioneer can preserve a school's vocabulary, but they are not relation evidence.
+Names such as Ideologist, Samurai and Pioneer tell us how a school refers to types. They provide no evidence about relationships.
 
 <!-- section:2-4-community-signals -->
 ### 2.4 Community Signals
@@ -86,7 +88,7 @@ For `EPNF = 1E,2P,3N,4F` and `FNPE = 1F,2N,3P,4E`, the `EPNF→FNPE` signature i
 <!-- section:4-1-signature-algorithm -->
 ### 4.1 Signature Algorithm
 
-1. Map the position of each aspect in B.
+1. Find each aspect’s position in B.
 2. Read A's aspects in positions 1–4.
 3. For each, record its position in B.
 4. When direction is asymmetric, show A→B and B→A separately.
@@ -106,7 +108,7 @@ For `EPNF = 1E,2P,3N,4F` and `FNPE = 1F,2N,3P,4E`, the `EPNF→FNPE` signature i
 | 2↔2 | joint processing | delay without closure | whether a decision results |
 | 2↔3 | gentle help for a vulnerable zone | unwanted therapeutic framing | whether help was requested |
 | 2↔4 | light guidance | topic may be unimportant to the receiver | whether there is practical benefit |
-| 3↔3 | recognition of shared pain | limited repair capacity | what actually supports repair |
+| 3↔3 | recognition of shared pain | limited repair capacity | what helps people repair the relationship |
 | 3↔4 | different levels of attention | feeling abandoned | whether the other person understood the topic's importance |
 | 4↔4 | little immediate conflict | shared neglect | which decisions are being deferred |
 
@@ -181,7 +183,7 @@ A name must be shown with its signature and mechanism. Harbor does not mean safe
 | `2↔3` support | help with a vulnerable theme | dependence or pressure |
 | `1↔4` anchor | clear support | frame domination |
 | `1↔3` overpressure | rapid visibility of a difference | shame and strategic rupture |
-| shared 3rd | empathy | weak repair |
+| shared 3rd | empathy | difficulty repairing the relationship |
 | shared 4th | little dispute | practical neglect |
 | full inversion `4321` | broad coverage | control, dependence, misunderstanding |
 

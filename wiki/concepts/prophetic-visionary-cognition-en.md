@@ -3,7 +3,7 @@ title: Prophetic and Visionary Cognition
 type: concept
 tags: [temporistics, eternity, neuroscience, cognition, religion, christian-theology, visionary, caveats]
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-15
 sources: [wiki/entities/guru-en.md, wiki/concepts/neuroscience-compatibility-bridges-en.md, wiki/sources/brain-typology-neuroscience-en.md, raw/general/christian-perspectives.md, neuroscience-researcher, temporistics-intertype-relations-expert, christian-theology-researcher]
 lang: en
 translation_group: prophetic-visionary-cognition
@@ -21,9 +21,9 @@ caveat_ids: []
 <!-- section:status -->
 ## Status
 
-This page compares two descriptive vocabularies: language used for prophetic or visionary narratives and language used in Temporistics source descriptions.
+How do prophetic narratives and accounts of visions describe the meaning of events? Here we compare their language with the terms used in Temporistics sources.
 
-It does **not** claim that historical prophets had a specific Temporistics type, brain structure, disorder, or neural signature, or that a Temporistics label implies prophecy or visionary experience.
+The comparison does **not** imply that historical prophets shared a particular Temporistics type, brain structure, disorder or neural signature. Nor can a type label tell us whether someone prophesies or has visions.
 
 Safe claim:
 
@@ -42,11 +42,11 @@ Neither direction of inference is permitted: prophecy or religious experience do
 <!-- section:core-before-we-build-hypothesis -->
 ## Limited Descriptive Analogy
 
-Some prophetic narratives portray a speaker using a **super-temporal meaning frame**, not merely predicting events. In those narratives, the central question is not only:
+Some prophetic narratives go beyond predicting events. The speaker considers what an event means beyond its own time. We call this a **super-temporal meaning frame**. Consider a question about prediction.
 
 > “What will happen tomorrow?”
 
-but also:
+Now consider the broader question of meaning.
 
 > “What does history mean? How are these events placed within a larger moral, historical, or sacred order?”
 
@@ -58,7 +58,7 @@ Some community descriptions of [[guru-en]] / 1st Eternity also begin with a larg
 The two source vocabularies may both include descriptions such as:
 
 - beginning from a large meaning frame;
-- interpretation of events as signs within a larger order;
+- interpreting events as signs within a larger order;
 - synthesis of moral, historical, and existential meaning;
 - movement from meta-meaning to a reading of concrete events.
 
@@ -96,10 +96,10 @@ Prophetic / visionary narratives may also contain language resembling other temp
 
 Future-oriented vocabulary may appear in passages focused on:
 
-- forecasting developments;
-- warning about coming consequences;
-- seeing trajectories before others;
-- organizing people toward a future route.
+- predicting how events will unfold.
+- warning about consequences to come.
+- seeing a direction of change before others do.
+- bringing people together to pursue a future course.
 
 This is a comparison with forecasting language, not evidence for 1st Future.
 
@@ -108,10 +108,10 @@ This is a comparison with forecasting language, not evidence for 1st Future.
 
 Past-oriented vocabulary may appear in passages focused on:
 
-- ancestral memory;
-- sacred tradition;
-- lost origin;
-- restoration of an ancient law.
+- the memory of ancestors.
+- sacred tradition.
+- a lost origin.
+- the restoration of an ancient law.
 
 This is a comparison with memory and origin language, not evidence for 1st Past.
 
@@ -120,10 +120,10 @@ This is a comparison with memory and origin language, not evidence for 1st Past.
 
 Present-oriented vocabulary may appear in passages focused on:
 
-- immediate presence;
-- charismatic witnessing;
-- intensity of “now”;
-- embodied manifestation of truth in the current moment.
+- immediate presence.
+- charismatic witnessing.
+- the intensity of “now”.
+- the embodiment of truth in the present moment.
 
 This is a comparison with immediate-presence language, not evidence for 1st Present.
 
@@ -168,7 +168,7 @@ Relevant neuroscience-adjacent constructs include:
 <!-- section:methodological-boundary -->
 ## Methodological Boundary
 
-Use neuroscience as an **external mechanism bridge**, not as type validation.
+Neuroscience offers an **independent way to study related mechanisms**. It cannot validate a type.
 
 The same bidirectional limit applies here: neither a religious experience nor a neural correlate identifies a Temporistics type, and no type label predicts a religious experience or its truth.
 

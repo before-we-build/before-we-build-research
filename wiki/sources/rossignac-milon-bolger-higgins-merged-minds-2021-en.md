@@ -3,12 +3,12 @@ title: "Merged Minds: Generalized Shared Reality in Dyadic Relationships"
 type: source
 tags: [shared-reality, dyadic-relationships, cognition, epistemic-trust, communication, academic]
 created: 2026-09-04
-updated: 2026-09-04
+updated: 2026-12-15
 lang: en
 sources: [https://doi.org/10.1037/pspi0000266, raw/general/rossignac-milon-bolger-higgins-merged-minds-2021.md]
 translation_group: rossignac-milon-bolger-higgins-merged-minds-2021
-semantic_version: 1
-reviewed_semantic_version: 1
+semantic_version: 2
+reviewed_semantic_version: 2
 document_status: active
 page_role: source-summary
 claim_status: [source-attribution]
@@ -26,33 +26,35 @@ caveat_ids: []
 <!-- section:key-point-for-before-we-build -->
 ## Key Point for Before We Build
 
-Close relationships are stabilized by *generalized shared reality*—the subjective experience that two minds perceive and understand the world through a shared lens. This provides direct empirical validation for BWB's tactical level (reconstructed Socionics), demonstrating that communication is primarily a process of mutual reality modeling and epistemic validation rather than static data exchange.
+Two people may feel they share thoughts, feelings or beliefs across a wide range of topics. The authors call this **generalized shared reality**. Even strangers can experience it.
+
+BWB asks how people build a picture of the world together and check their understanding. That link to the project’s tactical level is a hypothesis. An earlier summary overstated the evidence. The authors did not test Socionics or establish a single primary purpose of communication.
 
 <!-- section:main-content-of-the-article -->
 ## Main Content of the Article
 
-Across 9 multi-method studies, the authors established the structure and behavioral dynamics of shared reality in dyads:
+Across 9 studies, the authors examined how close partners and strangers experience a sense of agreement about the world and how it shows up in conversation.
 
-1. **Construct Distinctiveness:** Generalized shared reality is empirically separable from general relationship satisfaction, emotional closeness, and perceived partner responsiveness.
-2. **Predictive Power for Commitment:** Felt epistemic commonality uniquely predicts relationship certainty, commitment, and perceived security.
-3. **Compensatory Restoration Under Threat:** Experimentally inducing doubt about a dyad's shared reality causes couples with high baseline alignment to engage in immediate compensatory communication to re-establish a common worldview.
-4. **Rapid Emergence in Interaction:** Even among unacquainted strangers, turn-by-turn conversational coordination and grounding rapidly foster an emergent sense of shared reality.
+1. **What did the researchers measure?** A sense of sharing a view of the world was distinguishable from relationship satisfaction, emotional closeness and perceived partner responsiveness.
+2. **What did couples report?** People with a stronger sense of shared reality tended to report greater closeness and commitment. The earlier BWB summary also linked this to confidence and security.
+3. **What happened when doubts arose?** When an experiment challenged partners’ sense that they perceived things alike, couples with a strong initial sense of shared reality were more likely to reaffirm it in conversation. For example, they voiced agreement or finished each other’s thoughts.
+4. **How can this happen between strangers?** Even in a first conversation, people can feel that they understand each other. They clarify what they both know and what each means (grounding).
 
 <!-- section:relevance-to-before-we-build -->
 ## Relevance to Before We Build
 
 | Article Finding | BWB Architectural Stance | Epistemic Status |
 |---|---|---|
-| Generalized shared reality as epistemic commonality | Tactical frame (Level 4: selecting, compressing, and updating models of reality) | Core empirical counterpart to tactical modeling |
-| Epistemic threat triggers active communicative repair | Reconstructed Socionics as conversational repair protocols rather than personality boxes | Strong operational alignment |
-| Emergence through reciprocal conversational coordination | Compatibility emerges from interactive grounding, not static profile matching | Foundational methodological alignment |
+| Feeling that we see the world in similar ways | Tactical level (Level 4). What do we select, compress and organize, what do we infer and how do we update our understanding? | Empirical analogy |
+| Partners reaffirm common ground after a challenge | How do people restore understanding in conversation? | Possible connection to a BWB hypothesis |
+| A shared perspective can emerge during conversation | What changes as people adjust to each other? | Question about interaction, without a compatibility verdict from profiles |
 
 <!-- section:research-conclusions -->
 ### Research Conclusions
 
-1. Relational stability relies heavily on shared cognitive framing and mutual epistemic confidence.
-2. Conversational repair is the primary mechanism through which dyads defend and update their shared understanding of reality.
-3. The empirical construct of shared reality grounds BWB's tactical level in mainstream social cognition while rejecting rigid typological determinism.
+1. A common outlook and trust in each other’s judgment may help sustain a relationship. Long-term stability is a separate research question.
+2. When people understand something differently, they can return to it and clarify what they meant. This conversational repair may help them check and revise their shared understanding.
+3. The research suggests questions for BWB’s tactical level. It cannot establish that types determine relationships.
 
 <!-- section:see-also -->
 ## See Also
@@ -68,22 +70,22 @@ Across 9 multi-method studies, the authors established the structure and behavio
 <!-- section:source-claims -->
 ### What the Source Claims
 
-The authors claim that generalized shared reality is a distinct, measurable interpersonal construct that predicts relationship commitment and prompts active compensatory communication when threatened.
+The authors distinguish a sense of shared reality from other relationship experiences. They investigate its connection to closeness and how partners reaffirm it when it comes into question.
 
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-Nine empirical studies utilizing cross-sectional surveys, daily diary methods, behavioral interaction paradigms, and laboratory experiments with established romantic couples and unacquainted stranger dyads.
+The nine studies used surveys, daily diaries, laboratory observations of behavior and experiments. Participants included close partners and strangers.
 
 <!-- section:source-limitations -->
 ### Limitations
 
-Shared reality is a measure of *perceived* epistemic commonality; it does not measure objective accuracy about the world. Highly aligned dyads can share factual falsehoods, biases, or insular delusions.
+People report how similar their views seem to them. Even partners who agree completely can share a mistake or a bias.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
 
-BWB accepts that experienced commonality of perception and interpretation is a vital dyadic resource, and that communicative repair functions to protect and update this shared model.
+BWB treats a sense of shared reality as a potential resource. Clarifying what each person means may help partners maintain and update their picture of the world.
 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open

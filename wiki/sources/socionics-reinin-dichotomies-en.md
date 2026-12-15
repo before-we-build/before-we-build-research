@@ -3,7 +3,7 @@ title: Socionics Reinin Dichotomies
 type: source
 tags: [socionics, reinin, dichotomies, school-dispute]
 created: 2026-04-24
-updated: 2026-04-24
+updated: 2026-12-15
 sources: [Wikisocion Reinin Dichotomies, Wikisocion Democratic and Aristocratic, Imperative Socionics articles on false Reinin traits]
 lang: en
 translation_group: socionics-reinin-dichotomies
@@ -21,7 +21,7 @@ caveat_ids: []
 <!-- section:overview -->
 ## Overview
 
-Reinin dichotomies are an additional layer of type splits beyond the four Jungian dichotomies. Their usefulness and even validity are disputed across Socionics schools.
+The four Jungian dichotomies divide types into groups. Reinin dichotomies add further ways to group the types. Socionics schools disagree about how useful these distinctions are and whether they are valid.
 
 <!-- section:classical-wikisocion-position -->
 ## Classical / Wikisocion Position
@@ -110,12 +110,12 @@ Socionics sources derive Reinin dichotomies from combinations of Jungian dichoto
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-The page records formal derivations, names, and attributed descriptions; it does not provide a sufficiently replicated validation dataset.
+This page explains how the model derives each distinction and gives the names and descriptions used by the sources. The available validation data lack sufficient replication.
 
 <!-- section:source-limitations -->
 ### Limitations
 
-Multiple comparisons, unstable operational definitions, school differences, typing error, and small or selected samples can create apparent patterns.
+Apparent patterns can arise from multiple comparisons, changes in how researchers define and measure a trait, or differences between schools. Typing errors and small or selected samples can also produce such patterns.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
@@ -130,4 +130,4 @@ Reliability, factorial structure, discriminant validity, and reproducibility of 
 <!-- section:bwb-rejected-or-historical -->
 ### Rejected or Historical-Only
 
-BWB rejects assigning character, competence, morality, or relationship outcome from one Reinin label or treating formal derivation as empirical proof.
+BWB rejects drawing conclusions about character, competence, morality or the outcome of a relationship from a single Reinin label. Deriving a distinction within the model does not prove it empirically.

@@ -3,7 +3,7 @@ title: Psychosophy Intertype Relations
 type: relation
 tags: [psychosophy, relations, compatibility, afanasyev, syntax-of-love, agape, philia, eros]
 created: 2026-04-15
-updated: 2026-09-05
+updated: 2026-12-15
 sources: [raw/psychosophy/psychosophy-compatibility-research.md, raw/psychosophy/psychosophy-relation-naming-sources.md, wiki/concepts/afanasyev-syntax-of-love-en.md, wiki/sources/psychosophy-detailed-en.md, wiki/concepts/compatibility-level-boundaries-en.md]
 lang: en
 translation_group: psychosophy-intertype-relations
@@ -22,7 +22,7 @@ caveat_ids: [no-relation-verdict, naming-traditions-not-equivalent, low-empirica
 
 # Psychosophy Intertype Relations
 
-This page describes Psychosophy relations as hypotheses about the **operational organization of joint action**: synthesis and analysis dynamics, confidence, pressure, and the allocation of cognitive effort across Logic, Emotion, Will, and Physics. It does not predict the fate of a relationship.
+When two people work together, who feels confident about a decision and who feels pressured? Where does each person direct their mental effort? These questions concern the **operational level**. Psychosophy offers hypotheses about how each person analyses a task and puts the pieces together. It considers effort across Logic, Emotion, Volition (Will) and Physics. These descriptions cannot predict how a relationship will turn out.
 
 <!-- section:1-status-and-caveat -->
 ## 1. Status and Caveat
@@ -32,7 +32,7 @@ The existence of 24 permutations and Afanasyev's models in *Syntax of Love* can 
 <!-- section:2-theoretical-basis -->
 ## 2. Theoretical Basis
 
-The positions of the same aspects in two people are compared: **L**, **E**, **V**, and **F**. The relation belongs to a directed pair `(A, B)`, while a code such as `1324` is a derived signature, not a type of person.
+Compare the positions of the same aspects (**L**, **E**, **V**, **F**) in two codes. The resulting sequence, such as `1324`, is called a **signature**. It describes the ordered pair `(A, B)`. It is not a code for either person alone.
 
 <!-- section:2-1-how-the-signature-is-derived -->
 ### 2.1 How the Signature Is Derived
@@ -41,7 +41,7 @@ The positions of the same aspects in two people are compared: **L**, **E**, **V*
 2. For each aspect, find the position of the same aspect in B.
 3. Record the positions of B in the order of A.
 
-For `LEVF → ELVF`, the result is `2134`. The reverse signature may differ, so direction matters.
+For `LEVF → ELVF`, the result is `2134`. In the second code L comes second and E comes first. V and F stay in third and fourth place. The reverse signature may differ, so direction matters.
 
 <!-- section:3-four-classical-models-from-syntax-of-love -->
 ## 3. Four Classical Models from "Syntax of Love"
@@ -53,7 +53,7 @@ For `LEVF → ELVF`, the result is `2134`. The reverse signature may differ, so 
 | Pseudophilia | cross between 1–2 and 3–4 | surface alignment | deeper divergence |
 | Agape | cross between 2nd and 3rd | flexible support for vulnerable function | dependency or unwanted help |
 
-Even classical names are contact hypotheses, not pair recommendations.
+Even the classical names describe hypotheses about how people interact. They cannot tell a pair what to do.
 
 <!-- section:3-1-naming-traditions-beyond-the-four-models -->
 ### 3.1 Naming Traditions Beyond the Four Models
@@ -63,7 +63,7 @@ The Russian technical extension at Typologies.ru/4X_Pro uses the compositions `F
 <!-- section:4-position-contact-principles -->
 ## 4. Position-Contact Principles
 
-In the BWB model, intertype contacts are viewed as interactions between different modes of synthesis and analysis across partners: where one partner provides a holistic outcome (synthesis) while the other requires step-by-step verification (analysis), or delegates closure externally.
+BWB asks how two people combine analysis and synthesis when they work together. One person may propose a complete solution (synthesis). The other may need to check each step (analysis) or leave the final decision to someone else.
 
 | Contact | Synthesis and analysis dynamics | Possible resource | Possible friction / what to check |
 |---|---|---|---|
@@ -107,7 +107,7 @@ Codes are identical in all languages. Translated names support navigation and do
 <!-- section:6-full-24-24-matrix -->
 ## 6. Full 24 × 24 Matrix
 
-The matrix applies the stated algorithm to all 24 types; its cells contain only codes from the legend. It is a computable representation of a hypothesis, not a set of observed outcomes. Use both directed signatures when needed, and do not turn a cell into a score or verdict.
+The matrix applies the algorithm to all 24 types. Each cell contains a code from the legend. The codes follow from the hypothesis and do not represent observed outcomes. Check both directions when needed. Never treat a cell as a score or a verdict.
 
 <!-- section:7-how-to-use-the-matrix -->
 ## 7. How to Use the Matrix

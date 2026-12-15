@@ -3,7 +3,7 @@ title: "Mosaic: potential competitor and naming conflict"
 type: source
 tags: [competitor-watch, market-research, relationship-intelligence, ai, assessment, naming]
 created: 2026-07-27
-updated: 2026-08-30
+updated: 2026-12-15
 sources: [mosaicchats.com, mosaicglobalapp.com, mosaictasks.com]
 lang: en
 translation_group: competitor-mosaic-relationship-intelligence
@@ -21,7 +21,9 @@ caveat_ids: []
 <!-- section:status -->
 ## Status
 
-`Mosaic` is tracked as a **potential competitor and material naming conflict**. It refers to several separate products in relationship analysis, couple support, and psychometric assessment. This is a snapshot from **2026-07-27**; marketing claims, user counts, accuracy, and effectiveness have not been independently confirmed.
+Several distinct products use the name `Mosaic` for relationship analysis, support for couples, or psychometric assessment. For BWB, this raises two concerns. Some products **may compete with BWB**, and the shared name creates a **significant naming conflict**.
+
+This review describes the products as of **2026-07-27**. Their marketing claims, user counts, accuracy, and effectiveness have not been independently verified.
 
 <!-- section:1-mosaicchats-closest-competitor -->
 ## 1. MosaicChats — closest competitor
@@ -37,7 +39,7 @@ caveat_ids: []
 <!-- section:why-it-overlaps -->
 ### Why it overlaps
 
-Both domains turn traces of interaction into a structured relationship report and discuss communication patterns, personal differences, and matching. MosaicChats begins with existing messages; BWB begins with consensual answers, guided questions, observations, and an explicit separation between evidence and hypothesis.
+Both approaches organize information about how two people interact into a report. Both address communication patterns, individual differences, and matching. MosaicChats starts with existing messages. BWB starts with voluntary answers, guided questions, and observations, and distinguishes evidence from hypotheses.
 
 <!-- section:material-differences -->
 ### Material differences
@@ -71,7 +73,7 @@ It is not a direct relationship competitor, but it is a relevant assessment bran
 <!-- section:privacy-and-consent-risk -->
 ## Privacy and Consent Risk
 
-MosaicChats' policy acknowledges third-party messages and inferred behavioral/personality information. BWB should require consent of affected people, data minimization, no covert profiling, clear upload rules, separation of observed text from inference, and deletion of source and derived data.
+MosaicChats' policy covers messages from third parties and inferences about behavior and personality. BWB should require consent from everyone affected, set clear upload rules, collect only necessary data, and prohibit covert profiling. Keep the original text distinct from model inferences and provide for deletion of both source and derived data.
 
 <!-- section:what-to-monitor -->
 ## What to Monitor
@@ -112,7 +114,7 @@ Mosaic's public materials claim that uploaded conversations can support automate
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-The summary uses public product and marketing materials; it does not include independent outcome validation, calibration data, or access to the provider's full methods.
+This review draws on public product descriptions and marketing materials. It lacks independent outcome studies, calibration data, and access to the provider's full methods.
 
 <!-- section:source-limitations -->
 ### Limitations

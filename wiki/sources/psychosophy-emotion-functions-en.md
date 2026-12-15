@@ -3,7 +3,7 @@ title: Psychosophy Emotion Functions — 1E, 2E, 3E, 4E
 type: source
 tags: [psychosophy, emotion, operational-level, accentuations, project-hypothesis]
 created: 2026-06-07
-updated: 2026-06-07
+updated: 2026-12-15
 lang: en
 sources: [wiki/sources/psychosophy-detailed-en.md, raw/psychosophy/what-is-psychosophy.md, raw/psychosophy/aspects.md, raw/psychosophy/psychosophy-accentuations.md, raw/general/psychosophy-typing-methods.md, wiki/sources/psychosophy-typing-methods-en.md]
 translation_group: psychosophy-emotion-functions
@@ -23,47 +23,50 @@ Languages: **English** | [[psychosophy-emotion-functions-ru|Русский]] | [
 <!-- section:status-and-boundary -->
 ## Status and boundary
 
-This page is a **Before We Build research-layer synthesis** of Emotion across all four Psychosophy positions. It is not a diagnosis, spiritual verdict, moral ranking, or psychometric instrument.
+How do we express feelings and respond to the mood of others?
 
-In Before We Build, Psychosophy belongs to the **operational level**: it describes how a person organizes action, pressure, priorities, analysis, synthesis, and energy around concrete life processes. Use this page as a map for questions and observation, not as a verdict about a person.
+Psychosophy calls this aspect **Emotion**. This **Before We Build research synthesis** compares its four positions to suggest what to observe and ask about. It cannot diagnose anyone, judge their spiritual life or rank their moral character. It is not a psychometric instrument.
+
+In Before We Build, Psychosophy describes the **operational level**. In a specific task, how does someone set priorities, allocate energy, handle pressure and organize action? We look at how they take the task apart and put the pieces together again (analysis and synthesis).
 
 <!-- section:what-emotion-means-here -->
 ## What Emotion means here
 
-**Emotion / E** is the aspect of:
-- emotional expression, mood, tone, atmosphere, and feeling-language;
-- aesthetic response, drama, joy, grief, warmth, and inspiration;
-- how feelings are shown, regulated, shared, or hidden;
-- the emotional climate of family, friendship, worship, and common work;
+**Emotion / E** covers several related topics.
 
-Before We Build reads Emotion not as a fixed human essence, but as **how the person organizes the emotion sphere**: what they notice, what they prioritize, what they negotiate, what they avoid, and where they need support.
+- emotional expression, mood, tone, atmosphere, and feeling-language.
+- aesthetic response, drama, joy, grief, warmth, and inspiration.
+- how feelings are shown, regulated, shared, or hidden.
+- the emotional climate of family, friendship, worship, and common work.
+
+When expressing feelings, what does the person notice, prioritize, discuss or avoid? Where do they need support? BWB uses these questions to explore how people act. This pattern does not define who they are.
 
 <!-- section:safety-and-interpretation-rules -->
 ## Safety and interpretation rules
 
 1. **Do not reduce a person to a function.** The page describes a recurring operational pattern, not the worth or destiny of a human being.
-2. **Do not use the aspect to excuse sin, control, contempt, or passivity.** Responsibility remains personal and relational.
-3. **Separate typology from Scripture, conscience, pastoral care, and real history.** Typology may suggest questions; it cannot judge the heart.
+2. **Do not use the aspect to excuse sin, control, contempt, or passivity.** Each person remains responsible for their actions and for how they treat others.
+3. **Separate typology from Scripture, conscience, pastoral care, and real history.** Typology can suggest questions. It cannot judge the heart.
 4. **Clinical and safety concerns come first.** Abuse, coercion, serious mental illness, trauma, self-harm, addiction, or danger require appropriate human support, not typological interpretation.
-5. **Look for repeated patterns across contexts.** A single conflict, role, crisis, or habit is not enough to type position or accentuation.
+5. **Look for repeated patterns across contexts.** A single conflict, role, crisis or habit cannot establish a position or accentuation.
 
 <!-- section:quick-comparison -->
 ## Quick comparison
 
-| Position | Working name | Short pattern | Typical need |
+| Position | Working name | How someone might act | Typical need |
 |---|---|---|---|
-| **1E** | Primary organizer | sets a confident standard and expects it to stand. | respect for standards plus humility toward process |
-| **2E** | Cooperative organizer | works through the aspect with others in dialogue. | shared process, reciprocity, and boundaries |
-| **3E** | Vulnerable processor | treats the aspect as important but exposed and uncertain. | patient support, no shaming, and concrete clarification |
-| **4E** | Frame-taker | adapts to an external frame and may under-prioritize the aspect. | clear healthy structure without infantilizing |
+| **1E** | Primary organizer | sets a standard with confidence and expects others to follow it | respect for standards plus humility toward process |
+| **2E** | Cooperative organizer | talks with others to work out what to do together | shared process, reciprocity, and boundaries |
+| **3E** | Vulnerable processor | sees the issue as important but feels exposed and unsure | patient support and specific explanations without shaming |
+| **4E** | Frame-taker | adopts a framework someone else offers and may give the issue little priority | a clear, healthy structure that respects the person’s autonomy |
 
 <!-- section:1e-first-emotion-primary-organizer -->
 ## 1E — First Emotion: primary organizer
 
 <!-- section:core-pattern -->
-### Core pattern
+### How this might look
 
-1E sets a confident standard and expects it to stand in the emotion sphere. In Before We Build terms, this position shows whether the person tends to set, share, process, or receive a frame around emotion.
+In the 1E hypothesis, a person sets a standard with confidence and expects others to follow it.
 
 ```text
 notices emotion signals → sets a standard → expects a result → acts inside relationship and responsibility
@@ -72,26 +75,26 @@ notices emotion signals → sets a standard → expects a result → acts inside
 <!-- section:what-1e-tends-to-notice -->
 ### What 1E tends to notice
 
-- where the emotion sphere is ordered or disordered;
-- whether another person respects, ignores, overuses, or pressures this aspect;
-- what is being decided, discussed, feared, or left vague;
-- whether the person is serving, controlling, disappearing, or becoming ashamed around this aspect.
+- When expressing feelings, what seems orderly and what seems confused?
+- Does the other person respect this aspect of life, ignore it, make too much of it or use it to apply pressure?
+- What have we settled, what are we discussing, what do we fear and what remains unclear?
+- Does the person serve others, try to take control, withdraw or feel ashamed?
 
 <!-- section:strengths -->
 ### Strengths
 
-- can reveal a distinct operational gift in emotion;
-- can help a family, church, team, or friendship see a real process they were ignoring;
-- can become mature when joined with humility, counsel, repentance, and practical responsibility;
-- can translate hidden tension into concrete questions.
+- A person may show a particular gift for expressing feelings.
+- They may help a family, church, team or group of friends see something they had overlooked.
+- Humility, counsel, repentance and taking responsibility for actions may help them mature.
+- A specific question can bring hidden tension into the open.
 
 <!-- section:risks -->
 ### Risks
 
-- may absolutize its own pattern and misread others;
-- may confuse comfort, fear, confidence, or adaptation with maturity;
-- may become a source of pressure, withdrawal, shame, or over-responsibility;
-- may be distorted by family history, trauma, social role, illness, poverty, war stress, or spiritual immaturity.
+- Someone who treats their approach as the only option can misread others.
+- They may mistake confidence, fear, comfort or adaptation for maturity.
+- They may pressure others, withdraw, feel ashamed or take on too much responsibility.
+- Family history, trauma, social roles, illness, poverty, war stress or spiritual immaturity may distort the pattern we see.
 
 <!-- section:examples -->
 ### Examples
@@ -103,17 +106,17 @@ notices emotion signals → sets a standard → expects a result → acts inside
 <!-- section:helpful-questions -->
 ### Helpful questions
 
-- What exactly is happening in the emotion sphere: decision, discussion, fear, neglect, or pressure?
-- Am I listening to the other person’s real process, or only defending my own pattern?
-- What would responsibility look like here without domination or self-erasure?
+- Are we deciding, discussing, feeling afraid, neglecting something important or putting pressure on each other?
+- Am I listening to what the other person is going through or defending my usual approach?
+- How can I take responsibility without taking over or losing my own voice?
 
 <!-- section:2e-second-emotion-cooperative-organizer -->
 ## 2E — Second Emotion: cooperative organizer
 
 <!-- section:core-pattern-2 -->
-### Core pattern
+### How this might look
 
-2E works through the aspect with others in dialogue in the emotion sphere. In Before We Build terms, this position shows whether the person tends to set, share, process, or receive a frame around emotion.
+In the 2E hypothesis, a person talks with others to work out what to do together.
 
 ```text
 notices emotion signals → opens a shared process → keeps clarifying → acts inside relationship and responsibility
@@ -122,26 +125,26 @@ notices emotion signals → opens a shared process → keeps clarifying → acts
 <!-- section:what-2e-tends-to-notice -->
 ### What 2E tends to notice
 
-- where the emotion sphere is ordered or disordered;
-- whether another person respects, ignores, overuses, or pressures this aspect;
-- what is being decided, discussed, feared, or left vague;
-- whether the person is serving, controlling, disappearing, or becoming ashamed around this aspect.
+- When expressing feelings, what seems orderly and what seems confused?
+- Does the other person respect this aspect of life, ignore it, make too much of it or use it to apply pressure?
+- What have we settled, what are we discussing, what do we fear and what remains unclear?
+- Does the person serve others, try to take control, withdraw or feel ashamed?
 
 <!-- section:strengths-2 -->
 ### Strengths
 
-- can reveal a distinct operational gift in emotion;
-- can help a family, church, team, or friendship see a real process they were ignoring;
-- can become mature when joined with humility, counsel, repentance, and practical responsibility;
-- can translate hidden tension into concrete questions.
+- A person may show a particular gift for expressing feelings.
+- They may help a family, church, team or group of friends see something they had overlooked.
+- Humility, counsel, repentance and taking responsibility for actions may help them mature.
+- A specific question can bring hidden tension into the open.
 
 <!-- section:risks-2 -->
 ### Risks
 
-- may absolutize its own pattern and misread others;
-- may confuse comfort, fear, confidence, or adaptation with maturity;
-- may become a source of pressure, withdrawal, shame, or over-responsibility;
-- may be distorted by family history, trauma, social role, illness, poverty, war stress, or spiritual immaturity.
+- Someone who treats their approach as the only option can misread others.
+- They may mistake confidence, fear, comfort or adaptation for maturity.
+- They may pressure others, withdraw, feel ashamed or take on too much responsibility.
+- Family history, trauma, social roles, illness, poverty, war stress or spiritual immaturity may distort the pattern we see.
 
 <!-- section:examples-2 -->
 ### Examples
@@ -153,17 +156,17 @@ notices emotion signals → opens a shared process → keeps clarifying → acts
 <!-- section:helpful-questions-2 -->
 ### Helpful questions
 
-- What exactly is happening in the emotion sphere: decision, discussion, fear, neglect, or pressure?
-- Am I listening to the other person’s real process, or only defending my own pattern?
-- What would responsibility look like here without domination or self-erasure?
+- Are we deciding, discussing, feeling afraid, neglecting something important or putting pressure on each other?
+- Am I listening to what the other person is going through or defending my usual approach?
+- How can I take responsibility without taking over or losing my own voice?
 
 <!-- section:3e-third-emotion-vulnerable-processor -->
 ## 3E — Third Emotion: vulnerable processor
 
 <!-- section:core-pattern-3 -->
-### Core pattern
+### How this might look
 
-3E treats the aspect as important but exposed and uncertain in the emotion sphere. In Before We Build terms, this position shows whether the person tends to set, share, process, or receive a frame around emotion.
+In the 3E hypothesis, a person sees the issue as important but feels exposed and unsure.
 
 ```text
 notices emotion signals → processes vulnerability → keeps clarifying → acts inside relationship and responsibility
@@ -172,26 +175,26 @@ notices emotion signals → processes vulnerability → keeps clarifying → act
 <!-- section:what-3e-tends-to-notice -->
 ### What 3E tends to notice
 
-- where the emotion sphere is ordered or disordered;
-- whether another person respects, ignores, overuses, or pressures this aspect;
-- what is being decided, discussed, feared, or left vague;
-- whether the person is serving, controlling, disappearing, or becoming ashamed around this aspect.
+- When expressing feelings, what seems orderly and what seems confused?
+- Does the other person respect this aspect of life, ignore it, make too much of it or use it to apply pressure?
+- What have we settled, what are we discussing, what do we fear and what remains unclear?
+- Does the person serve others, try to take control, withdraw or feel ashamed?
 
 <!-- section:strengths-3 -->
 ### Strengths
 
-- can reveal a distinct operational gift in emotion;
-- can help a family, church, team, or friendship see a real process they were ignoring;
-- can become mature when joined with humility, counsel, repentance, and practical responsibility;
-- can translate hidden tension into concrete questions.
+- A person may show a particular gift for expressing feelings.
+- They may help a family, church, team or group of friends see something they had overlooked.
+- Humility, counsel, repentance and taking responsibility for actions may help them mature.
+- A specific question can bring hidden tension into the open.
 
 <!-- section:risks-3 -->
 ### Risks
 
-- may absolutize its own pattern and misread others;
-- may confuse comfort, fear, confidence, or adaptation with maturity;
-- may become a source of pressure, withdrawal, shame, or over-responsibility;
-- may be distorted by family history, trauma, social role, illness, poverty, war stress, or spiritual immaturity.
+- Someone who treats their approach as the only option can misread others.
+- They may mistake confidence, fear, comfort or adaptation for maturity.
+- They may pressure others, withdraw, feel ashamed or take on too much responsibility.
+- Family history, trauma, social roles, illness, poverty, war stress or spiritual immaturity may distort the pattern we see.
 
 <!-- section:examples-3 -->
 ### Examples
@@ -203,17 +206,17 @@ notices emotion signals → processes vulnerability → keeps clarifying → act
 <!-- section:helpful-questions-3 -->
 ### Helpful questions
 
-- What exactly is happening in the emotion sphere: decision, discussion, fear, neglect, or pressure?
-- Am I listening to the other person’s real process, or only defending my own pattern?
-- What would responsibility look like here without domination or self-erasure?
+- Are we deciding, discussing, feeling afraid, neglecting something important or putting pressure on each other?
+- Am I listening to what the other person is going through or defending my usual approach?
+- How can I take responsibility without taking over or losing my own voice?
 
 <!-- section:4e-fourth-emotion-frame-taker -->
 ## 4E — Fourth Emotion: frame-taker
 
 <!-- section:core-pattern-4 -->
-### Core pattern
+### How this might look
 
-4E adapts to an external frame and may under-prioritize the aspect in the emotion sphere. In Before We Build terms, this position shows whether the person tends to set, share, process, or receive a frame around emotion.
+In the 4E hypothesis, a person adopts a framework someone else offers and may give the issue little priority.
 
 ```text
 notices emotion signals → accepts a frame → expects a result → acts inside relationship and responsibility
@@ -222,26 +225,26 @@ notices emotion signals → accepts a frame → expects a result → acts inside
 <!-- section:what-4e-tends-to-notice -->
 ### What 4E tends to notice
 
-- where the emotion sphere is ordered or disordered;
-- whether another person respects, ignores, overuses, or pressures this aspect;
-- what is being decided, discussed, feared, or left vague;
-- whether the person is serving, controlling, disappearing, or becoming ashamed around this aspect.
+- When expressing feelings, what seems orderly and what seems confused?
+- Does the other person respect this aspect of life, ignore it, make too much of it or use it to apply pressure?
+- What have we settled, what are we discussing, what do we fear and what remains unclear?
+- Does the person serve others, try to take control, withdraw or feel ashamed?
 
 <!-- section:strengths-4 -->
 ### Strengths
 
-- can reveal a distinct operational gift in emotion;
-- can help a family, church, team, or friendship see a real process they were ignoring;
-- can become mature when joined with humility, counsel, repentance, and practical responsibility;
-- can translate hidden tension into concrete questions.
+- A person may show a particular gift for expressing feelings.
+- They may help a family, church, team or group of friends see something they had overlooked.
+- Humility, counsel, repentance and taking responsibility for actions may help them mature.
+- A specific question can bring hidden tension into the open.
 
 <!-- section:risks-4 -->
 ### Risks
 
-- may absolutize its own pattern and misread others;
-- may confuse comfort, fear, confidence, or adaptation with maturity;
-- may become a source of pressure, withdrawal, shame, or over-responsibility;
-- may be distorted by family history, trauma, social role, illness, poverty, war stress, or spiritual immaturity.
+- Someone who treats their approach as the only option can misread others.
+- They may mistake confidence, fear, comfort or adaptation for maturity.
+- They may pressure others, withdraw, feel ashamed or take on too much responsibility.
+- Family history, trauma, social roles, illness, poverty, war stress or spiritual immaturity may distort the pattern we see.
 
 <!-- section:examples-4 -->
 ### Examples
@@ -253,9 +256,9 @@ notices emotion signals → accepts a frame → expects a result → acts inside
 <!-- section:helpful-questions-4 -->
 ### Helpful questions
 
-- What exactly is happening in the emotion sphere: decision, discussion, fear, neglect, or pressure?
-- Am I listening to the other person’s real process, or only defending my own pattern?
-- What would responsibility look like here without domination or self-erasure?
+- Are we deciding, discussing, feeling afraid, neglecting something important or putting pressure on each other?
+- Am I listening to what the other person is going through or defending my usual approach?
+- How can I take responsibility without taking over or losing my own voice?
 
 <!-- section:emotion-accentuations -->
 ## Emotion accentuations
@@ -263,9 +266,9 @@ notices emotion signals → accepts a frame → expects a result → acts inside
 <!-- section:source-status -->
 ### Source status
 
-Psychosophy accentuations are an **unofficial/community extension**, not the core Afanasyev doctrine. In Before We Build they should be treated as a weak second-layer hypothesis: first identify the aspect and position carefully, then ask which property of that function is most visible.
+The Psychosophy community proposed accentuations as an **unofficial extension** to Afanasyev’s core teaching. BWB treats this as a tentative second step with little support. Start by considering which aspect and position might fit.
 
-The accentuation layer says that every function has three properties, and one of them may be expressed more sharply than the others. For Emotion, this means that two people with the same 1E, 2E, 3E, or 4E can still look different in the emotion sphere.
+Then ask which of the function’s three properties stands out. Advocates use this idea to explain why two people with the same position may act differently.
 
 <!-- section:position-properties-used-for-emotion -->
 ### Position properties used for Emotion
@@ -277,107 +280,97 @@ The accentuation layer says that every function has three properties, and one of
 | **3E** | Weak / process-oriented / introverted |
 | **4E** | Weak / result-oriented / extraverted |
 
+For each example below, look for a pattern across decisions, conversations, conflicts and the way people take responsibility. A single episode is insufficient.
+
 <!-- section:1e-accentuations -->
 ### 1E accentuations
 
 **1E with strong-subjective accent**
 
-- Manifestation: especially confident that their standard in this aspect is valid in the emotion sphere.
+- Manifestation: especially confident that their standard in this aspect is valid.
 - Gift: clear strength and initiative.
-- Risk: overriding other people’s process.
-- Example: a recurring pattern appears across decisions, conversations, conflict, and responsibility around emotion, not only in one isolated episode.
+- Risk: leaving others no room to work through the issue in their own way.
 
 **1E with result accent**
 
-- Manifestation: wants a stable result and may dislike ongoing discussion in the emotion sphere.
-- Gift: finishes and stabilizes.
+- Manifestation: wants a stable result and may dislike ongoing discussion.
+- Gift: the ability to finish a task and maintain the result.
 - Risk: closes conversation too early.
-- Example: a recurring pattern appears across decisions, conversations, conflict, and responsibility around emotion, not only in one isolated episode.
 
 **1E with introverted/principled accent**
 
-- Manifestation: focuses strongly on their own state and standard in the emotion sphere.
+- Manifestation: focuses strongly on their own state and standard.
 - Gift: integrity and self-possession.
 - Risk: rigidity or poor receptivity.
-- Example: a recurring pattern appears across decisions, conversations, conflict, and responsibility around emotion, not only in one isolated episode.
 
 <!-- section:2e-accentuations -->
 ### 2E accentuations
 
 **2E with strong-subjective accent**
 
-- Manifestation: actively supports others in this aspect and feels competent in the emotion sphere.
+- Manifestation: actively supports others in this aspect and feels competent.
 - Gift: generous help and competence.
-- Risk: becoming the default processor for everyone.
-- Example: a recurring pattern appears across decisions, conversations, conflict, and responsibility around emotion, not only in one isolated episode.
+- Risk: being expected to work through everyone else’s problems.
 
 **2E with process accent**
 
-- Manifestation: especially values discussing and adjusting this aspect together in the emotion sphere.
+- Manifestation: especially values discussing the issue and making adjustments together.
 - Gift: excellent dialogue and refinement.
-- Risk: over-processing and delayed decisions.
-- Example: a recurring pattern appears across decisions, conversations, conflict, and responsibility around emotion, not only in one isolated episode.
+- Risk: spending so long discussing the issue that decisions are delayed.
 
 **2E with extraverted/adaptive accent**
 
-- Manifestation: oriented toward others’ states and adapts easily in the emotion sphere.
+- Manifestation: oriented toward others’ states and adapts easily.
 - Gift: empathy and flexibility.
-- Risk: self-erasure.
-- Example: a recurring pattern appears across decisions, conversations, conflict, and responsibility around emotion, not only in one isolated episode.
+- Risk: losing sight of one’s own needs.
 
 <!-- section:3e-accentuations -->
 ### 3E accentuations
 
 **3E with weak/objective accent**
 
-- Manifestation: feels vulnerability in this aspect most sharply in the emotion sphere.
-- Gift: honesty about need and limits.
-- Risk: deep insecurity and comparison.
-- Example: a recurring pattern appears across decisions, conversations, conflict, and responsibility around emotion, not only in one isolated episode.
+- Manifestation: feels most vulnerable in this area.
+- Gift: honesty about personal needs and limits.
+- Risk: deep insecurity and a tendency to compare oneself with others.
 
 **3E with process accent**
 
-- Manifestation: processes this aspect repeatedly in the emotion sphere.
+- Manifestation: returns to the same issue again and again.
 - Gift: careful clarification.
-- Risk: loops and dependence on reassurance.
-- Example: a recurring pattern appears across decisions, conversations, conflict, and responsibility around emotion, not only in one isolated episode.
+- Risk: going round in circles and relying on repeated reassurance.
 
 **3E with introverted/principled accent**
 
-- Manifestation: sensitive about their own state and boundaries in the emotion sphere.
+- Manifestation: sensitive about their own state and boundaries.
 - Gift: seriousness and conscience.
-- Risk: defensiveness when touched.
-- Example: a recurring pattern appears across decisions, conversations, conflict, and responsibility around emotion, not only in one isolated episode.
+- Risk: reacting defensively when someone raises a sensitive issue.
 
 <!-- section:4e-accentuations -->
 ### 4E accentuations
 
 **4E with weak/objective accent**
 
-- Manifestation: shows low self-prioritization and can resemble visible vulnerability with less process in the emotion sphere.
+- Manifestation: shows little attention to personal priorities. This may look like vulnerability even when there is little internal deliberation.
 - Gift: simplicity and low demands.
 - Risk: neglect, dependence, or passivity.
-- Example: a recurring pattern appears across decisions, conversations, conflict, and responsibility around emotion, not only in one isolated episode.
 
 **4E with result/unconscious accent**
 
-- Manifestation: wants a simple stable frame and may not question habits in the emotion sphere.
-- Gift: loyalty to routine and low drama.
+- Manifestation: wants a simple stable frame and may not question habits.
+- Gift: the ability to stick to a routine without making a fuss.
 - Risk: inherited or imposed frames remain unexamined.
-- Example: a recurring pattern appears across decisions, conversations, conflict, and responsibility around emotion, not only in one isolated episode.
 
 **4E with extraverted/adaptive accent**
 
-- Manifestation: responsive to others and the external frame in the emotion sphere.
+- Manifestation: responsive to others and the external frame.
 - Gift: easy coexistence and service.
 - Risk: other people’s frame replaces personal responsibility.
-- Example: a recurring pattern appears across decisions, conversations, conflict, and responsibility around emotion, not only in one isolated episode.
 
 <!-- section:how-to-use-accentuations-safely -->
 ### How to use accentuations safely
 
 - Treat accentuation as a **fine-tuning question**, not a separate type verdict.
-- Do not type accentuation from one domain only; one conflict can be situational.
+- Do not infer an accentuation from a single area of life. A conflict may reflect the circumstances.
 - Look for repeated patterns across several domains of emotion.
 - If abuse, coercion, self-harm, addiction, trauma, or serious illness appears, stop typological interpretation and use appropriate human support.
 
@@ -387,22 +380,22 @@ The accentuation layer says that every function has three properties, and one of
 <!-- section:1e-4e -->
 ### 1E + 4E
 
-Can work when 1E provides a mature frame and 4E receives it without losing adult agency. Risk: domination plus passivity.
+The pair may work well when 1E offers a considered approach and 4E adopts it while retaining adult agency and responsibility. One person could start to dominate while the other becomes passive.
 
 <!-- section:2e-3e -->
 ### 2E + 3E
 
-Often supportive when 2E helps 3E process the aspect without shame. Risk: over-care plus dependence on reassurance.
+The exchange can be supportive when 2E helps 3E work through a difficulty without shame. Too much help can leave 3E relying on repeated reassurance.
 
 <!-- section:1e-3e -->
 ### 1E + 3E
 
-Can be productive but sensitive. 1E wants a result; 3E may still be processing vulnerability. Risk: pressure and perceived judgment.
+The conversation can help and still touch a sensitive point. While 1E wants a result, 3E may still be exploring what feels difficult. The push for a result may feel like pressure or judgment.
 
 <!-- section:2e-4e -->
 ### 2E + 4E
 
-Can be gentle and cooperative. Risk: 2E carries the process while 4E remains under-developed.
+Cooperation can feel gentle. If 2E handles all the discussion and adjustments, 4E may have little opportunity to develop an approach of their own.
 
 <!-- section:before-we-build-translation-layer -->
 ## Before We Build translation layer
@@ -410,8 +403,8 @@ Can be gentle and cooperative. Risk: 2E carries the process while 4E remains und
 For public or pastoral-facing product language, do not expose “1E/2E/3E/4E” first. Translate into questions:
 
 - How do we handle feeling, mood, expression, grief, joy, atmosphere, and emotional safety?
-- Where does one of us impose standards, and where does one of us disappear?
-- Where is there fear, shame, pressure, or neglect around this aspect?
+- When does one of us impose a standard, and when does one of us stop speaking up?
+- When does this issue bring up fear, shame, pressure or neglect?
 - What concrete conversation would protect love, responsibility, and peace?
 
 <!-- section:non-claims -->

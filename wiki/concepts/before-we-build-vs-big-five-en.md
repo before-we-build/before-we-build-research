@@ -3,7 +3,7 @@ title: Before We Build vs Big Five
 type: concept
 tags: [before-we-build, big-five, methodology, validation, latent-processes, compatibility]
 created: 2026-04-24
-updated: 2026-04-24
+updated: 2026-12-15
 sources: [wiki/concepts/main-idea-en.md, wiki/concepts/project-positioning-en.md, wiki/concepts/compatibility-level-boundaries-en.md, wiki/concepts/compatibility-measurement-roadmap-en.md, wiki/sources/big-five-alternatives-en.md]
 lang: en
 translation_group: before-we-build-vs-big-five
@@ -18,14 +18,20 @@ caveat_ids: []
 
 # Before We Build vs Big Five
 
-This page explains how Before We Build may add research questions beyond Big Five for compatibility architecture and coordination, while preserving the crucial caveat that Big Five has much stronger empirical and psychometric support. Before We Build should not be positioned as a scientifically proven replacement for Big Five. It is a heuristic latent-process framework that explores questions broad trait models do not fully answer.
+**Big Five has much stronger empirical and psychometric support.** There is no scientific basis for replacing it with Before We Build.
+
+What might Before We Build add? Broad traits leave some questions about compatibility and coordination open. Before We Build uses hypotheses about processes we cannot observe directly (latent processes) to explore those questions.
 
 <!-- section:1-short-positioning-statement -->
 ## 1. Short Positioning Statement
 
-Before We Build does not compete with Big Five as a more validated personality taxonomy. Big Five remains the empirical baseline for broad trait description. Before We Build explores whether Socionics, Psychosophy, and Temporistics, reinterpreted as latent-process hypotheses, can generate finer-grained, testable questions about dyadic coordination, context-specific compatibility, and communication dynamics.
+Big Five remains the baseline for describing broad personality traits. Before We Build draws on Socionics, Psychosophy and Temporistics to propose hypotheses about latent processes. Can these hypotheses help us ask more precise, testable questions about how two people coordinate, how their communication changes and what compatibility means in a given situation?
 
-The scientific value of Before We Build depends on whether these hypotheses show reliability, discriminant validity, and incremental predictive validity beyond established measures such as Big Five, attachment, values, time perspective, decision style, and conflict style.
+The scientific value of these hypotheses depends on three tests.
+
+- Are the results consistent (reliability)?
+- Can we distinguish the proposed constructs from other constructs (discriminant validity)?
+- Do predictions improve after accounting for Big Five, attachment, values, time perspective, decision style and conflict style (incremental predictive validity)?
 
 <!-- section:2-different-questions -->
 ## 2. Different Questions
@@ -37,7 +43,7 @@ Big Five and Before We Build answer different methodological questions.
 | **Big Five** | What broad trait tendencies does this person show? | Descriptive personality measurement, population research, baseline prediction |
 | **Before We Build** | What latent process hypotheses can explain how this person models information, organizes action, and constructs temporal meaning? | Compatibility architecture, interaction questions, team coordination research |
 
-Big Five is strongest as a descriptive trait taxonomy. Before We Build is designed as a process-oriented modeling architecture.
+Big Five excels at classifying and describing traits. Before We Build aims to model processes.
 
 <!-- section:3-required-before-we-build-formula -->
 ## 3. Required Before We Build Formula
@@ -67,7 +73,7 @@ For relationship research, Big Five can provide important signals. For example, 
 <!-- section:5-where-before-we-build-may-add-value -->
 ## 5. Where Before We Build May Add Value
 
-Before We Build may be more useful when the task is not only to describe an individual, but to model interaction architecture.
+Before We Build may be especially useful for studying how people interact as well as how each person behaves.
 
 <!-- section:5-1-compatibility-architecture -->
 ### 5.1 Compatibility architecture
@@ -80,7 +86,7 @@ where friction and complementarity may arise:
 - operational action coordination;
 - strategic temporal and existential direction.
 
-This gives Before We Build a structure for formulating pairwise compatibility hypotheses, mapping observed conflict patterns, comparing alternative explanations, and organizing qualitative multi-level interpretation. See [[compatibility-level-boundaries-en]]. It does not currently justify a numerical pair score.
+Use these levels to describe recurring conflicts, propose hypotheses about a pair’s compatibility and compare explanations across levels. This qualitative analysis does not currently justify a numerical score for the pair. See [[compatibility-level-boundaries-en]].
 
 <!-- section:5-2-process-level-explanation -->
 ### 5.2 Process-level explanation
@@ -121,14 +127,14 @@ Useful questions include:
 - What kind of information does the person treat as salient?
 - Which framing clarifies rather than irritates?
 - Where do two people talk past each other?
-- What repair move could translate one person’s message into the other person’s preferred informational format?
+- If people misunderstand each other, how could one rephrase the message in the format the other prefers?
 
 This is useful for tactical interaction modeling and communication repair, but it should not be described as more empirically validated than Big Five.
 
 <!-- section:6-2-psychosophy-operational-action-architecture -->
 ### 6.2 Psychosophy: operational action architecture
 
-Psychosophy may add value by localizing action coordination across Will, Logic, Emotion, and Physics.
+Psychosophy may help us ask how people coordinate action in each of four areas — Will, Logic, Emotion and Physics.
 
 Useful questions include:
 
@@ -201,7 +207,7 @@ See [[compatibility-measurement-roadmap-en]] for the prerequisites that would be
 <!-- section:9-bottom-line -->
 ## 9. Bottom Line
 
-Big Five is better for validated broad trait description. Before We Build may be better for process-rich compatibility hypotheses and role architecture. The correct relationship is not replacement, but layering:
+The two approaches can be used together. Big Five provides a better validated description of broad traits. Before We Build may help researchers ask how specific processes affect compatibility and the way people organise their roles.
 
 ```text
 Big Five = validated descriptive baseline

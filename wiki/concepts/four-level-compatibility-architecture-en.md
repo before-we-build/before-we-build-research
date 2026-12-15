@@ -3,7 +3,7 @@ title: Four-Level Compatibility Architecture
 type: concept
 tags: [compatibility, architecture, universal-core]
 created: 2026-07-26
-updated: 2026-11-25
+updated: 2026-12-15
 lang: en
 translation_group: four-level-compatibility-architecture
 semantic_version: 4
@@ -48,9 +48,12 @@ The first level sets out the moral commitments and boundaries. The project uses 
 <!-- section:shared-example -->
 ## Example: deciding to move
 
-Two people want to move to another city. One helps an elderly relative. The question at the value-moral level is how to keep helping and which commitments must be honoured.
+Two people want to move to another city. One helps an elderly relative. They can consider the move from four angles.
 
-The strategic question is how they picture their future after the move. Who will look for housing, check the costs, and make decisions? Those are operational questions. The tactical question is how they tell each other about options and risks, spot mistakes, and clarify information.
+- **Value-moral.** Which commitments must they honour? How can they keep helping their relative?
+- **Strategic.** How does each picture the future after the move?
+- **Operational.** Who will look for housing, check the costs, and make decisions?
+- **Tactical.** How will they tell each other about options and risks, spot mistakes, and clarify information?
 
 <!-- section:observations -->
 ## What can be observed

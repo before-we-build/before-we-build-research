@@ -3,7 +3,7 @@ title: Stowaway (Bezbiletnik)
 type: entity
 tags: [temporistics, future, third-aspect, painful, temporistics-type]
 created: 2024-12-04
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources: ["raw/temporistics", "wiki/entities/temporistics-overview-en.md", "wiki/concepts/compatibility-level-boundaries-en.md", "wiki/concepts/test-result-reading-guide-en.md"]
 translation_group: stowaway-bezbiletnik
@@ -20,17 +20,21 @@ caveat_ids: []
 English · [[stowaway-bezbiletnik-ru|Русский]] · [[stowaway-bezbiletnik-uk|Українська]]
 
 <!-- section:definition -->
-**3F** places **Future** in position 3 of Temporistics. This is a strategic temporal-existential hypothesis, not a diagnosis, spiritual status, personality essence, or prediction.
+In Temporistics, **3F** puts **Future** in position 3. This combination expresses a strategic hypothesis about how a person experiences time and interprets the meaning of events. It cannot diagnose anyone, establish spiritual status, define the essence of a person or predict what will happen.
 
 <!-- section:meaning -->
 ## Compact meaning
 
-**Stowaway** is a traditional working alias for **3F / Future**. The position is modeled as a sensitive error-monitoring and revision zone. The alias is a mnemonic, not an observable kind of person. In relation to technological progress, it is hypothesized to display existential techno-skepticism—heightened risk monitoring, apprehension about runaway consequences of innovation, and vigilance regarding human agency (see [[temporistics-future-technology-attitudes-en]]).
+**Stowaway** is the traditional working name for **3F / Future**. It helps you remember this combination. It does not identify an observable category of people.
+
+The model suggests that someone may be especially sensitive to possible errors here, checking for them and revising their approach.
+
+One hypothesis concerns **existential techno-skepticism**. Someone might watch risks closely, worry that the consequences of innovation could get out of control, and pay particular attention to protecting people’s ability to act for themselves (see [[temporistics-future-technology-attitudes-en]]).
 
 <!-- section:reading -->
 ## How to read it
 
-Compare the hypothesis with repeated decisions and stories, counterexamples, and alternative codes. Separate a stable pattern from role, crisis, culture, skill, health, and circumstance.
+Compare several decisions and stories. Look for recurring patterns and for counterexamples. Could another code fit better? Check whether the pattern persists when the person’s role, skills, health, culture or circumstances differ. A crisis may also explain what you see.
 
 <!-- section:caveat -->
 ## Important
@@ -40,9 +44,9 @@ The archetype does not determine morality, dignity, calling, profession, safety,
 <!-- section:questions -->
 ## Questions for verification
 
-- How does this temporal theme appear across different contexts?
-- What observation would favor another position?
-- Is the pattern stable outside pressure or a particular role?
+- How does the person’s attitude to the future show up in different situations?
+- What would you have to observe to favor a different position?
+- Does the pattern persist when the pressure lifts or the person steps out of a particular role?
 
 <!-- section:see-also -->
 ## See also

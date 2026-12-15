@@ -3,7 +3,7 @@ title: Michelangelo Phenomenon
 type: concept
 tags: [interpersonal-relations, social-psychology, ideal-self, partner-affirmation]
 created: 2026-08-25
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources: [wiki/concepts/sociological-compatibility-analogues-en.md, wiki/concepts/four-level-compatibility-architecture-en.md]
 translation_group: michelangelo-phenomenon
@@ -18,18 +18,18 @@ caveat_ids: []
 
 # Michelangelo Phenomenon
 
-The **Michelangelo phenomenon** is a social-psychological research model in which a close partner's perception and behaviour may support movement toward a person's own ideal self. The metaphor must not be read as permission to “shape” another person without consent.
+Can a close partner help someone become the person they want to be? In social psychology, the **Michelangelo phenomenon** is a model of how a partner’s perceptions and actions might help someone move toward their own ideal self. The metaphor gives no one permission to “shape” another person without consent.
 
 <!-- section:1-proposed-mechanism -->
 ## 1. Proposed mechanism
 
-The literature distinguishes:
+Researchers distinguish five questions.
 
-1. the person's stated ideal-self goals;
-2. a partner's perception of those goals;
-3. partner behaviour that affirms or obstructs them;
-4. later movement toward or away from the goals;
-5. individual and relationship outcomes.
+1. What goals does the person name for their ideal self?
+2. How does their partner understand those goals?
+3. What does the partner do to support or hinder progress?
+4. Does the person later move closer to those goals or further away?
+5. What happens to the individual and to the relationship?
 
 The theory proposes connections among these stages. Particular causal claims depend on study design, population, measurement, and replication.
 
@@ -61,7 +61,7 @@ Consent, dignity, non-coercion, and accountability are foundational constraints.
 <!-- section:4-possible-connection-to-the-four-levels -->
 ## 4. Possible connection to the four levels
 
-This is a proposed bridge, not evidence for the BWB typological mappings:
+BWB proposes studying partner support at four levels. This proposal provides no evidence for the links BWB draws between typologies and processes.
 
 - **foundation:** whether support respects dignity, commitments, consent, and safety;
 - **strategic:** whether long-range directions can coexist and be discussed;
@@ -82,7 +82,7 @@ No Socionics, Psychosophy, or Temporistics type guarantees affirmation, growth, 
 <!-- section:6-evidence-status-and-sources -->
 ## 6. Evidence status and sources
 
-Partner affirmation and ideal-self movement have a research literature, but effect sizes and boundaries should be checked in the cited studies rather than assumed universal. The four-level integration above is a BWB research hypothesis.
+Researchers have studied partner affirmation and movement toward the ideal self. Check the cited studies for the size of the effects and the conditions under which they hold. We cannot assume the findings apply everywhere. The proposal to connect this research with the four levels remains a BWB hypothesis.
 
 - Drigotas, Rusbult, Wieselquist, & Whitton (1999), *Journal of Personality and Social Psychology*, 77(2), 293–323.
 - Rusbult, Finkel, & Kumashiro (2009), *Current Directions in Psychological Science*, 18(6), 305–309.

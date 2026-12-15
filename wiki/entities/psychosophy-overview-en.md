@@ -3,7 +3,7 @@ title: Psychosophy Overview
 type: entity
 tags: [psychosophy, operational-level, overview]
 created: 2025-04-15
-updated: 2026-08-30
+updated: 2026-12-15
 claim_status: [project-definition, source-attribution, research-hypothesis]
 claims:
   - id: psychosophy-operational-model
@@ -28,44 +28,50 @@ page_role: entity
 ## Overview and Scope
 
 <!-- claim:psychosophy-operational-model -->
-Psychosophy is a typological theory associated with Alexander Afanasyev and *Syntax of Love*. Before We Build uses it as a **heuristic hypothesis about the operational organization of joint action**: how people negotiate agency, expression, reasons, material resources, effort, and pressure. It is not a complete theory of personality and does not determine relationship outcomes.
+Who makes a decision? How do people explain it, express their feelings and share the work? Before We Build (BWB) uses Psychosophy to explore **how people organize joint action**. This operational hypothesis covers agency, emotional expression, reasons, material resources, effort and pressure.
 
-Its codes are compact models of proposed predispositions in analysis, synthesis, and action organization, not personality types. Any natural basis is a further unvalidated hypothesis, with learning, role, culture, state, stress, and context as rivals.
+Psychosophy is a typological theory associated with Alexander Afanasyev and *Syntax of Love*. It does not explain the whole personality or determine how a relationship will turn out. Each code summarizes a possible predisposition in how someone uses analysis and synthesis to organize action. It does not classify personalities.
+
+Whether any such predisposition has a natural basis is a separate hypothesis that has yet to be validated. Learning, role, culture, current state, stress and context could also explain the pattern.
 
 <!-- section:core-constructs -->
 ## Core Constructs
 
-The system orders four aspects. The BWB wording below is an operational interpretation, not an empirically established mechanism.
+Each letter in a code names an aspect. Its place in the sequence gives its position. The table shows how BWB interprets the four aspects in joint action. These mechanisms have yet to be established empirically.
 
 | Aspect | Reference question | Operational hypothesis |
 |---|---|---|
-| Will / Volition (V) | Who decides, commits, and sets boundaries? | organization of agency, goals, and participation |
-| Emotion (E) | How is expression or atmosphere formed and received? | organization of emotional expression in joint action |
-| Logic (L) | How are reasons formed, tested, and exchanged? | organization of reasoning and justification |
-| Physics (F) | How are material and bodily needs handled? | organization of practical resources, comfort, and maintenance |
+| Will / Volition (V) | Who decides, commits and sets boundaries? | how people exercise agency, set goals and take part |
+| Emotion (E) | How do people express and receive emotions or shape and respond to the atmosphere? | how people express emotion while working together |
+| Logic (L) | How do people develop, test and exchange reasons? | how they reason and justify decisions |
+| Physics (F) | How do they handle material and bodily needs? | how they manage practical resources, comfort and upkeep |
 
 <!-- section:position-structure -->
 ## Position Structure
 
 | Position | Common school label | Cautious process hypothesis |
 |---|---|---|
-| 1st | confident / result-oriented | tends to present an already assembled frame |
-| 2nd | flexible / process-oriented | tends to develop a frame through dialogue |
-| 3rd | vulnerable / process-oriented | may monitor the domain closely and experience pressure there |
-| 4th | low-priority / result-oriented | may accept an external frame or invest less attention |
+| 1st | confident / result-oriented | tends to present a frame already formed |
+| 2nd | flexible / process-oriented | tends to develop a frame in dialogue |
+| 3rd | vulnerable / process-oriented | may watch this area closely and feel pressure here |
+| 4th | low-priority / result-oriented | may accept a frame from outside or give the area less attention |
 
-These descriptions must be tested in episodes. “Confident,” “vulnerable,” and “low-priority” describe proposed handling of a domain, not competence, dignity, or moral character.
+Check these descriptions against specific episodes. Labels such as “confident,” “vulnerable,” and “low-priority” refer to how someone might handle one area. They say nothing about competence, dignity or moral character.
 
 <!-- section:type-reference -->
 ## Type Reference
 
 <!-- claim:psychosophy-reference-codes -->
-The standard reference catalog contains the 24 permutations of L, E, V, and F. A code such as `LEVF` means 1L, 2E, 3V, and 4F; it compactly models a proposed process predisposition, not a kind of human being. Afanasyev's theoretical “25th type” (`2-2-2-2`) is retained as a source-specific historical proposal, not as an additional observed category.
+The standard catalog lists all 24 permutations of L, E, V and F. Read `LEVF` from left to right as 1L (Logic), 2E (Emotion), 3V (Will) and 4F (Physics). The order encodes a hypothesis about a process, without assigning anyone to a category of people.
+
+Afanasyev also proposed a theoretical “25th type” (`2-2-2-2`). The catalog preserves this historical proposal separately. It has no status as an additional observed category.
 
 <!-- section:observations-and-alternatives -->
 ## Observations and Alternative Explanations
 
-Directly observable material includes who initiates a decision, asks for discussion, changes a plan, handles practical work, or reacts to pressure in a specific episode. A Psychosophy position is an interpretation of repeated indicators. Skill, role, power, culture, attachment, health, stress, resources, and the concrete task are rival explanations.
+In a specific episode, notice who initiates a decision, asks to discuss it, changes the plan, does the practical work or reacts to pressure.
+
+A position is one interpretation of recurring observations. Skill, role, power, culture, attachment, health, stress, resources and the task itself could also explain them.
 
 <!-- section:non-inferences -->
 ## What Must Not Be Inferred
@@ -78,7 +84,12 @@ Directly observable material includes who initiates a decision, asks for discuss
 <!-- section:bwb-use -->
 ## Use in Before We Build
 
-Psychosophy supplies operational questions: How will we decide? Who needs dialogue before commitment? How do we share practical work? When does help become pressure? Answers come from observed interaction, explicit consent, and context; the type code only organizes hypotheses.
+- How will we decide?
+- Who needs discussion before making a commitment?
+- How do we share practical work?
+- When does help become pressure?
+
+Base your answers on observed interactions, explicit consent and context. The code only organizes hypotheses.
 
 <!-- section:sources -->
 ## Sources and Evidence Status
@@ -86,7 +97,7 @@ Psychosophy supplies operational questions: How will we decide? Who needs dialog
 - `raw/psychosophy/what-is-psychosophy.md`
 - `raw/psychosophy/aspects.md`
 
-These sources establish the attributed school vocabulary. They do not by themselves establish reliability, construct validity, causal mechanisms, or pair outcomes.
+These sources document the terminology of Psychosophy. On their own they cannot establish reliability, construct validity or causal mechanisms. They also cannot tell us how a particular pair will fare.
 
 <!-- section:next-reading -->
 ## Next Reading

@@ -3,7 +3,7 @@ title: Temporistics Model
 type: concept
 tags: [temporistics, model, theory]
 created: 2026-04-15
-updated: 2026-09-02
+updated: 2026-12-15
 sources: [raw/temporistics]
 lang: en
 translation_group: temporistics-model
@@ -21,12 +21,12 @@ caveat_ids: []
 <!-- section:overview -->
 ## Overview
 
-Temporistics models personality through temporal experience structuring — how individuals organize past, present, future, and eternity.
+How do people organize their experience of the past, present, future and eternity? Temporistics builds its model of personality around this question.
 
 <!-- section:type-structure -->
 ## Type Structure
 
-24 types based on permutations of 4 aspects across 4 positions:
+The model distinguishes 24 types, one for each possible arrangement of 4 aspects across 4 positions.
 - English shorthand: `EPNF`, `NPFE`, etc.
 - Aspect letters: `P` = Past, `N` = Present, `F` = Future, `E` = Eternity
 - Position is determined by order from 1st through 4th

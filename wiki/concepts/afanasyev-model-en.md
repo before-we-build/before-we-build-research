@@ -3,7 +3,7 @@ title: Afanasyev's Psychosophy Model
 type: concept
 tags: [psychosophy, afanasyev, model, operational-level, research-hypothesis]
 created: 2026-04-15
-updated: 2026-09-05
+updated: 2026-12-15
 lang: en
 translation_group: afanasyev-model
 semantic_version: 3
@@ -29,7 +29,7 @@ English · [[afanasyev-model-ru|Русский]] · [[afanasyev-model-uk|Укр�
 <!-- section:definition -->
 ## Definition
 
-Psychosophy, also called Psyche-Yoga in some traditions, arranges four named aspects—**Will, Logic, Emotion, and Physics**—into four positions. A type code is a compact reference to that permutation. It is not a measurement of the whole person or four independent strength scores.
+In Psychosophy, each of four aspects takes one of four positions. The aspects are **Will, Logic, Emotion and Physics**. A type code shows their order. It measures neither the person as a whole nor the strength of each aspect separately. Some traditions call Psychosophy Psyche-Yoga.
 
 <!-- section:aspects -->
 ## Four aspects
@@ -56,7 +56,11 @@ Psychosophy schools commonly describe the first and fourth positions as result-o
 <!-- section:bwb-interpretation -->
 ## Before We Build interpretation
 
-BWB studies Psychosophy at the **operational level** as a heuristic model of real-time action organization: balancing holistic synthesis (result, closure of choice) and detailed analysis (negotiating conditions, process) across four aspects. Positions are viewed as the allocation of limited cognitive attention (where analysis is dampened for fast synthesis, where both are balanced, where doubt is heightened, or where choices are delegated). This framing generates practical questions about initiative, labor division, support, and boundaries, without positing a deterministic mechanism or predicting relationship fate.
+At the **operational level**, BWB uses Psychosophy to ask how people organise action as it unfolds. Across the four aspects, how do they balance synthesis (seeing the whole and settling on a choice) with analysis (working through details and negotiating conditions)?
+
+One hypothesis is that positions describe ways of allocating limited attention. A person might shorten the analysis to reach a quick synthesis, balance the two processes, experience greater doubt or leave the choice to someone else.
+
+This working model suggests questions about initiative, division of labour, support and boundaries. It assumes no fixed mechanism and cannot predict the course of a relationship.
 
 <!-- section:observation-and-inference -->
 ## Observation and inference

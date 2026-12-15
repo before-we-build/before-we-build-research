@@ -3,7 +3,7 @@ title: Psychosophy Detailed
 type: source
 tags: [psychosophy, operational-level, functions]
 created: 2026-04-15
-updated: 2026-04-24
+updated: 2026-12-15
 sources: []
 lang: en
 translation_group: psychosophy-detailed
@@ -23,9 +23,11 @@ caveat_ids: []
 > **Frame Type:** Action frame
 > **Core Question:** "How do we get things done together?"
 
-Psychosophy (also known as Attitudinal Psyche or Psyche-Yoga) is a typology created by Alexander Afanasyev, first published in his 1993 book "Syntax of Love" (Синтаксис любви). The system describes how a person works with tasks, goals, methods of action, and role distribution.
+How do two people agree on goals, divide roles, and decide how to act? Alexander Afanasyev described his approach, Psychosophy (Psyche-Yoga), in his 1993 book "Syntax of Love" (Синтаксис любви).
 
-**Key source:** The Russian original is at psychosophy.ru; an English adaptation called "Attitudinal Psyche" was created by Rob Collopy.
+BWB uses the positions described below to frame hypotheses about how people analyze a task, combine information, and organize action. The descriptions and examples do not establish a person's traits or determine compatibility.
+
+**Key source.** The Russian original is available at psychosophy.ru. Rob Collopy later created the English adaptation "Attitudinal Psyche". That name refers to one branch of the tradition.
 
 From bestsocionics.com: *"The structure of psychosophy was first described by the author of typology, Russian writer Alexander Afanasiev, in his book 'Syntax of Love'. The fundamental basis in psychosophy is a model, represented by four functions, set by unique combinations of three pairs of properties."*
 
@@ -37,7 +39,7 @@ From bestsocionics.com: *"The structure of psychosophy was first described by th
 <!-- section:unofficial-sexta-quadra-system-6-groups -->
 ## Unofficial Sexta / Quadra System (6 Groups)
 
-Some community sources group Psychosophy types into **6 sextas**, also called **quadras**, each containing 4 fixed types. This is an **unofficial additional layer**, not a confirmed part of Afanasyev's original theory. In these sources, sextas/quadras are defined by **exact type clusters**, not by a simple "first aspect = quadra" rule.
+Some community sources divide Psychosophy types into **6 sextas**, also called **quadras**. Each contains 4 specific types. This grouping is **unofficial**. Its place in Afanasyev's original theory has not been confirmed. To find a group, look up the **complete type code**. The first aspect alone cannot identify it.
 
 | Sexta / Quadra | Types |
 |----------------|-------|
@@ -458,7 +460,7 @@ Some source descriptions use strong language about neglecting bodily needs under
 <!-- section:function-properties-explained -->
 ## Function Properties Explained
 
-From bestsocionics.com (function properties article):
+The following distinctions come from the article on function properties at bestsocionics.com. They describe the school's proposed model. Even where the source uses categorical language, these distinctions cannot establish who has the power to influence another person.
 
 <!-- section:subjective-vs-objective -->
 ### Subjective vs Objective
@@ -506,7 +508,7 @@ From bestsocionics.com (function properties article):
 
 From "Accentuations/Subtypes of Functions of PY Types" (Scribd):
 
-Each function can manifest with different accentuations based on which property is enhanced:
+In this account, an accentuation describes which property of a function stands out. Different properties may stand out in different cases.
 
 **Example with 4V:**
 1. **Weak:** Goes with flow, no independent decisions, subject to any influence
@@ -529,7 +531,10 @@ Each function can manifest with different accentuations based on which property 
 <!-- section:good-combinations -->
 ### Good Combinations
 
-**1 + 4 in same aspect:**
+**1 + 4 in the same aspect**
+
+The proposed benefit depends on whether both people freely agree to the division of work.
+
 - One assembles, other accepts without interference
 - Examples: 1L + 4L, 1V + 4V, 1F + 4F
 - Natural division of labor
@@ -585,7 +590,7 @@ Each function can manifest with different accentuations based on which property 
 <!-- section:what-to-check -->
 ### What to Check
 
-Check any proposed resource or tension against concrete episodes, consent, power, skill, stress, attachment, and the demands of the actual task. A position label alone does not establish the cause.
+Start with a specific decision. Did both people freely accept their roles? How did they respond to a mistake? Did their behavior change in a different setting? Check skill, stress, attachment, power, and the demands of the task before attributing a resource or tension to a position. No combination establishes a cause or settles compatibility.
 
 ---
 
@@ -613,7 +618,10 @@ Check any proposed resource or tension against concrete episodes, consent, power
 - Process vs. result orientation is key differentiator
 - 4th function often looks like 1st function in normal circumstances
 
-**Relationship observations:**
+**Relationship observations reported in community discussions**
+
+These accounts suggest questions to check. They cannot establish how often a pattern occurs across couples.
+
 - Types with complementary functions report smoother coordination
 - Conflicts often arise from 1+1 or 3+3 combinations
 - Understanding partner's function positions helps reduce friction
@@ -651,7 +659,7 @@ Psychosophy sources describe 24 ordered combinations of Logic, Emotion, Will, an
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-The page synthesizes school texts, function descriptions, community reports, and derived structural examples; it provides no validated population instrument or outcome study.
+This page draws on school texts, descriptions of functions, community reports, and examples derived from the model. It provides no validated instrument for assessing a population and no study of outcomes.
 
 <!-- section:source-limitations -->
 ### Limitations
@@ -661,7 +669,7 @@ Much of the evidence is theoretical or self-reported, terminology varies by scho
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
 
-BWB accepts the attributed vocabulary and position-contact structure as hypotheses for operational conversation questions.
+BWB uses the school's terminology and proposed interactions between positions to ask how two people organize their work. Each proposed interaction remains a hypothesis.
 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open

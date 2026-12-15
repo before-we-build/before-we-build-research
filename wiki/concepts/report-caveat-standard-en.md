@@ -3,7 +3,7 @@ title: Report Caveat Standard
 type: concept
 tags: [before-we-build, reports, caveats, scripture-first, pastoral-boundaries]
 created: 2026-05-13
-updated: 2026-05-13
+updated: 2026-12-15
 sources: [project-convention]
 lang: en
 translation_group: report-caveat-standard
@@ -18,9 +18,12 @@ caveat_ids: []
 
 # Report Caveat Standard
 
-This page defines the reusable caveat block for generated Before We Build reports: personal preparation maps, shared conversation maps, church-mediated review notes, and later audience-specific report formats.
+Use the caveats below in every report Before We Build generates. They apply to personal preparation maps, shared conversation maps, notes for review with a church and future formats for specific audiences.
 
-The caveat must appear near the beginning of every generated report, before interpretive sections that name differences, tensions, unclear areas, or next steps. Short reports may use the compact version; longer reports should use the standard version and may repeat a one-sentence reminder near the end.
+Place the caveat near the beginning, before you interpret differences, tensions, uncertainties or next steps.
+
+- In a short report, you may use the compact version.
+- In a long report, use the standard version. Near the end, you may add a reminder in one sentence.
 
 <!-- section:standard-caveat-block -->
 ## Standard caveat block
@@ -67,7 +70,7 @@ Every localized or audience-specific version must preserve these boundaries:
 <!-- section:tone-rules -->
 ## Tone rules
 
-The caveat should sound warm and pastoral in posture without claiming pastoral office.
+Write with the warmth and care of a pastoral conversation. Avoid claiming pastoral authority.
 
 Prefer:
 

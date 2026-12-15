@@ -3,7 +3,7 @@ title: Typology to Activity Theory Level Mapping
 type: source
 tags: [activity-theory, levels, socionics, psychosophy, temporistics, mapping]
 created: 2026-04-16
-updated: 2026-04-16
+updated: 2026-12-15
 sources: [web research]
 lang: en
 translation_group: typology-activity-theory-mapping
@@ -27,7 +27,7 @@ caveat_ids: []
 
 **Q:** Is Socionics "tactical" and Psychosophy "operational" correct? Or should it be reversed?
 
-**A:** Within this project, the most natural working interpretation is Socionics -> operation, Psychosophy -> action, and Temporistics -> activity. This should be treated as a heuristic, not as settled doctrine in the literature.
+**A:** BWB pairs Socionics with **operation**, Psychosophy with **action** and Temporistics with **activity**. This is the project’s working interpretation. The literature has not established it as a general rule.
 
 ---
 
@@ -115,9 +115,9 @@ From Leontiev (1978), as cited in Activity Theory literature:
 
 | Activity Theory Level | Question | Typology | What It Measures |
 |---------------------|----------|---------|----------------|
-| **Activity** (motive/object) | "Why this direction?" — temporal/existential organization | **Temporistics** | Structuring experience, trajectory, and continuity across time |
-| **Action** (цель) | "What?" — сознательные цели | **Psychosophy** | Области приложения усилий: воля, эмоции, логика, физика |
-| **Operation** (операция) | "How?" — автоматическое исполнение | **Socionics** | Информационный метаболизм — как автоматически обрабатываешь инфу |
+| **Activity** (motive/object) | "Why this direction?" — temporal and existential organization | **Temporistics** | How experience, trajectory and continuity are organized over time |
+| **Action** (goal) | "What?" — conscious goals | **Psychosophy** | Areas of effort include will, emotion, logic and physics |
+| **Operation** (method) | "How?" — automatic execution | **Socionics** | The analogy treats information metabolism as automatic processing, an untested assumption here |
 
 ---
 
@@ -162,12 +162,12 @@ From Leontiev (1978), as cited in Activity Theory literature:
 | If Socionics were "Operational" | If Psychosophy were "Tactical" |
 |---------------------------|---------------------------|
 | Then Socionics would describe "conscious goals" | Then Psychosophy would describe "automatic methods" |
-| But Socionics functions are **inborn, automatic** | But Psychosophy functions are **conscious attitudes** |
+| An early hypothesis treated Socionics functions as **inborn and automatic**. Neither property is established. | The analogy treats Psychosophy functions as **conscious attitudes**. |
 | Fits the project heuristic less well | Fits the project heuristic less well |
 
 **Under this interpretation, the alternative fit is weaker because:**
-- Socionics functions are NOT conscious goals — they are automatic processing
-- Psychosophy aspects are NOT automatic methods — they are conscious intentions
+- The analogy places Socionics functions on the side of potentially automatic processing, distinct from conscious goals.
+- It treats Psychosophy aspects as conscious intentions, distinct from automatic methods.
 
 ---
 
@@ -210,12 +210,12 @@ Operation (How)       →   Socionics       →    Tactical
 <!-- section:source-claims -->
 ### What the Source Claims
 
-The page proposes a project analogy: Socionics is closest to operation/tactical processing, Psychosophy to action/operational organization, and Temporistics to activity/strategic temporal-existential direction.
+In this analogy, Socionics most closely resembles an operation at the tactical level. Psychosophy corresponds to organizing an action at the operational level. Temporistics concerns the direction of an activity over time and its existential meaning at the strategic level.
 
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-The evidence is a conceptual comparison of Leontiev's hierarchy with attributed definitions from the three typology traditions; it is not a direct empirical test.
+BWB compares Leontiev’s hierarchy with definitions from each of the three typological traditions. The comparison is conceptual. It does not test the analogy empirically.
 
 <!-- section:source-limitations -->
 ### Limitations

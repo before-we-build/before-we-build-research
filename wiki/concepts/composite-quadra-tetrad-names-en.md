@@ -3,7 +3,7 @@ title: Composite Quadra and Tetrad Nomenclature
 type: concept
 tags: [typology, socionics, psychosophy, temporistics, nomenclature]
 created: 2026-06-19
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources: [wiki/sources/socionics-detailed-en.md, wiki/sources/psychosophy-quadras-en.md, wiki/sources/temporistics-detailed-en.md, raw/temporistics/types.md]
 translation_group: composite-quadra-tetrad-names
@@ -18,7 +18,7 @@ caveat_ids: []
 
 # Composite Quadra and Tetrad Nomenclature
 
-This page defines a technical way to name a combination of one Socionics quadra, one Psychosophy grouping, and one Temporistics tetrad. It is navigation nomenclature, not a psychological classification of people, compatibility group, or behavioural prediction.
+To form a composite name, choose one Socionics quadra, one Psychosophy group, and one Temporistics tetrad. The name helps you navigate the registry. It cannot classify people psychologically, identify compatible groups, or predict behaviour.
 
 <!-- section:1-combinatorial-space -->
 ## 1. Combinatorial space
@@ -86,7 +86,7 @@ A human-readable record lists the three attributed names without adding a psycho
 S4-P2-T4 — Delta / Household organization / Проводники
 ```
 
-The previous enumeration of 144 long descriptions is replaced by this reproducible rule: it repeated combinations mechanically and could be misread as ready-made portraits.
+This rule lets readers reconstruct any of the 144 combinations. It replaces a long, repetitive list of descriptions that readers could mistake for portraits of people.
 
 <!-- section:5-permitted-use -->
 ## 5. Permitted use

@@ -3,7 +3,7 @@ title: Multilingual Translation Policy
 type: concept
 tags: [policy, multilingual, translation, wiki, conventions]
 created: 2026-04-26
-updated: 2026-08-30
+updated: 2026-12-15
 sources: []
 lang: en
 translation_group: multilingual-translation-policy
@@ -25,9 +25,7 @@ English | [[multilingual-translation-policy-ru|Русский]] | [[multilingual
 <!-- section:purpose -->
 ## Purpose
 
-Every active Before We Build wiki page has equal English, Russian, and
-Ukrainian peers. Translation preserves meaning, evidence status, caveats,
-examples, and sources; it does not make a claim stronger.
+Every active page in the Before We Build wiki has three equally authoritative versions in English, Russian, and Ukrainian. Keep the meaning, strength of evidence, caveats, examples, and sources the same in all three. A translation must never make a claim sound more certain.
 
 <!-- section:file-naming -->
 ## File naming
@@ -48,10 +46,7 @@ The three peers share `translation_group`, `semantic_version`,
 `document_status`, `page_role`, claim IDs and statuses, caveat IDs, source
 IDs, and stable section IDs. Each file declares its own `lang`.
 
-An active page requires `reviewed_semantic_version` to equal
-`semantic_version` in all three files. A semantic change updates the three
-peers together. Until review is complete, the whole group is `draft` and is
-excluded from Start Here.
+For an active page, `reviewed_semantic_version` must match `semantic_version` in all three files. If the meaning changes, update all three versions together. Until the review is complete, keep the entire group in `draft` and out of Start Here.
 
 <!-- section:links -->
 ## Links
@@ -63,10 +58,7 @@ are recorded in `wiki/slug-migrations.json`; redirect stubs are not kept.
 <!-- section:review -->
 ## Semantic review
 
-Automation checks structure, but a reviewer must confirm that the three pages
-make the same claims, retain the same uncertainty, and do not introduce a
-language-specific conclusion. Idiomatic wording is preferred to literal
-translation.
+Automated checks cover structure. A reviewer must compare the claims and their degree of certainty across all three versions. Check that no conclusion appears in only one language. Choose wording that sounds natural in each language, even when that means departing from a literal translation.
 
 <!-- section:caveat -->
 ## Caveat

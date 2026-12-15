@@ -3,7 +3,7 @@ title: A Resource Reading of Afanasyev's Model
 type: concept
 tags: [psychosophy, afanasyev, resource-distribution, operational-level, project-hypothesis, en]
 created: 2026-06-07
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources: [wiki/concepts/afanasyev-model-en.md, wiki/sources/psychosophy-detailed-en.md, raw/psychosophy/what-is-psychosophy.md, raw/psychosophy/aspects.md, raw/psychosophy/first-function.md, raw/psychosophy/second-function.md, raw/psychosophy/third-function.md, raw/psychosophy/fourth-function.md, wiki/sources/psychosophy-volition-functions-en.md, wiki/sources/psychosophy-logic-functions-en.md, wiki/sources/psychosophy-emotion-functions-en.md, wiki/sources/psychosophy-physics-functions-en.md]
 translation_group: afanasyev-resource-distribution-model
@@ -21,7 +21,7 @@ caveat_ids: []
 <!-- section:status-and-scope -->
 ## Status and scope
 
-This is a project interpretation of Alexander Afanasyev's Psychosophy for the operational level of Before We Build. It treats the ordering of Volition, Logic, Emotion, and Physics as a possible map of where a person more often sets a standard, supports a shared process, experiences tension, or accepts a ready-made frame.
+When does someone set a standard, help others work together, feel tense or accept an existing approach? At the operational level, Before We Build asks whether the order of Volition, Logic, Emotion and Physics might suggest where each response occurs more often. This is the project’s reading of Alexander Afanasyev’s Psychosophy.
 
 Psychosophy is not treated here as a validated psychometric model. “Resource” is a metaphor for attention, confidence, priority, and readiness to act—not measurable energy or an established causal mechanism.
 
@@ -30,14 +30,14 @@ Psychosophy is not treated here as a validated psychometric model. “Resource�
 
 In Afanasyev's materials, the four aspects occupy four positions in a formula. The names and short descriptions below report that tradition; the resource reading on the right is BWB's interpretation and needs testing.
 
-| Position | Attributed description | Cautious BWB translation |
+| Position | How the tradition describes it | BWB hypothesis to test |
 |---|---|---|
 | 1st | result-oriented, confident, “hammer” | possible tendency to set a standard independently and finish quickly |
 | 2nd | process-oriented, flexible, “river” | possible tendency to sustain dialogue and joint adjustment |
 | 3rd | vulnerable, tense, “sore spot” | possible sensitivity to evaluation and repeated checking |
 | 4th | low-priority, receptive | possible readiness to simplify, delegate, or accept an external frame |
 
-These descriptions do not mean more or less human ability. The same position may look different under illness, trauma, poverty, professional training, family role, or social pressure.
+Positions do not rank people by ability. How a position appears may vary with illness, trauma, poverty, professional training, family roles or social pressure.
 
 <!-- section:four-domains-of-action -->
 ## Four domains of action
@@ -74,7 +74,7 @@ These are competing hypotheses, not compatibility rules:
 | one sets a standard and the other accepts the frame | quick division of roles | agreement may conceal loss of voice | can either person safely refuse and reopen the decision? |
 | one supports a process and the other checks anxiously | learning and careful feedback | help may become guardianship or dependency | do autonomy and reciprocity increase? |
 | both set a standard in one domain | clarity and initiative | struggle for control | are there shared rules for resolving disagreement? |
-| both give a domain little priority | simplicity | important duties remain unowned | who notices consequences and assumes responsibility? |
+| neither gives the area much priority | simplicity | no one takes on important duties | who notices the consequences and takes responsibility? |
 
 The same episodes may be explained by experience, culture, power, skill, safety, or current load. These alternatives should be tested before a typological account.
 
@@ -94,6 +94,11 @@ A Psychosophy code does not establish morality, dignity, faith, maturity, safety
 <!-- section:research-programme -->
 ## Research programme
 
-The testable questions are typing reproducibility, discriminability of the four proposed modes, stability across contexts, and added explanatory value after skills, roles, and life history are considered. Until then, the resource reading remains a way to formulate questions.
+- Can researchers reproduce the typing result?
+- Can they distinguish the four proposed modes?
+- Does the pattern hold across contexts?
+- What does the model add once we account for skills, roles and life history?
+
+Until researchers test these questions, the resource reading remains a way to frame questions.
 
 See also: [[operational-compatibility-en]], [[latent-process-en]], [[compatibility-level-boundaries-en]].

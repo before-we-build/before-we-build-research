@@ -3,7 +3,7 @@ title: Kalinauskas Steering Wheel Source Notes
 type: source
 tags: [socionics, kalinauskas, steering-wheel, model-a-adjacent, source-notes]
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-15
 sources: [raw/socionics/kalinauskas-steering-wheel.md]
 lang: en
 translation_group: kalinauskas-steering-wheel-source-notes
@@ -21,9 +21,9 @@ caveat_ids: []
 <!-- section:overview -->
 ## Overview
 
-This page summarizes accessible online sources for the Socionics concept known as **штурвал Калинаускаса** / **Kalinauskas steering wheel**.
+In Socionics, the **Kalinauskas steering wheel** (**штурвал Калинаускаса**) is one school's way of describing functions, their positions, and how they interact.
 
-The source base is uneven: the most direct authorial-looking material is available through a third-party book mirror, while the most organized online exposition is a dedicated secondary site based on Grigory Reinin's lectures/book materials.
+The online sources differ in how close they are to the author's account. The most direct text appears on a third-party copy of the book. A dedicated site offers the clearest overview, but it draws on Grigory Reinin's lectures and published material and is a secondary source.
 
 <!-- section:sources-reviewed -->
 ## Sources Reviewed
@@ -99,7 +99,7 @@ Kalinauskas's steering-wheel material proposes a school-specific scheme for orga
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-The page preserves attributed source notes, terminology, and diagrams or examples where available; it adds no independent validation dataset.
+These notes identify the sources, explain their terminology, and include diagrams or examples where available. They provide no independent data to validate the model.
 
 <!-- section:source-limitations -->
 ### Limitations
@@ -109,7 +109,7 @@ The model's vocabulary, translation, and relation to other typology schools can 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
 
-BWB accepts the notes as historical provenance and as a source of separately testable mechanism hypotheses.
+BWB uses the notes to trace the model's history and formulate hypotheses about how it works. Each hypothesis needs its own test.
 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open

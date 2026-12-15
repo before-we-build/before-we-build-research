@@ -3,7 +3,7 @@ title: Value-Moral Compatibility
 type: concept
 tags: [compatibility, values, morality, safety]
 created: 2026-07-26
-updated: 2026-09-06
+updated: 2026-12-15
 lang: en
 translation_group: value-moral-compatibility
 semantic_version: 2
@@ -34,7 +34,9 @@ Before We Build treats values, conduct, consent, responsibility, reciprocity, re
 <!-- section:definition-and-scope -->
 ## Definition and scope
 
-Here, compatibility means enough agreement about truth, dignity, promises, responsibility, mutual help, repair, freedom of choice, and safety to sustain a particular undertaking. Some differences may be workable; others may rule it out. First name the undertaking: friendship, marriage, care, business, or work as colleagues. A workable arrangement in one setting need not work in another.
+First name what you hope to sustain together. Is it a friendship, a marriage, a caring responsibility, a business or a working relationship between colleagues? What works in one setting may fail in another.
+
+For that particular undertaking, compatibility means agreeing enough about truth, dignity, promises, responsibility, mutual help, repairing harm, freedom of choice and safety. People may find ways to live with some differences. Others may rule out the undertaking.
 
 <!-- section:inclusion-exclusion -->
 ## What belongs here — and what does not
@@ -59,7 +61,7 @@ Compare promises with later actions. What did the person disclose before the dec
 <!-- section:observable-indicators -->
 ## What to look for across situations
 
-Relevant indicators include consistency between words and conduct, truthful disclosure, respect for refusal, responsibility for consequences, reciprocal burden-sharing, and meaningful repair. One episode requires context.
+Do people's actions match their words? Do they disclose information honestly, respect a refusal and take responsibility for the consequences? Look at how they share burdens and what they actually do to repair harm. To interpret a single incident, consider its context.
 
 <!-- section:interaction-mechanism -->
 ## How this may affect working together
@@ -79,7 +81,7 @@ Apparent inconsistency may reflect danger, constrained choices, misunderstanding
 <!-- section:counterexamples -->
 ## Counterexamples
 
-Shared declarations without responsible conduct do not establish compatibility. A respectful disagreement on a negotiable practice does not establish incompatibility.
+Even if two people say the same things, their words alone cannot establish compatibility without responsible action. And if they respectfully disagree about a practice they can negotiate, that alone does not show that they are incompatible.
 
 <!-- section:falsification -->
 ## When to reconsider this explanation

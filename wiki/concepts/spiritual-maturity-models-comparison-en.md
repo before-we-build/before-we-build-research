@@ -3,7 +3,7 @@ title: Comparison of Christian Spiritual-Maturity Models
 type: concept
 tags: [christian-foundation, spiritual-maturity, discipleship, source-comparison]
 created: 2026-07-05
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources: [Bible: Hebrews 5:11-14, 1 Corinthians 3:1-3, 1 John 2:12-14, Ephesians 4:11-16, Galatians 5:22-23, 2 Peter 1:5-8, Jim Putman, Dallas Willard, Catholic Encyclopedia, James W. Fowler]
 translation_group: spiritual-maturity-models-comparison
@@ -30,7 +30,7 @@ This page compares biblical images, discipleship models, spiritual-formation tra
 | Ephesians 4:11–16 | maturity of the body, truth in love | does the person build community and resist false teaching? | maturity is not individualistic and requires church context |
 | Galatians 5:22–23; 2 Peter 1:5–8 | fruit of the Spirit and growing virtues | what fruit is visible over time and after conflict? | one episode or self-report cannot establish fruit |
 
-Biblical texts are normative sources for the Christian application, not psychometric validation of an instrument.
+In the Christian application, biblical texts set the norms. They cannot establish the psychometric validity of an instrument.
 
 <!-- section:2-external-models -->
 ## 2. External models
@@ -67,7 +67,14 @@ Observed immaturity may reflect new faith, missing instruction, illness, trauma,
 <!-- section:5-bwb-recommendation -->
 ## 5. BWB recommendation
 
-In user-facing language, use four areas of inquiry—professed foundation, discipleship, fruit and repair, community and counsel—without assigning a number. Keep model comparisons as source comparison. Produce no spiritual total, marriage verdict, or inference about salvation.
+When speaking with users, explore four areas without assigning a number to any of them.
+
+- Professed foundation
+- Discipleship
+- Fruit and repair
+- Community and counsel
+
+Use the models only to compare sources. Do not calculate an overall spiritual score, issue a verdict on marriage or draw conclusions about salvation.
 
 <!-- section:6-sources-to-verify -->
 ## 6. Sources to verify

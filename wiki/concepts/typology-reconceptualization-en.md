@@ -3,7 +3,7 @@ title: Reconceiving Typologies
 type: concept
 tags: [typology, methodology, latent-process]
 created: 2026-08-26
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 translation_group: typology-reconceptualization
 semantic_version: 4
@@ -31,7 +31,9 @@ English · [[typology-reconceptualization-ru|Русский]] · [[typology-reco
 <!-- section:in-90-seconds -->
 ## In 90 seconds
 
-Before We Build does not use a type as a personality type or kind of person. In plain language, it is a **type of perception and experience organization**; technically, a type pattern is a compact, revisable hypothesis about how a narrower process may select, order, interpret, or organize experience. The project borrows structures from source traditions but does not inherit every traditional or popular interpretation.
+In Before We Build, a type is a **type of perception and experience organization**. It does not classify people or their personalities.
+
+The technical term *type pattern* means a compact hypothesis about how a particular process might select, order, interpret or organize experience. Researchers can revise that hypothesis. The project draws on structures from the original traditions without adopting every traditional or popular interpretation.
 
 <!-- section:definition-and-scope -->
 ## Definition and scope
@@ -51,7 +53,9 @@ Researchers can observe utterances, choices, task sequences, corrections, respon
 <!-- section:hypotheses -->
 ## What remains a hypothesis
 
-The hypothesis is that some recurring structures capture latent-process differences that improve explanation or prediction beyond ordinary contextual variables. A further hypothesis is that some patterns reflect natural predispositions; this does not establish biological innateness, fixity, or context independence. Each claim has to be demonstrated separately for each construct and outcome.
+One hypothesis is that some recurring patterns reflect differences in latent processes. Those differences might help explain or predict an outcome better than ordinary contextual factors alone.
+
+A separate hypothesis links some patterns to natural predispositions. It does not establish that they are biologically innate, fixed or independent of context. Each claim needs its own evidence for each construct and outcome.
 
 <!-- section:alternatives -->
 ## Alternative explanations

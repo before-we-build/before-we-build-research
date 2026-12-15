@@ -3,7 +3,7 @@ title: Christian Entity Renaming Audit
 type: concept
 tags: [christianity, terminology, entity-audit, public-language, audience-translation]
 created: 2026-05-12
-updated: 2026-08-30
+updated: 2026-12-15
 sources: [wiki/glossary-audience-translation-en.md, wiki/glossary-core-en.md, wiki/glossary-extended-en.md, wiki/concepts/christian-application-overview-en.md, wiki/concepts/project-positioning-en.md, wiki/concepts/public-language-boundaries-en.md, wiki/concepts/biblical-grounding-policy-en.md]
 lang: en
 translation_group: christian-entity-renaming-audit
@@ -21,14 +21,11 @@ caveat_ids: []
 <!-- section:purpose -->
 ## Purpose
 
-This audit decides which Before We Build research terms may appear, need translation, or should stay in the research route when writing for a Christian public audience, especially Scripture-first readers.
+How can we explain Before We Build to Christian readers who start with Scripture? This guide helps writers decide which words to keep, which to rephrase and which to reserve for research pages.
 
-It complements [[glossary-audience-translation-en]]:
+The [[glossary-audience-translation-en|terminology guide]] suggests wording for different audiences. Here we apply it to specific concepts and decide where to introduce them.
 
-- the terminology map defines audience-facing translations;
-- this audit applies those translations to concrete entity families and page routes.
-
-The Christian application is the first developed specialization of a universal research core. It must state its Christian commitments clearly without making Christian wording the definition of the universal core.
+The Christian application is the first one under development. It must state its Christian commitments explicitly. These commitments do not define the universal research framework.
 
 <!-- section:decision-categories -->
 ## Decision Categories
@@ -36,7 +33,7 @@ The Christian application is the first developed specialization of a universal r
 - **KEEP** — suitable and useful in ordinary Christian-facing language.
 - **RENAME** — preserve the idea but use human, Scripture-near wording.
 - **DEMOTE** — introduce only in a deeper explanation with caveats.
-- **RESEARCH ONLY** — do not use as the first doorway.
+- **RESEARCH ONLY** — keep the term out of introductory material.
 - **PASTOR CHECK** — require human theological or pastoral review because doctrine, spiritual authority, church care, or Scripture interpretation is involved.
 
 <!-- section:first-doorway-decisions -->
@@ -101,7 +98,7 @@ Use questions about how people exchange information, emphasize different details
 
 **Decision:** research route first; translate domains into action questions.
 
-- Will → how responsibility, initiative, authority, and decision pressure are carried;
+- Will → how people take responsibility, show initiative, exercise authority and handle pressure when making decisions.
 - Logic → how reasoning and explanations are developed;
 - Emotion → how feelings and emotional expression are handled;
 - Physics → how body, home, money, resources, and practical needs are cared for.
@@ -153,14 +150,14 @@ Lead with honesty, money, power, risk, promises, decision rights, accountability
 <!-- section:ai-boundary -->
 ## AI Boundary
 
-In Christian-facing Before We Build, AI may only support low-authority tasks:
+AI may only assist with the tasks below. People make the decisions.
 
 - summarize material the user has chosen to provide;
 - organize the user's own notes and questions;
 - suggest alternative questions or explanations for human review;
 - keep sources, caveats, and uncertainty visible.
 
-AI must never imitate another person, replace their participation or consent, predict a person or relationship, claim spiritual discernment, or issue a compatibility decision. It cannot determine character, safety, truthfulness, God's will, or future conduct from typological material.
+AI must never imitate another person or replace their participation or consent. It must never predict how a person or relationship will develop, claim spiritual discernment or decide whether people are compatible. Typological material cannot tell AI a person’s character, truthfulness or future conduct, whether a situation is safe or what God wills.
 
 <!-- section:page-routing-decisions -->
 ## Page-Routing Decisions

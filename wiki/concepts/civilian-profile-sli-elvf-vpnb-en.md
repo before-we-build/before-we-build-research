@@ -3,7 +3,7 @@ title: Civilian Career Case — SLI + ELVF + EPNF Hypothesis
 type: concept
 tags: [career, case-study, socionics, psychosophy, temporistics, research-hypothesis]
 created: 2026-04-25
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 translation_group: civilian-profile-sli-elvf-vpnb
 semantic_version: 3
@@ -31,12 +31,12 @@ English · [[civilian-profile-sli-elvf-vpnb-ru|Русский]] · [[civilian-pr
 <!-- section:case-status -->
 ## Case status
 
-This is an illustrative research case, not a career recommendation or a confirmed profile. `SLI + ELVF + EPNF` is the input hypothesis being examined. It does not establish a person’s type, competence, vocation, employability, or future success.
+We know one thing about the person’s career — they have worked in DevOps. In this illustrative case, `SLI + ELVF + EPNF` is a hypothesis to examine. The case gives no career advice and confirms no profile. The code cannot establish type, competence, vocation, employability or future success.
 
 <!-- section:observed-evidence -->
 ## Directly observed evidence
 
-The only career evidence supplied by the case is prior DevOps work. A real assessment would need concrete records: tasks completed, systems operated, incident responsibilities, feedback, learning history, constraints, and outcomes. Those observations must remain separate from any typological interpretation.
+An actual assessment would need records of tasks completed, systems operated and responsibilities during incidents. It would also need feedback, learning history, constraints and outcomes. Keep this evidence separate from any typological interpretation.
 
 <!-- section:model-questions -->
 ## Questions suggested by the models
@@ -54,7 +54,9 @@ For Socionics specifically, `SLI` is read as a compound hypothesis about eight a
 <!-- section:role-options -->
 ## Role options to investigate
 
-DevOps, site reliability, platform, cloud infrastructure, systems operations, security operations, and technical enablement are plausible comparison cases because they overlap with the reported experience. They are not ranked recommendations derived from type. Roles outside this list may fit better once skills, interests, access, health, compensation, location, and team context are observed.
+The reported experience overlaps with DevOps, site reliability, platform work, cloud infrastructure, systems operations, security operations and technical enablement. That makes these roles worth comparing. The list gives no type-based ranking or recommendations.
+
+Other roles may fit better once we know the person’s skills, interests, access to opportunities, health, pay, location and team context.
 
 <!-- section:alternative-explanations -->
 ## Alternative explanations
@@ -67,7 +69,7 @@ Any apparent preference for reliability, low-drama work, documentation, or incid
 - Which tasks produce consistently good outcomes, and under what conditions?
 - Which responsibilities are sustainable rather than merely familiar?
 - How does the person learn, collaborate, recover after incidents, and respond to feedback?
-- Are ownership, on-call expectations, compensation, psychological safety, and escalation paths acceptable?
+- Are the responsibilities, on-call duties, pay, psychological safety and ways of escalating problems acceptable?
 - Which prediction would distinguish the typological hypothesis from training or context?
 
 <!-- section:non-inferences -->

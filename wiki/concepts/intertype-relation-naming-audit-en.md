@@ -3,7 +3,7 @@ title: Intertype Relation Naming Audit
 type: concept
 tags: [intertype-relations, naming, methodology, socionics, psychosophy, temporistics, before-we-build]
 created: 2026-04-24
-updated: 2026-07-20
+updated: 2026-12-15
 sources: [wiki/relations/socionics-intertype-relations-en.md, wiki/relations/psychosophy-intertype-relations-en.md, wiki/relations/temporistics-intertype-relations-en.md, raw/psychosophy/psychosophy-relation-naming-sources.md, wiki/concepts/compatibility-level-boundaries-en.md]
 lang: en
 translation_group: intertype-relation-naming-audit
@@ -18,7 +18,11 @@ caveat_ids: []
 
 # Intertype Relation Naming Audit
 
-This page audits relation names across Socionics, Psychosophy, and Temporistics. The goal is to check whether relation names actually communicate the mechanism of the relation at the correct Before We Build level: tactical information modeling, operational action organization, or strategic temporal/existential framing.
+Can you tell from a relation’s name how the theory proposes it works? Before We Build checks this separately for each system.
+
+- **Socionics** asks how people model information at the tactical level.
+- **Psychosophy** asks how people organize action at the operational level.
+- **Temporistics** asks how people organize their experience of time and meaning at the strategic level.
 
 <!-- section:1-executive-summary -->
 ## 1. Executive Summary
@@ -230,10 +234,10 @@ Every relation entry should include:
 <!-- section:9-bottom-line -->
 ## 9. Bottom Line
 
-The current names are usable only if Before We Build separates **label**, **mechanism**, **level**, and **epistemic status**.
+Before We Build can use the current names only if each entry distinguishes four things. What is the **label**? What **mechanism** does it suggest? At which **level**? What is the **epistemic status** of the claim, or how well is it supported?
 
 - Socionics names are mostly traditional labels; keep them, but add tactical mechanism subtitles.
 - Psychosophy names are partly traditional and partly extended; keep classical Greek names with operational descriptors, and rename working labels toward mechanism clarity.
 - Temporistics names should remain explicit Before We Build reconstructions and should use strategic temporal/existential mechanism language.
 
-The safest rule is: relation names should explain what kind of latent-process interaction is hypothesized, not declare whether two people are destined to fit or fail.
+A relation name should tell readers how the proposed latent processes might interact. It should never suggest that two people are destined to succeed or fail together.

@@ -3,7 +3,7 @@ title: Test Result Reading Guide
 type: concept
 tags: [tests, typing, methodology, multilingual, guide]
 created: 2026-04-26
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources: [wiki/concepts/main-idea-en.md, wiki/concepts/compatibility-level-boundaries-en.md, wiki/concepts/typology-test-design-protocol-en.md]
 translation_group: test-result-reading-guide
@@ -20,17 +20,14 @@ caveat_ids: []
 
 Languages: **English** | [[test-result-reading-guide-ru|Русский]] | [[test-result-reading-guide-uk|Українська]]
 
-Use this page as a **reading guide**, not as proof of final typing. In Before We Build, a test result is a **pilot hypothesis** that still needs comparison with observation, self-description, and possible alternatives. See [[main-idea-en]] and [[compatibility-level-boundaries-en]].
+How should you read your test result? In Before We Build it is a **pilot hypothesis**. Compare it with what you observe, how you describe yourself and other possible explanations. This **reading guide** cannot confirm a final type. See [[main-idea-en]] and [[compatibility-level-boundaries-en]].
 
 The result concerns a proposed type pattern of perception and experience organization, not a personality type. A natural predisposition is only a further hypothesis. See [[typology-reconceptualization-en]].
 
 <!-- section:level-separation -->
 ## Level Separation
 
-The current architecture has four levels, but typology tests address only
-three of them. The value-moral foundation is not a type test and must be
-examined through stated commitments, observed conduct, consent and safety,
-and relevant worldview, domain, culture, power, and institutional context.
+Typology tests address only three of the four levels in the current framework. To examine the value-moral foundation, consider what people say they are committed to, how they act, whether they consent and whether they are safe. Take account of the relevant worldview, domain, culture, power relations and institutions. A type test cannot assess this foundation.
 
 Read each typological system only at its own level:
 
@@ -61,7 +58,7 @@ In practice, compare the Top-3 pages and ask which description best explains rep
 - **Moderate clarity** = usable working hypothesis, but still open to revision.
 - **High clarity** = stronger signal inside this test, but still not final typing.
 
-High clarity does **not** mean certainty. It only means the current test produced a cleaner internal pattern.
+High clarity means that the pattern within this test was easier to distinguish. It does **not** mean you can be certain of the result.
 
 <!-- section:individual-result-not-pair-compatibility -->
 ## An Individual Result Is Not Pair Compatibility

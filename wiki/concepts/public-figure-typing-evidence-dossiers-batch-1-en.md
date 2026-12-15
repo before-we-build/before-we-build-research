@@ -3,7 +3,7 @@ title: Initial Evidence Dossiers — Sannikov, Romaniuk, Bandura
 type: concept
 tags: [evidence-dossier, public-figures, baptist-audience, socionics, psychosophy, temporistics, en]
 created: 2026-06-21
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources:
   - wiki/concepts/public-figure-typing-evidence-protocol-en.md
@@ -32,7 +32,9 @@ caveat_ids: [no-retrospective-recalculation]
 <!-- section:status -->
 ## Status
 
-This is an initial register of sources and observations, not completed typing. It still lacks a sufficient corpus of full materials, blind coding, and independent agreement. The codes below are differentiating questions; they do not describe the essence of these people or support spiritual, moral, or staffing assessments.
+This register collects the first sources and observations. The proposed types are still open questions. We still lack enough full-length material, blind coding and agreement among independent reviewers.
+
+The codes show which possibilities researchers still need to distinguish. They cannot tell us who these people are or justify spiritual, moral or staffing assessments.
 
 <!-- section:ontology-supersession -->
 ## Ontology supersession notice
@@ -64,7 +66,11 @@ The Socionics candidates below were recorded before BWB separated evidence for a
 <!-- section:what-to-distinguish-next -->
 ### What to distinguish next
 
-Full lectures with Q&A, an interview about disagreement or choice, and argument excerpts from written work are needed. Questions: does he begin with conceptual classification or historical trajectory; support work organizationally or emotionally-pedagogically; organize history through meaning or meaning through history?
+Researchers need full lectures including audience questions and answers, an interview on disagreement or choice and passages that show how Sannikov argues in writing.
+
+- Does he start by classifying concepts or tracing historical developments?
+- Does he support the work primarily through organization or through teaching and emotional support?
+- Does a sense of meaning shape his account of history, or does history shape his account of meaning?
 
 <!-- section:mykola-romaniuk -->
 ## Mykola Romaniuk
@@ -83,7 +89,11 @@ Full lectures with Q&A, an interview about disagreement or choice, and argument 
 <!-- section:what-to-distinguish-next-2 -->
 ### What to distinguish next
 
-Full sermons on different topics, an interview, and spontaneous discussion of a decision are needed. Questions: does an argument proceed through conscience and relationships or categories; is a logical frame or pastoral attunement primary; does historical formation or broader meaning frame the account?
+Researchers need full sermons on different topics, an interview and a spontaneous discussion of a decision.
+
+- Does Romaniuk build his argument around conscience and relationships or around categories?
+- Which comes first, a logical framework or sensitivity to people's pastoral needs?
+- Does historical formation frame the account, or does a broader meaning guide it?
 
 <!-- section:ihor-bandura -->
 ## Ihor Bandura

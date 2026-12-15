@@ -3,7 +3,7 @@ title: Спецификация теста по темпористике
 type: concept
 tags: [methodology, psychometrics, typology-tests, temporistics, ru]
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-15
 lang: ru
 sources: [wiki/concepts/typology-test-design-protocol-ru.md, wiki/concepts/temporistics-model-ru.md, wiki/concepts/temporal-aspects-ru.md]
 translation_group: temporistics-test-specification
@@ -18,14 +18,14 @@ caveat_ids: []
 
 # Спецификация теста по темпористике
 
-Эта страница определяет первый черновой тест Before We Build по темпористике. В нём отделена подтверждаемая источниками структура темпористики от интерпретационного слоя Before We Build.
+Это первый черновик теста Before We Build по темпористике. Здесь отдельно описаны структура темпористики по источникам и то, как её понимает Before We Build.
 
 <!-- section:status -->
 ## Статус
 
 **Черновик / готов к экспертной рецензии, не валидирован.**
 
-Тест должен давать гипотезу о временной рамке, а не окончательное утверждение об идентичности или судьбе.
+Ожидаемый результат — гипотеза о временной рамке, то есть о том, как человек организует свой опыт времени. Тест не даёт окончательного ответа на вопросы об идентичности или судьбе.
 
 <!-- section:construct-frame -->
 ## Рамка конструкта

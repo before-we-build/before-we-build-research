@@ -3,7 +3,7 @@ title: Main Idea
 type: concept
 tags: [foundations, universal-core, four-level-architecture]
 created: 2026-04-26
-updated: 2026-11-25
+updated: 2026-12-15
 lang: en
 translation_group: main-idea
 semantic_version: 3
@@ -31,7 +31,14 @@ English · [[main-idea-ru|Русский]] · [[main-idea-uk|Українськ�
 
 Two people can want the same thing and still misunderstand each other. They might both agree to move, for example. Each may have a different idea of what they owe their relatives, what life will look like after the move, and how to prepare.
 
-Before We Build proposes taking these questions one at a time. What must we honour? Where are we going? How do we act together? How do we make sense of information? Start with what people actually do, the circumstances they face, whether they consent freely, and what happens. The project uses typologies to suggest preliminary explanations for the last three questions only.
+Before We Build suggests taking four questions in turn.
+
+- What commitments must we honour?
+- Where are we going?
+- How do we act together?
+- How do we make sense of information?
+
+Start with what people actually do, the circumstances they face, whether they consent freely, and what happens as a result. The project uses typologies to suggest tentative explanations only for the last three questions.
 
 <!-- section:definition-and-scope -->
 ## Four questions about a shared undertaking
@@ -48,7 +55,7 @@ Any two people can use this approach. Start by naming what you want to do togeth
 <!-- section:shared-example -->
 ## Back to the move
 
-One person helps an elderly relative. First, they need to talk about how that person can keep that commitment if they move.
+Suppose one of the two people planning to move helps an elderly relative. Their first question is how that help could continue after the move.
 
 Suppose they find a solution. They still need to understand how each pictures life in the new city. Then they need to agree who will look for housing and who will check the costs. After that, they should compare how each understood the risks. Answering one question does not answer the others.
 
@@ -62,7 +69,7 @@ Record what people say and choose, what deadlines they name, how they divide the
 
 A type in this project is a hypothesis about a recurring way of perceiving and organizing experience, not a personality type. An internal process might explain that pattern. We call such a process latent because we cannot observe it directly. Whether the predisposition has a natural basis is a separate question to test. Innateness has not been established.
 
-The project proposes Socionics, Psychosophy, and Temporistics as different models for investigating these processes. Linking them to the tactical, operational, and strategic levels is a project hypothesis, not a proven fact of psychology.
+The project proposes three models for studying these processes. It links Socionics to the tactical level, Psychosophy to the operational level, and Temporistics to the strategic level. These links remain research hypotheses. Psychology has yet to establish them.
 
 <!-- section:alternatives -->
 ## Other explanations to check

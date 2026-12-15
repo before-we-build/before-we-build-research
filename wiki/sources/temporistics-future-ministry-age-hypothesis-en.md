@@ -3,7 +3,7 @@ title: Future positions and the age of people served in church ministry
 type: source
 tags: [temporistics, future, church-ministry, intergenerational, research-hypothesis]
 created: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-15
 lang: en
 translation_group: temporistics-future-ministry-age-hypothesis
 semantic_version: 2
@@ -51,9 +51,11 @@ English · [[temporistics-future-ministry-age-hypothesis-ru|Русский]] · 
 <!-- section:in-90-seconds -->
 ## Summary in 90 seconds
 
-A user reported a pattern in church ministry: people provisionally described as first or fourth Future serve young people, while those described as second or third Future serve older adults. The proposed association is untested. The report supplies no counts, comparison groups, position-assessment procedure, or counterexamples.
+A user noticed a possible pattern in church ministry. In their account, people provisionally described as having first or fourth Future served young people. Those provisionally described as having second or third Future served older adults.
 
-This page preserves the question and nearby research. Its church context is one application of the universal Before We Build research core. It does not establish a pattern across churches or other kinds of helping.
+The association remains untested. The report gives no counts, comparison groups, method for assessing positions or counterexamples.
+
+This page sets out the question and reviews related research. Church ministry is one application of the broader Before We Build framework. This report cannot establish a pattern across churches or in other forms of help.
 
 A further working hypothesis asks whether ministry format helps explain the apparent age pattern.
 
@@ -84,12 +86,16 @@ No direct test of this typological association was located in the bounded search
 | [Drury, Hutchison & Abrams, 2016](https://doi.org/10.1111/bjso.12146) | Three correlational studies link positive intergenerational contact with attitudes toward older adults. Attitudes differ from actual service choices. |
 | [Lang & Carstensen, 2002](https://doi.org/10.1037/0882-7974.17.1.125) | Study of 480 adults: limited future horizons related to emotionally meaningful goals, including generativity. A longer horizon does not simply imply greater generativity. |
 
-Generativity concerns contributing to later generations. Access was limited to primary abstracts and indexed primary-text excerpts; full articles were not reviewed. The dated register records the limits for each source.
+Generativity means contributing to the lives of later generations.
+
+Only abstracts and indexed excerpts of the original studies were available for review. The dated register lists the limits for each source. No full articles were reviewed.
 
 <!-- section:source-limitations -->
 ## Limitations and rival explanations
 
-Relevant alternatives include the volunteer's age, children or grandchildren, family caregiving, training, previous contact, available roles, leadership assignments, community norms, and commitments of faith. Memorable examples and position assessments informed by ministry choice can create an apparent pattern. Familiarity with the archived recommendation could also influence choices.
+A volunteer’s role may reflect their age, whether they have children or grandchildren, family caregiving, training or previous contact. Other factors include which roles are available, what leaders assign, community norms and commitments of faith.
+
+Memorable cases can give the impression of a pattern. So can knowing a volunteer’s ministry when assessing their Future position. Familiarity with the archived recommendation might also influence their choice.
 
 <!-- section:bwb-accepts -->
 ## What BWB accepts
@@ -144,7 +150,7 @@ With adequate independent measures, a precise null or reversed association with 
 <!-- section:bwb-rejected-or-historical -->
 ## What BWB rejects
 
-Do not infer a position from ministry, assign ministry by position, or derive calling, gifts, maturity, ability, human worth, or compatibility from this report. The source's contact recommendation remains an attributed proposal.
+Do not use someone’s ministry to infer their Future position or their position to assign a ministry. This report cannot establish calling, gifts, maturity, ability, human worth or compatibility. The suggestion to seek contact remains the source author’s proposal.
 
 <!-- section:researcher-route -->
 ## Questions and researcher route

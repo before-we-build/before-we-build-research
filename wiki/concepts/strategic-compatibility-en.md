@@ -3,7 +3,7 @@ title: Strategic Compatibility
 type: concept
 tags: [compatibility, strategic, temporistics]
 created: 2026-08-30
-updated: 2026-09-06
+updated: 2026-12-15
 lang: en
 translation_group: strategic-compatibility
 semantic_version: 2
@@ -80,12 +80,12 @@ Temporistics may describe recurring differences that matter for shared direction
 <!-- section:alternatives -->
 ## Alternative explanations
 
-Age, migration history, theology, economic volatility, trauma, profession, and current opportunity can change temporal language without reflecting a stable process.
+How people talk about time can change with age, migration history, theology, economic instability, trauma, occupation or opportunities available now. Such changes need not reflect a stable underlying process.
 
 <!-- section:counterexamples -->
 ## Counterexamples
 
-Different preferred horizons can coexist when a pair negotiates the undertaking. Similar future language can conceal incompatible obligations or no workable action plan.
+Two people can prefer to plan for different lengths of time and still agree on a shared undertaking. They can also describe the future in similar terms while facing incompatible obligations or lacking a workable plan.
 
 <!-- section:falsification -->
 ## When to reconsider this explanation

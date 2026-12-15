@@ -3,7 +3,7 @@ title: Neural Correlates of Analysis and Synthesis Across Domains
 type: concept
 tags: [neuroscience, latent-processes, analysis, synthesis, decision-making, emotion-regulation, en]
 created: 2026-07-26
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources: [wiki/sources/neural-correlates-analysis-synthesis-2026-en.md, wiki/concepts/neuroscience-compatibility-bridges-en.md, wiki/concepts/operational-compatibility-en.md]
 translation_group: neural-correlates-analysis-synthesis
@@ -21,7 +21,9 @@ caveat_ids: []
 <!-- section:status-and-boundaries -->
 ## Status and boundaries
 
-This page is a cautious bridge between neuroscience literature and BWB's project hypotheses. It does not locate “analysis,” “synthesis,” or a typological aspect in one brain region, and it does not infer type from neuroimaging. The fMRI BOLD signal indirectly reflects blood-flow changes; it is not a photograph of thought, ability, or energy expenditure.
+How far can neuroscience take us in examining BWB's hypotheses? The studies discussed here do not locate “analysis,” “synthesis,” or a typological aspect in a single brain region. We cannot infer a person's type from a brain scan.
+
+In functional magnetic resonance imaging (fMRI), the BOLD signal indirectly reflects changes in blood flow. It does not directly show a thought, an ability or how much energy someone expends.
 
 The working sequence is: task → distributed network of operations → behavioural and, when appropriate, physiological measures. Reverse inference from regional activation to a particular mental process remains uncertain.
 
@@ -49,7 +51,14 @@ Abbreviations and detailed study attribution are provided in [[neural-correlates
 <!-- section:temporal-experience-and-forms-of-inference -->
 ## Temporal experience and forms of inference
 
-Laboratory deduction often involves frontoparietal networks; rule discovery is studied as one analogue of induction. Causal reasoning relies on dynamic coordination between frontoparietal executive networks (rule-based deduction and constraint checking) and midline/hippocampal default networks (retrieving episodic precedents, mental time travel, and counterfactual simulation). Autobiographical memory and imagining future episodes share part of this core network. Abduction operates retrospectively by drawing on past memory traces to evaluate plausible causes of present outcomes.
+Laboratory tasks involving deduction often engage frontoparietal networks. Researchers study rule discovery as one analogue of induction.
+
+Reasoning about causes depends on dynamic coordination between two sets of networks.
+
+- Frontoparietal executive networks support deduction from rules and checks on constraints.
+- Midline and hippocampal default networks help people recall earlier episodes, move through time in imagination and simulate how events might have unfolded differently (counterfactual simulation).
+
+Remembering one's own past and imagining future episodes draw on part of the same core network. In retrospective abduction, people use traces of past experience to assess plausible causes of what they observe now.
 
 These findings do not establish a neurobiology of Temporistics. A narrower hypothesis is that Temporistics scale results *might* be compared with behaviour in tasks such as:
 
@@ -72,7 +81,7 @@ These are research directions, not a physiology of compatibility:
 |---|---|---|---|
 | strategic / Temporistics | memory, imagining future episodes, narrative | build several scenarios and update direction | “matching brain activity means a shared path” |
 | operational / Psychosophy | task control, value, effort, interoception | distribute load and revisit a decision | “a PFC or HRV measure means a good pair” |
-| tactical / Socionics | attention, language, mentalizing, turn-taking | listen, clarify, and repair misunderstanding | “inter-brain synchrony means understanding” |
+| tactical / Socionics | attention, language, mentalizing, turn-taking | listen, clarify, and clear up misunderstandings | “inter-brain synchrony means understanding” |
 
 The value-moral foundation cannot be inferred from physiology. Sleep, pain, illness, hunger, stress, and material pressure may affect the processes discussed by all three typological submodels and often provide a simpler explanation.
 

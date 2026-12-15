@@ -3,7 +3,7 @@ title: Extended Research Glossary
 type: concept
 tags: [glossary, research, disambiguation]
 created: 2026-04-24
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 translation_group: glossary-extended
 semantic_version: 4
@@ -25,7 +25,7 @@ English · [[glossary-extended-ru|Русский]] · [[glossary-extended-uk|У�
 <!-- section:in-90-seconds -->
 ## In 90 seconds
 
-These terms are easy to read in more than one way. Active pages should qualify the intended meaning at first use.
+These terms have several meanings. On active pages, explain which meaning you intend the first time you use a term.
 
 <!-- section:definition-and-scope -->
 ## Model, function, aspect, and position
@@ -34,7 +34,7 @@ These terms are easy to read in more than one way. Active pages should qualify t
 
 **Function** may mean a proposed psychic function, mathematical mapping, or software operation. Name the discipline.
 
-**Aspect** is a system-specific dimension in a source typology. In the BWB Socionics reconstruction it is a proposed content-operation pair; aspects with similar names across systems are not automatically equivalent.
+An **aspect** is a dimension defined within a particular typology. In its reconstruction of Socionics, BWB proposes pairing the content of an aspect with its operation. Similar names across systems do not establish that two aspects are equivalent.
 
 **Position** is a location in a type structure. In Model A it is kept distinct from the aspect and interpreted as a proposed use mode. Any cognitive interpretation assigned by BWB must be labelled a project hypothesis rather than a canonical alias.
 
@@ -46,39 +46,39 @@ These terms are easy to read in more than one way. Active pages should qualify t
 <!-- section:observations -->
 ## Construct and measurement
 
-**Construct** — a deliberately defined concept intended for description or measurement.
+**Construct** is a concept a researcher defines to describe or measure a phenomenon.
 
-**Operationalization** — rules connecting a construct to tasks, items, indicators, coding, or outcomes.
+**Operationalization** links that concept to observations. Which tasks or questions will we use? Which indicators and outcomes will we record, and how will we code them?
 
-**Scale score** — an instrument output calculated according to a declared scoring key; it is not automatically the construct itself.
+**Scale score** is the result of applying a stated scoring key. A score alone cannot tell us whether we measured the intended construct.
 
-**Measurement error** — variation due to the instrument or procedure rather than the intended construct.
+**Measurement error** is the variation in results that comes from the instrument or the measurement procedure itself.
 
 <!-- section:hypotheses -->
 ## Reliability and validity
 
-**Reliability** — consistency under specified conditions; it does not establish that the intended construct is measured.
+**Reliability** asks how consistent results are under specified conditions. A measure can consistently capture the wrong thing.
 
-**Content validity** — whether items adequately represent the construct domain.
+**Content validity** asks whether the items adequately cover what we want to measure.
 
-**Convergent validity** — expected association with relevant measures.
+**Convergent validity** asks whether the results relate to other relevant measures in the expected way.
 
-**Discriminant validity** — empirical distinction from rival constructs.
+**Discriminant validity** asks whether the data distinguish the intended construct from competing ones.
 
-**Predictive validity** — performance on a prespecified future outcome.
+**Predictive validity** asks how well the measure predicts a specific future outcome chosen in advance.
 
 <!-- section:alternatives -->
 ## Model alternatives and how to compare them
 
-Before preferring a typological explanation, compare it with role, learned skill, language, culture, health, stress, response style, and a simpler established construct. The following terms describe tests that can distinguish competing models:
+Before choosing a typological explanation, consider other possibilities. Could the result reflect a role, a learned skill, language, culture, health, stress or a habit of answering questions a certain way? Compare the hypothesis with a simpler established construct as well.
 
-**Measurement invariance** — evidence that measurement behaves comparably across groups or occasions.
+**Measurement invariance** asks whether the measure works comparably across groups or over time.
 
-**Calibration** — agreement between predicted uncertainty or probability and observed frequency; discrimination alone is insufficient.
+**Calibration** asks whether predicted probabilities or uncertainty agree with observed frequencies. The ability to tell cases apart is insufficient.
 
-**Incremental validity** — improvement beyond a simpler or already established model.
+**Incremental validity** asks what the new model adds to what a simpler or established model already explains or predicts.
 
-**Replication** — a new test of a claim under declared conditions, not reuse of the development data.
+**Replication** requires a fresh test of the claim under stated conditions, using data beyond those used in development.
 
 <!-- section:non-inferences -->
 ## Inference and uncertainty
@@ -98,12 +98,12 @@ Before preferring a typological explanation, compare it with role, learned skill
 
 **Raw source** — preserved input material, not an endorsed BWB conclusion.
 
-**Source attribution** — a claim about what a source says, distinct from project acceptance.
+**Source attribution** tells us what a source says. It does not imply that BWB accepts the claim.
 
 **Normative source** — an authority or framework used to determine what ought to govern an application.
 
 - What exactly does the source claim, and what evidence does it report?
-- Is the current sentence source attribution or BWB acceptance?
+- Does this sentence report what a source says or state what BWB accepts?
 - Which rival construct or contextual explanation has been tested?
 - Which explicit normative source governs what ought to be done in this application?
 

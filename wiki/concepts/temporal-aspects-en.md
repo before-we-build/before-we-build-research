@@ -3,7 +3,7 @@ title: Temporal Aspects
 type: concept
 tags: [temporistics, aspects]
 created: 2026-04-15
-updated: 2026-09-02
+updated: 2026-12-15
 sources: [raw/temporistics, wiki/sources/neural-correlates-analysis-synthesis-2026-en.md]
 lang: en
 translation_group: temporal-aspects
@@ -21,7 +21,7 @@ caveat_ids: []
 <!-- section:overview -->
 ## Overview
 
-Temporistics uses four aspects representing different orientations in time.
+Temporistics distinguishes four ways of relating to time. It calls them the aspects of Past, Present, Future and Eternity.
 
 <!-- section:the-four-aspects -->
 ## The Four Aspects
@@ -36,7 +36,7 @@ Temporistics uses four aspects representing different orientations in time.
 <!-- section:past-vs-eternity-distinction -->
 ## Distinguishing Past and Eternity: Causality vs Meaning-Making
 
-It is critically important not to conflate retrospective causal analysis (Past) with meaning-making processes (Eternity):
+Looking back to ask what caused an event is retrospective causal analysis (Past). Asking what gives it meaning is a different process, meaning-making (Eternity). Keep these questions separate.
 
 | Criterion | Past ($P$) — Causal Reasoning | Eternity ($E$) — Meaning-Making / Sense-Making |
 |---|---|---|
@@ -74,7 +74,7 @@ See [[neural-correlates-analysis-synthesis-2026-en]] for the complete neuroimagi
 <!-- section:eternity-oriented-wishes -->
 ## Eternity-Oriented Wishes
 
-Use Eternity-oriented wishes when the intent is to support a person's relationship with meaning, meaning-making processes, purpose, values, or existential continuity. These formulations should not imply that Eternity position determines a person's social rank or human worth.
+Wishes about Eternity can support a person as they seek and make meaning, reflect on purpose and values or consider what gives their life continuity. Avoid implying that their Eternity position determines social rank or human worth.
 
 Good wishes for the Eternity aspect name the person's right to meaning-making and meaning without forcing a fixed doctrine:
 

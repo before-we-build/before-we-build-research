@@ -3,7 +3,7 @@ title: Typology Notation Registry
 type: concept
 tags: [typology, psychosophy, temporistics, socionics, nomenclature]
 created: 2026-08-27
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources: [raw/temporistics/types.md, protocols/public-figure-typologist.md]
 translation_group: canonical-typology-registry
@@ -18,7 +18,9 @@ caveat_ids: []
 
 # Typology Notation Registry
 
-This document standardizes codes and explicitly attributed aliases. It does not declare the typologies scientifically validated, describe a person's character, or assign cognitive processes to positions. An alias is a historical label from a source tradition, not a claim that a person resembles its namesake.
+Use this registry to check how to write a code and which tradition supplied its alias. An alias is a historical name for the code. It says nothing about whether someone resembles the person behind the name.
+
+The registry makes no claim that the typologies are scientifically valid. It neither describes character nor assigns cognitive processes to positions.
 
 <!-- section:1-psychosophy-formulas-and-afanasyev-tradition-aliases -->
 ## 1. Psychosophy formulas and Afanasyev-tradition aliases
@@ -113,4 +115,4 @@ Aušra Augustinavičiūtė aliases and Viktor Gulenko role names are listed sepa
 
 1. Give the code first and then the attributed alias: `ФВЛЭ — “Гёте”`.
 2. Author-created metaphors or descriptions do not replace the registered alias.
-3. Any characteristic following the code requires separate evidence and hypothesis status; it does not become a canonical part of the type.
+3. If you add a characteristic after the code, cite separate evidence and label it as a hypothesis. It remains outside the canonical definition of the type.

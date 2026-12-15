@@ -3,7 +3,7 @@ title: How Many Profile and Relation Combinations Do Three Typologies Produce?
 type: concept
 tags: [socionics, psychosophy, temporistics, intertype-relations, combinatorics, research-hypothesis]
 created: 2026-07-28
-updated: 2026-11-29
+updated: 2026-12-15
 lang: en
 sources: [wiki/relations/socionics-intertype-relations-en.md, wiki/relations/psychosophy-intertype-relations-en.md, wiki/relations/temporistics-intertype-relations-en.md]
 translation_group: composite-intertype-combinatorics
@@ -23,7 +23,9 @@ English · [[composite-intertype-combinatorics-ru|Русский]] · [[composit
 <!-- section:status -->
 ## Status
 
-How many “relationship types” do you get if you combine Socionics, Psychosophy, and Temporistics? In real life, **no proven relationship types at all**. Before We Build does not claim there are millions of verified kinds of marriage or friendship. Across the counts compared here, plain arithmetic over paper codes yields anywhere from **8,064** to **84,934,656** entries depending on what is counted. And **9,216** appears twice for two different mathematical objects.
+How many “relationship types” do we get by combining Socionics, Psychosophy, and Temporistics? **The arithmetic alone establishes none.** It cannot verify millions of kinds of marriage or friendship.
+
+Depending on what we count, the codes give us between **8,064** and **84,934,656** entries. The total **9,216** even comes up twice, once for individual profiles and once for patterns between profiles.
 
 Before We Build uses four levels, yet only three enter this count. The **value-moral foundation** comes first (commitments, conduct, consent, and safety). It has no typological code and never enters the multiplication. On the other three levels, the project tests typologies as working hypotheses: Temporistics asks about time and direction, Psychosophy about organizing action, and Socionics about handling information. Both these mappings and all type assignments remain hypotheses, not predictions of marriage or real outcomes.
 
@@ -103,6 +105,8 @@ Before We Build separates five steps of inference: (1) the whole person and live
 
 Why not ask software to write 9,216 or 85 million compatibility essays and call it done? Because writing a plausible story for every cell is storytelling, not verification. Even testing all `84,934,656` cells with just 30 couples each would require roughly **2.55 billion tracked couples**. We would hit that wall long before knowing whether individual typing is reliable.
 
-Instead, the count serves as a realistic map that marks dead ends early. Rather than writing exhaustive narrative descriptions, researchers should pre-specify target mechanisms and outcomes and test them on samples. They should check whether each level adds information beyond simpler contextual explanations such as stress, communication skills, or role division. Hypotheses that fail are discarded. In practice, composite codes may organize case records, yet they must never become numerical ratings or verdicts about a pair.
+These totals show why an exhaustive catalogue of descriptions is impractical. Researchers should specify the proposed mechanisms and outcomes in advance and test them in samples. Does each level add information beyond simpler explanations such as stress, communication skills, or how people divide roles? Discard hypotheses that fail the tests.
+
+In practice, composite codes can help organize case records. Never use them to rate a pair numerically or issue a verdict about them.
 
 **Where to go next:** read how to [[adequate-compromise-relations-all-typologies-en|turn relation labels into real-life checks]], how to [[compatibility-level-boundaries-en|keep compatibility levels distinct]], and the [[compatibility-measurement-roadmap-en|compatibility measurement roadmap]].

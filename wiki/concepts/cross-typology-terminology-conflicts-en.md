@@ -3,7 +3,7 @@ title: Cross-Typology Terminology Conflicts
 type: concept
 tags: [typology, terminology, conflict, ambiguity, mapping]
 created: 2026-04-16
-updated: 2026-04-16
+updated: 2026-12-15
 sources: []
 lang: en
 translation_group: cross-typology-terminology-conflicts
@@ -18,12 +18,12 @@ caveat_ids: []
 
 # Cross-Typology Terminology Conflicts
 
-> **Status:** Active research — This document catalogs terms that have different meanings across typological systems. Using these terms requires explicit qualification.
+> **Research in progress.** The same term can have different meanings across typologies. Always name the system you mean.
 
 <!-- section:rationale -->
 ## Rationale
 
-Different typological systems developed independently, often using the same words for different constructs. This creates confusion when mapping between systems or building unified models. This document identifies critical conflicts and provides disambiguation rules.
+Typologies developed independently. When we compare them or build a combined model, a familiar word can hide a difference in what each theory describes. The examples below show where confusion is most likely and how to distinguish the meanings.
 
 ---
 
@@ -41,7 +41,7 @@ Different typological systems developed independently, often using the same word
 | **MBTI** | Dichotomy | E vs I directional preference | Simplified Jung |
 | **Socionics** | Type attitude + element polarity | Type-level E/I exists, and i/e also marks information elements | Mixed: type-level and element-level |
 
-**Key Insight:** These are NOT the same construct. "Extraversion" in Eysenck refers to biological arousal, while in Jung it refers to psychic energy direction. Both are labeled "E" but have different theoretical foundations.
+**What does E mean?** Eysenck links extraversion to biological arousal. Jung links it to the direction of psychic energy. The letter is the same, but the two theories describe different constructs.
 
 **Disambiguation Rule:**
 - Always specify: "Jungian extraversion", "Eysenckian extraversion", "Big Five Extraversion"

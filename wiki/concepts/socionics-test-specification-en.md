@@ -3,7 +3,7 @@ title: Socionics Test Specification
 type: concept
 tags: [methodology, psychometrics, typology-tests, socionics, model-a, en]
 created: 2026-04-25
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 translation_group: socionics-test-specification
 semantic_version: 2
@@ -29,7 +29,7 @@ English · [[socionics-test-specification-ru|Русский]] · [[socionics-tes
 <!-- section:status -->
 ## Status
 
-**Research design / not validated and not ready for individual verdicts.** The instrument reports evidence about proposed operations and position modes. It does not reveal a true type.
+**This research design has not been validated and is not ready for individual judgments.** The instrument reports evidence about proposed operations and ways of using them in Model A positions. It cannot reveal a person's true type.
 
 <!-- section:construct-frame -->
 ## Construct frame
@@ -82,7 +82,7 @@ Each family needs matched difficulty, equivalent information access, counterbala
 <!-- section:auxiliary-self-report -->
 ## Auxiliary self-report
 
-Self-report may ask about perceived effort, preference, support, and familiarity after behavioral tasks. It cannot serve as the primary aspect measure because identity, prestige, prior typing knowledge, role, and memory can imitate the target. Observer reports and interviews are also auxiliary.
+After the behavioral tasks, participants can report how much effort they felt they made, what they preferred, what support they had and how familiar the tasks were. Identity, prestige, prior knowledge of typing, role and memory can all produce similar reports. Self-report therefore cannot be the primary measure of an aspect. Observer reports and interviews also play a supporting role.
 
 <!-- section:output-contract -->
 ## Public output contract

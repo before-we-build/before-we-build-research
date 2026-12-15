@@ -1,14 +1,14 @@
 ---
-title: Community Source Analysis: idealist.ru (Socionics)
+title: Анализ материалов сообщества — idealist.ru (соционика)
 type: source
 tags: [socionics, community-source, tactical-level, raw-ingestion]
 created: 2026-08-04
-updated: 2026-08-04
+updated: 2026-12-15
 sources: [raw/socionics/community-sources/idealist_ru]
 lang: ru
 translation_group: community-socionics-idealist
-semantic_version: 1
-reviewed_semantic_version: 1
+semantic_version: 2
+reviewed_semantic_version: 2
 document_status: active
 page_role: source-summary
 claim_status: [source-attribution]
@@ -16,42 +16,44 @@ claims: []
 caveat_ids: []
 ---
 
-# Community Source Ingestion: `idealist.ru`
+# Архивные материалы сайта `idealist.ru`
 
-> **Typology Domain:** Socionics
-> **Compatibility Level:** Tactical
-> **Process Model / Frame:** Information frame (Information metabolism)
-> **Total Processed Snapshots:** 6
+> **Область** — соционика
+> **Уровень совместимости** — тактический
+> **Модель процесса** — информационный фрейм (информационный метаболизм)
+> **Обработано снимков** — 6
 
 ---
 
 <!-- section:epistemological-and-provenance-summary -->
-## Epistemological & Provenance Summary
+## Что удалось проверить
 
-This wiki source page synthesizes qualitative observations, aspect phenomenology, and community discussion threads extracted from archived web snapshots of **idealist.ru**. All observations below are classified as community-derived hypotheses or phenomenological self-reports, not scientifically validated psychometric measurements.
+**В шести сохранённых снимках нам не удалось подтвердить обсуждения соционики.** На четырёх снимках 2011 года сохранилась одна и та же страница о выставочных стендах. Ещё в одном снимке того же года текст повреждён. Заголовок страницы 2003 года — «Idea List. Наука бизнесу и бизнес науке».
 
-| Insight / Phenomenon | Epistemic Status | Aspect / Function | Community Context & Source Snapshot |
-| :--- | :--- | :--- | :--- |
-| Snapshot `20110427110704` (idealist.ru/?src=/v_object/105/pic1.jpg&...) | `phenomenological-observation` | General phenomenology | [Snapshot `20110427110704`](file:////Users/oprotsenko/projects/self-education/before-we-build-research/raw/socionics/community-sources/idealist_ru/20110427110704_idealist_ru__src__v_object_105_pic1_jpg_w_110_h_60.json) |
-| Snapshot `20110427110605` (idealist.ru/?src=/v_object/106/pic1.jpg&...) | `phenomenological-observation` | General phenomenology | [Snapshot `20110427110605`](file:////Users/oprotsenko/projects/self-education/before-we-build-research/raw/socionics/community-sources/idealist_ru/20110427110605_idealist_ru__src__v_object_106_pic1_jpg_w_110_h_60.json) |
-| Snapshot `20110427110605` (idealist.ru/?src=/v_object/110/pic1.jpg&...) | `community-hypothesis` | General phenomenology | [Snapshot `20110427110605`](file:////Users/oprotsenko/projects/self-education/before-we-build-research/raw/socionics/community-sources/idealist_ru/20110427110605_idealist_ru__src__v_object_110_pic1_jpg_w_110_h_60.json) |
-| Snapshot `20110427110603` (idealist.ru/?src=/v_object/107/pic1.jpg&...) | `phenomenological-observation` | General phenomenology | [Snapshot `20110427110603`](file:////Users/oprotsenko/projects/self-education/before-we-build-research/raw/socionics/community-sources/idealist_ru/20110427110603_idealist_ru__src__v_object_107_pic1_jpg_w_110_h_60.json) |
-| Snapshot `20110427110706` (idealist.ru/?src=/v_object/104/pic1.jpg&...) | `phenomenological-observation` | General phenomenology | [Snapshot `20110427110706`](file:////Users/oprotsenko/projects/self-education/before-we-build-research/raw/socionics/community-sources/idealist_ru/20110427110706_idealist_ru__src__v_object_104_pic1_jpg_w_110_h_60.json) |
-| Snapshot `20030221014149` (www.idealist.ru:80/...) | `community-hypothesis` | General phenomenology | [Snapshot `20030221014149`](file:////Users/oprotsenko/projects/self-education/before-we-build-research/raw/socionics/community-sources/idealist_ru/20030221014149_www_idealist_ru_80_.json) |
+Прежний обзор приписал сайту **idealist.ru** описания переживаний, наблюдения и обсуждения участников сообщества. Таблица показывает, как авторы обзора классифицировали эти материалы. Метки не подтверждают ни происхождение самоотчётов, ни валидность психометрических измерений. Некоторые адреса ведут к сервису выдачи изображений, поэтому контекст ограничен.
 
----
+Снимки хранятся в `raw/socionics/community-sources/idealist_ru/`.
+
+| Архивный снимок | Категория в прежнем обзоре | Аспект или функция | Исходный файл |
+|---|---|---|---|
+| Снимок `20110427110704` (idealist.ru/?src=/v_object/105/pic1.jpg&...) | `phenomenological-observation` | Общая феноменология | [Снимок `20110427110704`](https://github.com/before-we-build/before-we-build-research/blob/main/raw/socionics/community-sources/idealist_ru/20110427110704_idealist_ru__src__v_object_105_pic1_jpg_w_110_h_60.json) |
+| Снимок `20110427110605` (idealist.ru/?src=/v_object/106/pic1.jpg&...) | `phenomenological-observation` | Общая феноменология | [Снимок `20110427110605`](https://github.com/before-we-build/before-we-build-research/blob/main/raw/socionics/community-sources/idealist_ru/20110427110605_idealist_ru__src__v_object_106_pic1_jpg_w_110_h_60.json) |
+| Снимок `20110427110605` (idealist.ru/?src=/v_object/110/pic1.jpg&...) | `community-hypothesis` | Общая феноменология | [Снимок `20110427110605`](https://github.com/before-we-build/before-we-build-research/blob/main/raw/socionics/community-sources/idealist_ru/20110427110605_idealist_ru__src__v_object_110_pic1_jpg_w_110_h_60.json) |
+| Снимок `20110427110603` (idealist.ru/?src=/v_object/107/pic1.jpg&...) | `phenomenological-observation` | Общая феноменология | [Снимок `20110427110603`](https://github.com/before-we-build/before-we-build-research/blob/main/raw/socionics/community-sources/idealist_ru/20110427110603_idealist_ru__src__v_object_107_pic1_jpg_w_110_h_60.json) |
+| Снимок `20110427110706` (idealist.ru/?src=/v_object/104/pic1.jpg&...) | `phenomenological-observation` | Общая феноменология | [Снимок `20110427110706`](https://github.com/before-we-build/before-we-build-research/blob/main/raw/socionics/community-sources/idealist_ru/20110427110706_idealist_ru__src__v_object_104_pic1_jpg_w_110_h_60.json) |
+| Снимок `20030221014149` (www.idealist.ru:80/...) | `community-hypothesis` | Общая феноменология | [Снимок `20030221014149`](https://github.com/before-we-build/before-we-build-research/blob/main/raw/socionics/community-sources/idealist_ru/20030221014149_www_idealist_ru_80_.json) |
 
 <!-- section:qualitative-synthesis-and-theoretical-notes -->
-## Qualitative Synthesis & Theoretical Notes
+## Как прежний обзор толковал материал
 
 <!-- section:key-aspect-processing-findings -->
-### Key Aspect Processing Findings
-- **Phenomenological Variability**: Community reports demonstrate high individual variation in functional accentuations and 3rd/4th position coping mechanisms.
-- **Intertype Friction Vectors**: Discussion threads highlight operational and strategic misalignments as primary drivers of long-term partnership friction.
+### Гипотезы из прежнего обзора
+- **Индивидуальные различия.** Прежний обзор предполагает, что люди по-разному описывают особо выраженные функции и то, как они справляются с трудностями, которые связывают с 3-й и 4-й позициями.
+- **Длительное напряжение.** В прежнем обзоре часть затяжных разногласий связывали с различиями на операционном и стратегическом уровнях. Эта интерпретация не доказывает, что соционика позволяет предсказывать происходящее на этих уровнях.
 
 <!-- section:integration-into-the-before-we-build-ontology -->
-## Integration into Before We Build Ontology
-Community insights from this source are cross-referenced across theoretical concept pages in `wiki/concepts/` and entity aspect pages in `wiki/entities/` as empirical case hypotheses.
+## Как пользоваться этим материалом в Before We Build
+Использовать материал можно только для изучения истории утверждений, формулировки гипотез и подготовки вопросов. Он не подтверждает эмпирические случаи, распространённость, валидность признаков типа или причинное влияние типологических отношений.
 
 <!-- section:source-assessment -->
 ## Оценка источника
@@ -59,27 +61,27 @@ Community insights from this source are cross-referenced across theoretical conc
 <!-- section:source-claims -->
 ### Что утверждает источник
 
-Источник сообщества предлагает ориентированную на Idealist соционическую интерпретацию и передаёт описания информационных приоритетов и взаимодействия участниками.
+Прежний обзор приписывает сообществу Idealist определённое толкование соционики. В нём говорится о том, какую информацию участники считали важной и как описывали взаимодействие друг с другом.
 
 <!-- section:source-evidence -->
 ### Какие данные или свидетельства приведены
 
-Свидетельства состоят из атрибутированной дискуссии сообщества и самоотчётов, а не контролируемых наблюдений или репрезентативной выборки.
+Обзор ссылается на дискуссии и самоотчёты. Их происхождение не подтверждено. В обзоре нет ни контролируемых наблюдений, ни репрезентативной выборки.
 
 <!-- section:source-limitations -->
 ### Ограничения
 
-Самоотбор, самотипирование, общий жаргон, модерация и ретроспективная интерпретация ограничивают обобщение.
+Самоотбор, самостоятельное определение типа, общий жаргон, модерация и толкование событий задним числом могут мешать обобщению даже при подтверждённом источнике.
 
 <!-- section:bwb-accepts -->
 ### Что принимает BWB
 
-BWB принимает материал как язык сообщества и источник вопросов для будущих интервью.
+Формулировки прежнего обзора могут подсказать вопросы для интервью. Пока источник не подтверждён, их нельзя приписывать участникам сообщества.
 
 <!-- section:bwb-contested -->
 ### Что остаётся спорным или открытым
 
-Обобщаемость паттернов, их различительная способность и связь с предполагаемым механизмом остаются спорными.
+Встречаются ли эти закономерности в других условиях? Можно ли по ним различать типы? Объясняет ли их предполагаемый механизм? Все три вопроса остаются открытыми.
 
 <!-- section:bwb-rejected-or-historical -->
 ### Что отвергнуто или хранится только исторически

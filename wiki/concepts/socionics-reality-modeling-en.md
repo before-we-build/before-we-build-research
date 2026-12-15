@@ -3,7 +3,7 @@ title: Socionics as a Hypothesis of Latent Reality Modeling
 type: concept
 tags: [socionics, latent-process, reality-modeling, information-aspects, model-a, en]
 created: 2026-08-30
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 translation_group: socionics-reality-modeling
 semantic_version: 1
@@ -33,12 +33,23 @@ English · [[socionics-reality-modeling-ru|Русский]] · [[socionics-reali
 <!-- section:in-90-seconds -->
 ## In 90 seconds
 
-Before We Build treats a Socionics aspect as a proposed pairing of a class of distinctions in reality with an operation that selects, compresses, organizes, and updates a partial representation of one shared world. The chain is: **reality → aspectual selection → partial representation → inference or prediction → feedback → update**. This is a central research hypothesis, not a historical definition, discovered brain module, or innate ability.
+How can people form different partial representations of the same world? Before We Build proposes that each Socionics aspect links a class of distinctions in reality to an operation that selects, compresses, organizes and updates information in a partial representation.
+
+**reality → aspectual selection → partial representation → inference or prediction → feedback → update**
+
+This sequence expresses a central research hypothesis. It does not give a historical definition or identify a brain module or an innate ability.
 
 <!-- section:definition-and-scope -->
 ## Definition and scope
 
-Four layers must remain separate: **aspectual content** is what distinctions are preserved; **aspectual operation** is how they are organized; **Model A position mode** is the hypothesized way that operation is used; an **observable trace** is what a task or interaction actually records. A type code combines aspect and position hypotheses. It does not describe the whole person.
+Keep four questions separate.
+
+- **Aspectual content** — Which distinctions does the representation preserve?
+- **Aspectual operation** — How does it organize them?
+- **Model A position mode** — How might someone use that operation?
+- **Observable trace** — What did the task or interaction actually record?
+
+A type code combines hypotheses about aspects and positions. It cannot describe the whole person.
 
 <!-- section:shared-example -->
 ## Shared example

@@ -3,7 +3,7 @@ title: AI in Psychologist's Toolkit — Psypilot Case Study
 type: source
 tags: [research, clinical, psychology, AI-tools, copilot, ethics]
 created: 2026-04-15
-updated: 2026-08-30
+updated: 2026-12-15
 sources: [Frontiers in Psychology, doi:10.3389/fpsyg.2026.1775464]
 lang: en
 translation_group: psypilot-ai-psychologist-toolkit
@@ -27,14 +27,14 @@ caveat_ids: []
 <!-- section:the-strategic-choice -->
 ## The Strategic Choice
 
-Psychology faces a choice between:
-1. **Substitutive AI** — AI fully automates therapeutic tasks
-2. **Copilot AI** — AI augments psychologist's capabilities
+The authors distinguish two ways AI can take part in psychological care.
+1. **Substitutive AI** fully automates therapeutic tasks.
+2. **Copilot AI** helps a psychologist carry them out.
 
 <!-- section:psypilot-the-copilot-model -->
 ## Psypilot: The Copilot Model
 
-AI-powered clinical assistance platform for **Precision Mental Health**
+The authors present Psypilot as an AI platform that supports clinical work in **Precision Mental Health**.
 
 **What It Does**
 - Assessment support
@@ -56,7 +56,7 @@ AI-powered clinical assistance platform for **Precision Mental Health**
 ### The Copilot Principle
 > "Framing AI as workflow-embedded decision support rather than autonomous care"
 
-This applies directly to dating/relationships:
+BWB applies this principle to dating and relationships.
 - AI suggests, human decides
 - AI summarizes and organizes, human verifies
 - AI suggests questions, human interprets and decides what to discuss
@@ -108,12 +108,12 @@ This applies directly to dating/relationships:
 <!-- section:source-claims -->
 ### What the Source Claims
 
-The Psypilot paper argues for an AI copilot that assists a qualified human professional with summarization and workflow rather than acting as an autonomous clinician.
+The authors propose using AI to help qualified professionals summarize information and organize their work. The professional retains responsibility for clinical decisions.
 
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-The page reports the paper's architecture, risk framing, and evaluation claims; it does not establish clinical effectiveness or safety for BWB users.
+This page describes the system, the risks the authors identify, and what they say their evaluation shows. It does not establish clinical effectiveness or safety for BWB users.
 
 <!-- section:source-limitations -->
 ### Limitations
@@ -123,7 +123,7 @@ The study context, tasks, model version, evaluator design, and professional over
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
 
-BWB accepts the weak-assistant principle: organize material, summarize with provenance, and help formulate questions while a human remains responsible.
+BWB gives the assistant a limited role. It can organize material, identify the sources behind a summary, and help draft questions. A human remains responsible.
 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open

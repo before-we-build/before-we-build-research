@@ -3,7 +3,7 @@ title: Typologies as Supporting Tools
 type: concept
 tags: [typology, christianity, application, methodology, caveats]
 created: 2026-04-26
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 translation_group: typologies-as-supporting-tools
 semantic_version: 4
@@ -29,7 +29,9 @@ English · [[typologies-as-supporting-tools-ru|Русский]] · [[typologies-
 <!-- section:in-90-seconds -->
 ## In 90 seconds
 
-In the Christian application, typologies are optional question-generating tools. They may help name recurring differences in temporal direction, joint action, or information exchange. They are not spiritual diagnoses, portraits of a whole person, moral rankings, destiny, or evidence that a relationship is safe.
+In the Christian application, you can use typologies to find questions worth asking. Their use is optional. They may help you describe recurring differences in how people see their direction over time, act together or exchange information.
+
+A typology cannot diagnose someone's spiritual condition, describe the whole person, rank people morally, determine their destiny or establish that a relationship is safe.
 
 <!-- section:definition-and-scope -->
 ## Definition and scope
@@ -39,7 +41,7 @@ A **type** is a model hypothesis or compact description of a proposed pattern, n
 <!-- section:possible-use -->
 ## What typologies may help with
 
-Used cautiously, a model can suggest questions about a recurring disagreement, expose assumptions that have not been discussed, or offer vocabulary for comparing observations across situations. Its value lies in the quality of the conversation and subsequent checking, not in how recognizable a profile feels.
+Used carefully, a model may help you ask why a disagreement keeps recurring, uncover assumptions no one has discussed or find words to compare observations across situations. Judge its usefulness by the quality of the conversation and what you check afterward. A profile that feels familiar is no measure of that value.
 
 <!-- section:system-mappings -->
 ## The three non-equivalent models

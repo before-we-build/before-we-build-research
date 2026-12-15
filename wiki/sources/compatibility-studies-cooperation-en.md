@@ -3,7 +3,7 @@ title: "Compatibility studies: teams and friendship"
 type: source
 tags: [compatibility, research, teams, friendship]
 created: 2026-09-06
-updated: 2026-09-06
+updated: 2026-12-15
 lang: en
 translation_group: compatibility-studies-cooperation
 semantic_version: 1
@@ -21,9 +21,11 @@ sources: [https://doi.org/10.1037/0021-9010.88.4.741, https://doi.org/10.1002/pe
 <!-- section:overview -->
 ## What this collection covers
 
-Eight selected peer-reviewed papers examine working together and developing friendship. Performance, satisfaction, and emotional closeness are different outcomes. These papers provide comparison variables and alternative explanations for BWB; none validates its typologies. This is a starting collection, not an exhaustive or systematic review. The search and access record is in `research/compatibility-catalog/cooperation-search.md`.
+How well does a team work together? Are its members satisfied? How close do friends feel? These eight peer-reviewed papers examine different outcomes, so the answer to one question cannot stand in for another.
 
-Start with [[compatibility-research-catalog-en]]; for the historical context, see [[human-compatibility-history-en]]. Each final paragraph below is a proposed BWB research use, separate from the authors' findings.
+The studies offer comparison variables and alternative explanations for BWB. None validates its typologies. This initial selection is neither exhaustive nor systematic. The search and access record is in `research/compatibility-catalog/cooperation-search.md`.
+
+Start with [[compatibility-research-catalog-en]]. For the historical context, see [[human-compatibility-history-en]]. Each card ends with a proposal for BWB research, separate from the authors’ findings.
 
 <!-- section:study-de-dreu-2003 -->
 ## De Dreu and Weingart (2003): disagreement and conflict
@@ -38,7 +40,9 @@ Start with [[compatibility-research-catalog-en]]; for the historical context, se
 
 **Limits:** These correlations cannot determine whether conflict worsened performance or disappointing performance produced conflict. Different tasks and measures also limit a universal conclusion about disagreement.
 
-**For BWB:** Record the subject of a disagreement, personal tension, and the actual work result separately. Ask what happened before and after a particular dispute. This offers a testable comparison against a type-based explanation; it supplies neither a ban on disagreement nor a rule for selecting partners. Examine separate episodes, allowing that the same pair may interact differently under different conditions.
+**For BWB.** Pick one disagreement. What happened immediately before and after it? Record separately what people disputed, how tense the exchange became and how the work turned out. Compare episodes because the same pair may interact differently under other conditions.
+
+This gives researchers an alternative to test alongside a type-based explanation. The study supplies no reason to ban disagreement or set rules for choosing partners.
 
 <!-- section:study-peeters-2006 -->
 ## Peeters and colleagues (2006): personality composition
@@ -53,7 +57,9 @@ Start with [[compatibility-research-catalog-en]]; for the historical context, se
 
 **Limits:** The evidence base was small, and student and professional teams differed in tasks and time together. Correlations cannot establish a universally optimal composition.
 
-**For BWB:** Compare any proposed contribution of type patterns against measured traits, experience, and task demands. Specify how individual data become a team variable. The paper does not justify excluding a person from work or predicting a particular pair's success from a personality profile. Such a prediction would require a separate test on new data.
+**For BWB:** Compare any proposed contribution of type patterns against measured traits, experience, and task demands. Specify how individual data become a team variable.
+
+The paper does not justify excluding a person from work or predicting a particular pair's success from a personality profile. Such a prediction would require a separate test on new data.
 
 <!-- section:study-dechurch-2010 -->
 ## DeChurch and Mesmer-Magnus (2010): coordinating knowledge
@@ -64,11 +70,13 @@ Start with [[compatibility-research-catalog-en]]; for the historical context, se
 
 **Question and design:** Does the way a team organizes knowledge relate to its work? The meta-analysis combined 65 independent studies, 231 correlations, and 3,738 groups.
 
-**Finding in plain language:** Team cognition was positively associated with coordination and performance. The literature includes shared understandings and knowing how members' different expertise fits together. Their relationships with outcomes varied by measurement and team context.
+**Finding.** Teams tended to coordinate better and perform better when measures of team cognition were higher. Some studies measured shared understanding of the task. Others examined whether team members knew how their different areas of expertise fit together. The associations varied with the measure and the team’s circumstances.
 
 **Limits:** A pooled association does not identify the direction of causation. Different definitions of cognition cannot simply be treated as measurements of one identical mechanism.
 
-**For BWB:** Ask whether partners understand the task, know who holds relevant information, and revise plans when information changes. Observe these processes during actual work. Similar vocabulary about “information models” is insufficient to equate this literature with Socionics: connecting the constructs would require explicit definitions and independent tests. Specify beforehand which observation counts as knowledge coordination and which is merely matching wording.
+**For BWB:** Ask whether partners understand the task, know who holds relevant information, and revise plans when information changes. Observe these processes during actual work.
+
+Similar vocabulary about “information models” is insufficient to equate this literature with Socionics: connecting the constructs would require explicit definitions and independent tests. Specify beforehand which observation counts as knowledge coordination and which is merely matching wording.
 
 <!-- section:study-de-jong-2016 -->
 ## De Jong and colleagues (2016): trust within teams
@@ -83,7 +91,9 @@ Start with [[compatibility-research-catalog-en]]; for the historical context, se
 
 **Limits:** The card relies on the authors' institutional abstract. Statistical adjustment does not prove that increasing trust alone causes improvement, and the coefficient is not an individual prediction.
 
-**For BWB:** Include trust as a comparison variable alongside observable reliability: keeping agreements, communicating errors, and seeking help. Ask which responsibilities require mutual reliance. Trust ratings cannot replace evidence about consent or safe conduct, and they cannot establish that a type pairing is compatible. Partners can clarify the concrete actions on which their trust in each other rests.
+**For BWB:** Include trust as a comparison variable alongside observable reliability: keeping agreements, communicating errors, and seeking help. Ask which responsibilities require mutual reliance.
+
+Trust ratings cannot replace evidence about consent or safe conduct, and they cannot establish that a type pairing is compatible. Partners can clarify the concrete actions on which their trust in each other rests.
 
 <!-- section:study-mcewan-2017 -->
 ## McEwan and colleagues (2017): training cooperation
@@ -98,7 +108,9 @@ Start with [[compatibility-research-catalog-en]]; for the historical context, se
 
 **Limits:** Interventions and settings varied substantially. Having a control group does not make all included studies equally strong or establish durable benefits for every training program.
 
-**For BWB:** A training condition is a useful comparator for any future conversation-map intervention. Measure specific behavior before and after, with a comparison group and later follow-up. Changes following practice should be considered before explaining persistent friction through type patterns. Consider the possibility of learning other ways to work together.
+**For BWB:** A training condition is a useful comparator for any future conversation-map intervention. Measure specific behavior before and after, with a comparison group and later follow-up.
+
+Changes following practice should be considered before explaining persistent friction through type patterns. Consider the possibility of learning other ways to work together.
 
 <!-- section:study-selfhout-2009 -->
 ## Selfhout and colleagues (2009): feeling similar
@@ -113,7 +125,9 @@ Start with [[compatibility-research-catalog-en]]; for the historical context, se
 
 **Limits:** This observational university study cannot establish a universal rule about similarity or show that perceptions cause closeness. This card is abstract-based.
 
-**For BWB:** Collect each person's impression of similarity separately from independently measured characteristics and observed interaction. A feeling that “our types explain us” may reflect expectations or growing closeness. Ask for specific examples and changes over time before treating that feeling as evidence for a process hypothesis.
+**For BWB:** Collect each person's impression of similarity separately from independently measured characteristics and observed interaction.
+
+A feeling that “our types explain us” may reflect expectations or growing closeness. Ask for specific examples and changes over time before treating that feeling as evidence for a process hypothesis.
 
 <!-- section:study-roberts-2015 -->
 ## Roberts and Dunbar (2015): maintaining friendship
@@ -124,11 +138,13 @@ Start with [[compatibility-research-catalog-en]]; for the historical context, se
 
 **Question and design:** What happens to existing ties during a major life transition? This longitudinal study followed personal networks across 18 months. Thirty young people began; 25 completed all three waves.
 
-**Finding in plain language:** Greater investment in friendship was associated with less decline in closeness. Reported patterns differed by gender: contact frequency was more protective for women and shared activities for men in this sample.
+**Finding.** Closeness declined less among people who invested more in the friendship. In this sample, maintaining closeness was more strongly associated with frequent contact for women and with shared activities for men.
 
 **Limits:** The very small cohort and particular transition restrict generalization, especially of gender differences. Observational reports cannot establish that a prescribed amount or form of contact preserves a friendship.
 
-**For BWB:** Ask about available time, distance, competing relationships, and preferred ways of staying in touch. These contextual explanations should be checked when a formerly close pair drifts apart. Use individual preferences rather than gender rules, and distinguish inability to meet often from unwillingness to sustain the relationship. Partners may understand sufficient attention differently; discuss this directly using examples both understand.
+**For BWB:** Ask about available time, distance, competing relationships, and preferred ways of staying in touch. These contextual explanations should be checked when a formerly close pair drifts apart.
+
+Use individual preferences rather than gender rules, and distinguish inability to meet often from unwillingness to sustain the relationship. Partners may understand sufficient attention differently; discuss this directly using examples both understand.
 
 <!-- section:study-hall-2019 -->
 ## Hall (2019): time for a new friendship
@@ -143,7 +159,9 @@ Start with [[compatibility-research-catalog-en]]; for the historical context, se
 
 **Limits:** Time and closeness were self-reported, and people choose to spend more time with someone they already like. Estimated hours are not universal thresholds or a guarantee of friendship.
 
-**For BWB:** Record opportunities for contact and what partners actually do together before attributing a slow start to incompatibility. Discuss mutually acceptable ways to meet again; neither person owes increasing closeness in return for time invested. Distinguish how long people have known each other from time actually spent together.
+**For BWB:** Record opportunities for contact and what partners actually do together before attributing a slow start to incompatibility.
+
+Discuss mutually acceptable ways to meet again; neither person owes increasing closeness in return for time invested. Distinguish how long people have known each other from time actually spent together.
 
 <!-- section:source-claims -->
 ## Claims attributed to the sources

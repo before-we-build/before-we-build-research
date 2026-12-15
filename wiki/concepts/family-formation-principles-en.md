@@ -3,7 +3,7 @@ title: Family Formation Principles
 type: concept
 tags: [family, marriage, christianity, discernment, application]
 created: 2026-04-26
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 translation_group: family-formation-principles
 semantic_version: 2
@@ -29,12 +29,14 @@ English · [[family-formation-principles-ru|Русский]] · [[family-formati
 <!-- section:in-90-seconds -->
 ## In 90 seconds
 
-This page belongs to the Christian application, not to the universal core. In Christian family discernment, shared faith, truthful conduct, fidelity, responsibility, reciprocity, repentance, repair, consent, and safety come before typological interpretations. A typology may suggest a question; it cannot decide whether two people should marry.
+This page describes the Christian application of Before We Build. Its guidance on marriage belongs to that application and does not define the universal framework.
+
+For Christians considering marriage, shared faith, truthfulness, fidelity, responsibility, reciprocity, repentance, repair, consent, and safety take priority over typological interpretations. A typology can suggest a question. It cannot decide whether two people should marry.
 
 <!-- section:scope -->
 ## Definition and scope
 
-The application interprets the universal value-moral foundation through Christ, Scripture, observable fruit, church community, and mature counsel. It helps people examine a possible family commitment without turning attraction, a profile, pastoral authority, or AI output into a verdict.
+Christ, Scripture, observable fruit, church community, and mature counsel shape how this application interprets the universal value-moral foundation. People weighing a family commitment still have to decide for themselves. Attraction, a profile, pastoral authority, or an AI response cannot settle the question for them.
 
 **Biblical grounding:** Matthew 7:16–25; Galatians 5:22–23; Colossians 3:12–14; James 1:5.
 
@@ -50,13 +52,13 @@ Safety is a gate. Violence, coercive control, exploitation, or inability to refu
 <!-- section:four-level-use -->
 ## How the four levels are used
 
-After foundational issues are made explicit, the other levels organize conversation rather than rank the pair:
+Once both people have discussed the foundation explicitly, they can use the remaining levels to guide their conversation. These levels do not rank the pair.
 
-- the **strategic** level asks about temporal and existential direction;
-- the **operational** level asks how shared action and responsibility are organized;
-- the **tactical** level asks how information is modeled and exchanged.
+- **Strategic.** How do we see our future, and what gives it meaning?
+- **Operational.** How will we act together and share responsibility?
+- **Tactical.** How does each of us make sense of information and share it with the other?
 
-Temporistics, Psychosophy, and Socionics are separate heuristic models of proposed latent processes. Their interpretations are research hypotheses, not facts about a person.
+Temporistics, Psychosophy, and Socionics each offer a different model for exploring possible latent processes. Interpretations based on these models are research hypotheses. They do not establish facts about a person.
 
 <!-- section:evidence-over-profiles -->
 ## Evidence before profiles

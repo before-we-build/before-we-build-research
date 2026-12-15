@@ -3,7 +3,7 @@ title: Psychology of Everything Synthesis
 type: source
 tags: [psychology, unified-psychology, metatheory, integrative-psychology, cognitive-science]
 created: 2026-04-25
-updated: 2026-08-30
+updated: 2026-12-15
 sources: []
 lang: en
 translation_group: psychology-of-everything-synthesis
@@ -21,14 +21,14 @@ caveat_ids: []
 <!-- section:source-status -->
 ## Source status
 
-This page is a **derived synthesis** of an expert-agent discussion on whether people have been interested in a “psychology of everything.” It is not a primary-source literature review and should not be treated as evidence that any one unified psychology framework has scientific consensus.
+Have researchers or online communities tried to build a “psychology of everything”? This **derived synthesis** summarizes a discussion among specialist agents. It does not review primary research directly or establish scientific consensus on any unified theory.
 
 Evidence label: **derived-synthesis / orientation note**.
 
 <!-- section:core-finding -->
 ## Core finding
 
-Yes: people in academia and online communities have repeatedly searched for something close to a “psychology of everything.” The phrase is not usually standardized. The nearest search clusters are:
+Yes. Both researchers and online communities have repeatedly tried to bring psychology's many fields together. There is no widely accepted term for this aim. To explore related work, try these search terms.
 
 - **unified psychology**
 - **grand unified theory of psychology**
@@ -58,7 +58,7 @@ Projects such as ACT-R and SOAR aim to provide unified accounts of cognition, es
 <!-- section:predictive-processing-and-active-inference -->
 ### Predictive processing and active inference
 
-Predictive processing and active inference frame mind and brain as prediction, error minimization, action, and model updating. This is one of the broadest current neurocognitive meta-frameworks, but it is also criticized for being difficult to operationalize tightly when used too broadly.
+Predictive processing and active inference describe how the mind and brain make predictions, minimize errors, act, and update models. These approaches cover a wide range of neurocognitive questions. Critics point out that the broader the explanation, the harder it can become to specify exactly what to measure.
 
 <!-- section:global-workspace-theory -->
 ### Global workspace theory
@@ -100,15 +100,15 @@ From a social-science perspective, the demand for a “psychology of everything�
 <!-- section:relevance-to-before-we-build -->
 ## Relevance to Before We Build
 
-Before We Build is adjacent to this space because it also tries to translate many descriptive systems into a smaller number of latent-process hypotheses. However, Before We Build should not claim to be a finished “psychology of everything.” A safer positioning is:
+Before We Build also draws on several descriptive systems to propose a smaller set of hypotheses about latent processes. It makes no claim to offer a complete “psychology of everything.” The following description keeps its scope clear.
 
 > Before We Build is a research-oriented framework for translating typological systems into testable hypotheses about latent processes relevant to compatibility, role fit, team design, and structured human conversation.
 
-The key distinction is between:
+Three tools serve different purposes.
 
-- **orientation map:** useful for organizing ideas;
-- **measurement model:** requires construct validity, reliability, invariance, and external criteria;
-- **predictive model:** requires outcome data, calibration, baselines, and uncertainty estimates.
+- An **orientation map** organizes ideas.
+- A **measurement model** requires construct validity, reliability, invariance, and external criteria.
+- A **predictive model** requires outcome data, calibration, baselines, and estimates of uncertainty.
 
 <!-- section:related-pages -->
 ## Related pages
@@ -143,7 +143,7 @@ Breadth limits depth, source quality varies, and placing constructs in one map d
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
 
-BWB accepts the synthesis as a research-routing map and a checklist of confounds and comparison measures.
+BWB uses this synthesis to choose research directions and check which confounding factors and comparison measures to consider.
 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open

@@ -3,7 +3,7 @@ title: Host (Khozyain)
 type: entity
 tags: [temporistics, present, first-aspect, temporistics-type]
 created: 2025-01-15
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources: ["raw/temporistics", "wiki/entities/temporistics-overview-en.md", "wiki/concepts/compatibility-level-boundaries-en.md", "wiki/concepts/test-result-reading-guide-en.md"]
 translation_group: host-khozyain
@@ -20,17 +20,19 @@ caveat_ids: []
 English · [[host-khozyain-ru|Русский]] · [[host-khozyain-uk|Українська]]
 
 <!-- section:definition -->
-**1N** places **Present** in position 1 of Temporistics. This is a strategic temporal-existential hypothesis, not a diagnosis, spiritual status, personality essence, or prediction.
+In Temporistics, **1N** puts **Present** in position 1. This combination expresses a strategic hypothesis about how a person experiences time and interprets the meaning of events. It cannot diagnose anyone, establish spiritual status, define the essence of a person or predict what will happen.
 
 <!-- section:meaning -->
 ## Compact meaning
 
-**Host** is a traditional working alias for **1N / Present**. The position is modeled as an autonomous organizing frame. The alias is a mnemonic, not an observable kind of person.
+**Host** is the traditional working name for **1N / Present**. It helps you remember this combination. It does not identify an observable category of people.
+
+The model suggests that a person may independently set the frame for organizing experience in this area.
 
 <!-- section:reading -->
 ## How to read it
 
-Compare the hypothesis with repeated decisions and stories, counterexamples, and alternative codes. Separate a stable pattern from role, crisis, culture, skill, health, and circumstance.
+Compare several decisions and stories. Look for recurring patterns and for counterexamples. Could another code fit better? Check whether the pattern persists when the person’s role, skills, health, culture or circumstances differ. A crisis may also explain what you see.
 
 <!-- section:caveat -->
 ## Important
@@ -40,10 +42,11 @@ The archetype does not determine morality, dignity, calling, profession, safety,
 <!-- section:questions -->
 ## Questions for verification
 
-- How does this temporal theme appear across different contexts?
-- What observation would favor another position?
-- Is the pattern stable outside pressure or a particular role?
-- Does the behavior reflect an autonomous Present frame (1N) or a general dispositional novelty seeking trait (Cloninger's Novelty Seeking)? Does engagement with the present moment persist in routine, familiar conditions without novel stimulation?
+- How does the person’s attitude to the present show up in different situations?
+- What would you have to observe to favor a different position?
+- Does the pattern persist when the pressure lifts or the person steps out of a particular role?
+- Does the behavior reflect an autonomous way of framing the Present (1N) or a general tendency to seek novelty (Cloninger’s Novelty Seeking)?
+- Does engagement with the present moment continue in familiar routines without novel stimulation?
 
 <!-- section:see-also -->
 ## See also

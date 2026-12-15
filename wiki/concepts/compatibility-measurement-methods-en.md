@@ -3,7 +3,7 @@ title: Compatibility Measurement Methods
 type: concept
 tags: [measurement, psychometrics, research-appendix]
 created: 2026-08-30
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 translation_group: compatibility-measurement-methods
 semantic_version: 1
@@ -27,28 +27,31 @@ English · [[compatibility-measurement-methods-ru|Русский]] · [[compatib
 <!-- section:in-90-seconds -->
 ## In 90 seconds
 
-This appendix describes possible research model families without selecting a BWB formula. No coefficients, weights, cut-offs, or operational compatibility score are proposed.
+Which model could answer a particular research question about compatibility? This appendix compares possible approaches. BWB has chosen no formula here and proposes no coefficients, weights, cut-offs or compatibility score for practical use.
 
 <!-- section:definition-and-scope -->
 ## Model families
 
-- Descriptive profiles preserve multiple outcomes without aggregation.
-- Gate models represent conditions that must not be traded away.
-- Additive models represent compensable contributions only when that meaning is justified.
-- Interaction models test whether the effect of one feature depends on another.
-- Longitudinal models represent change, feedback, and time-to-event outcomes.
+- **Descriptive profiles** show each outcome separately.
+- **Gate models** set requirements. Good results elsewhere cannot make up for a failure to meet one.
+- **Additive models** combine contributions only when there is a reason to allow one to offset another.
+- **Interaction models** test whether the effect of one feature depends on another.
+- **Longitudinal models** track change, feedback and the time until an event.
 
 Model choice follows the construct and decision, not convenience.
 
 <!-- section:shared-example -->
 ## Shared example
 
-In relocation research, factual accuracy and burden balance might be separate continuous outcomes, while freely given consent is a gate. Treating consent as a small additive contribution would change the moral meaning of the model and is therefore unacceptable.
+A relocation study could measure factual accuracy and how evenly people share the burden on separate continuous scales. Free consent is a requirement. Giving it a small weight in a sum would let other results offset its absence. That would change the moral meaning of the model and is unacceptable.
 
 <!-- section:observations -->
 ## Measurement pipeline
 
-Specify construct → write indicators → review content validity → pilot cognitively → estimate reliability → test factor structure and invariance → validate against external criteria → calibrate on separate data → test on held-out and external samples → monitor drift and harm.
+- **Define the construct.** Specify what to measure, write indicators and check how well they cover the construct (content validity).
+- **Pilot the instrument.** Check how participants interpret it in a cognitive pilot. Estimate reliability and test factor structure and measurement invariance.
+- **Validate and calibrate.** Compare results with external criteria. Use separate data for calibration.
+- **Test and monitor.** Test on held-out and external samples. Keep checking for drift and harm.
 
 <!-- section:hypotheses -->
 ## Statistical questions
@@ -63,7 +66,11 @@ Reject or simplify a model when indicators are unreliable, factors are unstable,
 <!-- section:non-inferences -->
 ## Prohibited shortcuts
 
-Do not turn ordinal categories into precise distances without evidence, fit weights to the development sample and call them validated, infer pair outcomes from separate individual totals, optimize engagement as relationship success, or average away a safety gate.
+- Do not assume precise distances between ordered categories without evidence.
+- Do not claim weights are validated because they fit the development sample.
+- Do not predict a pair’s outcome from two individual totals alone.
+- Do not optimise engagement as a measure of relationship success.
+- Never let an average hide a failure to meet a safety requirement.
 
 <!-- section:conversation-questions -->
 ## Design review questions

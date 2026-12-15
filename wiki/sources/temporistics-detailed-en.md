@@ -3,7 +3,7 @@ title: Temporistics Detailed
 type: source
 tags: [temporistics, strategic-level, temporal-aspects]
 created: 2026-04-15
-updated: 2026-04-25
+updated: 2026-12-15
 sources: [mystery-of-third-aspect.md]
 lang: en
 translation_group: temporistics-detailed
@@ -23,7 +23,9 @@ caveat_ids: []
 > **Frame Type:** Temporal frame
 > **Core Question:** "Where am I going and why?"
 
-Temporistics is a typology describing how a person relates to time: past, present, future, and eternity. In the primary source set in this repo, the theory is associated with Dr. Radut / Nika Sherman and Alexander Latyshev, with the site name and much published material credited to Latyshev.
+Temporistics describes how people relate to four aspects of time — past, present, future and eternity.
+
+The primary sources in this repository associate the theory with Dr. Radut / Nika Sherman and Alexander Latyshev. They credit Latyshev with the site name and much of the published material.
 
 **Key distinction from Psychosophy:** In this project's framing, Psychosophy deals with attitudinal differences across logic, emotion, will, and physics, while Temporistics deals with differences in temporal worldview. The structural parallel to Psychosophy is explicit in the source history, but many detailed latent-process labels below are this repo's schema overlay rather than canonical Temporistics terminology.
 
@@ -281,7 +283,7 @@ The Present aspect describes how a person perceives and acts within their immedi
 
 **Core Question:** "Where am I going?"
 
-The Future aspect describes how a person relates to what's coming: goal formation, trajectory projection, uncertainty management, and planning.
+The Future aspect concerns how a person sets goals, imagines a possible course of events, handles uncertainty and makes plans.
 
 <!-- section:1st-future-the-captain -->
 ### 1st Future — The Captain (Капитан)
@@ -588,12 +590,12 @@ Temporistics sources describe 24 permutations of Past, Present, Future, and Eter
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-The page synthesizes school texts, position descriptions, tetrads, type aliases, and community reports; it provides no validated population instrument or longitudinal outcome dataset.
+This overview draws on school texts, descriptions of positions, tetrads, alternative type names and community reports. It includes neither a validated instrument for population studies nor data tracking outcomes over time.
 
 <!-- section:source-limitations -->
 ### Limitations
 
-Terminology and aliases vary, evidence is largely theoretical or self-reported, and life stage, culture, trauma, resources, role, and values can explain the same observations.
+Terms and alternative type names vary across sources. Most evidence comes from theory or self-reports. The same observations may also reflect life stage, culture, trauma, resources, role or values.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts

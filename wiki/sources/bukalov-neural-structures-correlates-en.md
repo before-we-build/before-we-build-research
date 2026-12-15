@@ -3,7 +3,7 @@ title: Bukalov — Neural Structures as Physical Correlates of Information-Metab
 type: source
 tags: [socionics, bukalov, iis, neuroscience, information-metabolism, hypothesis]
 created: 2026-04-30
-updated: 2026-04-30
+updated: 2026-12-15
 lang: en
 sources: [raw/socionics/bukalov-neural-structures-correlates.md]
 translation_group: bukalov-neural-structures-correlates
@@ -38,12 +38,16 @@ caveat_ids: []
 <!-- section:what-the-source-explicitly-claims -->
 ## What the Source Explicitly Claims
 
-The abstract connects neuroscientific findings about structures involved in self-awareness with a possible search for physical correlates of the Socionics information model. Bukalov presents as a research possibility the existence of special **8(16) neural structures** that might correspond to Jungian psychic functions or Aušra Augustinavičiūtė's information-metabolism functions and might eventually be detected using neurophysiology.
+In the abstract, Bukalov asks whether research on brain structures involved in self-awareness could guide a search for physical correlates of the Socionics information model.
+
+He suggests that **8(16) specialized neural structures** might correspond to Jung’s psychic functions or to Aušra Augustinavičiūtė’s functions of information metabolism. He proposes that neurophysiological methods might one day detect these structures.
 
 <!-- section:before-we-build-interpretation -->
 ## Before We Build Interpretation
 
-For Before We Build this is a **neuroscience-adjacent bridge hypothesis** within one Socionics school. It documents an attempt to treat information-metabolism functions as candidates for future neurophysiological operationalization. It does not show that:
+Before We Build treats this as **one Socionics school’s hypothesis about a possible link to neuroscience**. Bukalov suggests that future researchers might define ways to measure information-metabolism functions through neurophysiology.
+
+**The paper does not establish the following conclusions.**
 
 - information-metabolism functions have been localized in the brain;
 - the eight information aspects have confirmed neural modules;
@@ -53,23 +57,29 @@ For Before We Build this is a **neuroscience-adjacent bridge hypothesis** within
 <!-- section:neuroscience-boundary -->
 ## Neuroscience Boundary
 
-Contemporary neuroscience usually treats cognition as distributed network activity rather than a simple “one typological function — one brain area” correspondence. Attention, executive control, salience, prediction, self-referential processing, and social cognition could supply comparison constructs, but each mapping requires separate operationalization.
+Neuroscientists generally study cognition as activity distributed across networks. They cannot simply assign each typological function to one brain area.
 
-Safe wording: Bukalov proposes possible neurocognitive or neurophysiological correlates of information-metabolism functions. These are speculative conceptual mappings, not established neural correlates.
+Possible points of comparison include attention, executive control, salience, prediction, processing information about oneself and social cognition. For each comparison, researchers would need to specify what they would observe or measure.
+
+**A cautious summary**
+
+Bukalov proposes possible neurocognitive or neurophysiological correlates of information-metabolism functions. These conceptual comparisons remain speculative. The proposed neural correlates have yet to be demonstrated.
 
 <!-- section:what-would-be-needed-for-stronger-evidence -->
 ## What Would Be Needed for Stronger Evidence
 
-1. Operationalize the functions as observable tasks or behavioral indicators.
+1. Specify which tasks or observable behaviors would allow researchers to measure each function.
 2. Establish a reliable, independent type or functional-profile assessment.
-3. Pre-register EEG/ERP, fMRI, lesion, neuropsychological, or psychophysiological hypotheses.
+3. Preregister hypotheses for EEG/ERP, fMRI, lesion, neuropsychological or psychophysiological studies.
 4. Separate effects from intelligence, working memory, stress, anxiety, fatigue, culture, and language.
 5. Obtain independent replication and open data.
 
 <!-- section:safe-claims-for-derived-pages -->
 ## Safe Claims for Derived Pages
 
-Derived pages may say that Bukalov proposed a hypothesis, that the paper belongs to an IIS school research program, and that it is useful for the history of attempts to naturalize Socionics. They must not say that neuroscience has proved information-metabolism functions, found eight or sixteen Socionic structures, validated Model A biologically, or enabled brain-based typing.
+Other pages may describe Bukalov’s hypothesis as part of the IIS school’s research program. The paper documents the history of attempts to give Socionics a natural-science basis.
+
+It does not justify claiming that neuroscience has proved the functions of information metabolism, identified eight or sixteen Socionic structures, validated Model A biologically or made it possible to type people from brain activity.
 
 <!-- section:related-wiki-pages -->
 ## Related Wiki Pages
@@ -91,17 +101,17 @@ Bukalov's work proposes correspondences between Socionics information functions,
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-The summary records the author's theoretical arguments and cited literature; it does not identify a preregistered independent replication with validated type measurement.
+This summary records Bukalov’s theoretical arguments and the literature he cites. It identifies no independent replication that was preregistered and used a validated measure of type.
 
 <!-- section:source-limitations -->
 ### Limitations
 
-The evidence chain mixes model interpretation with neuroscience analogy, and source attribution does not establish a diagnostic neural marker.
+The argument combines an interpretation of the model with an analogy to neuroscience. Knowing who proposed the analogy does not establish a diagnostic neural marker.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
 
-BWB accepts the work as a traceable historical proposal and a source of narrowly testable research questions.
+BWB uses the paper to trace the history of this proposal and to formulate specific questions researchers could test.
 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open

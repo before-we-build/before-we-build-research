@@ -3,7 +3,7 @@ title: Evidence Protocol for Testing Public-Figure Hypotheses
 type: concept
 tags: [evidence-protocol, public-figures, typing-hypotheses, qualitative-confidence, blind-coding, socionics, psychosophy, temporistics, en]
 created: 2026-06-21
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources:
   - wiki/concepts/public-figure-typing-agent-pipeline-en.md
@@ -28,13 +28,13 @@ caveat_ids: []
 The protocol tests whether a provisional hypothesis about a type pattern of perception or experience organization survives criticism. It does not describe the whole personality, establish a natural predisposition, or turn public material into a spiritual, moral, pastoral, diagnostic, or staffing assessment. People lead the process; AI may only help organize verified records and formulate questions. See [[typology-reconceptualization-en]].
 
 <!-- section:corpus-sufficiency-gates -->
-## Corpus-sufficiency gates
+## What can the available material support?
 
 | Corpus state | Permissible outcome |
 |---|---|
 | office, short biography, or short clips only | insufficient evidence |
-| biography and one full item from one genre | tentative hypothesis with strong role-overfit risk |
-| different full genres and years, including a spontaneous response or decision discussion | hypothesis may proceed to blind coding |
+| biography and one complete item from one genre | tentative hypothesis only, with a high risk of mistaking role demands for a personal pattern |
+| full materials from different genres and years, including a spontaneous response or decision discussion | hypothesis may proceed to blind coding |
 | voluntary interview or self-report, external observations, and independent reviewers | conditional support may be possible, but not a conclusion about a person's essence |
 
 Diversity matters more than quantity. Several copies of the same representative biography do not form an independent corpus.
@@ -80,7 +80,7 @@ Agreement is recorded as **no agreement**, **partial**, or **convergence**. It i
 
 The traditional descriptions below are system hypotheses, not established facts:
 
-| Candidates | What to distinguish | Main confounder |
+| Candidates | What to distinguish | Main factor that can blur the distinction |
 |---|---|---|
 | LSE / LSI / ESI | work result; systemic norm; personal loyalty and boundary | administrative office |
 | EII / LII | conscience and relationship; categories and consistency | teaching-pastor role |
@@ -91,14 +91,14 @@ The traditional descriptions below are system hypotheses, not established facts:
 | VFEL / FVEL | volitional frame or material-practical standard | craft and household competence |
 | PFNE / FPNE | continuity frames the future or future mission rereads the past | institutional rhetoric |
 | EPFN / PEFN | meaning organizes history or history organizes meaning | Christian vocabulary |
-| FNPE / NFPE | future mission organizes the present or place discloses the future | church planting |
+| FNPE / NFPE | future mission organizes the present or place discloses the future | founding churches |
 
 These questions guide data collection; the topic of a statement is not itself the answer.
 
 <!-- section:qualitative-confidence-assessment -->
 ## Qualitative confidence assessment
 
-The arbiter considers provenance breadth, genre diversity, spontaneity, stability over time, excerpt specificity, independent agreement, role overfit, and competing explanations. These factors are not added into a score.
+The arbiter checks how widely the sources and genres vary, how specific the excerpts are and how spontaneously the person responded. Does the pattern persist over time? Do independent reviewers agree? Could the person's role or another explanation account for the observations? These factors do not add up to a score.
 
 Allowed states are **insufficient evidence**, **tentative hypothesis**, and **conditionally supported hypothesis**. Advancement requires new evidence, not a more persuasive retelling of the same material.
 

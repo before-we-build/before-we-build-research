@@ -3,7 +3,7 @@ title: Evidence Workflow and Relocation Walkthrough
 type: concept
 tags: [evidence, walkthrough, relocation, methodology]
 created: 2026-08-30
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 translation_group: evidence-workflow-and-walkthrough
 semantic_version: 1
@@ -27,19 +27,21 @@ English · [[evidence-workflow-and-walkthrough-ru|Русский]] · [[evidence
 <!-- section:in-90-seconds -->
 ## In 90 seconds
 
-This hypothetical case shows how to move from observations to careful questions without turning a type into a cause or a score. Anna and Mark are considering relocation. Anna says the move is necessary this year; Mark has postponed two planning meetings and asks to compare more scenarios.
+Imagine Anna and Mark are discussing a move. Anna says they need to move this year. Mark has postponed two planning meetings and wants to compare more scenarios.
+
+What can we ask on the strength of these observations? This hypothetical case shows how to frame questions without treating a type as a cause or turning it into a score.
 
 <!-- section:definition-and-scope -->
 ## Workflow
 
-1. Name the undertaking and outcome.
-2. Record raw observations with provenance.
-3. Separate fact from interpretation.
-4. Route questions across four levels.
-5. state rival hypotheses and distinguishing evidence.
-6. Check context, power, consent, and safety.
-7. Mark what remains unknown.
-8. Convert uncertainty into conversation or research questions.
+1. Name the shared undertaking and the outcome you want.
+2. Record what you observed and where each observation came from.
+3. Separate facts from interpretations.
+4. Group the questions by the four levels.
+5. List competing explanations and the evidence that could distinguish them.
+6. Check the context, power, consent, and safety.
+7. Note what you still do not know.
+8. Turn those uncertainties into questions for discussion or research.
 
 <!-- section:shared-example -->
 ## The relocation case across four levels
@@ -59,11 +61,11 @@ Facts in the case are the quoted statements, two postponed meetings, the job-off
 <!-- section:hypotheses -->
 ## Rival hypotheses
 
-- H1: the central conflict is strategic—the move has incompatible meanings.
-- H2: it is operational—the missing ownership makes a shared intention look like disagreement.
-- H3: it is foundational—the care obligation cannot be honoured by the current proposal.
+- **H1. Strategic.** Anna and Mark see the move in incompatible ways.
+- **H2. Operational.** They share the same intention but seem to disagree because nobody has taken responsibility for the work.
+- **H3. Foundational.** The current proposal would prevent Mark from meeting his care obligation.
 
-Evidence distinguishing them includes whether meaning converges after a care plan, whether action starts after roles are assigned, and whether either person rejects the obligation itself.
+To distinguish these hypotheses, ask whether a care plan would bring Anna and Mark’s views of the move closer together. Would they start work if they divided responsibilities? Does either reject the duty to provide care?
 
 <!-- section:alternatives -->
 ## Context, power, and safety

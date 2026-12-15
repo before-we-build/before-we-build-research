@@ -3,7 +3,7 @@ title: Augustinavičiūtė — Information-Metabolism Foundations for the Aspect
 type: source
 tags: [socionics, augustinaviciute, information-metabolism, information-aspects, source-audit, en]
 created: 2026-08-30
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 translation_group: augustinaviciute-information-metabolism-foundations
 semantic_version: 1
@@ -29,16 +29,18 @@ sources: [raw/socionics/augustinaviciute-information-metabolism-provenance.md]
 <!-- section:overview -->
 ## Overview
 
-This page audits primary-author material used to distinguish historical Socionics claims from the Before We Build reconstruction. The source set supports attribution of an information-selection model; it does not validate the constructs.
+Which ideas come from Augustinavičiūtė’s own work, and which belong to the Before We Build reconstruction? Her writings trace the idea of information selection back to early Socionics. They do not establish the validity of the model’s constructs.
 
 <!-- section:source-claims -->
 ## What the sources claim
 
-Augustinavičiūtė describes the psyche as differentiating information about aspects of an objective world. Different information-metabolism types are said to select, differentiate, compress, process, and exchange that information differently. The texts use an energetic and spatial vocabulary: potential and kinetic energy, activity, excitation, time, space, objective ratios, and attraction or repulsion.
+In Augustinavičiūtė’s account, the psyche distinguishes information about different aspects of an objective world. She proposes that types of information metabolism differ in how they select, differentiate, compress, process and exchange this information.
 
-The source-oriented audit scaffold combines three distinctions: object/field, static/dynamic, and internal/external. It yields this attribution:
+Her descriptions draw on the language of energy and space. She writes about potential and kinetic energy, activity, excitation, time, space, objective ratios, attraction and repulsion.
 
-| Element | Attributed source coordinates |
+To compare the elements, BWB draws three distinctions from the sources. Does the description concern an object or a field? Is it static or dynamic? Does it refer to an internal or external property? The table shows how these distinctions combine for each element.
+
+| Element | Classification based on the sources |
 |---|---|
 | Ne | internal static of an object |
 | Se | external static of an object |
@@ -52,27 +54,29 @@ The source-oriented audit scaffold combines three distinctions: object/field, st
 <!-- section:source-evidence -->
 ## What evidence is provided
 
-The evidence is conceptual exposition by the system's founder, including the 1995 “Model of Information Metabolism,” “On the Dual Nature of Humanity,” and the static/dynamic discussion. It establishes provenance and terminology, not psychometric reliability, causal mechanism, or predictive validity.
+The founder sets out her ideas in the 1995 “Model of Information Metabolism,” “On the Dual Nature of Humanity,” and the discussion of statics and dynamics. These texts show where the concepts came from and how she used the terms. They do not establish psychometric reliability, a causal mechanism or predictive validity.
 
 <!-- section:source-limitations -->
 ## Limitations
 
-Editions and translations vary, later schools alter definitions, and the physical-energy analogies do not constitute measurements. The archived `raw/socionics/information-aspects.md` table classifies Si, Ne, Fi, and Fe differently on static/dynamic from the source-oriented scaffold above. The archived source is preserved, and the conflict is made explicit.
+Editions and translations differ, and later schools have changed some definitions. Analogies with physical energy supply no measurements.
+
+**The two tables disagree.** The archived table in `raw/socionics/information-aspects.md` classifies Si, Ne, Fi and Fe differently along the static/dynamic axis. BWB preserves the archive and records the discrepancy here.
 
 <!-- section:bwb-accepts -->
 ## What BWB accepts
 
-BWB accepts the texts as evidence that aspect differentiation and information selection belong to the source tradition. It uses the three-axis table as an attributed scaffold for a clearer reconstruction.
+For BWB, the texts show that the original tradition already distinguished aspects and described information selection. The three axes in the table give BWB a starting point for its reconstruction and make clear which distinctions come from the sources.
 
 <!-- section:bwb-contested -->
 ## What remains contested or open
 
-The exact boundaries of the eight aspects, equivalence across schools and translations, and whether the scheme tracks stable latent processes remain open.
+Where does each of the eight aspects begin and end? Do schools and translations use these concepts in equivalent ways? Does the scheme reflect stable latent processes? All three questions remain open.
 
 <!-- section:bwb-rejected-or-historical -->
 ## What is rejected or retained only historically
 
-BWB rejects treating energetic metaphors as established physics or neuroscience, treating source descriptions as proof of ability or innateness, and presenting the eightfold partition as exhaustive fact.
+BWB treats the energy metaphors as analogies. They establish no findings in physics or neuroscience. The source descriptions cannot prove that a person has an ability or that it is innate. Nor is there proof that the eight aspects cover every possibility.
 
 <!-- section:next-reading -->
 ## Next reading

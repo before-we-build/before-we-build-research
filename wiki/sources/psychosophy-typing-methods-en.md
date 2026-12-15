@@ -3,7 +3,7 @@ title: Psychosophy Typing Methods
 type: source
 tags: [psychology, psychosophy, typing-methods, tests, accentuations]
 created: 2026-04-17
-updated: 2026-04-25
+updated: 2026-12-15
 lang: en
 sources: [raw/general/psychosophy-typing-methods.md]
 translation_group: psychosophy-typing-methods
@@ -18,7 +18,7 @@ caveat_ids: []
 
 # Psychosophy Typing Methods
 
-Overview of tests and practices used to form a Psychosophy type or accentuation hypothesis. None of the listed tools should be assumed psychometrically validated without reliability and validity data.
+These tests and practices can suggest a hypothesis about a Psychosophy type or accentuation. Before treating any tool as psychometrically validated, look for data on its reliability and validity.
 
 <!-- section:available-tests -->
 ## Available Tests
@@ -42,12 +42,14 @@ Overview of tests and practices used to form a Psychosophy type or accentuation 
 <!-- section:priority-listing-method -->
 ### Priority-Listing Method
 
-Asking a person to rank Physics, Emotion, Logic, and Will may generate an initial hypothesis only. It is not final typing. Numeric anecdotes such as “11 of 14 correct” remain community reports unless the reference criterion, blind procedure, sample, inter-rater reliability, and independent replication are documented.
+A ranking of Physics, Emotion, Logic, and Will can suggest an initial hypothesis. It cannot settle a person's type.
+
+A claim such as “11 of 14 correct” remains anecdotal unless the community documents how it established the reference criterion, who was blinded, and which sample it used. It must also document inter-rater reliability and independent replication.
 
 <!-- section:accentuations -->
 ## Accentuations
 
-Accentuations are an unofficial/community extension rather than core Afanasyev doctrine. Their number and structure require source verification. Candidate methods include behavioral observation, targeted questions, and interview.
+The community added accentuations as an unofficial extension. They fall outside Afanasyev's core doctrine. Their number and structure still need to be checked against the sources. Possible ways to explore them include observing behavior, asking targeted questions, and conducting interviews.
 
 <!-- section:recommendations -->
 ## Recommendations
@@ -85,7 +87,7 @@ Self-report, coaching, language, current stress, test design, and school-specifi
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
 
-BWB accepts multi-method assessment only as a way to form revisable hypotheses and conversation questions.
+BWB combines methods only to frame hypotheses that can be revised and to suggest questions for discussion.
 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open

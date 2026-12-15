@@ -3,7 +3,7 @@ title: Psychosophy Test Specification
 type: concept
 tags: [methodology, psychometrics, typology-tests, psychosophy]
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-15
 sources: [wiki/concepts/typology-test-design-protocol-en.md, wiki/sources/psychosophy-typing-methods-en.md, wiki/concepts/afanasyev-model-en.md]
 lang: en
 translation_group: psychosophy-test-specification
@@ -18,7 +18,7 @@ caveat_ids: []
 
 # Psychosophy Test Specification
 
-This page defines the first Before We Build draft test for Psychosophy. It can learn structurally from known Psychosophy questionnaires and methods, but its items should remain original.
+This is the first draft of the Before We Build Psychosophy test. Existing questionnaires and methods may guide the structure of the test. Its items should be original.
 
 <!-- section:status -->
 ## Status
@@ -28,11 +28,11 @@ This page defines the first Before We Build draft test for Psychosophy. It can l
 The output is a working hypothesis about a Psychosophy profile, not a final type verdict.
 
 <!-- section:construct-frame -->
-## Construct Frame
+## What the test aims to measure
 
 In Before We Build, Psychosophy is treated as a heuristic model of **latent processes of synthesis and analysis in action**.
 
-The test measures how a person organizes action across four domains:
+The test aims to assess how a person organizes action in four areas.
 
 - **Воля / Will (V)** — choosing direction, holding agency, deciding who defines the course;
 - **Логика / Logic (L)** — argumentation, criteria, explanation, model-building;
@@ -58,7 +58,7 @@ Derived position hypotheses:
 - **4th position** = receptive + result + adaptation.
 
 <!-- section:recommended-mvp-structure -->
-## Recommended MVP Structure
+## Recommended structure for the first pilot
 
 - 80–120 total items for a full pilot bank.
 - 48–64 Likert items.

@@ -3,7 +3,7 @@ title: MBTI ↔ Socionics Terminology Mapping
 type: concept
 tags: [socionics, mbti, mapping, terminology, aliases, caveats]
 created: 2026-04-26
-updated: 2026-04-26
+updated: 2026-12-15
 sources: [wiki/concepts/socionics-model-a-en.md, wiki/concepts/socionics-information-elements-en.md, wiki/concepts/cross-typology-terminology-conflicts-en.md, wikisocion-rationality-irrationality, wikisocion-understand-j-p]
 lang: en
 translation_group: mbti-socionics-terminology-mapping
@@ -18,12 +18,12 @@ caveat_ids: []
 
 # MBTI ↔ Socionics Terminology Mapping
 
-This page explains how Before We Build compares MBTI and [[socionics-model-a-en]] terminology without treating the systems as identical.
+Why can similar letters mean different things in MBTI and Socionics? Before We Build compares the terminology of MBTI and [[socionics-model-a-en]] while keeping the two systems distinct.
 
 <!-- section:core-rule -->
 ## Core Rule
 
-**MBTI codes are comparative aliases, not canonical Socionics identifiers.**
+**Use MBTI codes only for comparison. Socionics has its own standard identifiers.**
 
 In Before We Build, Socionics types should be written first with canonical three-letter codes such as `ILE`, `LII`, `ESE`, or `SLI`. MBTI labels such as `ENTP` or `INTJ` may be shown only as approximate, school-dependent navigation aids.
 
@@ -58,7 +58,7 @@ In Socionics, rationality/irrationality is defined structurally:
 - **Rational Socionics types** have a rational leading function: `Ti`, `Te`, `Fi`, or `Fe`.
 - **Irrational Socionics types** have an irrational leading function: `Si`, `Se`, `Ni`, or `Ne`.
 
-In MBTI, the final `J/P` letter marks which kind of function is extraverted outward. For introverted types, this often points to the auxiliary function rather than the dominant function. This is why direct letter matching is misleading.
+In MBTI, the final letter `J/P` tells us which kind of function is extraverted. For introverted types, this often points to the auxiliary function. Assuming that the letter always identifies the dominant function can therefore lead to a misleading match.
 
 Example:
 

@@ -3,7 +3,7 @@ title: Sociological Compatibility Analogues
 type: concept
 tags: [sociology, compatibility, levels, methodology, relationships, social-science]
 created: 2026-04-24
-updated: 2026-04-24
+updated: 2026-12-15
 sources: [wiki/concepts/compatibility-level-boundaries-en.md, wiki/concepts/latent-process-en.md, wiki/sources/typology-activity-theory-mapping-en.md, sociology-researcher]
 lang: en
 translation_group: sociological-compatibility-analogues
@@ -21,7 +21,9 @@ caveat_ids: []
 <!-- section:status -->
 ## Status
 
-This page maps the three typological levels inside the project's four-level architecture — **Strategic / Operational / Tactical** — to adjacent constructs in sociology and social science. It also shows how sociology informs the non-typological **value-moral foundation** and the context surrounding every level.
+If two people argue about household work, how much might unequal workloads or financial dependence explain? Sociology helps us ask questions like these at every level of the project.
+
+We compare the three typological levels — **strategic, operational and tactical** — with related concepts in sociology and other social sciences. The four-level framework rests on a **value-moral foundation** that lies outside typology. Sociology helps us understand the context in which people put these commitments into practice.
 
 These are **analogies and bridges**, not direct validations of Socionics, Psychosophy, or Temporistics.
 
@@ -65,7 +67,7 @@ Strategic compatibility asks whether two people share a compatible life arc, mea
 <!-- section:life-course-theory -->
 ### Life Course Theory
 
-**Core idea:** relationships develop inside life trajectories, transitions, turning points, historical context, age timing, and linked lives.
+**Core idea.** Relationships develop as people's lives intersect. The course of a relationship depends on each person's path, transitions and turning points, the age at which they occur and the historical setting.
 
 Useful concepts:
 
@@ -127,7 +129,7 @@ Project use:
 
 Limit:
 
-- explains who tends to pair with whom statistically; does not explain micro-interaction fit.
+- These statistics help explain who tends to form a pair with whom. They cannot tell us how well two people interact moment by moment.
 
 <!-- section:symbolic-construction-of-marriage -->
 ### Symbolic Construction Of Marriage
@@ -383,7 +385,7 @@ Limit:
 <!-- section:scenario-design-implications -->
 ## Scenario Design Implications
 
-Sociology can be used as an external scenario ontology.
+Sociology gives researchers a way to group real-life situations by the social conditions that matter in each one.
 
 | Scenario | Sociological frame | Project level |
 |----------|--------------------|---------------|
@@ -433,7 +435,7 @@ Use sociological analogues to add non-typological variables:
 - communication repair patterns
 - institutional constraints
 
-These should be modeled as **moderators**, not type indicators.
+Model these variables as **moderators**. A moderator can change the strength or direction of a relationship you are testing. These variables do not indicate a person's type.
 
 Example:
 

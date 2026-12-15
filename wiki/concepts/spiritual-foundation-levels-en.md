@@ -3,7 +3,7 @@ title: Spiritual Foundation and Pair Direction
 type: concept
 tags: [christian-foundation, relationship-discernment, spiritual-maturity, application]
 created: 2026-07-05
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources: [Bible: Matthew 7:24-27, Luke 14:28-30, Proverbs 24:3-4, Psalm 127:1, 1 Corinthians 12:13-22, spiritual-maturity-models-comparison-en.md]
 translation_group: spiritual-foundation-levels
@@ -18,7 +18,9 @@ caveat_ids: []
 
 # Spiritual Foundation and Pair Direction
 
-This page is a Christian specialization of the Before We Build value-moral foundation. It helps ask before Whom and for what purpose a shared life is built. It is not a spiritual typology, maturity scale, judgement of salvation, or substitute for Scripture, church, pastoral counsel, and personal responsibility.
+Before Whom and for what purpose are we building a life together? This is how the Christian application of Before We Build approaches the value-moral foundation.
+
+The question cannot classify people spiritually, measure maturity or tell us who is saved. It cannot replace Scripture, the church, pastoral counsel or personal responsibility.
 
 <!-- section:1-biblical-frame -->
 ## 1. Biblical frame
@@ -59,7 +61,7 @@ It is safer to speak about **observable spiritual direction and trajectory** tha
 
 **Different maturity within shared direction:** differences in experience may be ordinary but require protection against control, rescuing, and turning marriage into a mentoring project.
 
-**Unclear foundation:** Christian language or cultural proximity is present, but stable personal direction is not yet visible. Preserve uncertainty rather than close it with a desired conclusion.
+**Unclear foundation:** The two may use Christian language or share a cultural background while a steady personal direction remains hard to discern. Leave the question open if the evidence is unclear, even when you hope for a particular answer.
 
 **Different direction:** the two name different highest foundations. Easy communication or practical complementarity does not remove a real conflict of commitments.
 

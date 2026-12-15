@@ -3,12 +3,12 @@ title: Cross-Typology Mapping Framework
 type: concept
 tags: [architecture, mapping, tooling, personanexus, jpaf, oasis]
 created: 2026-04-15
-updated: 2026-04-15
+updated: 2026-12-15
 sources: []
 lang: en
 translation_group: cross-typology-mapping-framework
-semantic_version: 1
-reviewed_semantic_version: 1
+semantic_version: 2
+reviewed_semantic_version: 2
 document_status: active
 page_role: research-appendix
 claim_status: [research-hypothesis]
@@ -21,10 +21,12 @@ caveat_ids: []
 <!-- section:overview -->
 ## Overview
 
-Proposed pipeline for experimenting with bridges between three typological systems (Temporistics, Psychosophy, Socionics) and more mainstream trait frameworks. This page records project architecture ideas and empirical survey validation, not simulation or an established mapping standard.
+Can we compare Temporistics, Psychosophy, and Socionics with more widely used trait models? The project proposes a way to explore possible links and test them with survey data. The diagrams and tables describe a research plan. They do not report simulations or establish a standard for converting between systems.
 
 <!-- section:pipeline-architecture -->
 ## Pipeline Architecture
+
+The original diagram gives 81 for Psychosophy without explaining the count. The [[composite-intertype-combinatorics-en|BWB calculations]] use 24 permutations of four aspects. These counts are not interchangeable.
 
 ```
 ┌─────────────────────────────────────────────────────────┐
@@ -68,7 +70,7 @@ Proposed pipeline for experimenting with bridges between three typological syste
 <!-- section:temporistics-mbti-hypothesized -->
 ### Temporistics → MBTI (Hypothesized)
 
-Temporal framing dimension maps to cognitive style preferences:
+The table proposes possible links between how people frame time and which cognitive styles they prefer.
 
 | Temporistics Frame | Primary Preference | Secondary |
 |-------------------|-------------------|-----------|
@@ -85,7 +87,7 @@ Temporal framing dimension maps to cognitive style preferences:
 <!-- section:psychosophy-mbti-hypothesized -->
 ### Psychosophy → MBTI (Hypothesized)
 
-4-aspect structure maps through function weighting:
+The proposed comparison gives different weights to functions in the 4-aspect structure.
 
 | Psychosophy Pattern | Possible MBTI-Like Echo | Notes |
 |--------------------|--------------------------|-------|
@@ -113,7 +115,7 @@ Temporal framing dimension maps to cognitive style preferences:
 - **Command:** `pip install personanexus`
 - **Example:** `personanexus personality jungian-to-traits --preset intj`
 
-**Audit note:** Vendor/source verification for this tooling stack is incomplete in the current repo; treat these tool references as exploratory pointers.
+**Verification is incomplete.** The repository does not yet document a full check of the vendors and sources for these tools. Treat the references as starting points for investigation.
 
 <!-- section:oasis-platform-survey-interviews -->
 ### OASIS-platform (Survey Interviews)

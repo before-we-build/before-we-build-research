@@ -3,7 +3,7 @@ title: Temporistics as a Cognitive-Resource Routing Hypothesis
 type: concept
 tags: [temporistics, cognitive-resources, temporal-routing, neuroscience-analogy, christian-application, en]
 created: 2026-06-27
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 status: research-hypothesis
 sources: [wiki/sources/temporistics-detailed-en.md, wiki/concepts/latent-process-en.md, wiki/concepts/temporistics-third-aspect-sin-patterns-en.md, wiki/concepts/neuroscience-compatibility-bridges-en.md, wiki/sources/brain-typology-neuroscience-en.md, wiki/concepts/compatibility-level-boundaries-en.md]
@@ -22,7 +22,7 @@ caveat_ids: []
 <!-- section:status-and-boundaries -->
 ## Status and boundaries
 
-This is a BWB research hypothesis, not an established neuroscientific, psychometric, or theological model. It proposes reading Temporistics descriptions as possible differences in the priority given to temporal tasks: engaging with the present, interpreting the past, constructing future paths, and forming meaning beyond the immediate situation.
+People may give different priorities to engaging with the present, interpreting the past, imagining possible futures and finding meaning beyond the immediate situation. BWB asks whether those differences might explain the descriptions in Temporistics. This is a research hypothesis. It has no established status as a model in neuroscience, psychometrics or theology.
 
 “Resource” means attention, working memory, time, and effort. It is not physical energy, a measured share of the brain, or a numerical weight. Neuroscience concepts serve only as analogies for future task design.
 
@@ -36,7 +36,7 @@ This is a BWB research hypothesis, not an established neuroscientific, psychomet
 | Future | “Which paths are possible, and what would change the course?” | scenario-probabilistic reasoning | construct probabilistic scenarios, evaluate risks, and set review criteria |
 | Eternity | “Why is this, and which meaning outlasts this situation?” | meaning-making and sense-making (teleology) | formulate overarching value frames, orientations, and test their application |
 
-In BWB, Temporistics belongs to the strategic level: it concerns organization of temporal and existential direction, not moral values. Distinguishing the causal reasoning of the Past (“Why?”) from the meaning-making of Eternity (“To what end / Why is this significant?”) prevents conflating historical causality with overarching meaning.
+BWB places Temporistics at the strategic level. It explores how people give direction to their lives over time, without assessing moral values. The Past asks “Why?” about the causes of events. Eternity asks “To what end / Why is this significant?” about their broader meaning. Distinguishing these questions keeps historical causes separate from meaning.
 
 <!-- section:hypothesis-about-positional-modes -->
 ## Hypothesis about positional modes

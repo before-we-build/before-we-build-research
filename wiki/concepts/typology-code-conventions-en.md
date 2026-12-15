@@ -3,7 +3,7 @@ title: Typology Code Conventions
 type: concept
 tags: [terminology, codes, abbreviations, multilingual, psychosophy, temporistics, socionics]
 created: 2026-04-24
-updated: 2026-04-24
+updated: 2026-12-15
 sources: [wiki/concepts/composite-profile-sli-elvf-vpnb-en.md]
 lang: en
 translation_group: typology-code-conventions
@@ -23,7 +23,7 @@ This page defines how the wiki writes type codes across English, Russian, and Uk
 <!-- section:rule -->
 ## Rule
 
-Use the code of the page language as the primary code. Add other-language equivalents in parentheses when cross-language reliability matters.
+Start with the code used in the language of the page. When readers need to match codes reliably across languages, add the equivalents in parentheses.
 
 Example:
 
@@ -31,12 +31,12 @@ Example:
 - Russian page: `СЛИ + ЭЛВФ + ВПНБ` (EN: `SLI + ELVF + EPNF`; UK: `СЛІ + ЕЛВФ + Вч-Ми-Тп-Мб`)
 - Ukrainian page: `СЛІ + ЕЛВФ + Вч-Ми-Тп-Мб` (EN: `SLI + ELVF + EPNF`; RU: `СЛИ + ЭЛВФ + ВПНБ`)
 
-Do not mix language-specific codes inside the same sentence unless the sentence explicitly gives equivalents.
+Use codes from different languages in the same sentence only to show explicitly which codes are equivalent.
 
 <!-- section:socionics -->
 ## Socionics
 
-Socionics type codes should also be localized where the page language has an established local abbreviation. Keep the Latin code in parentheses for cross-language lookup.
+For Socionics, use the established abbreviation in the language of the page whenever one exists. Include the Latin code in parentheses so readers can look it up in other languages.
 
 | Meaning | English | Russian | Ukrainian |
 |---------|---------|---------|-----------|

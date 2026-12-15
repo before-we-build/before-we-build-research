@@ -3,7 +3,7 @@ title: Typology Researchers and Validation Studies
 type: source
 tags: [research, socionics, validation, academic, Big Five, empirical]
 created: 2026-04-16
-updated: 2026-04-16
+updated: 2026-12-15
 sources: [web research]
 lang: en
 translation_group: typology-researchers
@@ -18,7 +18,7 @@ caveat_ids: []
 
 # Typology Researchers and Validation Studies
 
-> **Status:** Active compilation — This page catalogs researchers and studies that validate or critique typological systems (Socionics, MBTI, Jungian types, Big Five).
+> **Status:** Work continues on this guide to researchers and studies that examine the validity of Socionics, MBTI, Jungian types and the Big Five or critique these systems.
 
 ---
 
@@ -92,7 +92,7 @@ Cognitive Systems Research, 47, 1-11.
 - Useful as exploratory methodology, not as settled validation of MBTI or Socionics
 
 **Caveat:**
-- This work should be treated as preliminary until peer review and replication are available
+- Treat these results as preliminary until the work has undergone peer review and its findings have been replicated.
 
 ---
 
@@ -113,7 +113,7 @@ Cognitive Systems Research, 47, 1-11.
 - Useful as internal literature and historical record
 
 **Caveat:**
-- Descriptive statistics on couples, teams, or type distributions from this tradition should not be treated as strong mainstream validation without independent replication
+- This tradition reports descriptive statistics on couples, teams and type distributions. Stronger external support would require independent replication.
 
 ---
 
@@ -156,7 +156,7 @@ Cognitive Systems Research, 47, 1-11.
 
 | Attribute | Value |
 |-----------|-------|
-| **Study Context** | Hospital theater teams |
+| **Study Context** | Hospital operating theatre teams |
 | **Claim Strength** | Small applied report |
 
 **What it supports:**
@@ -244,12 +244,12 @@ For the **Before We Build validation program**, and only secondarily for the fut
 <!-- section:source-claims -->
 ### What the Source Claims
 
-The roster claims to identify researchers and authors associated with Socionics, Psychosophy, Temporistics, and adjacent validation work and to summarize their attributed contributions.
+This guide identifies researchers and authors who have worked on Socionics, Psychosophy, Temporistics or related validation studies. It summarizes the contributions that sources attribute to each person.
 
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-Its evidence is publications, institutional or biographical records, and source links; inclusion itself supplies no empirical result.
+Entries draw on publications, institutional or biographical records and links to sources. Listing a researcher provides no empirical evidence in itself.
 
 <!-- section:source-limitations -->
 ### Limitations
@@ -269,4 +269,4 @@ The quality, relevance, independence, and current status of each contribution re
 <!-- section:bwb-rejected-or-historical -->
 ### Rejected or Historical-Only
 
-BWB rejects appeal to authority: a person's title, affiliation, or inclusion cannot validate a BWB claim.
+A researcher’s title, affiliation or presence on this list cannot establish the validity of a BWB claim.

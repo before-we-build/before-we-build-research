@@ -3,7 +3,7 @@ title: Public Language Boundaries
 type: concept
 tags: [product, public-language, localization, ukrainian, russian, scripture-first, before-we-build]
 created: 2026-05-13
-updated: 2026-05-13
+updated: 2026-12-15
 sources: [wiki/concepts/project-positioning-en.md, wiki/concepts/christian-application-overview-en.md, wiki/glossary-audience-translation-en.md]
 lang: en
 translation_group: public-language-boundaries
@@ -18,16 +18,14 @@ caveat_ids: []
 
 # Public Language Boundaries
 
-This page defines the public Russian/Ukrainian vocabulary boundary for Before We Build.
-
-The rule is simple:
+Use this guide when writing in Ukrainian or Russian for readers of the Christian application of Before We Build. Start with what the reader can do to prepare for an honest conversation.
 
 > Public copy should lead with Scripture, wisdom, character, discernment, counsel, honest conversation, and a map of differences — not with psychology, typology, scores, or internal product language.
 
-The research layer may still use typology, models, validation methods, and measurement prerequisites. It must not present a current numerical pair score, and the public doorway should not lead with technical language.
+Researchers may discuss typologies, models, validation methods and the conditions required for measurement. They must not give a pair a numerical score at this stage. Keep technical terms out of the introduction readers see first.
 
 <!-- section:1-public-language-posture -->
-## 1. Public-language posture
+## 1. How to invite the reader into a conversation
 
 Public Russian/Ukrainian copy should sound like a careful Christian invitation:
 
@@ -49,7 +47,7 @@ It should not sound like:
 - a tool that knows God’s will for someone.
 
 <!-- section:2-core-public-promise-vocabulary -->
-## 2. Core public promise vocabulary
+## 2. Words that describe what readers can expect
 
 Use these words and phrases often.
 
@@ -98,7 +96,7 @@ Use these words and phrases often.
 | следующий мудрый шаг | practical outcome without overpromising |
 
 <!-- section:3-terms-to-avoid-at-the-public-doorway -->
-## 3. Terms to avoid at the public doorway
+## 3. Terms to avoid when introducing the project
 
 Avoid these in first-screen, onboarding, buttons, public reports, and ordinary church-facing pages.
 
@@ -238,7 +236,7 @@ These themes are safe public anchors when used carefully and without overclaimin
 - Many members, one body: 1 Corinthians 12:13–22.
 - Counsel and humility in decisions: Proverbs 11:14; Romans 12:3.
 
-Use references as anchors for themes, not as proof-texts for the product. If a sentence makes a strong spiritual claim, mark it for human/pastor review before publishing.
+Use these passages to introduce biblical themes. Never suggest that a passage endorses the product. Before publishing, flag strong spiritual claims for review by a person or pastor.
 
 <!-- section:8-reviewer-checklist -->
 ## 8. Reviewer checklist

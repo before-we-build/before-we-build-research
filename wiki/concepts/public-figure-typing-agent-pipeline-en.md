@@ -3,7 +3,7 @@ title: A Human-Led Evidence Workflow for Public-Figure Hypotheses
 type: concept
 tags: [research-workflow, public-figures, typing-hypotheses, critique, socionics, psychosophy, temporistics, en]
 created: 2026-06-21
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources:
   - wiki/concepts/baptist-audience-public-figure-typing-en.md
@@ -27,12 +27,12 @@ caveat_ids: []
 <!-- section:status -->
 ## Status
 
-This is a research process for criticizing typological hypotheses, not a way to establish a “true type.” It separates source, observation, interpretation, and alternative. “Insufficient evidence” can and often should be the outcome.
+Researchers use this process to challenge typological hypotheses. They record the source, what they observed, how they interpret it and what else could explain it. The process cannot establish a “true type.” “Insufficient evidence” can and often should be the result.
 
-Despite the page's historical slug, human researchers make the decisions. AI may serve only as a weak assistant: summarize already selected material, organize a table, and suggest questions. It does not type or predict a person, assign a code or confidence, or make a moral or pastoral judgment.
+The old page address still refers to agents, but human researchers make the decisions. AI may only summarize material that researchers have selected, organize a table and suggest questions. It cannot assign a type, a code or a confidence level, make predictions about a person or pass moral or pastoral judgment.
 
 <!-- section:main-flow -->
-## Main flow
+## How the review works
 
 ```text
 human source selection
@@ -69,8 +69,8 @@ The corpus should span years, genres, and roles. Each quotation is stored with U
 | source curator | checks provenance and completeness | turn a topic directly into a trace |
 | blind coders | describe speech and action without name or office | see the initial hypothesis |
 | three system reviewers | separately consider Socionics, Psychosophy, and Temporistics | mix levels or moral conclusions |
-| critic | searches for role overfit, genre effects, and equal alternatives | invent a more attractive code |
-| safety reviewer | checks dignity, privacy, and harmful-use boundaries | assess spirituality |
+| critic | checks whether role, genre or other factors explain the observation equally well | invent a more attractive code |
+| safety reviewer | checks whether the review respects dignity and privacy and rules out harmful uses | assess spirituality |
 | arbiter | records disagreement and decides whether evidence suffices | inflate confidence for closure |
 
 <!-- section:evidence-row-format -->
@@ -99,7 +99,7 @@ These states are not probabilities or ratings of a person. Without a voluntary i
 <!-- section:arbitration -->
 ## Arbitration
 
-The arbiter records a primary candidate only together with alternatives, contrary evidence, and next differentiating questions. If reviewers substantially disagree, no code is selected. Office, one topic, eloquence, or popularity alone does not increase confidence.
+If reviewers substantially disagree, the arbiter selects no code. When recording a leading candidate, the arbiter must include the alternatives, evidence against the candidate and questions that could distinguish the explanations. Office, one topic, eloquence or popularity alone cannot raise confidence.
 
 <!-- section:use-limits -->
 ## Use limits

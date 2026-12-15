@@ -3,7 +3,7 @@ title: Christian Foundation of Family Discernment
 type: concept
 tags: [christianity, family, marriage, values, application]
 created: 2026-04-26
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 translation_group: christian-foundation-of-family
 semantic_version: 2
@@ -27,14 +27,18 @@ sources: []
 <!-- section:scope-and-status -->
 ## Scope and status
 
-This page belongs to **Christian Before We Build**, the first developed application of the universal BWB research core. It explains how that application approaches family and marriage discernment. It does not define every family, require the universal core to adopt Christian theology, or treat a typological profile as a spiritual fact.
+How should Christians think through decisions about marriage and family? This page presents the approach of **Christian Before We Build**, the first application developed from the universal BWB research core.
+
+The approach does not define all families, impose Christian theology on the universal core or treat a typological profile as a spiritual fact.
 
 The application begins with Christ, Scripture, observable fruit, responsible conduct, prayer, church community, and mature counsel. Typologies may help formulate questions, but remain secondary research hypotheses.
 
 <!-- section:foundation -->
 ## Christian foundation
 
-**Christian application claim:** family discernment should attend to covenantal faithfulness, truth, responsibility, self-giving love, forgiveness, repair, and mutual service—not attraction or agreement alone.
+**Christian application claim**
+
+Attraction or agreement alone cannot guide family discernment. Consider covenantal faithfulness, truth, responsibility, self-giving love, forgiveness, repair and mutual service.
 
 **Biblical grounding:**
 
@@ -60,7 +64,9 @@ Other worldview applications must name their own normative sources. The existenc
 <!-- section:typologies-secondary -->
 ## Why typologies remain secondary
 
-Socionics, Psychosophy, and Temporistics are non-equivalent heuristic models of proposed latent processes. They may organize questions about information exchange, joint action, and temporal direction. They do not reveal the heart, moral character, salvation, vocation, safety, or God's choice of a spouse.
+Socionics, Psychosophy and Temporistics propose different models of processes we cannot observe directly. As working hypotheses, they may help us ask about information exchange, joint action and direction over time.
+
+They cannot reveal anyone’s heart, moral character, salvation or calling. Nor can they establish safety or identify God’s choice of a spouse.
 
 **Biblical grounding:** Matthew 7:16–20 directs attention to fruit; 1 Samuel 16:7 warns against reducing a person to outward appearance; Galatians 5:22–23 names fruit of the Spirit rather than a profile.
 

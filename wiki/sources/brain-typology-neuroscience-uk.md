@@ -3,12 +3,12 @@ title: Історична дослідницька нотатка про діл�
 type: source
 tags: [brain, neuroscience, typology, psychology]
 created: 2026-04-16
-updated: 2026-04-25
+updated: 2026-12-15
 lang: uk
-sources: [dario-nardi-neuroscience-of-personality, katherine-benziger-physiology-jung, nature-time-perception-2025, neuroscience-emotion-pfc]
+sources: [https://www.jungpage.org/learn/articles/analytical-psychology/29-the-physiology-of-psychological-type-part-ii?showall=1, https://books.google.com/books/about/Neuroscience_of_Personality.html?id=t-AhMwEACAAJ, https://pubmed.ncbi.nlm.nih.gov/17126370/, https://pubmed.ncbi.nlm.nih.gov/17700624/, https://www.sciencedirect.com/science/article/pii/S2352154618301232, https://pubmed.ncbi.nlm.nih.gov/23507394/, https://github.com/before-we-build/before-we-build-research/blob/c1bd86afd157f8b281a90b379163cbb24053715a/wiki/sources/brain-typology-neuroscience-en.md]
 translation_group: brain-typology-neuroscience
-semantic_version: 1
-reviewed_semantic_version: 1
+semantic_version: 2
+reviewed_semantic_version: 2
 document_status: active
 page_role: source-summary
 claim_status: [source-attribution]
@@ -18,9 +18,9 @@ caveat_ids: []
 
 # Історична дослідницька нотатка про ділянки мозку та типологічні системи
 
-Це **історична дослідницька нотатка** про ранні можливі аналогії між типологічними конструктами та нейронаукою. Вона не є валідованою картою «тип — мозок».
+У цій **історичній дослідницькій нотатці** зібрано ранні спроби зіставити типологічні поняття з даними про мозок. За цими аналогіями неможливо встановити, яка ділянка мозку відповідає тому чи іншому типу.
 
-Поточна позиція Before We Build: нейронаука є зовнішнім контекстом для гіпотез про механізми, проєктування вимірювань і застережень щодо безпеки. Не можна виводити тип з активності ділянки мозку або патологію мозку з типологічного опису.
+Before We Build звертається до нейронауки, щоб формулювати гіпотези про механізми, обирати способи вимірювання й враховувати обмеження, пов’язані з безпекою. За активністю ділянки мозку не можна визначити тип людини. З опису типу не можна робити висновків про патологію мозку.
 
 <!-- section:jung-s-cognitive-functions-and-brain-region-claims -->
 ## Твердження про функції Юнга та ділянки мозку
@@ -29,12 +29,14 @@ caveat_ids: []
 
 | Твердження джерела | Запропонована ділянка | Статус |
 |---|---|---|
-| Мислення й мова | Ліві лобові ділянки | Історичне, спекулятивне |
+| Мислення | Ліві лобові ділянки | Історичне, спекулятивне |
 | Почуття | Праві задні ділянки | Історичне, спекулятивне |
 | Відчуття | Ліві задні ділянки | Історичне, спекулятивне |
 | Інтуїція | Праві лобові ділянки | Історичне, спекулятивне |
 
-Джерела: Benziger (2013), Nardi (2020).
+Ці зіставлення запропонувала Бензігер (2013). Книжку Нарді (2011) наведено окремо для загального контексту.
+
+У [попередній англійській нотатці](https://github.com/before-we-build/before-we-build-research/blob/c1bd86afd157f8b281a90b379163cbb24053715a/wiki/sources/brain-typology-neuroscience-en.md) перелічено можливі зв’язки ділянок мозку з психічними процесами й рисами. За загальними назвами джерел не можна перевірити кожен із них.
 
 <!-- section:extraversion-vs-introversion -->
 ### Екстраверсія та інтроверсія
@@ -44,12 +46,16 @@ caveat_ids: []
 <!-- section:time-processing-and-brain-networks -->
 ## Оброблення часу та мозкові мережі
 
-Дослідження розрізняють процеси епізодичної пам'яті, усвідомлення поточного стану, проспекції та абстрактного смислотворення. У них беруть участь розподілені мережі, зокрема гіпокамп, медіальна скронева частка, PCC, ACC, префронтальна кора та default mode network. Це не означає, що Past, Present, Future або Eternity у Temporistics локалізовані в цих ділянках.
+Згадати подію, усвідомити свій теперішній стан, уявити можливе майбутнє — різні завдання. Дослідники розрізняють епізодичну пам’ять, усвідомлення поточного стану, проспекцію (уявлення майбутнього) та формування абстрактних смислів.
+
+У цих процесах беруть участь розподілені мережі. Серед згаданих структур і мереж — гіпокамп, медіальна скронева частка, задня (PCC) й передня (ACC) поясна кора, префронтальна кора та мережа пасивного режиму роботи мозку (default mode network). Ці дані не показують, де в мозку розташовані аспекти Past, Present, Future чи Eternity з темпористики.
 
 <!-- section:emotion-processing-and-brain-regions -->
 ## Емоції та ділянки мозку
 
-Загальну мову афективної нейронауки можна обережно зіставляти з типологічними питаннями. Генерування емоцій, регуляція, суб'єктивна цінність і соціальні емоції спираються на мережі, що перекриваються, за участю мигдалини, стріатума, PFC, ACC та острівця. Це не робить аспект Emotion або його позицію тотожними цим контурам.
+Афективна нейронаука вивчає, як виникають емоції, як люди їх регулюють, як оцінюють суб’єктивну цінність і як переживають соціальні емоції. У цих процесах беруть участь мережі, що частково перекриваються й охоплюють мигдалину, стріатум, префронтальну кору (PFC), передню поясну кору (ACC) та острівець.
+
+Зіставляти ці процеси з типологічними поняттями можна лише обережно. Ототожнювати з цими мережами аспект Emotion у психософії або його позицію не можна.
 
 <!-- section:removed-mapping-table -->
 ## Вилучена таблиця відповідностей
@@ -59,7 +65,9 @@ caveat_ids: []
 <!-- section:big-five-brain-networks -->
 ## Big Five та мозкові мережі
 
-Праці про Big Five повідомляють про групові кореляції рис із мережами когнітивного контролю, default mode, винагороди та соціально-емоційного оброблення. Ці результати не дають діагностичного нейромаркера окремої людини й не валідизують типології BWB.
+Рекс Юнг і Мухаммад Чохан (2019) обговорюють, як риси особистості, креативність та інтелект можуть бути пов’язані з роботою мозкових мереж. Сам огляд не підтверджує кожної відповідності, запропонованої в ранній нотатці.
+
+У ранній нотатці автори припустили, що риси Big Five пов’язані з мережами когнітивного контролю, пасивного режиму роботи мозку, винагороди й обробки соціальних та емоційних сигналів. Навіть якщо в групі виявлять таку кореляцію, за нею не можна буде визначити тип окремої людини чи підтвердити типології BWB.
 
 <!-- section:methodological-notes -->
 ## Методологічні обмеження
@@ -73,12 +81,12 @@ caveat_ids: []
 <!-- section:references -->
 ## Джерела
 
-- Benziger, K. (2013). *The Physiology of Jung's 4 Psychological Functions*.
-- Nardi, D. (2020). *Neuroscience of Personality*.
-- Addis, D. et al. (2007). *Constructing and Simulating the Self*.
-- Schacter, D. et al. (2007). *The Prospection Brain*.
-- Jung, R. & Chohan, M. (2019). *Adaptive Problem Solving in the Human Brain*.
-- Bartra, O. et al. (2013). *The Valuation System* (meta-analysis).
+- Benziger, K. (2013). [The Physiology of Psychological Type, Part II](https://www.jungpage.org/learn/articles/analytical-psychology/29-the-physiology-of-psychological-type-part-ii?showall=1).
+- Nardi, D. (2011). [Neuroscience of Personality](https://books.google.com/books/about/Neuroscience_of_Personality.html?id=t-AhMwEACAAJ).
+- Addis, D. R. et al. (2007). [Remembering the past and imagining the future](https://pubmed.ncbi.nlm.nih.gov/17126370/).
+- Schacter, D. L. et al. (2007). [Remembering the past to imagine the future](https://pubmed.ncbi.nlm.nih.gov/17700624/).
+- Jung, R. E. & Chohan, M. O. (2019). [Three individual difference constructs, one converging concept: adaptive problem solving in the human brain](https://www.sciencedirect.com/science/article/pii/S2352154618301232).
+- Bartra, O. et al. (2013). [The valuation system](https://pubmed.ncbi.nlm.nih.gov/23507394/) (meta-analysis).
 
 <!-- section:source-assessment -->
 ## Оцінка джерела
@@ -96,7 +104,7 @@ caveat_ids: []
 <!-- section:source-limitations -->
 ### Обмеження
 
-Більшість результатів кореляційні й залежать від завдання, ділянки мозку багатофункціональні, а типологічні конструкти прямо не операціоналізувалися в цитованих дослідженнях.
+Більшість результатів показують кореляції, що залежать від завдання. Одна й та сама ділянка мозку виконує кілька функцій. У цитованих працях дослідники не визначали, як безпосередньо виміряти типологічні конструкти.
 
 <!-- section:bwb-accepts -->
 ### Що приймає BWB
@@ -111,4 +119,4 @@ BWB приймає нейронауку як зовнішній контекст
 <!-- section:bwb-rejected-or-historical -->
 ### Що відкинуто або зберігається лише історично
 
-BWB відкидає типування за ділянками мозку, неврологічний діагноз за описом типу й вилучену взаємно-однозначну таблицю, крім її історичного статусу.
+BWB виключає визначення типу за ділянками мозку й встановлення неврологічного діагнозу за описом типу. Вилучена таблиця, де кожному конструкту відповідала одна ділянка, має лише історичну цінність.

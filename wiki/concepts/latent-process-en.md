@@ -3,7 +3,7 @@ title: Latent Process
 type: concept
 tags: [latent-process, methodology, inference]
 created: 2026-04-24
-updated: 2026-09-06
+updated: 2026-12-15
 lang: en
 translation_group: latent-process
 semantic_version: 3
@@ -31,26 +31,26 @@ English · [[latent-process-ru|Русский]] · [[latent-process-uk|Укра�
 
 Someone keeps asking what will happen several years from now. We can hear the questions. But we do not yet know why they ask them.
 
-One possible explanation is a particular way of organizing their experience of time. Such a proposed internal process is called latent because it cannot be observed directly. In Before We Build it is an idea to test. Assigning a type does not mean discovering a process.
+One possibility is that the questions reflect how this person organizes their experience of time. We call the proposed internal process **latent** because we cannot observe it directly. Before We Build treats this explanation as a hypothesis to test. Assigning a type cannot establish that the process exists.
 
 <!-- section:definition-and-scope -->
 ## Observation and explanation are different steps
 
-Several things need to be distinguished. The whole person cannot be reduced to any of them.
+Four kinds of statements can follow from those questions. None describes the whole person.
 
 1. **Observation and description:** what someone said or did, and what recurs.
 2. **Type hypothesis:** a proposal that the recurrence fits a particular way of perceiving and organizing experience.
 3. **Process hypothesis:** a proposal about internal activity that might explain the recurrence.
 4. **Natural-predisposition hypothesis:** a proposal that this tendency has a natural basis.
 
-Each further step needs separate evidence. Claiming a causal mechanism is an even stronger inference: fitting the observations is not enough.
+Each step needs its own evidence. A claim about what causes the behaviour is stronger still. Showing that an explanation fits the observations is insufficient to establish a causal mechanism.
 
 <!-- section:shared-example -->
 ## Example: questions before a move
 
 In several discussions about moving, someone asks to compare long-term scenarios. This is an observation. “They often consider future consequences” describes a recurrence, or pattern.
 
-Interpreting this pattern through Temporistics proposes a type hypothesis. Proposing a particular way of organizing temporal experience is a latent-process hypothesis. None of these steps alone proves why the person acted that way.
+If we suggest that this pattern fits a type in Temporistics, we have a **type hypothesis**. If we suggest how the person organizes their experience of time to explain the pattern, we have a **latent-process hypothesis**. Neither step alone establishes why the person acted that way.
 
 <!-- section:observations -->
 ## What observations to collect
@@ -64,7 +64,7 @@ Define the indicators in advance, before learning the outcome you want to predic
 
 A useful process hypothesis must explain why several observable indicators vary together. It must be distinguishable from other possible explanations and tested for whether it improves prediction in a specific domain.
 
-Mappings between typological positions and processes remain unvalidated project hypotheses. A proposed natural basis for a tendency also needs separate evidence. It does not establish innateness.
+The project proposes links between typological positions and processes. These links have yet to be validated. Whether the tendency has a natural basis requires separate evidence. Even a natural basis would not by itself establish that the tendency is innate.
 
 <!-- section:alternatives -->
 ## What else could produce the same result

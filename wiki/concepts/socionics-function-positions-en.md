@@ -3,7 +3,7 @@ title: Socionics Function Positions
 type: concept
 tags: [socionics, model-a, functions, positions, tactical-level]
 created: 2026-04-25
-updated: 2026-08-31
+updated: 2026-12-15
 sources: [raw/socionics/model-a.md, raw/socionics/augustinaviciute-information-metabolism-provenance.md, wiki/sources/socionics-function-dichotomies-en.md, wiki/concepts/socionics-reality-modeling-en.md]
 lang: en
 translation_group: socionics-function-positions
@@ -29,7 +29,7 @@ English · [[socionics-function-positions-ru|Русский]] · [[socionics-fun
 <!-- section:overview -->
 ## Overview
 
-An aspect proposes which distinctions a partial representation preserves and which modeling operation it performs. A Model A position proposes how that operation may be used. A position is therefore not an aspect, topic, skill, or amount of ability. See [[socionics-reality-modeling-en]].
+An aspect is a hypothesis about which distinctions a partial model preserves and which operation it performs. A position in Model A addresses a different question. How might someone use that operation? A position cannot be equated with an aspect, a topic, a skill or a level of ability. See [[socionics-reality-modeling-en]].
 
 <!-- section:position-by-position-summary -->
 ## Eight proposed position modes
@@ -95,7 +95,7 @@ Equal dimensionality does not make positions equal: `1` and `8` are both labeled
 <!-- section:observations-and-alternatives -->
 ## Observations and alternatives
 
-Record what is selected, preserved after compression, inferred, produced, and updated after feedback. Position evidence requires repeated comparable contexts. Expertise, instruction, language, culture, role, health, sensory access, motivation, stress, and familiarity can imitate any proposed mode.
+Record what people select, what they retain after compression, what they infer and produce, and what they revise after feedback. To test a position hypothesis, repeat the observations in comparable settings. Expertise, instructions, language, culture, role, health, sensory access, motivation, stress and familiarity can all produce patterns that resemble any of the proposed modes.
 
 <!-- section:non-inferences -->
 ## What positions do not establish

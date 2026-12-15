@@ -3,7 +3,7 @@ title: Socionics Plus Minus Signs
 type: source
 tags: [socionics, model-a, function-signs, plus-minus]
 created: 2026-04-24
-updated: 2026-04-24
+updated: 2026-12-15
 sources: [Wikisocion Plus and Minus]
 lang: en
 translation_group: socionics-plus-minus-signs
@@ -21,7 +21,7 @@ caveat_ids: []
 <!-- section:overview -->
 ## Overview
 
-In some Socionics traditions, functions are assigned **plus (`+`)** and **minus (`-`)** signs. These signs are used to distinguish two variants of the same information element depending on which other elements they are blocked with in a type's structure.
+Some Socionics schools use **plus (`+`)** and **minus (`-`)** signs to distinguish two variants of the same information element. The sign depends on which other elements share its block in the type structure.
 
 This convention is not universally accepted across all schools of Socionics, but it is a recognized part of some source traditions.
 
@@ -48,7 +48,7 @@ These labels are not always intuitive, so the plain `plus/minus` notation is saf
 <!-- section:practical-meaning -->
 ## Practical Meaning
 
-The plus/minus system suggests that the same information element can be expressed with a different directional emphasis depending on the rest of the type structure.
+In this system, the rest of the type structure can change which direction the same information element emphasizes.
 
 Wikisocion frames this as a convention for separating two "versions" of the same IM element.
 
@@ -111,7 +111,7 @@ The page records attributed rules, alternate names, and a type-specific derivati
 <!-- section:source-limitations -->
 ### Limitations
 
-Schools use different sign systems, derivations depend on accepted type structure, and examples can be interpreted after the fact.
+Schools use different sign systems. The sign you derive depends on the type structure you start with. Examples also leave room for interpretation after the fact.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
@@ -121,7 +121,7 @@ BWB accepts signs only as source-attributed technical notation and as a possible
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open
 
-The reliable assignment, observable indicators, cross-school equivalence, and incremental predictive value of signs remain contested.
+Can signs be assigned reliably? What observations would indicate each sign? Do signs mean the same thing across schools, and do they improve predictions? These questions remain disputed.
 
 <!-- section:bwb-rejected-or-historical -->
 ### Rejected or Historical-Only

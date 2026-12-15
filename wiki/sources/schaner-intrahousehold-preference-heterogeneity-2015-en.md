@@ -3,12 +3,12 @@ title: "Do Opposites Detract? Intrahousehold Preference Heterogeneity and Ineffi
 type: source
 tags: [intertemporal-choice, household-economics, field-experiment, temporal-horizons, finance, academic]
 created: 2026-09-04
-updated: 2026-09-04
+updated: 2026-12-15
 lang: en
 sources: [https://doi.org/10.1257/app.20130271, raw/general/schaner-intrahousehold-preference-heterogeneity-2015.md]
 translation_group: schaner-intrahousehold-preference-heterogeneity-2015
-semantic_version: 1
-reviewed_semantic_version: 1
+semantic_version: 2
+reviewed_semantic_version: 2
 document_status: active
 page_role: source-summary
 claim_status: [source-attribution]
@@ -26,32 +26,34 @@ caveat_ids: []
 <!-- section:key-point-for-before-we-build -->
 ## Key Point for Before We Build
 
-Differences between spouses in intertemporal preferences (time discount rates) cause systematic inefficiencies in household savings and welfare. Mismatched time horizons generate strategic mistrust and costly financial hiding, whereas well-matched couples maximize collective financial gains. This provides causal field-experimental proof for BWB's strategic level (reconstructed Temporistics: temporal framing and horizon coordination).
+In a Kenyan field experiment, spouses who differed more in how much they valued a later payment relative to an earlier one missed out on more interest on average. Schaner measured those preferences. She randomly assigned the interest rates offered on the accounts.
+
+For BWB, this raises a question about how partners agree on when to spend and when to save. An earlier project note called the finding causal proof of BWB’s strategic level. The study did not test Temporistics or rule out other differences between couples.
 
 <!-- section:main-content-of-the-article -->
 ## Main Content of the Article
 
-Through a randomized field experiment in Kenya involving married couples offered individual and joint bank accounts with randomized interest rates, the author tested how preference heterogeneity impacts economic coordination:
+Married couples in rural Kenya could open joint and individual bank accounts. Schaner asked each spouse to choose between a smaller payment sooner and a larger one later. She used these responses to estimate discount factors and compared them with the couples’ actual savings decisions.
 
-1. **Strategic Inefficiency:** Couples with divergent discount rates (one patient, one impatient) frequently sacrificed high joint returns to retain individual control over money.
-2. **Mistrust and Precautionary Hiding:** Impatient spouses sought immediate liquidity, while patient spouses attempted to lock funds away, resulting in strategic non-cooperation.
-3. **Cooperative Gains in Aligned Pairs:** Couples with matched intertemporal preferences responded efficiently to interest rate incentives, maximizing total household welfare.
+1. **Interest forgone.** Spouses with less similar preferences were more likely to use separate accounts even when the joint account paid more interest.
+2. **Control over money.** One spouse might want ready access to money while the other wants to save it for later. The earlier BWB summary linked this tension to mistrust and hiding money. The choice of account alone cannot reveal that motive.
+3. **Response to interest rates.** Couples with similar preferences responded more to differences in rates across accounts. These decisions cannot establish whether a household maximized its total income from all sources.
 
 <!-- section:relevance-to-before-we-build -->
 ## Relevance to Before We Build
 
 | Article Finding | BWB Architectural Stance | Epistemic Status |
 |---|---|---|
-| Mismatch in time discount rates creates systemic welfare loss | Strategic frame (Level 2: structuring temporal horizons and long-term continuity) | Causal field-experimental proof of temporal friction |
-| Preference heterogeneity matters in material decisions | Refines anti-trait stance: specific intertemporal preferences do impact shared life building | Important empirical nuance |
-| Mistrust emerges from temporal misalignment | Practical marital conflict often reflects differing time horizons rather than malice | Core diagnostic alignment |
+| Differences in preferences were associated with forgone interest | Strategic level (Level 2). How do partners agree on plans for the future? | Association in this experiment |
+| Choosing between spending now and saving for later | Which preferences matter for a shared budget? | Example for discussion |
+| Choosing separate accounts | Different time horizons might give rise to mistrust even when neither person intends harm | Possible explanation requiring a check of motives |
 
 <!-- section:research-conclusions -->
 ### Research Conclusions
 
-1. Temporal coordination is not an abstract philosophical preference, but an operational requirement for household survival and material thriving.
-2. When partners operate on conflicting time horizons without explicit agreements, strategic hiding and defensive disengagement follow.
-3. The study validates the necessity of BWB's strategic level while refuting simplistic claims that no preference differences matter.
+1. When will the family need the money, and how much should remain accessible?
+2. If the timelines differ, how can each partner retain control and agree on what information to share? Concealment is possible, but it is not inevitable.
+3. It would be too broad to conclude that differences in preferences never matter. BWB places the question of timing at the strategic level. The study did not test whether this particular model is necessary to explain the findings.
 
 <!-- section:see-also -->
 ## See Also
@@ -67,22 +69,22 @@ Through a randomized field experiment in Kenya involving married couples offered
 <!-- section:source-claims -->
 ### What the Source Claims
 
-The author claims that heterogeneity in spouses' intertemporal discount rates causes inefficient financial decisions, strategic hiding of savings, and reduced household welfare.
+Schaner asks whether spouses who value future rewards differently are more likely to accept lower returns to retain control over their savings.
 
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-Randomized controlled field experiment with married couples in rural Kenya, tracking transaction-level data across individual and joint bank accounts under varying randomized interest rates.
+Hundreds of married couples in rural Kenya took part in a field experiment. Schaner studied real transactions in individual and joint accounts with randomly assigned interest rates.
 
 <!-- section:source-limitations -->
 ### Limitations
 
-The study examined monetary discount rates in a developing-economy rural context; cultural norms, legal property rights, and gender asymmetries substantially shape household bargaining and cannot be reduced purely to psychological traits.
+The study concerns monetary choices in a developing rural economy. Local institutions, property rights and gender inequalities can affect household bargaining. Couples with different preferences may also differ in other ways.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
 
-BWB accepts that differences in time preferences and temporal horizons can generate severe relational and material friction, requiring conscious negotiation before major joint commitments.
+Different planning horizons can create serious tensions. BWB suggests discussing them before making joint commitments.
 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open

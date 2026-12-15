@@ -3,12 +3,12 @@ title: Community Source Analysis — idealist.ru (Socionics)
 type: source
 tags: [socionics, community-source, tactical-level, raw-ingestion]
 created: 2026-08-04
-updated: 2026-08-04
+updated: 2026-12-15
 sources: [raw/socionics/community-sources/idealist_ru]
 lang: en
 translation_group: community-socionics-idealist
-semantic_version: 1
-reviewed_semantic_version: 1
+semantic_version: 2
+reviewed_semantic_version: 2
 document_status: active
 page_role: source-summary
 claim_status: [source-attribution]
@@ -24,25 +24,36 @@ caveat_ids: []
 > **Processed snapshots:** 6
 
 <!-- section:epistemological-and-provenance-summary -->
-## Epistemological and Provenance Summary
+## What the archive shows
 
-This note synthesizes qualitative observations, aspect phenomenology, and community discussions from archived **idealist.ru** snapshots. Every item is a community-derived hypothesis or phenomenological self-report, not a scientifically validated psychometric measurement. The archived JSON files under `raw/socionics/community-sources/idealist_ru/` are the immutable provenance record.
+**We could not verify the reported Socionics discussions in the six archived snapshots.** Four captures from 2011 show the same page about exhibition stands. A fifth snapshot from that year contains corrupted text. The 2003 page is titled “Idea List. Наука бизнесу и бизнес науке.”
 
-The six snapshots dated 2003 and 2011 contain either `phenomenological-observation` or `community-hypothesis` material. Their image-proxy URLs and limited context reduce the confidence with which they can be interpreted.
+An earlier summary attributed descriptions of experiences, observations and community discussions to **idealist.ru**. The table records how that summary classified the material. These labels cannot establish the origin of the self-reports or the validity of any psychometric measure. Several URLs point to an image proxy, limiting the available context.
+
+Original records are in `raw/socionics/community-sources/idealist_ru/`.
+
+| Snapshot | Earlier classification | Aspect or function | Source file |
+|---|---|---|---|
+| Snapshot `20110427110704` (idealist.ru/?src=/v_object/105/pic1.jpg&...) | `phenomenological-observation` | General phenomenology | [Snapshot `20110427110704`](https://github.com/before-we-build/before-we-build-research/blob/main/raw/socionics/community-sources/idealist_ru/20110427110704_idealist_ru__src__v_object_105_pic1_jpg_w_110_h_60.json) |
+| Snapshot `20110427110605` (idealist.ru/?src=/v_object/106/pic1.jpg&...) | `phenomenological-observation` | General phenomenology | [Snapshot `20110427110605`](https://github.com/before-we-build/before-we-build-research/blob/main/raw/socionics/community-sources/idealist_ru/20110427110605_idealist_ru__src__v_object_106_pic1_jpg_w_110_h_60.json) |
+| Snapshot `20110427110605` (idealist.ru/?src=/v_object/110/pic1.jpg&...) | `community-hypothesis` | General phenomenology | [Snapshot `20110427110605`](https://github.com/before-we-build/before-we-build-research/blob/main/raw/socionics/community-sources/idealist_ru/20110427110605_idealist_ru__src__v_object_110_pic1_jpg_w_110_h_60.json) |
+| Snapshot `20110427110603` (idealist.ru/?src=/v_object/107/pic1.jpg&...) | `phenomenological-observation` | General phenomenology | [Snapshot `20110427110603`](https://github.com/before-we-build/before-we-build-research/blob/main/raw/socionics/community-sources/idealist_ru/20110427110603_idealist_ru__src__v_object_107_pic1_jpg_w_110_h_60.json) |
+| Snapshot `20110427110706` (idealist.ru/?src=/v_object/104/pic1.jpg&...) | `phenomenological-observation` | General phenomenology | [Snapshot `20110427110706`](https://github.com/before-we-build/before-we-build-research/blob/main/raw/socionics/community-sources/idealist_ru/20110427110706_idealist_ru__src__v_object_104_pic1_jpg_w_110_h_60.json) |
+| Snapshot `20030221014149` (www.idealist.ru:80/...) | `community-hypothesis` | General phenomenology | [Snapshot `20030221014149`](https://github.com/before-we-build/before-we-build-research/blob/main/raw/socionics/community-sources/idealist_ru/20030221014149_www_idealist_ru_80_.json) |
 
 <!-- section:qualitative-synthesis-and-theoretical-notes -->
 ## Qualitative Synthesis and Theoretical Notes
 
 <!-- section:key-aspect-processing-findings -->
-### Key Aspect-Processing Findings
+### Hypotheses from the earlier summary
 
-- **Phenomenological variability:** reports suggest substantial individual variation in claimed functional accentuations and coping around third/fourth positions.
-- **Possible friction vectors:** discussions attribute some long-term friction to operational or strategic mismatch, but this is community interpretation rather than evidence that Socionics predicts those levels.
+- **Individual differences.** The summary suggests that people differ considerably in which functions they describe as especially pronounced and how they cope with difficulties they associate with the third and fourth positions.
+- **Lasting tension.** The summary attributes some persistent friction to differences at the operational or strategic level. That interpretation does not show that Socionics predicts what happens at either level.
 
 <!-- section:integration-into-the-before-we-build-ontology -->
 ## Integration into the Before We Build Ontology
 
-Use these records only as case-hypothesis material for questions and source-history. Do not present them as empirical cases, prevalence estimates, validated type markers, or evidence that a typological relation caused an outcome.
+Use these records only to trace the history of a claim, frame a hypothesis about a possible case or prepare questions. They cannot document empirical cases, estimate prevalence, establish a type marker or show that a typological relation caused an outcome.
 
 <!-- section:source-assessment -->
 ## Source Assessment
@@ -50,27 +61,27 @@ Use these records only as case-hypothesis material for questions and source-hist
 <!-- section:source-claims -->
 ### What the Source Claims
 
-The community source presents an Idealist-oriented Socionics interpretation and reports how participants describe information priorities and interaction patterns.
+The earlier summary attributes a particular interpretation of Socionics to the Idealist community. It describes what information participants supposedly prioritized and how they said they interacted.
 
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-The evidence consists of attributed community discussion and self-report examples, not controlled observations or representative sampling.
+The summary refers to discussions and self-reports. The attribution is unverified. The summary provides neither controlled observations nor a representative sample.
 
 <!-- section:source-limitations -->
 ### Limitations
 
-Selection effects, self-typing, shared jargon, moderation, and retrospective interpretation limit generalization.
+Even with a verified source, self-selection, self-typing, shared jargon, moderation and hindsight could limit generalization.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
 
-BWB accepts the material as community vocabulary and as a source of questions for later interviews.
+The wording of the earlier summary can suggest interview questions. Attributing that wording to community members requires a verified source.
 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open
 
-Whether the described patterns generalize, distinguish types, or arise from the proposed mechanism remains contested.
+Would the same patterns appear elsewhere? Could they distinguish types? Would the proposed mechanism explain them? All three questions remain open.
 
 <!-- section:bwb-rejected-or-historical -->
 ### Rejected or Historical-Only

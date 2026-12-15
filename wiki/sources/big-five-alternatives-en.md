@@ -3,7 +3,7 @@ title: Big Five Alternatives in Personality Psychology
 type: source
 tags: [personality, trait, Big Five, HEXACO, 16PF, PEN, Eysenck]
 created: 2026-04-16
-updated: 2026-04-16
+updated: 2026-12-15
 sources: [web research]
 lang: en
 translation_group: big-five-alternatives
@@ -25,10 +25,10 @@ caveat_ids: []
 <!-- section:overview-why-alternatives-exist -->
 ## Overview: Why Alternatives Exist
 
-The Big Five has dominated personality psychology since the 1990s, but many researchers argue that broad Five-Factor domains do not exhaust every useful personality construct.
+The Big Five has dominated personality psychology since the 1990s. Why look beyond it? Many researchers see two reasons to study alternatives.
 
-1. **Dimensions not contained in Big Five** — new factors (e.g., HEXACO's Honesty-Humility)
-2. **Predictive advantages** — narrow traits predict outcomes better in specific domains
+1. **What does the model cover?** Another model may identify a separate dimension, such as Honesty-Humility in HEXACO.
+2. **What can it predict?** A narrow trait can sometimes predict a specific outcome better than a broad domain can.
 
 ---
 
@@ -123,7 +123,7 @@ Cattell, R.B., Eber, H.W. & Tatsuoka, M.M. (1970). Handbook for the 16PF.
 | **N** (Neuroticism) | Anxious, depressed, emotionally unstable |
 
 **Key Distinction:**
-> "Psychoticism" ≠ psychosis — it's about **tough-mindedness** and rule-breaking
+> In PEN, "Psychoticism" refers to **tough-mindedness** and rule-breaking. The term does not indicate a diagnosis of psychosis.
 
 **Biological Basis:**
 - Eysenck framed PEN as biologically grounded, especially for Extraversion and Neuroticism
@@ -174,7 +174,7 @@ Four dark personality traits (expansion of Dark Triad):
 | **Psychopathy** | Callousness, impulsivity, antisocial |
 | **Sadism** | Pleasure in inflicting pain (added) |
 
-**Key finding:** Dark-trait measures can add predictive value for some antisocial or exploitative outcomes, but they also overlap substantially with low Agreeableness and especially low Honesty-Humility.
+**What these measures can predict.** They may improve predictions of some antisocial or exploitative outcomes. They also overlap considerably with low Agreeableness and especially with low Honesty-Humility.
 
 ---
 
@@ -213,7 +213,9 @@ Four dark personality traits (expansion of Dark Triad):
 | Model | What it adds |
 |-------|--------------|
 | **Zuckerman Alternative Five** | Sensation Seeking / Activity emphasis in a non-Big-Five structure |
-| **Cloninger TCI** | Biopsychological model with 4 temperament dimensions (*Novelty Seeking* [dopaminergic exploratory activation], *Harm Avoidance* [serotonergic inhibition/anxiety], *Reward Dependence* [noradrenergic affiliation], *Persistence*) and 3 character dimensions (*Self-Directedness*, *Cooperativeness*, *Self-Transcendence*). |
+| **Cloninger TCI** | This biopsychological model distinguishes 4 dimensions of temperament and 3 dimensions of character. |
+
+TCI describes **temperament** in terms of *Novelty Seeking* (dopaminergic exploratory activation), *Harm Avoidance* (serotonergic inhibition and anxiety), *Reward Dependence* (noradrenergic affiliation) and *Persistence*. The proposed **character** dimensions are *Self-Directedness*, *Cooperativeness* and *Self-Transcendence*.
 
 ---
 
@@ -230,7 +232,12 @@ Four dark personality traits (expansion of Dark Triad):
 
 **Key Insight from Research**
 
-> Broad Big Five domains are useful, but narrower traits and alternative models may improve prediction or capture constructs that sit partly outside the standard Five-Factor space. Biopsychological models (RST, TCI) serve as structural analogies for positional cognitive modes: position 1 phenomenologically resembles appetitive drive and exploratory initiative (Novelty Seeking / BAS), while position 3 resembles hypervigilance to error and inhibition (Harm Avoidance / BIS).
+Broad Big Five domains are useful. Narrower traits and alternative models may improve prediction or describe features that the Big Five captures only in part.
+
+**What the analogy covers.** BWB compares the proposed ways a process operates in different positions with descriptions in RST and TCI. The resemblance concerns how the experience is described.
+
+- Position 1 resembles the drive to seek rewards and take the initiative in exploring (Novelty Seeking / BAS).
+- Position 3 resembles heightened vigilance for possible errors and inhibition (Harm Avoidance / BIS).
 
 **Implication for the BWB validation program:**
 - Use established trait measures only as comparison baselines, not as proof of the typological architecture.
@@ -295,7 +302,7 @@ BWB accepts Big Five and HEXACO as external comparison baselines and uses other 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open
 
-The incremental value of 16PF, RST, and narrow traits for particular BWB hypotheses remains open and requires preregistered construct-level tests.
+Do 16PF, RST or narrow traits add anything when testing a particular BWB hypothesis? To find out, researchers would need to specify which construct they are testing and preregister the test.
 
 <!-- section:bwb-rejected-or-historical -->
 ### Rejected or Historical-Only

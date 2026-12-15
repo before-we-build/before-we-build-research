@@ -3,7 +3,7 @@ title: Socionics Information Elements
 type: concept
 tags: [socionics, information-elements, information-aspects, model-a, tactical-level]
 created: 2026-04-25
-updated: 2026-08-30
+updated: 2026-12-15
 sources: [raw/socionics/information-aspects.md, raw/socionics/model-a.md, raw/socionics/augustinaviciute-information-metabolism-provenance.md]
 lang: en
 translation_group: socionics-information-elements
@@ -25,7 +25,7 @@ caveat_ids: [not-neural-module, not-ability, source-axis-conflict]
 <!-- section:overview -->
 ## Overview
 
-Socionics information elements, also called information aspects, are source-tradition categories assigned to Model A positions. In the BWB reconstruction, each aspect provisionally pairs **what distinctions a partial representation preserves** with **how it organizes them**. It does not say whether a person is good, bad, moral, intelligent, emotional, or practical.
+In Socionics, Model A assigns an information element, also called an information aspect, to each position. BWB tentatively interprets each aspect through two questions. **Which distinctions does a partial model preserve?** **How does it organize them?** An aspect cannot tell us whether someone is good, bad, moral, intelligent, emotional or practical.
 
 In Before We Build, information elements are treated as heuristic categories of tactical information modeling. They are not scientifically established modules of the mind.
 
@@ -110,7 +110,7 @@ Therefore, element names alone should not be turned into personality claims. The
 <!-- section:before-we-build-interpretation -->
 ## Before We Build Interpretation
 
-In BWB, each element is read through its specific operation rather than a broad theme family. Evidence must show what is selected, preserved after compression, inferred, and revised after feedback. Model A then adds a separate, revisable position-mode hypothesis. Neither thematic interest nor task success alone identifies the element or position.
+BWB describes each element in terms of a specific operation. A broad topic alone cannot distinguish one element from another. To test that proposal, look at what people select, what they retain after compression, what they infer and what they revise after feedback. Model A adds a separate hypothesis about how people use the operation in a given position. That hypothesis can change with the evidence. Interest in a topic or success on a task alone cannot identify either the element or its position.
 
 <!-- section:naming-and-boundary-caveats -->
 ## Naming and Boundary Caveats

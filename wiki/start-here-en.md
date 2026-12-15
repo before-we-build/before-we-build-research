@@ -3,7 +3,7 @@ title: Start Here
 type: concept
 tags: [orientation, navigation, universal-core]
 created: 2026-08-30
-updated: 2026-11-25
+updated: 2026-12-15
 lang: en
 translation_group: start-here
 semantic_version: 2
@@ -34,7 +34,7 @@ Before We Build offers a conversation map as part of its research approach. The 
 <!-- section:definition-and-scope -->
 ## Who it is for
 
-You can use the map with a partner, friend, relative, colleague, or cofounder. Start with a specific task: what do you want to do together, and what outcome do you need?
+You can use the map with a partner, friend, relative, colleague, or cofounder. Start by naming the task. What do you want to do together, and what outcome do you need?
 
 Consent must be freely given. Coercion, violence, and exploitation cannot be explained away as “different styles.” Safety matters at every stage.
 
@@ -43,17 +43,30 @@ Consent must be freely given. Coercion, violence, and exploitation cannot be exp
 
 Both people want to move to another city. But one worries about who will help an elderly relative, while the other is thinking about opportunities five years from now. They also need to decide who will look for housing and which information about the new city they can trust.
 
-It helps to take the questions one at a time. What are your commitments? What do you want for the future? How will you divide the work? How does each of you make sense of what you've learned about the city? Money, health, the needs of dependants, unequal power, and safety may change any decision.
+It helps to take the questions one at a time.
+
+- What are your commitments?
+- What do you want for the future?
+- How will you divide the work?
+- How does each of you make sense of what you've learned about the city?
+
+Money, health, the needs of dependants, unequal power, and safety may change any decision.
 
 <!-- section:observations -->
 ## Start with what happens
 
-Notice who asks questions, how people divide tasks, and where they misunderstand each other. You can also see how they respond to pressure and try to repair the relationship after an argument. The internal process that might explain the behaviour cannot be observed directly.
+Notice who asks questions, how people divide tasks, and where they misunderstand each other. You can also see how they respond to pressure and try to repair the relationship after an argument. You cannot directly observe the internal process that might explain this behaviour.
 
 <!-- section:hypotheses -->
 ## Then consider possible explanations
 
-The project explores how three typologies might help frame research questions. Temporistics suggests questions about time and direction, Psychosophy about how people organize joint action, and Socionics about how they work with information. Values and moral obligations are considered separately.
+We are studying whether three typologies can help us ask useful research questions. Consider the move again.
+
+- **Temporistics** — How do you picture your future, and where do you want to go?
+- **Psychosophy** — How do you organize the work you share?
+- **Socionics** — How do you select and interpret information about the city?
+
+Values and moral obligations deserve a separate discussion.
 
 Here “type” means a hypothesis about a recurring way of perceiving and organizing experience. It is not a personality type: it concerns how someone selects, orders, and interprets experience, beyond sensory perception alone. Read more about [[typology-reconceptualization-en|how the project reinterprets typologies]]. These explanations need to be tested and revised.
 

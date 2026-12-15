@@ -1,9 +1,9 @@
 ---
-title: Deep Research Report
+title: How to choose tools for AI agents
 type: source
 tags: [agents, frameworks, memory]
 created: 2026-04-15
-updated: 2026-04-15
+updated: 2026-12-15
 sources: [official project documentation]
 lang: en
 translation_group: deep-research-report
@@ -16,33 +16,46 @@ claims: []
 caveat_ids: []
 ---
 
-# Selection of Agent Harnesses, Frameworks, Orchestration Systems, and Memory for Agent-Based Applications
+# How to choose tools for AI agents
 
 <!-- section:executive-summary -->
 ## Executive Summary
 
-The "agent-based" application market consists of several layers often mixed in one tool: **agent logic (planning/acting/tool-calls)**, **orchestration (loops, branching, retries, durable execution)**, **memory and state (short/long-term, retrieval, persistence)**, **production operations (observability, security, deployment, cost)**. In practice, it's better to choose not "one framework" but a **construction of 3–5 components** with clear boundaries. This reduces lock-in, facilitates testing, and enables migrations.
+Start with the work the agent must do. Who decides the next step? Which data must survive a restart? How will you monitor costs and protect those data?
 
-Key architectural divide: **in-process orchestration** vs **durable orchestration**. Library agent frameworks (LangChain / LlamaIndex / Haystack) provide the fastest path to prototype and convenient integration ecosystem (e.g., LangChain emphasizes unified API across providers and large number of integrations). However, reliability for long-running tasks and execution repeatability usually need to be built as a separate layer (workers, queues, WF engine, idempotency). Durable engines (Temporal) inherently provide persistent execution and recovery from event history, which is better suited for "long" business processes and controlled fault tolerance.
+Many tools combine **agent logic** (planning, acting, calling tools), **orchestration** (loops, branches, retries, durable execution), **memory and state** (short- and long-term storage, retrieval, persistence), and **production operations** (monitoring, security, deployment, cost). The report recommends **3–5 components** with clear responsibilities. That makes testing and migration easier and reduces dependence on any one provider.
 
-Regarding "memory," it's important to separate: **working memory (dialog/thread context)**, **long-term memory (vector/hybrid database, persistence)** and **operational state (state machine/workflow state)**. Vector databases (Weaviate / Milvus) and "developer-first" stores (Chroma) balance scale, search functionality (hybrid, filters), security (RBAC/TLS), observability (Prometheus/OpenTelemetry), and operational costs differently.
+**Where will the agent resume after a failure?** With **in-process orchestration**, a library such as LangChain, LlamaIndex, or Haystack lets you prototype quickly. LangChain, for example, offers one API across providers and many integrations. Long tasks usually need separate workers, queues, or a workflow engine to make runs reliable and repeatable. Operations should be idempotent so that retrying a successful step has no additional effect.
 
-If you need a **quick start**: LangChain or LlamaIndex + Chroma (local/embedded) is a common low-friction starting stack, with gradual scaling to Milvus/Weaviate as load grows. If you need **production for multi-step/long processes** with strict requirements for retries/idempotency/recovery, Temporal is a strong orchestration candidate, with agent framework code running inside workers. For **compute scaling and serving** (parallelism, GPU, batching), Ray and/or BentoML are useful depending on runtime preference. For **batch ETL/cron/DAG** processes, Airflow remains strong, but its model is not about low latency or "durable agent loops."
+With **durable orchestration**, an engine such as Temporal keeps an event history and uses it to recover after a failure. That makes it a good fit for long business processes with specific recovery requirements.
 
-Important update: AutoGen is marked as **maintenance mode**; Microsoft positions Agent Framework as the recommended starting point for new projects and provides migration guidance.
+**What must the system remember?** Working memory holds the current conversation. Long-term memory stores information for later retrieval, often through a vector or hybrid database. Operational state records where the workflow has reached.
+
+Weaviate, Milvus, and the developer-oriented Chroma differ in scale, search features (hybrid queries and filters), security (RBAC and TLS), observability (Prometheus and OpenTelemetry), and operating costs.
+
+**Choose a starting point by workload.**
+
+- For a prototype, try LangChain or LlamaIndex with local or embedded Chroma. As demand grows, consider Milvus or Weaviate.
+- For long production workflows with several steps, strict retry rules, idempotency, and recovery requirements, consider Temporal. Run the agent code in workers.
+- For parallel computation, GPU workloads, and batching, consider Ray, BentoML, or both, depending on your runtime.
+- Airflow suits scheduled batch jobs, ETL, and DAGs. Its scheduling model is a poor fit for low-latency or durable agent loops.
+
+The report lists AutoGen in **maintenance mode**. It notes that Microsoft recommends Agent Framework for new projects and provides migration guidance.
 
 ---
 
 <!-- section:definitions-and-boundaries -->
 ## Definitions and Boundaries
 
-Below are practical definitions that help "unfold" the stack and avoid confusing tools with each other.
+The terms below distinguish tools by the responsibilities they take on.
 
-**Agent harness** — operational "wrapper" that transforms agent code into a managed system: run/stop control and limits, tracing and observability, tests/benchmarks, configuration management, secrets, log/trace retention, often — deployment and runtime for long-running tasks. Examples of harness characteristics: built-in eval/observability/bench tools (AutoGen Bench describes repeatable scenario runs in controlled conditions); platform observability and evaluation layer (LangSmith positions observability and evaluation as parts of the full lifecycle).
+An **agent harness** manages how an agent runs. It starts and stops runs, enforces limits, collects traces, and manages tests, benchmarks, configuration, secrets, and log retention. It often handles deployment and long-running tasks too. AutoGen Bench illustrates how to repeat scenarios under controlled conditions. LangSmith illustrates how to monitor and evaluate an agent across its lifecycle.
 
-**Agent framework** — library/SDK for building agent logic: message abstractions, tool calling, "think → call tool → process" loops (e.g., LangChain describes agents as a system that can make sequential/parallel tool calls and maintain state between them). Some frameworks emphasize multi-agent communication (AutoGen documents multi-agent conversation framework). Important: framework is almost always **not equal** to production orchestrator.
+An **agent framework** is a library or SDK for writing agent logic. It represents messages, calls tools, and handles the “think → call tool → process” loop. LangChain supports sequential and parallel calls and retains state between them. AutoGen focuses on conversations among agents. A framework alone rarely meets all the requirements for production orchestration.
 
-**Workflow system** — task/process execution engine and model: DAG/graphs, schedules, retries, task distribution to workers, observability, sometimes — event-sourcing and deterministic replay. Airflow defines DAG as a model including schedule, tasks, and dependencies. Temporal describes durable execution through Workflows/Activities and Event History storage enabling failure survival. Prefect — Python pipeline orchestrator with monitoring and task/flow retries.
+A **workflow system** defines how tasks run and manages their execution. It can schedule tasks, track dependencies in a graph, distribute work, retry failures, and monitor progress. Some systems also store events and replay them deterministically.
+
+Airflow represents a schedule, tasks, and their dependencies as a directed acyclic graph (DAG). Temporal uses Workflows, Activities, and Event History to recover after failures. Prefect orchestrates Python pipelines and provides monitoring and retries for both tasks and flows.
 
 **Memory system** — storage and retrieval layer for state used by the agent: from "short-term memory" of dialog to long-term semantic memory and profiles. Here it's useful to separate:
 - **Short-term / thread memory**: thread state and recent turns storage
@@ -55,16 +68,16 @@ Below are practical definitions that help "unfold" the stack and avoid confusing
 <!-- section:evaluation-criteria-and-typical-tradeoffs -->
 ## Evaluation Criteria and Typical Tradeoffs
 
-Below is the "framework" for evaluation. I deliberately formulate criteria so they can be used for both open-source and SaaS/managed options.
+Apply the same criteria to open-source tools, managed services, and software as a service (SaaS).
 
 <!-- section:architecture-and-responsibility-boundaries -->
 ### Architecture and Responsibility Boundaries
 
-**Architectural question #1: where does the agent loop live and how does it survive failures.**
+**Architectural question #1. Where does the agent loop run, and how does it recover?**
 - **In-process loop** (inside single service/worker). Pros: minimal latency, easier debugging. Cons: if process crashes, need external recovery mechanism and idempotency of tools.
 - **Durable loop** (workflow engine). Pros: persistent execution and recovery. Temporal directly describes Workflow execution "in a resilient manner" with failure handling and retries. Con: cost in complexity and in "determinism"/code model constraints.
 
-**Architectural question #2: where is state stored.**
+**Architectural question #2. Where does the system store state?**
 - "Dialog state" (chat history), "operational state" (state machine), "knowledge memory" (vector store) — these are different things and often require different stores.
 - Good practice: **explicitly separate**: (a) workflow state, (b) chat-store, (c) vector DB/document store.
 
@@ -135,7 +148,7 @@ Examples:
 <!-- section:comparison-of-popular-projects -->
 ## Comparison of Popular Projects
 
-Below is a comparative "slice" across 12 popular projects. In the table I deliberately use compact values and sometimes "author rating" (qualitative) — because absolute latency/throughput numbers depend on model, prompts, retrieval strategy, load profile, and infrastructure. Where the statement is factual (license, support mode, RBAC/TLS presence, API, architectural formulations) — I reference official sources.
+This table compares 12 projects. Some ratings reflect the author's judgment. Absolute latency and throughput depend on the model, prompts, retrieval strategy, workload, and infrastructure. For licenses, support status, RBAC, TLS, APIs, and architectural details, consult the official sources linked below.
 
 <!-- section:summary-comparative-table -->
 ### Summary Comparative Table
@@ -319,7 +332,7 @@ Strengths: prototyping speed, "embed in application" without separate cluster, u
 <!-- section:recommended-decision-flow-selection-checklist -->
 ### Recommended Decision Flow / Selection Checklist
 
-Below is a practical sequence that usually eliminates 70–80% of uncertainty.
+The report estimates that this sequence usually resolves 70–80% of the uncertainty in choosing tools.
 
 1) **Determine work type:** interactive chat/realtime or batch/background. Airflow is directly oriented toward batch-oriented workflows — this is a good "flag" that for realtime agents it's rarely optimal.
 
@@ -359,7 +372,7 @@ If process can last minutes/hours/days, must survive restarts and have reproduci
 <!-- section:reference-architectures -->
 ## Reference Architectures
 
-Below are three typical schemes. The idea is not that "this is how it must always be," but to **explicitly delineate boundaries**: where is agent loop, where is durable orchestration, where is memory, where is observability.
+These three examples show where each design runs the agent loop, manages durable workflows, stores memory, and collects monitoring data. Use them to identify **which component owns each responsibility**.
 
 <!-- section:simple-conversational-agent-with-short-memory -->
 ### Simple Conversational Agent with Short Memory
@@ -468,7 +481,7 @@ For **serving**:
 <!-- section:recommended-tests-to-run-before-selection -->
 ### Recommended Tests to Run Before Selection
 
-Test set that usually pays off in 1–2 weeks of work and prevents "migration after 3 months."
+The report estimates that the following tests usually pay off in 1–2 weeks and can prevent a costly migration after 3 months.
 
 **Load tests**
 - 3 profiles: steady QPS, bursty (peaks), long-tail (rare heavy queries)
@@ -567,21 +580,21 @@ Test set that usually pays off in 1–2 weeks of work and prevents "migration af
 <!-- section:brief-recommendations -->
 ## Brief Recommendations
 
-If your goal is to build agent application "as product," it's usually reasonable to:
+For a production application, the report recommends the following steps.
 
-1) Choose **agent framework** by DX and integrations (LangChain / LlamaIndex / Haystack), not trying to solve reliability and production operations with it. This matches how projects position themselves: LangChain as framework and ecosystem, Haystack as orchestration framework for production RAG/agents.
+1) Choose an **agent framework** for its developer experience and integrations. LangChain offers a framework and an ecosystem, LlamaIndex supports data-intensive applications, and Haystack focuses on production RAG and agents. Plan separately for reliability and operations.
 
-2) For **long business processes** and multi-step tasks with recovery requirements — put **Temporal** as backbone and run agent logic in workers/activities, using Event History and replay approach where critical.
+2) For **long business processes** and multi-step tasks that must recover after failures, consider **Temporal**. Run agent logic in workers and activities. Use Event History and replay when recovery is critical.
 
 3) For **memory**:
 - Chroma — great start and low friction, but account for embedded vs server difference in authentication
 - As you grow and security/tenant requirements increase — Weaviate (RBAC + hybrid) or Milvus (indexes + TLS/RBAC)
 
-4) For **compute scaling** and high throughput workloads — Ray as distributed runtime, and for serving and batching — Ray Serve and/or BentoML (choice depends on whether you want unified runtime or specialized serving layer).
+4) Use Ray to **scale computation** across machines for high throughput. For serving and batching, choose Ray Serve if you want a shared runtime, BentoML for a specialized serving layer, or both.
 
-5) In production don't skimp on **observability+eval**: without traces and systematic quality assessment, "agent" quality degrades unnoticed. Use approaches like offline/online evaluation and trajectory tracing (positioning example — LangSmith).
+5) **Trace each run and evaluate quality.** Without both, a decline in quality can go unnoticed. LangSmith illustrates how to combine traces with offline and online evaluation.
 
-6) When choosing AutoGen, plan for migration because the project is in maintenance mode and Microsoft recommends Agent Framework for new projects.
+6) If you choose AutoGen, plan for migration. The report notes its maintenance status and Microsoft's recommendation to start new projects with Agent Framework.
 
 <!-- section:source-assessment -->
 ## Source Assessment
@@ -594,7 +607,7 @@ The report compares software components and architectural tradeoffs for conversa
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-It summarizes official documentation, repositories, and published benchmarks; it does not provide one controlled benchmark across all listed projects.
+The report draws on official documentation, repositories, and published benchmarks. It offers no single controlled test across all the projects.
 
 <!-- section:source-limitations -->
 ### Limitations
@@ -609,7 +622,7 @@ BWB accepts the engineering decision criteria, reproducibility questions, and pr
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open
 
-Current comparative performance, operational cost, and best fit for a particular deployment remain open and require local testing.
+Test the shortlisted tools in your deployment environment to compare current performance, running costs, and suitability.
 
 <!-- section:bwb-rejected-or-historical -->
 ### Rejected or Historical-Only

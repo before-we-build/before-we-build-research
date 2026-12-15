@@ -3,7 +3,7 @@ title: Methodology Audit for Public-Figure Research
 type: concept
 tags: [methodology-audit, public-figures, typing-hypotheses, socionics, psychosophy, temporistics, psychometrics, en]
 created: 2026-06-21
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources:
   - wiki/concepts/public-figure-typing-agent-pipeline-en.md
@@ -36,7 +36,9 @@ caveat_ids: []
 <!-- section:conclusion -->
 ## Conclusion
 
-No reviewed online test, community instrument, or text-analysis method establishes a Socionics, Psychosophy, or Temporistics code for a public figure from an open biography. The most cautious route is a multi-source corpus, exact observations, independent blind coding, alternative checks, and human arbitration.
+Can a public biography establish a person's code in Socionics, Psychosophy or Temporistics? None of the online tests, community instruments or text analysis methods reviewed here can do that.
+
+The most cautious approach is to gather several sources, record precise observations, use independent blind coding and test alternative explanations. People make the final decision.
 
 BWB's value-moral foundation is not typed at all. Faith, conduct, consent, safety, and responsibility are considered directly rather than inferred from the three typological systems.
 
@@ -49,7 +51,7 @@ BWB's value-moral foundation is not typed at all. Faith, conduct, consent, safet
 | Sociotype.com | shows common online questions and profiles | a test result neither validates a system nor applies to a third party |
 | AIM / shortened Talanov inventory | offers scale language instead of one guessed label | scales cannot be completed for a public figure from biography |
 | Attitudinal Psyche | provides modern adjacent terminology for positions and axes | AP and Afanasyev's model should not be treated as one source |
-| repository Psychosophy materials | preserve process/result, confidence/vulnerability, and autonomy/adaptation as questions | community questionnaires lack sufficient independent validation here |
+| repository Psychosophy materials | preserve process/result, confidence/vulnerability, and autonomy/adaptation as questions | questionnaires developed by the community lack sufficient independent validation here |
 | Temporistics specification | proposes distinguishing aspects and positional modes in scenarios | mentioning future or eternity does not establish a position |
 | NLP/LLM papers 2110.01186, 2310.10679, 2403.07581, 2406.17287, 2605.17355 | show that text features and assessment of other constructs depend on corpus, prompt, genre, and model | Big Five or automatic-personality-prediction results do not validate BWB typologies or authorize predicting a person |
 
@@ -58,13 +60,13 @@ BWB's value-moral foundation is not typed at all. Faith, conduct, consent, safet
 
 | Material or method | Permissible use | Required caveat |
 |---|---|---|
-| official biography | roles, dates, trajectory | high role-overfit risk |
+| official biography | roles, dates, trajectory | high risk of mistaking job demands for a personal pattern |
 | full interview or Q&A | episodes of choice, disagreement, and correction | self-presentation and interviewer influence |
 | sermon or lecture series | compare explanatory structure across genres and years | topic and church form may imitate an aspect |
 | books and articles | analyze conceptual organization | editing and professional specialization |
 | voluntary test or self-report | participant's own words as one source | wording effects; independent review needed |
 | typological axes | construct differentiating questions before discussing a code | project hypotheses, not established latent processes |
-| independent coders | test reproducibility of observations | shared training may create shared bias |
+| independent coders | test reproducibility of observations | the same training may bias coders in the same way |
 | role and genre critic | seek a simpler explanation | sceptical rhetoric cannot replace evidence |
 
 <!-- section:role-of-ai -->
@@ -76,7 +78,7 @@ AI may:
 - organize verified excerpts into table fields;
 - suggest alternative explanations and questions for manual checking.
 
-AI is not a typist, confidence arbiter, behavioural predictor, or source of quotations. A person checks every excerpt against the primary source. Genre, translation, authorship, editing, and montage are recorded explicitly.
+A person must check each excerpt against the primary source and record the genre, translation, authorship, editing and montage. AI cannot supply quotations, assign a type, decide how confident to be or predict behaviour.
 
 <!-- section:system-specific-warnings -->
 ## System-specific warnings

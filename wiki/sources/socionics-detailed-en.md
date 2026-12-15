@@ -3,7 +3,7 @@ title: Socionics Detailed
 type: source
 tags: [socionics, tactical-level, model-a]
 created: 2026-04-15
-updated: 2026-08-30
+updated: 2026-12-15
 sources: [raw/socionics/augustinaviciute-information-metabolism-provenance.md]
 lang: en
 translation_group: socionics-detailed
@@ -27,7 +27,7 @@ caveat_ids: [school-language-not-empirical-fact, not-ability-profile, innateness
 > **Frame Type:** Information frame
 > **Core Question:** "How do we perceive and communicate about situations?"
 
-Socionics is a typology founded by Aušra Augustinavičiūtė, based on the work of Carl Jung and extended with the Model A theory. Unlike MBTI, Socionics describes 16 types using eight information elements arranged across eight Model A function positions.
+Aušra Augustinavičiūtė founded Socionics, drawing on Carl Jung’s work. Model A extended the theory. What distinguishes Socionics from MBTI is how it describes its 16 types. Each type arranges eight information elements across eight function positions in Model A.
 
 From socionics.us: *"Information metabolism is the process of assimilating, processing and transferring information by the human psyche. That is why socionics has the second name of the information metabolism theory."*
 
@@ -39,7 +39,11 @@ From Personality Cafe discussions:
 <!-- section:bwb-reconstruction-boundary -->
 ## BWB reconstruction boundary
 
-This page preserves school and community formulations as attributed source material; terms such as “strong,” “weak,” “vulnerable,” “innate,” or “expert” below are not BWB findings. BWB separately reconstructs an aspect as a proposed content–operation pair in a partial, revisable model of one shared reality, and a Model A position as a proposed mode of using that operation. That reconstruction neither validates the school claims nor retroactively rewrites them. See [[socionics-reality-modeling-en]] and [[augustinaviciute-information-metabolism-foundations-en]].
+The terms “strong,” “weak,” “vulnerable,” “innate,” and “expert” below come from Socionics schools and communities. They do not express BWB findings.
+
+BWB proposes a separate interpretation. A model of the one reality we share is partial and open to revision. Within that model, an aspect pairs **content** with an **operation** on that content. A Model A position describes a proposed way of using that operation.
+
+That reconstruction neither validates the school claims nor retroactively rewrites them. See [[socionics-reality-modeling-en]] and [[augustinaviciute-information-metabolism-foundations-en]].
 
 <!-- section:theoretical-foundation -->
 ## Theoretical Foundation
@@ -495,7 +499,7 @@ Communication practice, shared knowledge, power, attachment, stress, culture, se
 <!-- section:what-to-check -->
 ### What to Check
 
-Check specific exchanges over time, including counterexamples and conditions under which the expected pattern disappears. Do not infer relationship quality from a relation label.
+Follow specific exchanges over time. Look for counterexamples and for conditions in which the expected pattern disappears. A relation label cannot tell you the quality of a relationship.
 
 ---
 
@@ -593,7 +597,7 @@ The page synthesizes school texts, derived function stacks, relation description
 <!-- section:source-limitations -->
 ### Limitations
 
-Schools disagree on interpretation, typing can be circular, community reports are selected, and observed behavior has many non-typological explanations.
+Schools interpret the model differently. Typing can involve circular reasoning, and community reports reflect a selection of experiences. Many explanations for the same behavior fall outside typology.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts

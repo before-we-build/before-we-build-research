@@ -3,7 +3,7 @@ title: Psychosophy Sextas / Quadras
 type: source
 tags: [psychosophy, sextas, quadras, unofficial, typology, operational-level]
 created: 2026-04-24
-updated: 2026-04-24
+updated: 2026-12-15
 sources: [raw/psychosophy/aspects.md, raw/psychosophy/psychosophy-compatibility-research.md, psychosophy-library, bestsocionics, socionika.lv]
 lang: en
 translation_group: psychosophy-quadras
@@ -21,15 +21,15 @@ caveat_ids: []
 <!-- section:overview -->
 ## Overview
 
-In the project source set, Psychosophy has an **unofficial** grouping into **6 sextas**, also called **quadras** in some community sources. Each grouping contains 4 fixed types. This grouping follows the community source tradition summarized in the Psychosophy Library and related Russian materials.
+The Psychosophy Library and related Russian community sources divide the types into **6 sextas**. Each sexta contains 4 specific types. Some sources call these groups **quadras**. The grouping is **unofficial**.
 
-Important caveat:
+Keep three limits in mind.
 
 - These sextas/quadras are **not part of Afanasyev's original theory**.
-- They have **no official names** in the source-safe sense.
-- The thematic labels below are treated as **project/community shorthand**, not official terminology.
+- The available sources establish **no official names** for the groups.
+- The thematic labels below are **project/community shorthand**.
 
-The key idea is that a sexta/quadra is not defined by a single leading aspect alone, but by a **stable type cluster** and its dominant thematic orientation.
+Each group has a **stable set of types** and a dominant theme. A single leading aspect cannot identify the group on its own.
 
 <!-- section:sexta-quadra-structure -->
 ## Sexta / Quadra Structure
@@ -148,7 +148,7 @@ This quadra is associated with restructuring, renewal, and mobilizing people thr
 <!-- section:practical-use -->
 ## Practical Use
 
-A sexta may generate questions about a preferred working environment, but it must not select a profession, military specialty, or partner. Skills, experience, motivation, constraints, and observed outcomes carry more weight.
+The description of a sexta can prompt a question about which working environment someone prefers. Never use membership to choose a profession, military specialty, or partner. Skills, experience, motivation, constraints, and observed outcomes carry more weight.
 
 <!-- section:see-also -->
 ## See Also
@@ -168,17 +168,17 @@ Community and secondary sources propose six unofficial Psychosophy sextas or qua
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-The page preserves the grouping rules, type membership, and attributed descriptions; it provides no independent outcome or psychometric dataset.
+This page records how the sources group and describe the types and which types belong to each group. It provides no independent data on outcomes or psychometric properties.
 
 <!-- section:source-limitations -->
 ### Limitations
 
-The taxonomy is not uniformly canonical, names vary by school, and group descriptions are vulnerable to circular interpretation and self-selection.
+Schools differ in how widely they accept this classification and what they call the groups. Circular reasoning and self-selection may distort the descriptions.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
 
-BWB accepts the grouping as source-aware navigation and as a provisional clustering hypothesis.
+BWB uses these groups to help readers navigate the sources and treats the proposed clusters as a preliminary hypothesis.
 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open

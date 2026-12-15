@@ -3,7 +3,7 @@ title: A History of Attempts to Solve Human Compatibility
 type: concept
 tags: [compatibility, history, timeline, research-methodology, universal-core]
 created: 2026-09-05
-updated: 2026-09-06
+updated: 2026-12-15
 lang: en
 translation_group: human-compatibility-history
 semantic_version: 3
@@ -31,10 +31,7 @@ English · [[human-compatibility-history-ru|Русский]] · [[human-compatib
 <!-- section:in-90-seconds -->
 ## In 90 seconds
 
-The same pair may choose each other, live together for many years, and still
-struggle to make decisions together—or remain in an unsafe relationship. That
-is why a single “compatibility score” is not enough. The first question is:
-**what exactly are we trying to understand?**
+Two people may choose each other and live together for years yet still struggle to make decisions together. They might even be unsafe in that relationship. A single “compatibility score” cannot capture those differences. **What exactly are we trying to understand?**
 
 Across the historical traditions gathered here, this broad problem concealed
 different tasks. Some systems decided who was permitted to form a union.
@@ -43,12 +40,9 @@ or helped change interaction. These lines did not replace one another on a
 ladder of progress: custom, typologies, statistics, therapy, platforms, and
 machine learning still coexist.
 
-The cautious conclusion for Before We Build (BWB) is simple: name the kind of
-relationship, the decision, the specific outcome, and the time frame; separate
-what can be negotiated from required conditions; observe real interaction; and
-revise conclusions when new evidence appears. **Freely given consent and
-safety are threshold conditions, not scores that can be traded for attraction
-or efficiency.**
+Before We Build (BWB) draws a cautious lesson from this history. Specify the kind of relationship, the decision, the outcome of interest, and the time frame. Separate what people can negotiate from what they must be able to count on. Observe how they interact and revise conclusions as new evidence emerges.
+
+**Freely given consent and safety are essential. Attraction and efficiency cannot make up for their absence.**
 
 <!-- section:definition-and-scope -->
 ## Definition and scope
@@ -262,12 +256,12 @@ similarity improved the relationship of any particular people.
 <!-- section:observation-within-relationship -->
 ### What happens inside relationships
 
-Two people’s answers about their shared life are related, so they cannot be
-analyzed like questionnaires from independent strangers. Actor–partner models
-distinguish the association between a person’s own characteristics and their
-response from the association between their partner’s characteristics and that
-response. These models do not reveal a causal mechanism on their own: a shared
-event, stress, a role, or context may explain the same pattern.
+When two people answer questions about their life together, their answers are related. We cannot analyse them as if they came from independent respondents. **Actor–partner models** separate two questions.
+
+- How does a person’s response relate to their own characteristics?
+- How does that same response relate to their partner’s characteristics?
+
+The models alone cannot identify a causal mechanism. A shared event, stress, a role, or the wider context could explain the same pattern.
 
 In samples of existing romantic couples, measures of commitment, appreciation,
 satisfaction, and conflict helped describe current relationship quality as

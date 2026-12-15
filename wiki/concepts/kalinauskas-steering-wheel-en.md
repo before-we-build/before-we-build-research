@@ -3,7 +3,7 @@ title: Kalinauskas Steering Wheel
 type: concept
 tags: [socionics, kalinauskas, steering-wheel, model-a-adjacent, tactical-level]
 created: 2026-04-25
-updated: 2026-04-25
+updated: 2026-12-15
 sources: [raw/socionics/kalinauskas-steering-wheel.md, wiki/sources/kalinauskas-steering-wheel-source-notes-en.md]
 lang: en
 translation_group: kalinauskas-steering-wheel
@@ -21,9 +21,9 @@ caveat_ids: []
 <!-- section:overview -->
 ## Overview
 
-The **Kalinauskas steering wheel** (`штурвал Калинаускаса`) is a Socionics interpretive schema associated with Igor Kalinauskas and later Reinin-linked teaching materials. It is used to visualize a type of information metabolism, its motivating and problematic zones, and some intertype-relation dynamics.
+The **Kalinauskas steering wheel** (`штурвал Калинаускаса`) is a diagram used in Socionics to interpret a type of information metabolism. It shows which areas the model associates with motivation or difficulty and illustrates some ways types might interact. The diagram is associated with Igor Kalinauskas and later teaching materials linked to Reinin.
 
-In Before We Build, the steering wheel should be treated as a **school-specific / authorial Socionics model**, not as the canonical Model A and not as a replacement for Model A.
+Before We Build treats the steering wheel as **one author’s or school’s interpretation of Socionics**. It is distinct from canonical Model A and cannot replace it.
 
 <!-- section:attribution-and-source-base -->
 ## Attribution and Source Base
@@ -39,7 +39,7 @@ See [[kalinauskas-steering-wheel-source-notes-en]] for source details.
 <!-- section:relation-to-model-a -->
 ## Relation to Model A
 
-The steering wheel is **Model-A-adjacent** because it works with Socionics TIMs, functions/aspects, and intertype relations. However, it is not the same structure as [[socionics-model-a-en]].
+The steering wheel and [[socionics-model-a-en]] share the vocabulary of types of information metabolism (TIMs), functions, aspects, and intertype relations. They organize these concepts differently.
 
 Model A usually presents eight function positions such as leading, creative, role, vulnerable, suggestive, mobilizing, ignoring, and demonstrative. The steering wheel instead uses a different practical vocabulary:
 

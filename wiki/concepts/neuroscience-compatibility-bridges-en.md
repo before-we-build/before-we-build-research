@@ -3,7 +3,7 @@ title: Neuroscience Compatibility Bridges
 type: concept
 tags: [neuroscience, cognitive-science, compatibility, methodology, brain-networks, caveats]
 created: 2026-04-24
-updated: 2026-04-25
+updated: 2026-12-15
 sources: [neuroscience-researcher]
 lang: en
 translation_group: neuroscience-compatibility-bridges
@@ -21,7 +21,9 @@ caveat_ids: []
 <!-- section:status -->
 ## Status
 
-This page maps the three typological levels inside the project's four-level architecture — **Strategic / Operational / Tactical** — to adjacent constructs in neuroscience and cognitive science. The **value-moral foundation** remains normative and behaviorally assessed; it is not localized to a brain network.
+How do two people imagine a shared future, act under pressure or clear up a misunderstanding? These questions illustrate the three typological levels in the project's four-level framework — **strategic, operational and tactical**. We compare each with related ideas in neuroscience and cognitive science.
+
+The **value-moral foundation** sets normative standards. We assess it through observable conduct. It cannot be located in a brain network.
 
 These are **process-level analogies**, not validation of Socionics, Psychosophy, or Temporistics.
 
@@ -69,7 +71,7 @@ Tactical neuroscience bridge
 <!-- section:strategic-bridges -->
 ## Strategic Bridges
 
-Strategic compatibility asks whether two people can share a long-horizon meaning and temporal frame.
+Can two people share a sense of what matters over the long term and how the past and future fit together? This is the question at the strategic level.
 
 <!-- section:default-mode-network-self-projection -->
 ### Default Mode Network / Self-Projection
@@ -126,7 +128,7 @@ Limit:
 <!-- section:operational-bridges -->
 ## Operational Bridges
 
-Operational compatibility asks whether two people can organize action, pressure, roles, effort, and regulation together.
+At the operational level, can two people organize their work, divide roles and effort, manage pressure and regulate their actions together?
 
 <!-- section:executive-control-action-selection -->
 ### Executive Control / Action Selection
@@ -213,7 +215,7 @@ Authors / search anchors:
 <!-- section:tactical-bridges -->
 ## Tactical Bridges
 
-Tactical compatibility asks whether two people can read, exchange, repair, and synchronize situation information.
+At the tactical level, can two people interpret and share information about a situation, correct misunderstandings and keep each other up to date as events unfold?
 
 <!-- section:social-cognition-mentalizing -->
 ### Social Cognition / Mentalizing
@@ -295,7 +297,9 @@ Limit:
 - synchrony is not automatically “compatibility”; it can also appear in dominance, stress, or task constraints.
 
 <!-- section:crosswalk-table -->
-## Crosswalk Table
+## How to read the comparisons
+
+The strength column describes how closely the concepts resemble each other. Even a strong analogy cannot tell us whether two people are compatible.
 
 | Project construct | Typology layer | Neuroscience / cognitive-science bridge | Analogy strength | Safe usage |
 |-------------------|----------------|------------------------------------------|------------------|------------|

@@ -3,7 +3,7 @@ title: Historical First Review of Hypotheses About Four Public Figures — 2026-
 type: concept
 tags: [historical-run, public-figures, baptist-audience, typing-hypotheses, critique, socionics, psychosophy, temporistics, en]
 created: 2026-06-21
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 status: historical
 sources:
@@ -33,19 +33,21 @@ caveat_ids: [no-retrospective-recalculation]
 <!-- section:status -->
 ## Status
 
-This is a historical record of the first review, not a current typological assessment. The later protocol found the corpus insufficient for confident codes and replaced automated “agent” arbitration with human-led review. The table is retained to show which candidates and errors needed further differentiation.
+This page records the first review. Its table shows which candidates still needed to be distinguished and where the method could go wrong. It makes no current assessment of the people listed.
+
+Under the later protocol, the available material was too limited to assign codes with confidence. Human reviewers took over the decisions previously left to automated “agent” arbitration.
 
 <!-- section:ontology-supersession -->
-## Ontology supersession notice
+## How the definition of aspects has changed
 
 These Socionics candidates predate the BWB distinction between aspect operation and Model A position mode. They have not been recalculated under [[socionics-reality-modeling-en]] and must not be treated as evidence for the new ontology.
 
 <!-- section:candidates-proposed-in-that-run -->
-## Candidates proposed in that run
+## Candidates in the first review
 
 | Figure | Socionics | Psychosophy | Temporistics | Main caveat already present |
 |---|---|---|---|---|
-| Serhii Sannikov | LII / ILI | LVEF / LEVF | EPFN / EFPN | written products do not show live choice and conflict |
+| Serhii Sannikov | LII / ILI | LVEF / LEVF | EPFN / EFPN | written work does not show how someone makes a choice or handles conflict in real time |
 | Mykola Romaniuk | EII / LII | LEVF / ELVF | PEFN / EPFN | the teaching-pastor role may imitate both leading candidates |
 | Valerii Antoniuk | LSE / LSI, ESI | VLFE / LVFE | PFNE / FPNE | chairmanship strongly confounds office and observed style |
 | Ihor Bandura | EIE / ESE | EVLF / VELF | FPEN / PFEN | one spiritual-fatherhood item sets the dominant theme |
@@ -74,9 +76,11 @@ In the current reading these are **tentative candidates**, and evidence for an e
 <!-- section:what-changed-after-the-run -->
 ## What changed after the run
 
-The current process requires exact quotations, different genres and years, de-identified coding, independent human reviewers, non-typological alternatives, and an explicit revision condition. AI may only summarize and organize verified material; it does not choose a type or predict a person.
+Independent human reviewers now need exact quotations from different genres and years. They must code material with identifying details removed, consider explanations outside typology and say what would make them revise their conclusions.
+
+AI may only summarize and organize verified material. It cannot choose a type or make predictions about a person.
 
 <!-- section:non-inferences -->
-## Non-inferences
+## What the historical codes cannot tell us
 
 Historical codes must not support judgments about faith, morality, safety, pastoral fitness, authority, staffing, or relationship future. See [[public-figure-typing-evidence-protocol-en]] and [[public-figure-typing-evidence-dossiers-batch-1-en]].

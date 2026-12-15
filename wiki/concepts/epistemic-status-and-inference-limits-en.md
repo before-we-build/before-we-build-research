@@ -3,7 +3,7 @@ title: Epistemic Status and Inference Limits
 type: concept
 tags: [epistemology, inference, safety, caveats]
 created: 2026-08-30
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 translation_group: epistemic-status-and-inference-limits
 semantic_version: 2
@@ -29,7 +29,7 @@ English · [[epistemic-status-and-inference-limits-ru|Русский]] · [[epis
 <!-- section:in-90-seconds -->
 ## In 90 seconds
 
-Before We Build distinguishes what the project defines, what a source reports, what the project hypothesizes, what evidence currently supports, and what an application recommends. A clear label does not make a weak claim stronger; it makes the uncertainty visible.
+How much can we conclude from a statement? Before We Build distinguishes what the project defines, what a source reports, what the project hypothesizes, what the available evidence supports, and what an application recommends. Labelling the claim makes uncertainty visible without strengthening the evidence.
 
 <!-- section:definition-and-scope -->
 ## Definition and scope
@@ -49,7 +49,9 @@ Documents, statements, recorded conduct, measurement results, and outcomes may b
 <!-- section:hypotheses -->
 ## What remains a hypothesis
 
-The four-level architecture is a project definition and research map. A type is a model hypothesis about perception and experience organization, not a personality type. Whether the three typologies validly measure proposed latent processes, predict pair outcomes, or reflect natural predispositions remains to be established; the last claim does not establish biological innateness.
+The project defines four levels to guide research. It treats a type as a hypothesis about how people perceive and organize experience. It does not classify personalities.
+
+Three questions remain open. Do the three typologies measure the proposed latent processes accurately? Can they predict outcomes for a pair? Do they reflect natural predispositions? Even evidence of a natural predisposition would not by itself establish biological innateness.
 
 <!-- section:alternatives -->
 ## Alternative explanations

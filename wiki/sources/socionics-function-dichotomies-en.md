@@ -3,7 +3,7 @@ title: Socionics Function Dichotomies
 type: source
 tags: [socionics, model-a, function-dichotomies, dimensionality]
 created: 2026-04-24
-updated: 2026-04-24
+updated: 2026-12-15
 sources: [Wikisocion Model A, Wikisocion Function Dichotomies, BestSocionics Model A]
 lang: en
 translation_group: socionics-function-dichotomies
@@ -21,7 +21,7 @@ caveat_ids: []
 <!-- section:overview -->
 ## Overview
 
-This page summarizes the core dichotomies used to describe Model A functions in classical Socionics source traditions.
+Classical Socionics describes Model A functions through pairs of contrasting terms, called dichotomies. This page introduces the main pairs.
 
 <!-- section:core-dichotomies -->
 ## Core Dichotomies
@@ -135,12 +135,12 @@ Socionics sources classify Model A functions through dichotomies such as mental/
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-The page records the formal taxonomy and derived position assignments from school sources; it adds no independent psychometric dataset.
+The classification and the positions assigned to each category come from the schools’ own sources. This page provides no independent psychometric data.
 
 <!-- section:source-limitations -->
 ### Limitations
 
-Definitions and sign conventions vary by school, categories overlap, and formal placement does not demonstrate an observable latent process.
+Schools differ in how they define categories and use signs. Categories can overlap. A position in the model alone cannot demonstrate that a latent process shows up in observations.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
@@ -150,7 +150,7 @@ BWB accepts the dichotomies as attributed model vocabulary and as hypotheses for
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open
 
-The empirical independence, reliability, behavioral meaning, and cross-school equivalence of the dichotomies remain open.
+Are the dichotomies independent in the data? How reliable are they? What do they mean for behavior, and do different schools use them in equivalent ways? These questions remain open.
 
 <!-- section:bwb-rejected-or-historical -->
 ### Rejected or Historical-Only

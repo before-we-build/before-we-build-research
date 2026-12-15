@@ -3,7 +3,7 @@ title: Biblical Grounding Policy
 type: concept
 tags: [christianity, editorial-policy, bible, claims, methodology]
 created: 2026-04-26
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 translation_group: biblical-grounding-policy
 semantic_version: 2
@@ -27,7 +27,9 @@ sources: []
 <!-- section:scope -->
 ## Scope
 
-This policy governs the **Christian Before We Build application**, not the universal research core. When an application page makes a Christian normative or theological claim, it should show the relevant biblical grounding nearby. A Bible citation does not turn a project hypothesis into empirical evidence and does not make the Christian application the definition of BWB as a whole.
+This policy applies only to the **Christian Before We Build application**. If you make a claim about Christian teaching or how Christians should act, cite the relevant biblical passage nearby.
+
+A Bible citation cannot supply empirical evidence for a project hypothesis. The Christian application does not define the universal research core or BWB as a whole.
 
 The universal core states its value-moral commitments and evidence limits directly. The Christian application identifies Scripture as its primary normative source and may also cite theological, historical, or pastoral interpretation where that improves traceability.
 
@@ -45,7 +47,7 @@ Examples include:
 - Human profiles must not become spiritual rank or partiality (1 Samuel 16:7; Romans 12:3; James 2:1).
 - Counsel should serve wise discernment rather than control (Proverbs 11:14; 2 Corinthians 4:2).
 
-The paragraph should explain the connection instead of presenting a bare verse list.
+In the same paragraph, explain how the passage supports the claim. A list of verses alone is insufficient.
 
 <!-- section:claims-not-grounded-this-way -->
 ## Claims not established by a Bible citation
@@ -75,12 +77,12 @@ Use these distinctions:
 **Interpretive limit:** what the passage does not establish, or where interpretation is contested.
 ```
 
-For a disputed or high-impact claim, add the passage context and an attributed interpretive source. More citations do not compensate for weak exegesis.
+If a claim is disputed or could have serious consequences, describe the passage’s context and identify the source of the interpretation. More citations cannot make up for weak exegesis.
 
 <!-- section:localized-references -->
 ## Localized references
 
-Visible Bible book names and abbreviations match the page language. Metadata may use a stable language-neutral identifier, but readers see the localized form.
+Write Bible book names and abbreviations in the language of the page. You may use a stable, language-neutral identifier in the metadata.
 
 | Canonical reference | EN | RU | UK |
 |---|---|---|---|

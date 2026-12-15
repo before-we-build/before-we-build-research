@@ -3,7 +3,7 @@ title: Validation Program
 type: concept
 tags: [research, validation, methodology]
 created: 2026-08-30
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 translation_group: validation-program
 semantic_version: 1
@@ -27,7 +27,7 @@ English · [[validation-program-ru|Русский]] · [[validation-program-uk|�
 <!-- section:in-90-seconds -->
 ## In 90 seconds
 
-The validation programme turns the four-level framework into a sequence of answerable studies. It begins with clear constructs and reliable observations, then tests whether the proposed typological models add useful prediction. The programme does not produce a numerical pair verdict as an early deliverable.
+Do the proposed typological models improve predictions enough to be useful? The validation programme tackles this question through a series of studies of the four-level framework. Researchers first define each construct clearly and check that observations are reliable. Only then can they test what the models add. The early studies do not yield a numerical verdict on a pair.
 
 <!-- section:definition-and-scope -->
 ## Programme and gates
@@ -40,7 +40,7 @@ The validation programme turns the four-level framework into a sequence of answe
 6. Test pair mechanisms and longitudinal outcomes.
 7. Replicate across settings before evaluating decision support.
 
-Failure at a gate leads to revision or rejection, not automatic progression.
+If a stage fails its checks, revise or reject what was tested before proceeding.
 
 <!-- section:shared-example -->
 ## Shared example
@@ -50,7 +50,7 @@ For relocation, first define outcomes such as decision clarity, burden balance, 
 <!-- section:observations -->
 ## Data and provenance
 
-Use repeated tasks, self-report, partner report, independent coding, relevant records, and longitudinal outcomes where consent permits. Preserve instrument version, language, timing, missingness, exclusions, and the distinction between raw source and project interpretation.
+Where consent allows, use repeated tasks, accounts from participants and their partners, independent coding, relevant records and outcomes tracked over time. Document the instrument version, language, timing, missing data and exclusions. Keep the original source distinct from the project's interpretation.
 
 <!-- section:hypotheses -->
 ## Hypothesis families

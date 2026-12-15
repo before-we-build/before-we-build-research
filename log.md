@@ -1973,3 +1973,9 @@ Updated the scientific-narrative skill and architecture reference to require six
 - Rewrote `wiki/concepts/composite-intertype-combinatorics-{en,ru,uk}.md` (`semantic_version: 2`) in popular-science prose via the full 6-role SNIL collegium (Waves A, B, and C, with Wave C re-verification on `v2-final-r2`). Kept all combinatorics (`9,216`, `84,934,656`, `42,471,936`, `42,462,720`, `8,064`, `2.55 billion`), explicit analogy failure boundaries, the 5-step BWB inference separation, and the universal-core vs applied-track distinction.
 - Published the 9-section Stage 0 SNIL pilot report in `reports/snil-pilot-composite-intertype-combinatorics-2026-11-29.md` and the complete 217-triad (651-page) 8-phase roadmap in `reports/wiki-popular-science-snil-roadmap-2026-11-29.md` (with Stage 0 marked complete).
 - Verified index/inventory regeneration and the full `.github/workflows/wiki-quality.yml` and unit-test suite.
+
+## [2026-12-15] editorial | Wiki readability in English, Russian and Ukrainian
+
+- Edited all 648 active pages in 216 language groups with the readability editor instructions. Reviewed the historical group without changing it. Preserved original source files and questionnaire wording.
+- Updated nine groups to distinguish project hypotheses from source findings, reconcile selected references and flag a counting discrepancy. See the [review report](reports/wiki-readability-2026-12-15.md) for evidence, diagnostics and remaining differences between languages.
+- Regenerated the wiki catalog and migration inventory.

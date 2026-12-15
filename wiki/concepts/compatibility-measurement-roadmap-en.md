@@ -3,7 +3,7 @@ title: Compatibility Measurement Roadmap
 type: concept
 tags: [measurement, psychometrics, compatibility]
 created: 2026-08-30
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 translation_group: compatibility-measurement-roadmap
 semantic_version: 1
@@ -27,7 +27,9 @@ English · [[compatibility-measurement-roadmap-ru|Русский]] · [[compatib
 <!-- section:in-90-seconds -->
 ## In 90 seconds
 
-Before We Build currently has no compatibility percentage, rank, formula, or recommended weights. Before measurement could be responsible, the project would need to define the outcome, validate each construct and instrument, test pair mechanisms, quantify uncertainty, replicate results, and establish safety limits.
+**Before We Build does not calculate a compatibility percentage or rank pairs.** It has no formula or recommended weights.
+
+Responsible measurement would first require a defined outcome. Researchers would need to validate each construct and instrument, test how two people interact, quantify uncertainty, replicate the results and establish safety limits.
 
 <!-- section:definition-and-scope -->
 ## What “measure compatibility” would mean
@@ -37,12 +39,18 @@ Compatibility is always compatibility for an outcome, domain, population, and ti
 <!-- section:shared-example -->
 ## Shared example
 
-For relocation, a study could separately examine decision clarity, factual accuracy, burden balance, freely given consent, execution, and later regret. Combining these into one number would hide value choices about which outcome matters and whether a safety failure can be traded against convenience.
+In a study of relocation, researchers could examine each outcome separately. How clear was the decision? Were the facts accurate? How evenly did the two people share the burden? Did each consent freely? Did they carry out the decision? Did either regret it later?
+
+A single number would hide value judgements about which outcome matters most and whether convenience could ever offset a failure to ensure safety.
 
 <!-- section:observations -->
 ## Prerequisites
 
-Required evidence includes a clear construct, reliable indicators, valid instruments, appropriate samples, outcome follow-up, rival-model comparison, calibration on data separate from development, uncertainty estimates, subgroup analysis, and external replication.
+- Define the construct and establish reliable indicators and valid instruments.
+- Select appropriate samples and follow up on outcomes.
+- Compare competing models. Calibrate on data kept separate from development.
+- Estimate uncertainty and analyse results by subgroup.
+- Check whether others can replicate the results independently.
 
 <!-- section:hypotheses -->
 ## What may be investigated later
@@ -71,7 +79,7 @@ Individual typology test totals are not pair compatibility scores. A high averag
 <!-- section:researcher-route -->
 ## For a researcher
 
-The technical design space and rejection criteria are documented in [[compatibility-measurement-methods-en]]. The staged evidence programme is in [[validation-program-en]].
+See [[compatibility-measurement-methods-en]] for possible models and when to reject them. See [[validation-program-en]] for the stages of evidence gathering.
 
 <!-- section:next-reading -->
 ## Next reading

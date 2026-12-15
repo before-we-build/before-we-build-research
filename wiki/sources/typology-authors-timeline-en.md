@@ -3,7 +3,7 @@ title: Typology Authors Timeline
 type: source
 tags: [history, timeline, authors, sources, Jung, Eysenck, Augustinavičiūtė, Afanasyev, Kępiński]
 created: 2026-04-16
-updated: 2026-04-16
+updated: 2026-12-15
 sources: []
 lang: en
 translation_group: typology-authors-timeline
@@ -18,7 +18,7 @@ caveat_ids: []
 
 # Typology Authors Timeline
 
-> **Status:** Research in progress — This document catalogs who developed which typological system and when. Critical for understanding intellectual lineage and avoiding attribution errors.
+> **Status:** Historical research is ongoing. This timeline shows who developed each system and when. Use it to trace the origins of ideas and check whom to credit.
 
 ---
 
@@ -261,7 +261,7 @@ We use **Socionics** as the primary tactical-level system because:
 3. It has a more developed intertype relationship tradition
 4. Its function-based model allows for more nuanced compatibility analysis
 
-All three niche typologies remain weakly supported in mainstream personality science, so this project's use of them should be treated as exploratory rather than settled validation.
+Mainstream personality research offers little support for any of the three typologies. BWB uses them for exploratory research. Their validity remains unsettled.
 
 ---
 
@@ -284,12 +284,12 @@ All three niche typologies remain weakly supported in mainstream personality sci
 <!-- section:source-claims -->
 ### What the Source Claims
 
-The timeline claims to order major authors, publications, schools, and conceptual transitions relevant to the three typology traditions.
+The timeline traces how ideas developed across the three typological traditions. It places the main authors, publications and schools in chronological order.
 
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-Its evidence is attributed publication dates, biographical sources, and repository source notes; it contains no test of any typological claim.
+The timeline draws on publication dates reported in sources, biographical accounts and repository notes. It tests no typological claims.
 
 <!-- section:source-limitations -->
 ### Limitations
@@ -309,4 +309,4 @@ Exact influence, priority, authorship, and the interpretation of particular tran
 <!-- section:bwb-rejected-or-historical -->
 ### Rejected or Historical-Only
 
-BWB rejects using chronology, fame, or priority as empirical validation of a construct or mechanism.
+For BWB, neither an author’s fame nor the order in which ideas appeared provides empirical support for a construct or mechanism.

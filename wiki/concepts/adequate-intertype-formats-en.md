@@ -3,7 +3,7 @@ title: Interaction Formats for Proposed Socionics Relations
 type: concept
 tags: [socionics, intertype-relations, compromise, boundaries]
 created: 2026-07-20
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources: [wiki/concepts/adequate-compromise-en.md, wiki/relations/socionics-intertype-relations-en.md, wiki/concepts/compatibility-level-boundaries-en.md]
 translation_group: adequate-intertype-formats
@@ -18,7 +18,9 @@ caveat_ids: []
 
 # Interaction Formats for Proposed Socionics Relations
 
-This page neither ranks pairs nor assigns distance by type. It translates traditional relation names into hypotheses about communication formats worth testing. Family, friendship, work, mentoring, and limited contact are evaluated through actual duties, consent, behaviour, and outcomes.
+How might two people communicate more clearly? Traditional relation names suggest formats to try. They cannot rank pairs or tell people how close to be.
+
+In family life, friendship, work, mentoring and limited contact, look at actual duties, consent, behaviour and outcomes.
 
 <!-- section:1-choosing-a-format -->
 ## 1. Choosing a format
@@ -43,8 +45,8 @@ The typological name is only one rival hypothesis.
 | Activation | short intensive cycles with rest | energy and quick engagement | overload and haste |
 | Identity | mutual learning with external checking | shared language | shared blind spots |
 | Mirror | joint analysis with divided domains | different emphases in a related model | competition over final interpretation |
-| Semi-duality | collaboration with an explicit unsupported-needs list | partial complementarity | expectation of complete understanding |
-| Business | project with clear outputs and owners | practical division | overly functional contact |
+| Semi-duality | work together and list needs that remain unmet | partial complementarity | expectation of complete understanding |
+| Business | agree on project results and who is responsible for each | practical division of work | contact focused too narrowly on tasks |
 | Kindred | parallel tasks and outside resources | similar leading focus | duplication and shared omissions |
 | Mirage | informal contact plus a separate protocol for difficult decisions | ease in part of communication | errors under load |
 | Quasi-identity | written definitions and criteria | familiar topic | different meanings of similar words |
@@ -70,7 +72,9 @@ The table does not predict outcomes or claim that a relation is experienced iden
 <!-- section:4-family-and-closeness -->
 ## 4. Family and closeness
 
-No relation name is an indication or contraindication for family. Close relationships especially require free consent, honesty, ability to repair harm, accountable power, compatible essential commitments, and demonstrated stability of agreements. Pleasant communication does not compensate for danger; translation difficulty does not prove moral incompatibility.
+A relation name alone gives no grounds for advising for or against starting a family. In close relationships, look for free consent, honesty, the ability to repair harm and accountability for how power is used. Check that essential commitments can coexist and that agreements hold over time.
+
+Pleasant conversation cannot offset danger. Difficulty translating each other’s meaning does not establish moral incompatibility.
 
 <!-- section:5-limits-and-revision -->
 ## 5. Limits and revision

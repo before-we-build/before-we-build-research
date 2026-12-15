@@ -3,7 +3,7 @@ title: The Third Temporal Aspect: Source Motifs and Christian Discernment
 type: concept
 tags: [temporistics, third-aspect, christianity, discernment, research-hypothesis, en]
 created: 2026-05-12
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources: [mystery-of-third-aspect.md, critic.md, izgnannik-exile.md, bezbiletnik-stowaway.md, obyvatel-philistine.md, biblical-grounding-policy-en.md]
 translation_group: temporistics-third-aspect-sin-patterns
@@ -21,7 +21,9 @@ caveat_ids: []
 <!-- section:status -->
 ## Status
 
-This page compares descriptions of the third position in selected Temporistics materials with questions for Christian self-examination. The names “Critic,” “Exile,” “Stowaway,” and “Philistine,” and the image of a painful temporal domain, are attributed to the listed sources. Their Christian reading is a BWB application hypothesis, not the source's teaching or a spiritual diagnosis.
+How might descriptions of the third position in Temporistics help Christians examine their own conduct? The selected sources give us the names “Critic,” “Exile,” “Stowaway,” and “Philistine,” and the image of a painful temporal domain.
+
+BWB proposes a Christian interpretation as a hypothesis for this application. The sources do not teach that interpretation, and it cannot serve as a spiritual diagnosis.
 
 Type does not determine sin, faith, or maturity. The same behaviour may arise from actual wrongdoing, trauma, anxiety, loss, an unsafe environment, prudent caution, or disagreement. Facts, context, and a free conversation come first.
 
@@ -52,7 +54,7 @@ Genesis 3:1–6, John 8:44, 2 Corinthians 10:5, and 1 Thessalonians 5:21 provide
 <!-- section:research-hypothesis-painful-overgeneralization -->
 ## Research hypothesis: painful overgeneralization
 
-BWB may test a narrower proposal: in a domain experienced as especially painful, several facts may sometimes become a universal verdict.
+BWB could test a narrower question. When a topic is especially painful, might someone take a few facts as grounds for a universal verdict?
 
 ```text
 painful observations → generalization → conclusion about self, world, or path → protective action

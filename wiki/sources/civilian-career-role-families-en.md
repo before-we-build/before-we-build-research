@@ -3,7 +3,7 @@ title: Civilian Career Role Families
 type: source
 tags: [career, civilian, roles, esco, typology, advisor]
 created: 2026-04-24
-updated: 2026-04-24
+updated: 2026-12-15
 sources: [.opencode/data/civilian-career-roles.md]
 lang: en
 translation_group: civilian-career-role-families
@@ -18,9 +18,11 @@ caveat_ids: []
 
 # Civilian Career Role Families
 
-This page describes the shared role-family catalog used by `civilian-career-advisor`. It translates broad role labels into observable work requirements for evidence-first career exploration.
+What would you actually do in a particular job? The catalog used by `civilian-career-advisor` groups roles by the work they involve. For example, when exploring a DevOps role, check how the team handles on-call duty and who takes responsibility for incidents.
 
-The catalog is not an exhaustive labor-market database or an automatic selection tool. Skills, work samples, results, credentials, preferences, constraints, location, compensation needs, and current vacancies are the primary evidence. If a typological hypothesis is retained for research, it may add a question only after that direct evidence is considered; it must not rank or exclude careers.
+Start with skills, work samples, results and qualifications. Check the person’s preferences, constraints, location and pay requirements against current openings. The catalog covers only part of the labor market and cannot make selection decisions automatically.
+
+Only after reviewing that evidence may a typological hypothesis retained for research suggest a follow-up question. Never use it to rank or rule out careers.
 
 <!-- section:work-feature-tags -->
 ## Work Feature Tags
@@ -66,14 +68,16 @@ The catalog is not an exhaustive labor-market database or an automatic selection
 ## Use In Career Exploration
 
 1. Gather verified background: work samples, tools, portfolio, education, outcomes, preferences, and constraints.
-2. Convert candidate roles into observable work requirements.
-3. Compare the evidence and identify gaps that a trial task, accommodation, or training could test.
+2. For each role, list the tasks and requirements you can check in practice.
+3. Compare the requirements with the evidence. Where a question remains, consider whether a trial task, an accommodation or training could answer it.
 4. If a typological hypothesis is retained for research, use it only to generate an additional question after the direct evidence has been considered.
 
 <!-- section:evidence-quality -->
 ## Evidence Quality
 
-Confidence concerns evidence for a specific role requirement, not agreement with a type profile. Work samples, observed performance, qualifications, accessibility needs, informed choice, location, compensation, and current market conditions are relevant. A typology result does not raise the confidence level and must not drive ranking, hiring, or exclusion.
+How confident can you be that the person meets a specific requirement? Look at work samples, performance you have observed and relevant qualifications. Consider accessibility needs, the person’s informed choice, location, compensation and the current job market.
+
+Agreement with a type profile adds no confidence. Never use a typology result to decide whom to rank higher, hire or exclude.
 
 <!-- section:see-also -->
 ## See Also
@@ -92,7 +96,7 @@ The catalog proposes grouping civilian roles by observable work-feature tags so 
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-Its evidence is the maintained role catalog and practical occupational descriptions; it includes no longitudinal hiring or job-performance dataset.
+The descriptions come from the maintained catalog of roles and practical accounts of the work. The catalog contains no data tracking hiring or job performance over time.
 
 <!-- section:source-limitations -->
 ### Limitations
@@ -107,7 +111,7 @@ BWB accepts feature-based role exploration, portfolio evidence, qualifications, 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open
 
-The incremental value of any typological hypothesis for role fit remains open and must be tested beyond skills and context.
+Once skills and working conditions are known, does a typological hypothesis tell us anything more about fit for the role? That question still requires testing.
 
 <!-- section:bwb-rejected-or-historical -->
 ### Rejected or Historical-Only

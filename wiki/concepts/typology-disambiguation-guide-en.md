@@ -3,7 +3,7 @@ title: Guide to Distinguishing Typologies
 type: concept
 tags: [typology, disambiguation, socionics, psychosophy, temporistics]
 created: 2026-08-30
-updated: 2026-08-30
+updated: 2026-12-15
 lang: en
 sources: [wiki/concepts/typology-reconceptualization-en.md, wiki/concepts/cross-typology-terminology-conflicts-en.md, wiki/concepts/compatibility-level-boundaries-en.md]
 translation_group: typology-disambiguation-guide
@@ -18,9 +18,9 @@ caveat_ids: []
 
 # Guide to Distinguishing Typologies
 
-A type in BWB is a model hypothesis about a pattern of perception and experience organization, not a personality type. Perception here includes selection, ordering, interpretation, and process organization rather than sensory perception alone. See [[typology-reconceptualization-en]].
+In BWB, a type is a model’s hypothesis about a pattern in how people perceive and organize experience. It does not classify personalities. Perception here goes beyond the senses. It includes selection, ordering, interpretation and the way processes are organized. See [[typology-reconceptualization-en]].
 
-The same word in Socionics, Psychosophy, and Temporistics does not automatically denote the same construct. Before We Build models three proposed process domains separately:
+Socionics, Psychosophy and Temporistics may use the same word for different constructs. Before We Build models the three proposed domains of processes separately.
 
 - **Socionics / tactical level:** hypotheses about information modelling.
 - **Psychosophy / operational level:** hypotheses about analysis and synthesis in action.
@@ -61,7 +61,7 @@ First ask what was observed:
 3. Connections among past, present, future, and enduring meaning — a possible strategic question.
 4. Duty, dignity, consent, or safety — the value-moral foundation, not a typology.
 
-Then name at least one contextual explanation: role, skill, culture, language, stress, health, power, or available resources. If the question still fits more than one level, preserve the ambiguity rather than forcing a classification.
+Then consider at least one feature of the context that might explain what you saw. Could role, skill, culture, language, stress, health, power or available resources account for it? If several levels still fit, leave the question open.
 
 <!-- section:4-inference-limits -->
 ## 4. Inference limits
