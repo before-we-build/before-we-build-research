@@ -95,13 +95,42 @@ editorial synthesis. Their effectiveness across languages remains untested here.
    are hard to follow in prose. Use emphasis sparingly.
    Keep examples, sources and exceptions close to the words they qualify.
    Preserve anchors, markup, code, equations and the document's structure.
+   Keep canonical table rows intact. Explain them in surrounding prose.
 7. **[Paraphrase testing](https://accessiblesk.saskatchewan.ca/plain-language-writing-guide).**
-   For an authorized reader test, ask what the reader understood, how they
-   would explain it to a friend and where they had to reread. Compare their
-   answer with the original, revise and check again. Use only feedback
-   actually supplied or authorized. Without readers, paraphrase the revision
-   yourself and test a plausible wrong interpretation. Label this a self-check.
-   Never present it as a human test or contact anyone without permission.
+   For authorized reader feedback, ask the open questions below without
+   supplying answers. Ask where the reader had to reread. Use only feedback
+   actually supplied or authorized. Never contact anyone without permission.
+
+## Check comprehension after one reading
+
+Aim for a nonspecialist to answer these questions after one reading.
+
+- What is the point? How does it work? Explain the proposed steps, or how
+  the evidence supports the conclusion. Leave an unknown mechanism unknown.
+- How would you explain it to a friend in your own words, keeping the
+  conditions and the author's degree of certainty?
+- What fresh everyday example fits? Which detail makes it fit? Change that
+  detail to make a near miss and explain why the same conclusion no longer
+  follows.
+- What remains unknown? What can this evidence alone not establish?
+
+Use these questions to guide the edit. Avoid adding a standard quiz or
+summary to every text. For a self-check, read the revision once and answer
+without looking back. Label it an editorial self-check. Never simulate
+readers or claim that comprehension has been validated. Compare the answers
+with the original and available sources. If the explanation needs outside
+knowledge, loses a condition or permits a wrong inference, locate and repair
+the first obstacle in the prose, then repeat the check in each affected
+language. Flag gaps the sources cannot resolve. Keep any new illustration
+hypothetical and separate from the author's evidence.
+
+Suppose a study reports that the difference in average waiting times between
+two queues was not statistically significant. The comparison did not give
+the researchers enough evidence to conclude that people waited less time
+on average in one queue than in the other. A real difference could still
+have been hard to detect amid the variation in waiting times. Saying
+“average waiting times were the same in both queues” would turn uncertainty
+into proof of no effect.
 
 ## Verify the revision
 
@@ -127,7 +156,8 @@ report only material changes, limits and verification unless asked for text
 alone. Avoid invented scores or predictions of reader behavior.
 
 - **Readability** — Where does the reader have to restart a sentence?
-- **Comprehension** — Can they restate the point and its limits?
+- **Comprehension** — Can they explain the reasoning to a friend, apply it
+  to a fresh case and say where the inference stops?
 - **Cohesion** — Can they follow the link between successive ideas?
 - **Engagement** — Does each section answer a question worth pursuing?
 - **Naturalness** — Does this sound idiomatic for the audience and genre?

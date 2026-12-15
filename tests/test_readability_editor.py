@@ -38,6 +38,47 @@ class ReadabilityEditorTests(unittest.TestCase):
                 adapter = read(f'{host}/agents/{EDITOR}.md')
                 self.assertTrue(adapter.strip().endswith(canonical))
 
+    def test_first_reading_requires_explanation_transfer_and_limits(self):
+        # Check the editing instructions, not any reader's comprehension.
+        role = read(f'.agents/roles/{EDITOR}.md')
+        section = role.partition('## Check comprehension after one reading')[2].split('\n## ')[0]
+        check = ' '.join(section.lower().split())
+        for requirement in (
+            r'nonspecialist.*after one reading',
+            r'how does it work.*evidence supports the conclusion',
+            r'friend in your own words.*conditions.*certainty',
+            r'fresh everyday example.*which detail.*near miss.*why',
+            r'what remains unknown.*evidence.*establish',
+        ):
+            with self.subTest(requirement=requirement):
+                self.assertRegex(check, requirement)
+
+    def test_self_check_order_and_safeguards(self):
+        role = ' '.join(read(f'.agents/roles/{EDITOR}.md').lower().split())
+        self.assertRegex(
+            role,
+            r'without looking back.*compare the answers.*original and available sources'
+            r'.*repair the first obstacle.*repeat the check in each affected language',
+        )
+        self.assertIn('never simulate readers or claim that comprehension has been validated', role)
+        self.assertIn('keep canonical table rows intact', role)
+        self.assertRegex(
+            role,
+            r'before applying changes to questionnaire items.*'
+            r'request review by `psychometrics-methodologist`',
+        )
+
+    def test_inconclusive_example_preserves_the_measured_quantity(self):
+        role = read(f'.agents/roles/{EDITOR}.md')
+        example = role.partition('Suppose a study reports')[2].split('\n\n')[0]
+        self.assertRegex(
+            ' '.join(example.split()),
+            r'difference in average waiting times.*not statistically significant'
+            r'.*did not give.*enough evidence.*waited less time on average'
+            r'.*average waiting times were the same in both queues'
+            r'.*would turn uncertainty into proof of no effect',
+        )
+
     def test_portable_deployment_lock(self):
         lock = json.loads(read('deployments/agent-system.lock.json'))
         paths = {
