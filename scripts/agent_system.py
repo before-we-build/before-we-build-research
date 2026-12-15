@@ -50,7 +50,8 @@ def compute_sha256(content: str | bytes) -> str:
 
 
 def compute_file_sha256(file_path: Path) -> str:
-    return compute_sha256(file_path.read_bytes())
+    # Lock the same UTF-8 text on LF and CRLF checkouts.
+    return compute_sha256(file_path.read_text(encoding="utf-8"))
 
 
 class ValidationError(Exception):
@@ -333,7 +334,7 @@ def build_projections(dry_run: bool = False) -> Tuple[Dict[str, str], List[str]]
             else:
                 continue
 
-            rel_str = str(out_path.relative_to(REPO_ROOT))
+            rel_str = out_path.relative_to(REPO_ROOT).as_posix()
             generated_files[rel_str] = content
 
         # Check for target-specific root files
@@ -353,11 +354,11 @@ def build_projections(dry_run: bool = False) -> Tuple[Dict[str, str], List[str]]
             "version": "1.0.0",
             "constitution_digest": compute_file_sha256(CONSTITUTION_FILE),
             "canonical_sources": {
-                str(rfile.relative_to(REPO_ROOT)): compute_file_sha256(rfile)
+                rfile.relative_to(REPO_ROOT).as_posix(): compute_file_sha256(rfile)
                 for rfile in sorted(ROLES_DIR.glob("*.yaml"))
             },
             "policies": {
-                str(pfile.relative_to(REPO_ROOT)): compute_file_sha256(pfile)
+                pfile.relative_to(REPO_ROOT).as_posix(): compute_file_sha256(pfile)
                 for pfile in sorted(POLICIES_DIR.glob("*.yaml"))
             },
             "projections": {

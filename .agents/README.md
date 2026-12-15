@@ -42,8 +42,8 @@ match the registry entrypoint. Global user configuration is never generated.
 
 | Runtime | Generated integration | Models and permissions |
 |---|---|---|
-| OpenCode V1 schema | 53 Markdown agents, one primary | Existing provider/model IDs; read roles deny edit and shell, write roles permit edit; other permissions inherit host policy |
-| Current Codex standalone-agent schema | 52 TOML custom subagents and project config | Models/reasoning inherit session unless explicitly set; read roles request read-only sandbox, writers workspace-write |
+| OpenCode V1 schema | 54 Markdown agents, one primary | Existing provider/model IDs; read roles deny edit and shell, write roles permit edit; other permissions inherit host policy |
+| Current Codex standalone-agent schema | 53 TOML custom subagents and project config | Models/reasoning inherit session unless explicitly set; read roles request read-only sandbox, writers workspace-write |
 | Other hosts | Canonical Markdown/JSON is available | Requires a host adapter or explicit assignment to a generic subagent; no automatic discovery is claimed |
 
 Codex's **main session** owns `master-orchestrator` via root `AGENTS.md`; it is
@@ -67,6 +67,27 @@ loaded. Ask for a bounded task and identify specialists when useful, for example
 The main session reads the shared routing contract. No simultaneous launch of all
 roles is needed. A host with generic subagents can receive the same canonical
 role text explicitly; disclose when named registration is unavailable.
+
+### Editing for readability
+
+Use [readability-editor](roles/readability-editor.md) for existing EN/RU/UK
+prose. It checks meaning, attribution and uncertainty after editing. For
+example, try one of these requests.
+
+- “Review this passage for readability. Show me where a reader might lose
+  the thread. Leave the file unchanged.”
+- “Упрости введение в README.md для нового читателя. Внеси правки в файл,
+  сохрани научные оговорки и покажи, что изменилось.”
+- “Запропонуй простіше пояснення для всіх трьох версій сторінки
+  `latent-process`. Збережи приклад і посилання.”
+
+The editor returns wiki suggestions to `wiki-contributor` for synchronized
+edits. The role also has a [governance contract](../governance/agent-system/roles/readability-editor.yaml)
+for Claude Code and Antigravity. After changing the shared prompt, run
+`python3 scripts/agent_system.py build` and `python3 scripts/agent_system.py check-drift`
+alongside the usual Codex and OpenCode generation and checks.
+
+### Verification levels
 
 Test at four levels: source/adapter synchronization; TOML and metadata validation;
 actual runtime discovery; representative delegated tasks. Static checks only prove

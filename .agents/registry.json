@@ -229,6 +229,13 @@
       "reports_to": "master-orchestrator",
       "access": "read"
     },
+    "readability-editor": {
+      "description": "Edits existing EN/RU/UK prose for easier reading while preserving meaning, citations and scientific uncertainty. Use for readability audits, ready-to-use rewrites and assigned repository edits. Sends wiki revisions to wiki-contributor.",
+      "team": "explanation",
+      "scope": "readability editing and meaning checks for existing prose",
+      "reports_to": "master-orchestrator",
+      "access": "write"
+    },
     "research-orchestrator": {
       "description": "Coordinator for agentic Before We Build research pipelines. Use when a task requires multi-agent study design, data collection planning, validation workflow, evidence audits, and human approval routing.",
       "team": "research",

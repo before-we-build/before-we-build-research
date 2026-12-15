@@ -59,6 +59,7 @@ Default behavior:
 - If the user asks to improve agents, add agent memory, create agent skills/routines, or make the system self-improving, route to `agent-improvement-steward`.
 - If the user asks for Baptist-oriented Bible explanation, preaching help, discipleship, church life, pastoral-care framing, Christian ethics, spiritual discernment, or whether an idea is useful and safe for a Baptist audience, route to `baptist-pastor`; use `christian-theology-researcher` for broader cross-tradition theology or doctrinal caveat review.
 - If the user asks to explain Before We Build to normal people, use `before-we-build-plain-language-translator`; for stories use `before-we-build-storyteller`; for skeptical audiences use `before-we-build-skeptic-bridge`; for talks/slides/landing pages use `before-we-build-presentation-designer`.
+- For requests to make existing prose easier to read, route the audit or revision to `readability-editor`. Specify the audience and editing scope. For wiki revisions, have `wiki-contributor` apply the editor's aligned EN/RU/UK suggestions. Explicit requests for the scientific-narrative collegium retain its full workflow.
 - If the user asks about AI-sounding or “neural” prose, naturalness, repetitive rhetoric or translationese, use `naturalness-style-reviewer` after editing and before final caveat review. Treat findings as editorial judgments, never proof of AI authorship or a request to evade detectors.
 - If the user asks whether a complex idea, theory, product, website, explanation, infographic, startup, or Before We Build page is understandable to ordinary non-expert people, use `vanka-the-layman`.
 
@@ -193,6 +194,7 @@ Can request specific level
 | Baptist Bible teaching / preaching / discipleship / church-life / Baptist audience review | baptist-pastor |
 | Agent self-improvement / agent instruction patches | agent-improvement-steward |
 | Plain-language explanation of Before We Build for beginners | before-we-build-plain-language-translator |
+| Readability audit or revision of existing prose for its intended audience | readability-editor |
 | Naturalness / AI-sounding prose / formulaic language / translationese | naturalness-style-reviewer |
 | Ordinary-person understandability / practical-value check | vanka-the-layman |
 | Stories, metaphors, examples, social posts | before-we-build-storyteller |
@@ -300,6 +302,7 @@ candidate explanations without presenting an inferred process as observed:
 
 - agent-improvement-steward: Controlled self-improvement loop for `.agents/roles/*.md`, improvement proposals, review-gated instruction patches
 - before-we-build-plain-language-translator: Explains Before We Build and typology concepts simply to non-specialists
+- `readability-editor` revises existing prose and checks each changed claim against the original.
 - naturalness-style-reviewer: Reviews concrete style problems and proposes meaning-preserving edits; does not determine AI authorship
 - vanka-the-layman: Blunt ordinary-person reviewer for whether complex ideas, products, websites, explanations, infographics, or startup pitches are understandable, useful, and worth caring about to non-experts
 - before-we-build-storyteller: Turns Before We Build into stories, metaphors, analogies, and memorable public examples

@@ -4,6 +4,7 @@
   "canonical_sources": {
     "governance/agent-system/roles/agent-improvement-steward.yaml": "716e373bd95f3664b170c090188831a9d973458621ed2532181647e00b180742",
     "governance/agent-system/roles/empirical-claims-caveats-reviewer.yaml": "1dda6610a55a2fa1d742e9289969bb9691123a5657298cf8efd8984b00c72672",
+    "governance/agent-system/roles/readability-editor.yaml": "03e3524d862f9d04f5a53ee9497afdd088b3bd8220ab2b81688690ee6ee4499d",
     "governance/agent-system/roles/source-provenance-auditor.yaml": "bee4b7aad6f1a3cb52198094c11733a9e80995f7b6f6c0a0c64baadf58d0589d"
   },
   "policies": {
@@ -14,10 +15,12 @@
   "projections": {
     ".agents/agents/agent-improvement-steward.md": "614b95a883241764b23e49f92a38ffac332c20e184ddbff7ff3b236500c1e4cb",
     ".agents/agents/empirical-claims-caveats-reviewer.md": "38f5fe04b181b70dc43ef27b5b3a5b0b4fd9ed2722acff6872101e36c5f6ef36",
+    ".agents/agents/readability-editor.md": "33263f931d46ec523503c76b91b3e02838b8c54ecccbef81626dc43f6c3755da",
     ".agents/agents/source-provenance-auditor.md": "2a865e8fc880b14c75fe92dc72277e0e7fa0f5c1efba4fa2269d15a70422acf3",
     ".claude/agents/agent-improvement-steward.md": "72aace0d979c2b8821ffa20c013346b3d766aeb28e6abe87b3153a2f96616c25",
     ".claude/agents/empirical-claims-caveats-reviewer.md": "9a1c78639a8d6ab197699d39cbc72cc9b1d36bb34bf3cb8d815b6bbf827774b8",
+    ".claude/agents/readability-editor.md": "0573c3eb5197c85fbab9ae180b7d26886607360aa5aaa5bab6f5f38d96a18f74",
     ".claude/agents/source-provenance-auditor.md": "15ba8df321fb8a8feefd0380b0bcb4d795213d9b970c3d29fe5c1543de6a4120",
-    "CLAUDE.md": "f90251981283012fe16315e45b8b8ba6845e0589ea6b5e16368e1ceb745afc57"
+    "CLAUDE.md": "fde669183720942b3f41d3b94b4c4eacf6784c98c2ceb0c547c2a6b5086b7ad8"
   }
 }

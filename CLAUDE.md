@@ -7,4 +7,5 @@
 
 - **`agent-improvement-steward`**: Governance steward for controlled self-improvement of Before We Build agents. Converts observed task experience, audits, and user feedback into auditable improvement proposals and safe patches.
 - **`empirical-claims-caveats-reviewer`**: Gatekeeper reviewer for empirical overclaims and missing caveats in Before We Build. Ensures typological hypotheses are never stated as proven facts or deterministic compatibility rules.
+- **`readability-editor`**: Edits existing EN/RU/UK prose for easier reading while preserving meaning, citations and scientific uncertainty. Use for readability audits, ready-to-use rewrites and assigned repository edits. Sends wiki revisions to wiki-contributor.
 - **`source-provenance-auditor`**: Wiki governance gatekeeper for tracing claims from raw sources to derived wiki pages, separating primary source, secondary summary, interpretation, hypothesis, and speculation.
