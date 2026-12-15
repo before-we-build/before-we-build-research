@@ -26,7 +26,7 @@ caveat_ids: []
 <!-- section:key-point-for-before-we-build -->
 ## Key Point for Before We Build
 
-How do partners divide the work of reaching their goals? The authors propose that in close relationships each person's efforts to regulate their own actions affect the other. Together they form a *transactive goal system*. The way partners divide goals, effort, and tasks can change over time.
+How do partners divide the work of reaching their goals? The authors propose that in close relationships each person's efforts to regulate their own actions affect the other. Together they form a *transactive goal system*. The way partners divide goals, effort, and tasks can change over time. Imagine a couple preparing to move. One partner books a van so the other can arrange time off for the right day. If the booking changes, both may need to revise their plans. The key detail is how each person’s next step depends on what the other does.
 
 BWB links this theory to its operational level, where the project asks how partners regulate their actions, share the effort, and organize work together. The earlier summary described the link as strong conceptual support. The theory does not establish Afanasyev's four aspects. BWB uses them to frame research questions.
 
@@ -75,7 +75,7 @@ The authors propose studying self-regulation and goal pursuit as parts of one tr
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-Broad theoretical synthesis integrating cognitive psychology, social psychology, neuroscience of executive function, and behavioral economics of household bargaining.
+The authors draw on cognitive and social psychology, neuroscience research on how people plan and control their actions, and behavioral economics studies of how people negotiate decisions within households.
 
 <!-- section:source-limitations -->
 ### Limitations

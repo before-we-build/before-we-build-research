@@ -46,7 +46,7 @@ This level does not assess moral duties or fidelity, which belong to the foundat
 <!-- section:latent-construct -->
 ## What process might explain this?
 
-The project explores synthesis and analysis in four areas named by Psychosophy. These are proposed ways of organizing action:
+For each of the four areas, the project asks how synthesis and analysis might shape action. Take the renovation budget. Checking individual costs is analysis. Putting those costs together to see the whole budget is synthesis.
 
 | Area | Bringing parts into a whole: synthesis | Examining parts and conditions: analysis |
 |---|---|---|
@@ -55,7 +55,7 @@ The project explores synthesis and analysis in four areas named by Psychosophy. 
 | Emotion | Forming an overall emotional tone | Distinguishing feelings and tone of voice |
 | Physics | Forming a view of comfort or budget | Checking costs, physical details, and ease of use |
 
-How much effort goes into each process? One interpretation of Psychosophy treats effort as a resource and proposes four ways of distributing it.
+How much effort does someone spend on checking details and how much on reaching a decision? One interpretation of Psychosophy treats effort as a resource. It calls the four proposed ways of dividing that effort *positions*.
 
 - Position 1 favours settling on a result with less analysis.
 - Position 2 allows discussion and revision in both synthesis and analysis.
@@ -118,7 +118,7 @@ This explanation becomes less convincing if the same person behaves differently 
 <!-- section:evidence-status -->
 ## What is established?
 
-Before We Build defines this level as joint action. Whether Psychosophy reliably describes and measures the processes behind it remains an unvalidated research hypothesis.
+Before We Build defines this level in terms of joint action. Researchers have yet to establish whether Psychosophy reliably describes and measures the processes behind that action.
 
 <!-- section:non-inferences -->
 ## What must not be inferred

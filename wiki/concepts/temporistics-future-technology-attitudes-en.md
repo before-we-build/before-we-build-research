@@ -7,8 +7,8 @@ updated: 2026-12-15
 lang: en
 sources: ["raw/temporistics", "wiki/entities/temporistics-overview-en.md", "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-en.md", "wiki/concepts/compatibility-level-boundaries-en.md"]
 translation_group: temporistics-future-technology-attitudes
-semantic_version: 1
-reviewed_semantic_version: 1
+semantic_version: 2
+reviewed_semantic_version: 2
 document_status: active
 page_role: explanation
 claim_status: [project-definition, research-hypothesis]
@@ -23,50 +23,52 @@ English · [[temporistics-future-technology-attitudes-ru|Русский]] · [[t
 <!-- section:in-90-seconds -->
 ## Summary in 90 Seconds
 
-Could our underlying attitudes toward technological progress be related to the position of the "Future" aspect in Temporistics? Before We Build proposes a research hypothesis about how these attitudes might vary with the mode of each position.
+Two colleagues might welcome automation for different reasons. One sees a chance to take on a more ambitious project. The other is relieved to let a system do the planning. Could these different expectations about technological progress be related to the position of the "Future" aspect in Temporistics? Before We Build proposes the following hypotheses about how each position might shape that outlook.
 
-- **1st Future (1F / Captain): Projective techno-enthusiasm.** Technology is perceived as an active instrument for constructing a desired reality, scaling intention, and overcoming environmental constraints.
-- **4th Future (4F / Passenger): Delegating techno-optimism.** Technology is viewed as the objective march of progress; trusting automation and algorithms removes the burden of personal scenario planning.
-- **2nd Future (2F / Steersman): Instrumental techno-skepticism.** Technology is treated as a flexible yet limited tool for step-by-step navigation; skepticism is directed against dogmatic hype and teleological inevitability.
-- **3rd Future (3F / Stowaway): Existential techno-skepticism and risk auditing.** Heightened sensitivity to vulnerabilities, systemic hazards, loss of agency, dehumanization, and technological catastrophes; acute vulnerability regarding humanity's place in the arriving future.
+- **1st Future (1F / Captain): Projective techno-enthusiasm.** New technology might let someone carry out a plan on a larger scale. They may see a way past obstacles that held them back.
+- **4th Future (4F / Passenger): Delegating techno-optimism.** Someone who sees technological progress as inevitable may trust algorithms to work through possible futures. Handing over that planning can feel like a relief.
+- **2nd Future (2F / Steersman): Instrumental techno-skepticism.** Someone might readily use a tool for specific steps and still recognize its limits. They may question the hype around it, especially when people insist there is only one possible path forward.
+- **3rd Future (3F / Stowaway): Existential techno-skepticism and risk auditing.** Someone may feel vulnerable about humanity’s future and pay close attention to weaknesses in whole systems. They may fear losing control, seeing people treated like parts of a machine or facing a technological disaster.
 
-This is an exploratory hypothesis about strategic temporal framing, not a diagnostic classification, moral verdict, or deterministic prediction.
+The project proposes these possibilities to study how people picture the future at the strategic level. They need testing. They cannot diagnose someone, determine moral worth or predict what a person will decide.
 
 <!-- section:definition-and-scope -->
 ## Definition and Scope
 
-Within Before We Build, Temporistics operates at the **strategic level of compatibility**, modeling latent processes of scenario-based, prognostic temporal structuring.
+Before We Build places Temporistics at the **strategic level of compatibility**. It asks how people imagine possible courses of events and judge which ones are likely. We can hear the forecasts people make. We can only infer the thinking behind them.
 
 The **Future (F)** aspect asks "Where are we heading?" Which options remain open, how likely is each scenario and in what direction are things changing? Advances in automation, artificial intelligence and biotechnology are major external changes that call for a view of what lies ahead.
 
 **Scope boundaries:**
 1. **Separation from the value-moral foundation:** The ethical legitimacy of technologies, human dignity, and non-negotiable safety boundaries are normative questions belonging to the foundational level, not temporistics.
 2. **Separation from the tactical level (Socionics):** Technical execution, computational efficiency, and practical workflows ($Te$ / business logic) are tactical information operations, distinct from strategic temporal horizons.
-3. **Separation from the operational level (Psychosophy):** Epistemic doubt in 3rd Logic or vigilance in 3rd Will concern judgment and agency, whereas 3rd Future specifically monitors existential vulnerability along the temporal trajectory.
+3. **Separation from the operational level (Psychosophy):** Doubt about what we know (3rd Logic) and vigilance about who can act (3rd Will) concern judgment and agency. In the 3rd Future hypothesis, people worry about threats to their future as events unfold.
 
 <!-- section:shared-example -->
 ## Shared Example
 
-A collaborative team or couple considers integrating an autonomous AI workflow into their shared long-term endeavors.
+Imagine a team or a couple deciding whether to automate part of a long-term project with an AI system that can work on its own. Here are four possible reactions.
 
-- **A partner with 1F** becomes energized: they immediately envision leaping past current resource bottlenecks, reshaping operations, and expanding the project's ambition ("this propels us ten years ahead").
-- **A partner with 4F** readily welcomes it: delegating cognitive forecasting to an external reliable system feels natural and frictionless ("progress is unstoppable; the algorithm will optimize it without our constant intervention").
-- **A partner with 2F** engages in pragmatic calibration: suggesting a localized pilot test, assessing side effects, and maintaining manual fallback routes ("it is a helpful tool for discrete steps, but let's avoid anchoring the entire venture to it").
-- **A partner with 3F** experiences acute apprehension: what happens if the system fails or hallucinates? Will core competencies atrophy? Who remains accountable? Deep anxiety surfaces over forfeiting control over the collective trajectory.
+- **1F.** One person is excited. They immediately see how the team could change the way it works and expand the project beyond what its current resources allow ("this propels us ten years ahead").
+- **4F.** Another person welcomes the change. It feels natural to let a reliable system take over forecasting and routine work ("progress is unstoppable; the algorithm will optimize it without our constant intervention").
+- **2F.** A third suggests trying the system on a small part of the project first. They want to check side effects and keep a manual fallback ("it is a helpful tool for discrete steps, but let's avoid anchoring the entire venture to it").
+- **3F.** Someone worries deeply about losing control of the project. What if the system breaks down or invents an answer? Who will be accountable? Will the team lose essential skills?
 
 <!-- section:observations -->
 ## Direct Observations
 
-In real-world interaction, observable divergence centers on emotional and regulatory responses rather than raw technical expertise:
+Listen to what people say and watch how they respond. The examples below concern reactions to technology. They do not measure technical skill. The codes indicate possible interpretations of those reactions.
 
-1. **Reaction to technological hype:** 1F assimilates the vision into self-directed goals; 4F absorbs it as an ambient baseline; 2F disaggregates functional utility from marketing claims; 3F actively interrogates failure modes and systemic liabilities.
-2. **Reaction to technological breakdowns:** 1F experiences irritation at momentum interruption; 4F feels disoriented when external infrastructure stumbles; 2F calmly pivots to alternative tools; 3F feels their core misgivings validated ("we should never have depended on this").
-3. **Focal points in foresight discourse:** 1F emphasizes transformative agency; 4F highlights convenience and systemic continuity; 2F emphasizes social adaptiveness and incremental course correction; 3F fixates on existential risks (AI alignment, alienation, civilizational fragility).
+**1. What happens when a technology attracts hype?** Someone may see how it could serve their plans (1F) or take it for granted as part of a broader trend (4F). Others check what the tool can do beyond the marketing claims (2F). Some look for hidden weaknesses and long-term risks to the whole system (3F).
+
+**2. What if the system breaks down?** A delay may irritate someone eager to move ahead (1F). Someone who relied on the system may feel lost (4F). Another person might calmly switch tools (2F). A fourth might take the failure as confirmation of earlier fears (3F) — "we should never have depended on this".
+
+**3. What do people discuss when they look ahead?** They might focus on what they could change (1F) or how to keep things running smoothly and conveniently (4F). Others ask how society can adapt gradually (2F). Some focus on existential risks (3F). They may discuss problems with AI alignment, alienation and the fragility of civilization.
 
 <!-- section:hypotheses -->
 ## Positional Modes and Cognitive Analogies
 
-In the BWB cognitive resource routing framework, four-position structures align with baseline behavioral regulation systems:
+The BWB framework for cognitive resource routing draws analogies between these positions and systems that regulate behavior. The table shows the proposed parallels. These comparisons are hypotheses.
 
 | Position | Aspect Mode | Cognitive-Motivational Analogy | Attitude Toward Technology |
 |---|---|---|---|
@@ -104,7 +106,14 @@ Observed attitudes toward technology may stem from non-typological determinants:
 <!-- section:researcher-route -->
 ## Researcher Route and Falsification
 
-Empirical verification requires disciplined operationalization:
+To test this hypothesis, specify in advance how you expect responses to differ between groups with different Future positions. What results would lead you to revise the hypothesis? Once the data are in, ask how precise the estimate is and what sizes of association are compatible with the data.
+
+**How to read the earlier proposal below.** The language versions list different controls and different rules for revising the hypothesis. They do not define a single protocol. The rule in the final step is insufficient on its own to refute the hypothesis.
+
+A statistically non-significant result cannot by itself rule out an association. The Russian and Ukrainian versions also refer to a uniform distribution without specifying what is distributed. Even if all responses are equally common overall, the groups with different Future positions could still answer differently.
+
+**Earlier study proposal**
+
 1. **Experimental design:** Presenting standardized technological adoption scenarios with structured payoff/risk matrices to cohorts with independently verified Temporistics profiles.
 2. **Covariate control:** Rigorously controlling for domain expertise, age, and Big Five personality traits (specifically Openness and Neuroticism).
 3. **Falsification condition:** The hypothesis is falsified if, under covariate controls, variance in techno-enthusiasm and techno-skepticism displays no statistically significant association with Future aspect positioning.

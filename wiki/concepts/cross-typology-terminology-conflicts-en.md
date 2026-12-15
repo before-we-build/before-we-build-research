@@ -23,7 +23,7 @@ caveat_ids: []
 <!-- section:rationale -->
 ## Rationale
 
-Typologies developed independently. When we compare them or build a combined model, a familiar word can hide a difference in what each theory describes. The examples below show where confusion is most likely and how to distinguish the meanings.
+When someone mentions extraversion, do they mean sociability or the direction of psychic energy? It depends on which theory they are using. Typologies developed independently. Before comparing them or building a combined model, check what each author means by the familiar word.
 
 ---
 
@@ -172,10 +172,10 @@ socionics: "ILE"  # often mapped to ENTP, but only approximately
 ### For This Project
 
 When building unified compatibility models:
-- Use Socionics as primary for information processing
-- Do not convert MBTI into Socionics; use any comparison only as a qualified terminology bridge
-- Big Five used for broad trait validation only
-- Psychosophy and Temporistics — research needed
+- Draw primarily on Socionics for hypotheses about how people process information.
+- Do not convert an MBTI type into a Socionics type. Limit the comparison to what the terms mean and explain where the resemblance ends.
+- Use the Big Five only to check broad traits.
+- Bear in mind that comparisons with Psychosophy and Temporistics still need research.
 
 ---
 

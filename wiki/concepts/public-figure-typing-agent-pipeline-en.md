@@ -44,7 +44,7 @@ human source selection
 → human arbitration or no conclusion
 ```
 
-One participant should not simultaneously select convenient sources, code traces, and defend a preferred type.
+Keep the roles separate. No one person should select sources that favor a hypothesis, code the observations and defend the preferred type. In blind coding, reviewers independently describe what the person said or did without seeing the name, office or initial hypothesis. That lets the team compare observations before debating interpretations.
 
 <!-- section:sources-and-limitations -->
 ## Sources and limitations
@@ -90,7 +90,7 @@ An AI summary never replaces a primary-source row and must be checked by a perso
 <!-- section:qualitative-confidence-states -->
 ## Qualitative confidence states
 
-- **insufficient evidence** — the corpus or coder agreement cannot sustain a code;
+- **insufficient evidence** — the sources give too little information to justify a code, or the coders disagree too much.
 - **tentative hypothesis** — a recurring trace exists, but role and alternatives explain it comparably well;
 - **conditionally supported hypothesis** — independent coders and multiple genres converge, and key alternatives have been tested.
 

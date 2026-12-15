@@ -7,8 +7,8 @@ updated: 2026-12-15
 sources: [Wikisocion Model A, Wikisocion Function Dichotomies, BestSocionics Model A]
 lang: en
 translation_group: socionics-function-dichotomies
-semantic_version: 1
-reviewed_semantic_version: 1
+semantic_version: 2
+reviewed_semantic_version: 2
 document_status: active
 page_role: source-summary
 claim_status: [source-attribution]
@@ -21,7 +21,9 @@ caveat_ids: []
 <!-- section:overview -->
 ## Overview
 
-Classical Socionics describes Model A functions through pairs of contrasting terms, called dichotomies. This page introduces the main pairs.
+Classical Socionics describes Model A functions through pairs of contrasting terms, called dichotomies. This page introduces the main pairs. The numbers identify positions in the model. They are not scores for a person.
+
+For instance, the leading position is both strong and valued. The ignoring position also counts as strong, yet the model gives it lower priority. A colleague might spot errors in a budget but prefer to discuss deadlines. That example illustrates how skill and preference can differ. It cannot identify a position.
 
 <!-- section:core-dichotomies -->
 ## Core Dichotomies
@@ -109,13 +111,7 @@ Practical reading:
 <!-- section:important-caveat-on-function-signs -->
 ## Important Caveat on Function Signs
 
-In the current project source set, **function signs** are not yet documented in a dedicated source-backed page.
-
-That means:
-
-- do not infer signs from memory alone
-- do not write sign assignments into personal profiles without a source
-- treat sign-level claims as pending future ingest
+Some schools use **function signs**. See [[socionics-plus-minus-signs-en]] for one convention. Never assign a sign from memory alone. Before including one in a profile, cite the source and show how its rule gives that sign for the type and position in question.
 
 <!-- section:see-also -->
 ## See Also
@@ -145,7 +141,7 @@ Schools differ in how they define categories and use signs. Categories can overl
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
 
-BWB accepts the dichotomies as attributed model vocabulary and as hypotheses for constructing discriminating indicators.
+BWB uses the schools’ terms to ask what we could observe that would distinguish one proposed way of handling information from another.
 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open

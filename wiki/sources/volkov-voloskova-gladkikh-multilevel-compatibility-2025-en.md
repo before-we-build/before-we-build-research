@@ -45,6 +45,8 @@ The authors group factors from earlier studies into three categories.
 
 The authors associate similarity more strongly with goals, values, and norms, and complementarity with the distribution of roles, pace, and psychological resources. These are source claims about professional groups, not universal relationship laws.
 
+Suppose two colleagues agree that a report must be accurate. One drafts it quickly and the other checks every figure. They share a standard and their roles may complement each other. If the draft arrives too late to check, the same division of labor can still lead to friction. A single score would hide which part of the arrangement needs attention.
+
 <!-- section:3-team-climate -->
 ### 3. Team climate
 
@@ -65,7 +67,7 @@ The article links compatibility with trust, perceived safety, support, satisfact
 
 1. The paper supports asking whether different mechanisms should be measured separately.
 2. It cautions against reducing teamwork to professional skill alone.
-3. It does not establish BWB's ontology, type systems, or predictive validity.
+3. The study cannot establish that BWB has identified the right categories, that its typologies are valid or that the framework predicts outcomes accurately.
 
 <!-- section:see-also -->
 ## See Also
@@ -86,7 +88,7 @@ The authors propose a multilevel account of compatibility and discuss how differ
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-The summary records the publication's conceptual model, attributed arguments, and any examples or reported observations; it does not establish direct validation of BWB's exact four levels.
+The summary presents the authors’ model and arguments, along with any examples or observations they report. This material does not directly test the four levels BWB proposes.
 
 <!-- section:source-limitations -->
 ### Limitations
@@ -101,7 +103,7 @@ BWB accepts the publication as an independent multilevel analogy and as a source
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open
 
-Correspondence between the authors' levels and BWB, empirical performance, and relevance to the three typologies remain open.
+How closely do the authors’ levels match those of BWB? How well does the model fit observations? What bearing does it have on the three typologies? These questions remain open.
 
 <!-- section:bwb-rejected-or-historical -->
 ### Rejected or Historical-Only

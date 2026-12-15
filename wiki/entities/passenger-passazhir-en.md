@@ -27,7 +27,11 @@ In Temporistics, **4F** puts **Future** in position 4. This combination expresse
 
 **Passenger** is the traditional working name for **4F / Future**. It helps you remember this combination. It does not identify an observable category of people.
 
-The model suggests that someone may accept a proposed frame or rely on outside support to maintain it.
+The hypothesis is that someone may adopt a way of looking at the situation that others suggest or rely on their help to maintain it.
+
+Imagine neighbors planning a gathering in their courtyard. One organizer adopts the neighbors’ scenario for the gathering or asks them for help thinking through what might happen next.
+
+If someone specifically asked the organizer to do this, the request itself might explain the behavior. Check what happens when nobody asks.
 
 One proposed attitude is **delegating techno-optimism**. Someone might trust external automation and the momentum of technological progress to reduce the mental effort of planning ahead on their own (see [[temporistics-future-technology-attitudes-en]]).
 

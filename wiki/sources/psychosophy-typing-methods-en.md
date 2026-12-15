@@ -7,8 +7,8 @@ updated: 2026-12-15
 lang: en
 sources: [raw/general/psychosophy-typing-methods.md]
 translation_group: psychosophy-typing-methods
-semantic_version: 1
-reviewed_semantic_version: 1
+semantic_version: 2
+reviewed_semantic_version: 2
 document_status: active
 page_role: source-summary
 claim_status: [source-attribution]
@@ -18,10 +18,12 @@ caveat_ids: []
 
 # Psychosophy Typing Methods
 
-These tests and practices can suggest a hypothesis about a Psychosophy type or accentuation. Before treating any tool as psychometrically validated, look for data on its reliability and validity.
+These tests and practices can suggest a Psychosophy type or an accentuation, a variation in which a particular feature stands out. Before calling a test psychometrically validated, check the evidence for reliability and validity. Do repeated assessments under similar conditions give consistent results? What evidence supports the proposed interpretation of the results? A test can give a consistent answer while measuring something else.
 
 <!-- section:available-tests -->
 ## Available Tests
+
+The Russian table names Afanasyev as the author of the 40-item test. The English and Ukrainian tables say the test is attributed to him. All three draw on the same summary, so the three versions cannot independently confirm who wrote it. Even if we knew the author, we would still need evidence that the test measures what it claims to measure.
 
 | Test | Items | Source description and boundary |
 |---|---:|---|
@@ -44,7 +46,7 @@ These tests and practices can suggest a hypothesis about a Psychosophy type or a
 
 A ranking of Physics, Emotion, Logic, and Will can suggest an initial hypothesis. It cannot settle a person's type.
 
-A claim such as “11 of 14 correct” remains anecdotal unless the community documents how it established the reference criterion, who was blinded, and which sample it used. It must also document inter-rater reliability and independent replication.
+A claim such as “11 of 14 correct” remains anecdotal unless the community documents how it established the reference criterion, who was blinded, and which sample it used. It must also document inter-rater reliability and independent replication. If the same person sets the standard and judges the answer while knowing the test result, the two judgments may influence each other.
 
 <!-- section:accentuations -->
 ## Accentuations
@@ -92,7 +94,7 @@ BWB combines methods only to frame hypotheses that can be revised and to suggest
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open
 
-Test-retest reliability, inter-rater agreement, construct validity, and the incremental value of accentuations remain open.
+We still need evidence that results hold up on a repeat test, that independent raters agree, and that the test measures the proposed construct. It is also unclear what we learn from accentuations beyond what the basic description already tells us.
 
 <!-- section:bwb-rejected-or-historical -->
 ### Rejected or Historical-Only

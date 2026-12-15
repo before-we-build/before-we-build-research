@@ -69,7 +69,9 @@ Record what people say and choose, what deadlines they name, how they divide the
 
 A type in this project is a hypothesis about a recurring way of perceiving and organizing experience, not a personality type. An internal process might explain that pattern. We call such a process latent because we cannot observe it directly. Whether the predisposition has a natural basis is a separate question to test. Innateness has not been established.
 
-The project proposes three models for studying these processes. It links Socionics to the tactical level, Psychosophy to the operational level, and Temporistics to the strategic level. These links remain research hypotheses. Psychology has yet to establish them.
+Think back to the move. How did each person interpret the cost figures? That is a tactical question, which the project links to Socionics. How do they share the work of finding a home? That is an operational question, linked to Psychosophy. What future does each picture in the new city? That is a strategic question, linked to Temporistics.
+
+The project proposes using these three models to study internal processes. The links between the models and the levels remain research hypotheses. Psychology has yet to establish them.
 
 <!-- section:alternatives -->
 ## Other explanations to check

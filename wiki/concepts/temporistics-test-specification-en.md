@@ -46,6 +46,8 @@ And four positions:
 
 Before We Build interprets Temporistics as a heuristic model of **latent processes of abduction, induction, and deduction in temporal/existential experience**.
 
+Imagine trying to make sense of a change in your life. You might suggest a possible explanation (abduction), look for a pattern across similar experiences (induction) or ask what would follow if your assumptions were right (deduction). These processes are called latent because we can only infer them from what someone says or does. A reply about the future, for instance, might also reflect anxiety or careful planning.
+
 <!-- section:primary-scales -->
 ## Primary Scales
 

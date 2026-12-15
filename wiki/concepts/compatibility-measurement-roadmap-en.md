@@ -29,12 +29,12 @@ English · [[compatibility-measurement-roadmap-ru|Русский]] · [[compatib
 
 **Before We Build does not calculate a compatibility percentage or rank pairs.** It has no formula or recommended weights.
 
-Responsible measurement would first require a defined outcome. Researchers would need to validate each construct and instrument, test how two people interact, quantify uncertainty, replicate the results and establish safety limits.
+Start by saying which outcome matters. Researchers would need to define each quality they want to study (a construct), test whether that definition holds up and check whether their instruments really measure it. They would also need to test how the two people interact, quantify uncertainty, replicate the results and set safety limits.
 
 <!-- section:definition-and-scope -->
 ## What “measure compatibility” would mean
 
-Compatibility is always compatibility for an outcome, domain, population, and time horizon. “Can this pair coordinate a three-month project?” and “Will this marriage remain safe and faithful?” are different questions and cannot share an undefined universal score.
+Compatibility always depends on which outcome, domain, population, and time horizon we have in mind. The questions “Can this pair coordinate a three-month project?” and “Will this marriage remain safe and faithful?” address different outcomes. An undefined universal score cannot answer both.
 
 <!-- section:shared-example -->
 ## Shared example
@@ -60,7 +60,7 @@ Researchers may compare qualitative profiles, threshold or gate models, additive
 <!-- section:alternatives -->
 ## Useful alternatives now
 
-Use an evidence table, unresolved-question list, level-specific resources and frictions, safety screening by qualified processes, and a decision log. These preserve important differences without pretending that uncertainty is a precise quantity.
+For now, put the evidence in a table and list open questions. At each level, note what helps and what causes friction. Arrange a qualified safety assessment and keep a record of decisions. This keeps the differences visible and avoids giving uncertainty a false appearance of precision.
 
 <!-- section:non-inferences -->
 ## What must not be inferred

@@ -27,7 +27,11 @@ In Temporistics, **1F** puts **Future** in position 1. This combination expresse
 
 **Captain** is the traditional working name for **1F / Future**. It helps you remember this combination. It does not identify an observable category of people.
 
-The model suggests that a person may independently set the frame for organizing experience in this area.
+The hypothesis is that someone may decide for themselves what matters here and how to interpret it.
+
+Imagine neighbors planning a gathering in their courtyard. One organizer works out for themselves how the gathering might unfold and what could prompt a change of plan.
+
+If someone specifically asked the organizer to do this, the request itself might explain the behavior. Check what happens when nobody asks.
 
 In discussions of technological progress, one proposed tendency is **projective techno-enthusiasm**. Someone might see technology as a way to realize an ambitious vision of the future, overcome constraints and expand what they can do (see [[temporistics-future-technology-attitudes-en]]).
 

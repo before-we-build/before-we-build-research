@@ -27,7 +27,11 @@ In Temporistics, **4N** puts **Present** in position 4. This combination express
 
 **Guest** is the traditional working name for **4N / Present**. It helps you remember this combination. It does not identify an observable category of people.
 
-The model suggests that someone may accept a proposed frame or rely on outside support to maintain it.
+The hypothesis is that someone may adopt a way of looking at the situation that others suggest or rely on their help to maintain it.
+
+Imagine neighbors planning a gathering in their courtyard. One organizer accepts the neighbors’ view of what is possible in the courtyard now or asks them to help keep track of changes.
+
+If someone specifically asked the organizer to do this, the request itself might explain the behavior. Check what happens when nobody asks.
 
 <!-- section:reading -->
 ## How to read it

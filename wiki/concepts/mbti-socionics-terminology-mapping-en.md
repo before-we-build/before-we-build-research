@@ -18,7 +18,9 @@ caveat_ids: []
 
 # MBTI ↔ Socionics Terminology Mapping
 
-Why can similar letters mean different things in MBTI and Socionics? Before We Build compares the terminology of MBTI and [[socionics-model-a-en]] while keeping the two systems distinct.
+Can you spot the difference between INTj and INTJ? Only the last letter changes case. In the older Socionics notation that letter tells you about the leading function. In MBTI it tells you which kind of function is directed outward. Those can be different functions.
+
+Before We Build compares the terminology of MBTI and [[socionics-model-a-en]] while keeping the two systems distinct.
 
 <!-- section:core-rule -->
 ## Core Rule
@@ -53,7 +55,7 @@ The main traps are:
 <!-- section:j-p-vs-rationality-irrationality -->
 ## J/P vs Rationality/Irrationality
 
-In Socionics, rationality/irrationality is defined structurally:
+In Socionics, look at the function in the first position in the model. This is the leading function. It determines which of two groups the type belongs to.
 
 - **Rational Socionics types** have a rational leading function: `Ti`, `Te`, `Fi`, or `Fe`.
 - **Irrational Socionics types** have an irrational leading function: `Si`, `Se`, `Ni`, or `Ne`.

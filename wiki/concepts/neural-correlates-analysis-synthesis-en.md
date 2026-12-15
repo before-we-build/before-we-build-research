@@ -34,7 +34,7 @@ The working sequence is: task → distributed network of operations → behaviou
 - **synthesis** — connecting elements into an interpretation, decision, or plan;
 - **deduction, induction, and abduction** — different forms of inference, not ready-made neural or Temporistics types.
 
-A real task usually combines several operations.
+A real task usually combines several operations. Imagine choosing a train to get to a meeting on time. You check arrival times, connection times and the journey from the station separately. That is analysis. You combine those details into an itinerary. That is synthesis. If activity in a brain region changes during the task, the signal alone tells you little about which operation was under way.
 
 <!-- section:evidence-map-by-domain -->
 ## Evidence map by domain
@@ -51,7 +51,7 @@ Abbreviations and detailed study attribution are provided in [[neural-correlates
 <!-- section:temporal-experience-and-forms-of-inference -->
 ## Temporal experience and forms of inference
 
-Laboratory tasks involving deduction often engage frontoparietal networks. Researchers study rule discovery as one analogue of induction.
+When we use a rule to derive a consequence, we are making a deduction. Laboratory tasks involving deduction often engage frontoparietal networks. In induction we look for a general pattern across observations. Researchers use tasks that ask people to discover a rule as one analogue of induction.
 
 Reasoning about causes depends on dynamic coordination between two sets of networks.
 

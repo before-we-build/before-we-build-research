@@ -23,6 +23,8 @@ caveat_ids: []
 
 In his foundational book *Syntax of Love* (Синтаксис Любви), Alexander Afanasyev introduced his model of personality, Psychosophy (PsychoYoga).
 
+Afanasyev uses the same four aspects to describe different types. Their order can change. For instance, Logic can come before Emotion in one description and after it in another. That tells us how to read the model. How well it explains real relationships remains an open question.
+
 <!-- section:key-concepts -->
 ## Key Concepts
 

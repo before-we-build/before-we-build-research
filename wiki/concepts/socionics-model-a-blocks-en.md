@@ -44,22 +44,22 @@ The source tradition also describes blocks with `strong/weak`, `conscious/vital`
 <!-- section:ego-block -->
 ## Ego block
 
-Positions 1 and 2 propose a foreground frame paired with flexible production. Research should ask whether the two relevant operations recur in those modes across comparable tasks. It must not infer competence from the block label.
+The hypothesis for positions 1 and 2 is that one operation consistently shapes the initial view of a task, while the other adapts the result as circumstances change. Check whether the same operations play those roles across comparable tasks. The block name tells us nothing about competence.
 
 <!-- section:super-ego-block -->
 ## Super-Ego block
 
-Positions 3 and 4 propose norm-guided use paired with the least-stable-under-pressure mode. A recorded error or strain can support only a local task observation; it is not a general deficit and may reflect role demands, unfamiliarity, health, or stress.
+In the hypothesis for positions 3 and 4, one operation follows learned rules and takes effort. The other produces the least stable picture of the situation under pressure. An error or sign of strain tells us only what happened on that task. Role demands, unfamiliarity, health or stress could explain it. It cannot establish a general deficit.
 
 <!-- section:super-id-block -->
 ## Super-Id block
 
-Positions 5 and 6 propose externally scaffolded intake paired with supported or activated development. Welcoming another person's framing is not evidence of incapacity, dependence, or guaranteed complementarity.
+The hypothesis for positions 5 and 6 pairs taking in information with someone else’s help and developing another operation with support or encouragement. Welcoming someone else’s way of framing the situation cannot establish incapacity, dependence or guaranteed complementarity.
 
 <!-- section:id-block -->
 ## Id block
 
-Positions 7 and 8 propose background monitoring paired with automatic background production. “Background” concerns the hypothesized use mode, not hidden expertise or a guaranteed strength.
+The hypothesis for positions 7 and 8 places both operations outside the main focus of attention. One monitors the situation and the other automatically produces a result. “Background” describes this proposed use. It cannot establish hidden expertise or guarantee a strength.
 
 <!-- section:block-logic-and-function-cooperation -->
 ## Paired-operation hypothesis

@@ -34,14 +34,14 @@ Before We Build uses Model A to explore **tactical compatibility**. It helps res
 <!-- section:before-we-build-interpretation -->
 ## Before We Build Interpretation
 
-Before We Build reads Model A as a structured hypothesis about how information is internally modeled, not as a proven psychological mechanism.
+When people talk about the same situation, each may keep some details and leave others out. This gives each person a partial model of the situation. Before We Build uses Model A to organize hypotheses about how people form and use these models. The proposed psychological mechanism remains unproven.
 
-The core interpretation is:
+Each term answers a different question in this interpretation.
 
-- **information elements** propose which distinctions are preserved and how a partial representation organizes them;
-- **function positions** propose a structural mode of using that operation;
-- **blocks** propose paired combinations of position modes;
-- **intertype relations** propose context-dependent contacts between partial-model operations and position modes.
+- **Information elements** — Which distinctions does the partial model preserve, and what operation organizes them?
+- **Function positions** — How might a person use that operation in a given position?
+- **Blocks** — Which modes of use might work together in pairs?
+- **Intertype relations** — In a particular situation, how might the operations and modes of use in one person’s partial model interact with those in the other’s?
 
 This means Model A can be useful for generating compatibility hypotheses such as:
 
@@ -63,7 +63,7 @@ Model A combines three layers:
 | Function position | In what mode is that operation hypothesized to be used? | leading, creative, vulnerable, suggestive |
 | Block | How do paired functions cooperate? | Ego, Super-Ego, Super-Id, Id |
 
-The same information element can appear in different positions for different types. For example, an element in the leading position is experienced very differently from the same element in the vulnerable or suggestive position.
+The same information element can occupy different positions in different types. In the model, a person might use an operation to frame a task from the outset (leading). In other positions, they might find the same operation especially hard to sustain under pressure (vulnerable) or welcome someone else’s help with it (suggestive).
 
 <!-- section:function-properties -->
 ## Function Properties

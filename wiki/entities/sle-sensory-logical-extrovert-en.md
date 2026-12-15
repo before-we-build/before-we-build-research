@@ -40,8 +40,12 @@ The code has no diagnostic use here. It does not identify an MBTI type, provide 
 
 In the first entry, **Se** names the aspect. The digit gives its position in Model A. Read the other entries the same way.
 
-| Position | Aspect | Proposed operation | How the operation may be used | What to check |
-|---:|---|---|---|---|
+Imagine neighbors planning a gathering in their courtyard. One organizer tries to move a heavy table, notices that the legs catch on the curb and suggests lifting one end.
+
+This illustrates the proposed operation Se in the first row. To check the position, ask what the organizer usually relies on to make sense of a new situation. A specific assignment on this occasion might itself have directed their attention.
+
+| Position | Aspect | Proposed operation | How the operation may be used | What to check | Other possible explanations |
+|---:|---|---|---|---|---|
 | 1 | Se | estimate present force, form, boundaries, resistance, and direct impact | stable foreground framing | What evidence changes the estimate of capacity, boundary, or resistance? | expertise, task cues, role, language, health, stress, or familiarity |
 | 2 | Ti | construct objective structural relations, comparisons, classifications, constraints, and invariants | flexible situational production | Does the structure preserve its rules without contradiction? | expertise, task cues, role, language, health, stress, or familiarity |
 | 3 | Ne | infer hidden properties and possible realizations of an object while preserving unrealized potential | norm-guided, effortful application | Which viable property or alternative was preserved or excluded? | expertise, task cues, role, language, health, stress, or familiarity |

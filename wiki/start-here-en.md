@@ -29,7 +29,7 @@ English · [[start-here-ru|Русский]] · [[start-here-uk|Українсь�
 
 Two people want to build something together: a relationship, a family, a project, or a business. What should they talk through before making an important decision?
 
-Before We Build offers a conversation map as part of its research approach. The map helps people ask questions and discuss commitments and boundaries, plans for the future, shared work, and how they understand each other. It does not diagnose people or decide whether they are compatible.
+A **conversation map** is a set of questions that Before We Build suggests taking one at a time. Start with commitments and personal boundaries. Then discuss your plans, how to share the work and how you understand each other. The map is part of a research approach. It cannot diagnose anyone or decide whether you are compatible.
 
 <!-- section:definition-and-scope -->
 ## Who it is for
@@ -57,6 +57,8 @@ Money, health, the needs of dependants, unequal power, and safety may change any
 
 Notice who asks questions, how people divide tasks, and where they misunderstand each other. You can also see how they respond to pressure and try to repair the relationship after an argument. You cannot directly observe the internal process that might explain this behaviour.
 
+Suppose one of you has yet to look at housing listings. You can check that. Concluding that they no longer want to move takes a further step. They might be waiting for you both to agree on a budget. Ask what has held up the search.
+
 <!-- section:hypotheses -->
 ## Then consider possible explanations
 
@@ -68,7 +70,9 @@ We are studying whether three typologies can help us ask useful research questio
 
 Values and moral obligations deserve a separate discussion.
 
-Here “type” means a hypothesis about a recurring way of perceiving and organizing experience. It is not a personality type: it concerns how someone selects, orders, and interprets experience, beyond sensory perception alone. Read more about [[typology-reconceptualization-en|how the project reinterprets typologies]]. These explanations need to be tested and revised.
+By “type” we mean a hypothesis that someone repeatedly selects, organizes and interprets experience in a similar way. Perception here includes how people make sense of what they see or hear. This tells us too little to describe their whole personality.
+
+Read more about [[typology-reconceptualization-en|how the project reinterprets typologies]]. These hypotheses need testing and revision.
 
 <!-- section:alternatives -->
 ## What else might explain it?

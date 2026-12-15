@@ -21,7 +21,7 @@ caveat_ids: []
 <!-- section:status -->
 ## Status
 
-How do prophetic narratives and accounts of visions describe the meaning of events? Here we compare their language with the terms used in Temporistics sources.
+How do prophetic narratives and accounts of visions describe the meaning of events? Here we compare their language with the terms used in Temporistics sources. Some texts in both groups interpret a particular event in light of a wider moral or sacred order. Similar wording alone tells us little about how either author came to that interpretation.
 
 The comparison does **not** imply that historical prophets shared a particular Temporistics type, brain structure, disorder or neural signature. Nor can a type label tell us whether someone prophesies or has visions.
 
@@ -64,7 +64,7 @@ The two source vocabularies may both include descriptions such as:
 
 These are themes for textual comparison, not markers by which to type a person. Religious calling, vocation, mission, spiritual gifts, or claims of revelation are not Temporistics indicators.
 
-In latent-process language:
+Here the overarching meaning is called *meta-meaning*. Reasoning from it to a particular event is what the project calls deduction in its account of latent processes.
 
 ```text
 1st Eternity = deductive movement from meta-meaning to lived events
@@ -154,7 +154,7 @@ Neuroscience does not study “prophets” as one biological type. It studies ad
 - hyperreligiosity in some clinical contexts;
 - meaning-making, agency detection, and self-transcendent states.
 
-Relevant neuroscience-adjacent constructs include:
+The table pairs each neuroscience concept with a question it might help us study. For instance, what makes an event feel personally important? Explaining that feeling would still leave the truth of the experience open.
 
 | Construct | Possible relevance | Caveat |
 |-----------|-------------------|--------|
@@ -185,7 +185,7 @@ Incorrect formulation:
 
 From a Christian theological perspective, the prophetic / visionary archetype used in Before We Build should not be identified with the biblical or ecclesial gift of prophecy.
 
-Before We Build may compare human, cognitive, and symbolic descriptions of visionary meaning-making, but it does not type the participant or adjudicate whether any concrete revelation is true, false, divine, demonic, psychological, or pathological.
+Before We Build may compare human, cognitive and symbolic accounts of how people make sense of visions. It does not assign the participant a type. It does not decide whether a particular revelation is true, false, divine, demonic, psychological or pathological.
 
 Safe distinctions:
 

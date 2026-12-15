@@ -76,7 +76,7 @@ Which indicators best predict a named outcome, and how cultural or institutional
 <!-- section:alternatives -->
 ## Alternative explanations
 
-Apparent inconsistency may reflect danger, constrained choices, misunderstanding, illness, or changing information. Apparent agreement may reflect fear, dependency, impression management, or vague language.
+Someone who seems inconsistent may have learnt something new, misunderstood the plan, fallen ill, faced danger or had little choice. Agreement can also be misleading. Someone might be afraid, depend on the other person or want to make a good impression. Or the terms of the agreement may be vague. In the example of the move, everyone might agree that the relative needs care without anyone having agreed to provide it.
 
 <!-- section:counterexamples -->
 ## Counterexamples
@@ -86,7 +86,7 @@ Even if two people say the same things, their words alone cannot establish compa
 <!-- section:falsification -->
 ## When to reconsider this explanation
 
-Revise an interpretation when longitudinal conduct contradicts self-report, when the supposed non-negotiable proves negotiable, or when independent evidence shows that consent was constrained.
+Reconsider your interpretation if someone’s conduct over time contradicts their own account. Also reconsider if a boundary you thought was firm turns out to be open to discussion. Another reason to reconsider is independent evidence that someone was not free to choose whether to agree.
 
 <!-- section:evidence-status -->
 ## What is established?

@@ -27,6 +27,8 @@ The [[glossary-audience-translation-en|terminology guide]] suggests wording for 
 
 The Christian application is the first one under development. It must state its Christian commitments explicitly. These commitments do not define the universal research framework.
 
+Imagine a couple preparing to meet a pastor. A useful starting question is what each person has already promised and how they plan to keep those promises. If the issue is how to interpret Scripture, changing the wording alone cannot resolve it. This calls for pastoral review.
+
 <!-- section:decision-categories -->
 ## Decision Categories
 
@@ -171,7 +173,7 @@ AI must never imitate another person or replace their participation or consent. 
 <!-- section:required-editorial-checks -->
 ## Required Editorial Checks
 
-For every Christian-facing edit, verify:
+Before publishing a text for Christian readers, check each proposed change against these questions.
 
 1. Is the value-moral foundation clearly separate from the strategic Temporistics level?
 2. Are typology claims marked as heuristic hypotheses rather than facts about a person?

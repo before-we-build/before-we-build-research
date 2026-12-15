@@ -43,9 +43,11 @@ Christ, Scripture, observable fruit, church community, and mature counsel shape 
 <!-- section:foundational-priorities -->
 ## Foundational priorities
 
-The first questions concern professed commitments and observable conduct over time: truthfulness, fidelity, responsibility, respect for boundaries, freedom of consent, willingness to repair harm, and the absence of coercion or abuse. Church participation or correct vocabulary is not a substitute for this evidence.
+Compare what each person promises with what they do over time. Do they tell the truth, remain faithful, take responsibility and respect each other’s boundaries? Can both consent freely? Is there any coercion or abuse?
 
-Safety is a gate. Violence, coercive control, exploitation, or inability to refuse freely must not be reframed as a communication mismatch or a difficult type combination.
+If someone breaks a promise, look at whether they are willing to repair the harm and what they do about it. Church participation and the right words alone cannot tell you that.
+
+Safety is essential. Never explain away violence, coercive control, exploitation or an inability to refuse freely as a communication problem or a difficult combination of types.
 
 **Biblical grounding:** Matthew 7:16–20; Ephesians 4:25–32; Philippians 2:3–4; James 3:13–18.
 

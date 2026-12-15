@@ -34,7 +34,9 @@ The model distinguishes 24 types, one for each possible arrangement of 4 aspects
 <!-- section:aspect-categories -->
 ## Aspect Categories and Thinking Processes
 
-Each aspect directs attention toward a corresponding thinking process:
+Read the letters from left to right. The first code above begins with Eternity, the next with Present. That order tells you how to read the model. It does not establish how a particular person thinks.
+
+In this model, each aspect draws attention to a different thinking process.
 
 - **Past types ($P$)**: Prioritize causal reasoning — analyzing origins, chronology, drawing lessons from precedents, and verifying causal links (“Why?”).
 - **Present types ($N$)**: Prioritize situational-experiential reasoning — direct contact with the moment, assessing immediate resources and conditions here and now.

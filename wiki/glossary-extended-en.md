@@ -50,6 +50,8 @@ An **aspect** is a dimension defined within a particular typology. In its recons
 
 **Operationalization** links that concept to observations. Which tasks or questions will we use? Which indicators and outcomes will we record, and how will we code them?
 
+Suppose we want to study how two people check that they have understood each other. We might record cases where one restates an agreement and the other confirms or corrects it. Counting every turn in the conversation would tell us how often people spoke. It would leave us guessing whether they checked their understanding.
+
 **Scale score** is the result of applying a stated scoring key. A score alone cannot tell us whether we measured the intended construct.
 
 **Measurement error** is the variation in results that comes from the instrument or the measurement procedure itself.
@@ -58,6 +60,8 @@ An **aspect** is a dimension defined within a particular typology. In its recons
 ## Reliability and validity
 
 **Reliability** asks how consistent results are under specified conditions. A measure can consistently capture the wrong thing.
+
+Return to the conversation. Two observers could count every turn correctly and get identical totals. Even perfect agreement on that count leaves us unsure how often the speakers checked their understanding.
 
 **Content validity** asks whether the items adequately cover what we want to measure.
 

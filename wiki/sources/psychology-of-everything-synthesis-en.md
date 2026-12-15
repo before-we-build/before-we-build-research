@@ -48,7 +48,7 @@ Yes. Both researchers and online communities have repeatedly tried to bring psyc
 <!-- section:unified-and-integrative-psychology -->
 ### Unified and integrative psychology
 
-These projects try to integrate fragmented psychological subfields into a broader explanatory framework. Representative names often associated with this cluster include Gregg Henriques, Arthur Staats, Allen Newell, and broader discussions of theoretical psychology and consilience.
+Researchers in different fields of psychology sometimes use different terms for similar ideas. Unified and integrative psychology ask how far the findings from these fields can fit into one explanation. This work is often associated with Gregg Henriques, Arthur Staats, Allen Newell and debates about theoretical psychology and consilience.
 
 <!-- section:cognitive-architectures -->
 ### Cognitive architectures
@@ -63,7 +63,7 @@ Predictive processing and active inference describe how the mind and brain make 
 <!-- section:global-workspace-theory -->
 ### Global workspace theory
 
-Global Workspace Theory and Global Neuronal Workspace models focus on conscious access and the global availability of information. They are not complete personality theories, but they are important integrative frameworks for consciousness and attention.
+Global Workspace Theory and Global Neuronal Workspace models ask how information reaches awareness and becomes available to many processes at once. They bring together research on consciousness and attention. Their scope falls short of a complete theory of personality.
 
 <!-- section:computational-cognitive-science-and-network-neuroscience -->
 ### Computational cognitive science and network neuroscience
@@ -89,13 +89,13 @@ From a social-science perspective, the demand for a “psychology of everything�
 <!-- section:common-risks -->
 ## Common risks
 
-- **Overreach:** a framework starts explaining more than it can test.
-- **Reification:** metaphors become treated as real entities.
-- **Jingle-jangle problems:** same labels for different constructs or different labels for the same construct.
-- **Weak measurement:** no reliable operational definitions.
-- **Immunity to falsification:** every objection is absorbed into the framework.
-- **Social-level collapse:** institutional, class, cultural, or historical causes get reduced to “type” or “mindset.”
-- **Clinical/theological overreach:** spiritual, medical, or pathological claims are inferred from personality frameworks.
+- **Overreach** occurs when a framework claims to explain more than researchers can test.
+- **Reification** means treating a metaphor as something that actually exists.
+- **Jingle-jangle problems** arise when different concepts share a name or when several names refer to the same concept.
+- **Weak measurement** leaves researchers unsure which observations would reliably capture a concept.
+- **Immunity to falsification** means that advocates can reinterpret any result to fit the theory. No observation could count against it.
+- **Social-level collapse** means attributing to a person’s “type” or “mindset” what institutions, class, culture or history could explain.
+- **Clinical or theological overreach** occurs when people draw medical or spiritual conclusions from theories of personality.
 
 <!-- section:relevance-to-before-we-build -->
 ## Relevance to Before We Build
@@ -107,8 +107,8 @@ Before We Build also draws on several descriptive systems to propose a smaller s
 Three tools serve different purposes.
 
 - An **orientation map** organizes ideas.
-- A **measurement model** requires construct validity, reliability, invariance, and external criteria.
-- A **predictive model** requires outcome data, calibration, baselines, and estimates of uncertainty.
+- A **measurement model** requires construct validity, reliability, invariance, and external criteria. Check whether the measure captures the intended property, gives consistent results in comparable conditions and means the same thing across groups. Compare it with independent evidence.
+- A **predictive model** requires outcome data, calibration, baselines, and estimates of uncertainty. To check calibration, compare the probabilities the model gives with how often the outcomes actually occur.
 
 <!-- section:related-pages -->
 ## Related pages

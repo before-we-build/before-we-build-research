@@ -7,8 +7,8 @@ updated: 2026-12-15
 sources: [raw/socionics/augustinaviciute-information-metabolism-provenance.md]
 lang: en
 translation_group: socionics-detailed
-semantic_version: 2
-reviewed_semantic_version: 2
+semantic_version: 3
+reviewed_semantic_version: 3
 document_status: active
 page_role: source-summary
 claim_status: [source-attribution]
@@ -41,7 +41,9 @@ From Personality Cafe discussions:
 
 The terms “strong,” “weak,” “vulnerable,” “innate,” and “expert” below come from Socionics schools and communities. They do not express BWB findings.
 
-BWB proposes a separate interpretation. A model of the one reality we share is partial and open to revision. Within that model, an aspect pairs **content** with an **operation** on that content. A Model A position describes a proposed way of using that operation.
+BWB proposes that each person builds a partial picture of the same reality and can revise it. An aspect combines **content** (what someone notices) with an **operation** (what they do with that information). A position in Model A suggests how they might use that operation.
+
+Suppose a colleague points out that two people must approve a purchase but each is waiting for the other. The approval rules are the content. Checking whether the rules fit together is the operation. Does the colleague usually start with such a check, or turn to it only when work stalls? That distinction could suggest different positions. All we observed was a comment about this purchase. The colleague may simply be responsible for approvals.
 
 That reconstruction neither validates the school claims nor retroactively rewrites them. See [[socionics-reality-modeling-en]] and [[augustinaviciute-information-metabolism-foundations-en]].
 
@@ -83,6 +85,8 @@ From Typology Central:
 
 <!-- section:part-i-the-eight-functions-as-latent-processes -->
 ## Part I: The Eight Functions as Latent Processes
+
+The following descriptions report what Socionics schools and forum contributors say. Each example keeps the element Ti (structural logic) the same and changes its position. Compare when the person looks for structure, who supplies it and how the person responds. These descriptions cannot establish anyone’s abilities, needs or suitability as a partner.
 
 <!-- section:1st-function-leading-base -->
 ### 1st Function — Leading/Base
@@ -310,6 +314,10 @@ Person tries to look structural: "Yes, yes, let's fix the rules, formalize the s
 
 <!-- section:part-ii-the-16-types-and-their-function-stacks -->
 ## Part II: The 16 Types and Their Function Stacks
+
+A *stack* lists the elements in order of position. Each *quadra* groups types that the theory says value the same elements. These labels cannot establish that the people share moral commitments or resemble one another.
+
+**Check which table you are using.** For example, the English table in Part II lists Si in the fourth position for ILE (ENTp). The Russian and Ukrainian appendices list Fi for ILE. The English appendix lists Fi under the separate label ENTP, INTP. The available material does not explain the discrepancy. Keep the tables separate. For the notation BWB uses, see [[ile-intuitive-logical-extrovert-en]].
 
 <!-- section:alpha-quadra-idealistic -->
 ### Alpha Quadra (IDEALISTIC)
@@ -592,7 +600,7 @@ Socionics sources describe eight information elements, Model A positions, 16 typ
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-The page synthesizes school texts, derived function stacks, relation descriptions, and community reports; it provides no validated population measure or longitudinal outcome dataset.
+This page brings together school texts, lists of functions derived from them, descriptions of relations and community reports. It offers no measure validated for a population and no dataset tracking outcomes over time.
 
 <!-- section:source-limitations -->
 ### Limitations

@@ -26,7 +26,7 @@ caveat_ids: []
 <!-- section:key-point-for-before-we-build -->
 ## Key Point for Before We Build
 
-Two people can be in sync while each makes the other more distressed. **Synchrony alone tells us little about whether the relationship is healthy.**
+Two people can be in sync while each makes the other more distressed. **Synchrony alone tells us little about whether the relationship is healthy.** Suppose one person raises their voice, the other speaks louder in response and the first is soon all but shouting. What happens if one lowers their voice instead? Listen to what happens next for signs that the tension eased or kept building.
 
 Butler’s model follows how people feel, express emotions and respond physically over time. The partners’ reactions continually feed back into one another in a nonlinear system. They can settle into a destructive pattern that keeps recurring. For BWB, this makes adaptive regulation central to compatibility. A one-time comparison of traits misses that process.
 
@@ -69,12 +69,12 @@ Butler applies dynamical systems theory to relationships in her Temporal Interpe
 <!-- section:source-claims -->
 ### What the Source Claims
 
-The author claims that interpersonal emotion is best understood as a dynamical system of temporal linkage across experience, behavior, and physiology, where stability and change are governed by systemic attractor landscapes.
+Butler argues that we can best understand a pair’s emotions by tracing how their feelings, behavior and bodily responses affect each other over time. In her model, the states the pair tends to return to (attractors) and how they relate to one another explain which patterns persist and which change.
 
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-Theoretical synthesis integrating dynamic systems mathematics, longitudinal physiological studies, and behavioral observation literature in social and clinical psychology.
+Butler combines the mathematics of dynamical systems with studies that tracked physical responses over time and reports of behavioral observations in social and clinical psychology.
 
 <!-- section:source-limitations -->
 ### Limitations
@@ -84,7 +84,7 @@ Butler brings theory and a mathematical classification of patterns together. The
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
 
-BWB accepts that dyadic compatibility is an ongoing temporal co-regulation process and that emotional linkage can be either adaptive or destructive depending on communicative repair and relational context.
+BWB views dyadic compatibility as a process of co-regulation that unfolds over time. Emotional linkage can be adaptive or destructive, depending on the relationship context and how partners repair breakdowns in communication.
 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open

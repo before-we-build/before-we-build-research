@@ -21,7 +21,7 @@ caveat_ids: []
 <!-- section:overview -->
 ## Overview
 
-The **Kalinauskas steering wheel** (`штурвал Калинаускаса`) is a diagram used in Socionics to interpret a type of information metabolism. It shows which areas the model associates with motivation or difficulty and illustrates some ways types might interact. The diagram is associated with Igor Kalinauskas and later teaching materials linked to Reinin.
+How might someone take in and process information? Socionics calls a proposed way of doing this a type of information metabolism. The **Kalinauskas steering wheel** (`штурвал Калинаускаса`) is a diagram showing which areas the model links to motivation or difficulty and how different types might interact. The diagram is associated with Igor Kalinauskas and later teaching materials linked to Reinin.
 
 Before We Build treats the steering wheel as **one author’s or school’s interpretation of Socionics**. It is distinct from canonical Model A and cannot replace it.
 
@@ -80,7 +80,7 @@ The first zone is described as the principle of existence: the place where the p
 <!-- section:i-bad -->
 ### -I — “Bad”
 
-The negative first zone is described as the ignored or minus-value zone: a part of reality the person may not notice, may reject, or may experience as “bad” from inside the steering-wheel schema.
+The steering-wheel schema describes the negative first zone as the ignored or minus-value zone. It covers a part of reality the person may overlook, reject, or experience as “bad” within the schema.
 
 <!-- section:ii-must-need -->
 ### II — “Must / Need”
@@ -119,7 +119,7 @@ The negative fourth zone is described as fears, suspiciousness, and avoided them
 
 The steering wheel is used to visualize standard Socionics relation classes, including identity, duality, mirror, activation, semi-duality, kindred, mirage, business, super-ego, conflict, quasi-identity, supervision, and benefit/order relations.
 
-One distinctive feature in the Kalinauskas excerpt is the strong emphasis on **opposite types**. In the ILE / ILI example, opposite types are described as informationally complementary in the sense that they reveal ignored or denied parts of the type's informational world.
+Kalinauskas pays particular attention to **opposite types**. His ILE / ILI example explains how the two might complement each other when exchanging information. One person might draw the other’s attention to something they tend to ignore or deny.
 
 This is not the same as the mainstream Socionics habit of treating duality as the canonical complementary relation. Therefore, Before We Build should mark “opposite type as true complement” as an authorial/school-specific claim.
 

@@ -29,6 +29,8 @@ English · [[socionics-function-positions-ru|Русский]] · [[socionics-fun
 <!-- section:overview -->
 ## Overview
 
+Consider the weekend trip below. Comparing travel time and cost is something we can observe. Does the person build the whole plan around that comparison or quietly make it while focusing on something else? That difference is what a position hypothesis tries to capture.
+
 An aspect is a hypothesis about which distinctions a partial model preserves and which operation it performs. A position in Model A addresses a different question. How might someone use that operation? A position cannot be equated with an aspect, a topic, a skill or a level of ability. See [[socionics-reality-modeling-en]].
 
 <!-- section:position-by-position-summary -->
@@ -109,7 +111,7 @@ Record what people select, what they retain after compression, what they infer a
 <!-- section:researcher-route -->
 ## Researcher route
 
-First gather aspect-operation evidence through selection, compression, inference, and updating tasks. Then test position-mode predictions independently across repeated settings. Rank a Model A stack only when both layers have sufficient, discriminating evidence and rival explanations have been checked.
+First use tasks to check what people select, keep when they summarize, infer and update. This gives evidence about the proposed aspect operation. Test the position mode separately by checking how people use that operation over repeated tasks. Rank proposed arrangements of aspects in Model A only after checking rival explanations and finding enough evidence to distinguish alternatives at both stages.
 
 <!-- section:see-also -->
 ## See also

@@ -25,12 +25,12 @@ This is the first draft of the Before We Build Psychosophy test. Existing questi
 
 **Draft / ready for expert review, not validated.**
 
-The output is a working hypothesis about a Psychosophy profile, not a final type verdict.
+The proposed test would give an interviewer a working hypothesis about a Psychosophy profile. An interviewer could then ask about answers that point in different directions. The result cannot settle the person’s type.
 
 <!-- section:construct-frame -->
 ## What the test aims to measure
 
-In Before We Build, Psychosophy is treated as a heuristic model of **latent processes of synthesis and analysis in action**.
+In Before We Build, Psychosophy is treated as a heuristic model of **latent processes of synthesis and analysis in action**. These processes are called latent because we cannot observe them directly. The question is how someone might combine details into a decision and examine the conditions behind it.
 
 The test aims to assess how a person organizes action in four areas.
 

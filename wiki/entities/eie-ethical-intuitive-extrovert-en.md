@@ -40,8 +40,12 @@ The code has no diagnostic use here. It does not identify an MBTI type, provide 
 
 In the first entry, **Fe** names the aspect. The digit gives its position in Model A. Read the other entries the same way.
 
-| Position | Aspect | Proposed operation | How the operation may be used | What to check |
-|---:|---|---|---|---|
+Imagine neighbors at a gathering in their courtyard. One organizer notices how laughter spreads through the group after a joke and suggests telling another.
+
+This illustrates the proposed operation Fe in the first row. To check the position, ask what the organizer usually relies on to make sense of a new situation. A specific assignment on this occasion might itself have directed their attention.
+
+| Position | Aspect | Proposed operation | How the operation may be used | What to check | Other possible explanations |
+|---:|---|---|---|---|---|
 | 1 | Fe | track internal dynamics of activation and state through expressed reactions and their spread | stable foreground framing | Which expressed-state transition or propagation was detected or missed? | expertise, task cues, role, language, health, stress, or familiarity |
 | 2 | Ni | organize sequential processes into trajectory, temporal relations, pace, and transitions | flexible situational production | Does the inferred timing and direction still fit the sequence? | expertise, task cues, role, language, health, stress, or familiarity |
 | 3 | Te | link actions and methods to observable changes and results, updating procedure from feedback | norm-guided, effortful application | Does the method reproduce the result after feedback changes? | expertise, task cues, role, language, health, stress, or familiarity |

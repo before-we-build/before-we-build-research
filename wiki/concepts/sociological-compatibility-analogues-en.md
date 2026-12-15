@@ -25,12 +25,12 @@ If two people argue about household work, how much might unequal workloads or fi
 
 We compare the three typological levels — **strategic, operational and tactical** — with related concepts in sociology and other social sciences. The four-level framework rests on a **value-moral foundation** that lies outside typology. Sociology helps us understand the context in which people put these commitments into practice.
 
-These are **analogies and bridges**, not direct validations of Socionics, Psychosophy, or Temporistics.
+We call these connections **analogies and bridges**. A strong analogy means the approaches ask closely related questions. Research on household work, for instance, can show how people share responsibilities. That evidence alone cannot validate Psychosophy, Socionics or Temporistics.
 
 Sociology is used here as an **external context layer**:
 
 - to generate realistic relationship and role-fit scenarios
-- to identify social variables that moderate typology-based hypotheses
+- to identify social conditions that may change the strength or direction of a link proposed by a typology
 - to prevent over-attributing outcomes to typology when class, gender, institutions, labor markets, war, or household structure may explain them better
 
 <!-- section:core-mapping -->
@@ -62,7 +62,7 @@ Tactical compatibility
 <!-- section:strategic-analogues -->
 ## Strategic Analogues
 
-Strategic compatibility asks whether two people share a compatible life arc, meaning horizon, and temporal orientation.
+Can two people reconcile the paths they want to take in life, the meaning they give those paths and how they relate to the past, present and future? That is the question of strategic compatibility.
 
 <!-- section:life-course-theory -->
 ### Life Course Theory
@@ -150,7 +150,7 @@ Project use:
 <!-- section:operational-analogues -->
 ## Operational Analogues
 
-Operational compatibility asks whether two people can organize action, roles, pressure, labor, and resources together.
+Operational compatibility concerns how people coordinate their actions under pressure, divide roles and work, and manage resources together.
 
 <!-- section:role-theory -->
 ### Role Theory
@@ -268,7 +268,7 @@ Limit:
 <!-- section:tactical-analogues -->
 ## Tactical Analogues
 
-Tactical compatibility asks whether people can understand, repair, and synchronize interaction in the moment.
+Tactical compatibility concerns how people understand each other, keep pace with each other and clear up misunderstandings as they arise.
 
 <!-- section:symbolic-interactionism -->
 ### Symbolic Interactionism
@@ -333,7 +333,7 @@ Limit:
 <!-- section:ethnomethodology-conversation-analysis -->
 ### Ethnomethodology / Conversation Analysis
 
-**Core idea:** social order is produced in detailed interaction: turn-taking, repair, adjacency pairs, accountability, and shared methods of sense-making.
+**Core idea.** Social order takes shape in the details of interaction. In conversation, people take turns. Some turns form *adjacency pairs*, such as a question and its answer. Researchers also study how speakers clear up misunderstandings (repair), account for their actions and make sense of situations together.
 
 Useful concepts:
 

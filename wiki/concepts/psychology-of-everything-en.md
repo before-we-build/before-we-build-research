@@ -44,7 +44,7 @@ Can one framework describe cognition, personality, emotion, behaviour, developme
 <!-- section:cognitive-architectures -->
 ### Cognitive architectures
 
-Frameworks such as ACT-R and SOAR attempt to model cognition as an integrated architecture. They are relevant to a “psychology of everything” because they show how memory, attention, learning, and problem solving can be modeled together, though they do not cover all of personality, meaning, or social life.
+Frameworks such as ACT-R and SOAR attempt to model cognition as an integrated architecture. These frameworks matter for a “psychology of everything” because they show how to model memory, attention, learning, and problem solving together. They do not cover all of personality, meaning, or social life.
 
 <!-- section:predictive-processing-and-active-inference -->
 ### Predictive processing and active inference
@@ -54,7 +54,7 @@ Predictive processing and active inference are two broad approaches to how the b
 <!-- section:global-workspace-and-consciousness-frameworks -->
 ### Global workspace and consciousness frameworks
 
-Global Workspace Theory explains conscious access as information becoming globally available to many specialized systems. It is a powerful integrative theory of consciousness and attention, but not a total psychology of personality or compatibility.
+According to Global Workspace Theory, we become consciously aware of information when many specialized systems can use it. The theory brings together important work on consciousness and attention. Its scope falls short of a full account of personality or compatibility.
 
 <!-- section:sociology-of-maps-of-everything -->
 ### Sociology of “maps of everything”
@@ -92,7 +92,7 @@ Before We Build should not be framed as a completed universal psychology. It is 
 <!-- section:caveats -->
 ## Caveats
 
-Large “psychology of everything” frameworks are useful as maps, but risky when treated as proof.
+Large “psychology of everything” frameworks are useful as maps, but risky when treated as proof. Ask what you could observe that would count against an explanation. If it fits every possible outcome, an apparent match tells you very little.
 
 Common failure modes:
 

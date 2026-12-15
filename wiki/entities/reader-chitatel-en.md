@@ -27,7 +27,11 @@ In Temporistics, **4P** puts **Past** in position 4. This combination expresses 
 
 **Reader** is the traditional working name for **4P / Past**. It helps you remember this combination. It does not identify an observable category of people.
 
-The model suggests that someone may accept a proposed frame or rely on outside support to maintain it.
+The hypothesis is that someone may adopt a way of looking at the situation that others suggest or rely on their help to maintain it.
+
+Imagine neighbors planning a gathering in their courtyard. One organizer accepts the neighbors’ account of the last gathering or relies on their help to reconstruct it.
+
+If someone specifically asked the organizer to do this, the request itself might explain the behavior. Check what happens when nobody asks.
 
 <!-- section:reading -->
 ## How to read it

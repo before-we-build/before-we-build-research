@@ -25,7 +25,7 @@ This page defines how the wiki writes type codes across English, Russian, and Uk
 
 Start with the code used in the language of the page. When readers need to match codes reliably across languages, add the equivalents in parentheses.
 
-Example:
+The lines below give the same example in English, Russian and Ukrainian. Read each group from left to right. The codes refer in turn to Socionics, Psychosophy and Temporistics. To find the equivalent in another language, compare codes in the same place in each group.
 
 - English page: `SLI + ELVF + EPNF` (RU: `СЛИ + ЭЛВФ + ВПНБ`; UK: `СЛІ + ЕЛВФ + Вч-Ми-Тп-Мб`)
 - Russian page: `СЛИ + ЭЛВФ + ВПНБ` (EN: `SLI + ELVF + EPNF`; UK: `СЛІ + ЕЛВФ + Вч-Ми-Тп-Мб`)

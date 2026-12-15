@@ -98,7 +98,7 @@ Use these words and phrases often.
 <!-- section:3-terms-to-avoid-at-the-public-doorway -->
 ## 3. Terms to avoid when introducing the project
 
-Avoid these in first-screen, onboarding, buttons, public reports, and ordinary church-facing pages.
+Avoid the expressions in the first column on the opening screen, during the first steps, on buttons, in public reports and on ordinary church pages. Check what the wording promises. A map can point out differences to discuss. It cannot settle whether two people should marry.
 
 | Avoid in public copy | Why | Ukrainian replacement | Russian replacement |
 |---|---|---|---|
@@ -177,7 +177,7 @@ Russian:
 <!-- section:5-button-and-navigation-wording -->
 ## 5. Button and navigation wording
 
-Avoid buttons that sound like a test, verdict, or product metric.
+Name the action the reader can take by pressing the button. Avoid labels that suggest a test, a verdict or a product metric.
 
 | Avoid | Ukrainian | Russian |
 |---|---|---|

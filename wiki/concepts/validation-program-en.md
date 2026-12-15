@@ -45,7 +45,9 @@ If a stage fails its checks, revise or reject what was tested before proceeding.
 <!-- section:shared-example -->
 ## Shared example
 
-For relocation, first define outcomes such as decision clarity, burden balance, factual accuracy, freely given consent, and later regret. Only then ask whether proposed strategic, operational, or tactical indicators predict distinct outcomes beyond resources, role, and prior experience.
+Consider two people moving to a new city. How clear was the decision? How evenly did the two people share the burden? Were the facts accurate? Did each person consent freely? Did either regret the decision later? Define these outcomes separately. A couple might know exactly what they agreed to and still regret it.
+
+First see how well resources, roles and previous experience predict each outcome. Then add the proposed strategic, operational or tactical indicators. Which predictions, if any, improve?
 
 <!-- section:observations -->
 ## Data and provenance

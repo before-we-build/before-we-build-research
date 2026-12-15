@@ -38,7 +38,13 @@ The technical term *type pattern* means a compact hypothesis about how a particu
 <!-- section:definition-and-scope -->
 ## Definition and scope
 
-Socionics is assigned to information modelling, Psychosophy to analysis, synthesis, and organization in action, and Temporistics to abduction, induction, and deduction in temporal or existential experience. In the central Socionics hypothesis, an aspect pairs a class of distinctions with an operation that preserves and updates a partial representation of one shared world; see [[socionics-reality-modeling-en]]. “Perception” is an umbrella for selection, ordering, interpretation, and process organization, not sensory perception alone. The systems are non-equivalent and separately modelled.
+“Perception” includes what we sense, what we select, how we order and interpret it and how we organize those processes. BWB models three distinct systems separately. They are not interchangeable.
+
+**Socionics** asks how we build a picture from the information available. In BWB’s central hypothesis, an aspect pairs a class of distinctions with an operation that preserves and updates a partial picture of the world we share. See [[socionics-reality-modeling-en]].
+
+**Psychosophy** asks how we organize action, taking a task apart to examine it (analysis) and putting the parts together (synthesis).
+
+**Temporistics** asks how we make sense of time and of our lives. We might suggest a plausible explanation (abduction), draw a general lesson from several experiences (induction) or work out what follows if an assumption holds (deduction).
 
 <!-- section:shared-example -->
 ## Shared example

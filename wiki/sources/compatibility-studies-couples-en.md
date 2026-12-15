@@ -63,7 +63,7 @@ Montoya, R. M., Horton, R. S., & Kirchner, J. (2008). Is actual similarity neces
 
 **Plain-language finding.** Measured similarity was associated with attraction in studies without interaction or with brief interaction, but its association was not significant in existing relationships. Perceived similarity remained associated with attraction across these settings. The everyday statement “we are alike” can therefore describe a feeling of connection as well as matching questionnaire answers.
 
-**Limits.** Attraction is not marital stability, safety, or successful coordination. A nonsignificant subgroup result does not prove similarity never matters; different stages and methods should remain visible. Nor does perceived similarity establish accurate understanding.
+**Limits.** In established relationships, the evidence was too weak to conclude that measured similarity was associated with attraction. A real link could still have gone undetected. Keep the stage of the relationship and the method in view. Attraction alone tells us little about marital stability, safety or coordination. Feeling alike does not guarantee that partners understand each other accurately.
 
 **For BWB.** Collect each person's own answers and their guesses about the other's answers separately, then examine discrepancies. This is a proposed measurement practice, not a validated compatibility score or support for typological matching.
 
@@ -93,7 +93,7 @@ Dyrenforth, P. S., Kashy, D. A., Donnellan, M. B., & Lucas, R. E. (2010). Predic
 
 **Finding.** Researchers first accounted for both partners’ traits. Adding similarity then explained less than an additional 0.5% of the variance in life and relationship satisfaction.
 
-Two questions are easy to confuse here. Is a particular trait associated with satisfaction? Does it matter whether both partners have that trait to the same degree?
+Take conscientiousness as an example. Are people more satisfied when their partner is conscientious? If we already know how conscientious each partner is, does knowing how closely their scores match help explain any more of the differences in satisfaction? The percentage above answers only the second question for the traits studied.
 
 **Limits.** This percentage is an incremental result within the fitted models, not the probability that a couple will succeed. Observational associations do not show causation, and three countries do not represent every population. The smaller similarity finding should be read alongside Luo and Klohnen's profile-based findings, without assuming the measures are interchangeable.
 

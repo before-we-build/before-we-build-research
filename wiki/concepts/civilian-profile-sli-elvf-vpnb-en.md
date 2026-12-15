@@ -38,6 +38,8 @@ We know one thing about the person’s career — they have worked in DevOps. In
 
 An actual assessment would need records of tasks completed, systems operated and responsibilities during incidents. It would also need feedback, learning history, constraints and outcomes. Keep this evidence separate from any typological interpretation.
 
+Suppose a service went down. Who spotted the problem, who decided what to do and who checked that the service was working again? The job title alone cannot tell us which of those tasks this person handled.
+
 <!-- section:model-questions -->
 ## Questions suggested by the models
 
@@ -49,7 +51,7 @@ If the three input codes are provisionally retained, they may generate questions
 
 These mappings are project hypotheses about proposed latent processes, not established explanations of the person’s behavior.
 
-For Socionics specifically, `SLI` is read as a compound hypothesis about eight aspect operations in eight proposed position modes—not as a character portrait or occupational ability profile. See [[socionics-reality-modeling-en]] and [[sli-sensory-logical-introvert-en]].
+In Socionics, the code `SLI` combines hypotheses about eight ways of working with information (aspect operations) and how a person might use them (eight proposed position modes). The code establishes neither character nor professional ability. See [[socionics-reality-modeling-en]] and [[sli-sensory-logical-introvert-en]].
 
 <!-- section:role-options -->
 ## Role options to investigate
@@ -61,7 +63,7 @@ Other roles may fit better once we know the person’s skills, interests, access
 <!-- section:alternative-explanations -->
 ## Alternative explanations
 
-Any apparent preference for reliability, low-drama work, documentation, or incident learning may reflect professional training, current employer culture, economic need, accumulated skill, burnout, neurodiversity, values, or a specific manager—not a typological process.
+Someone may seem to prefer reliability, low-drama work, documentation, or learning from incidents. Even if no typological process is involved, the preference may reflect professional training, the culture of their current workplace, economic need, or accumulated skill. Burnout, neurodiversity, values, or a particular manager could also explain it.
 
 <!-- section:real-world-checks -->
 ## What to check in real work

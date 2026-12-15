@@ -23,13 +23,15 @@ caveat_ids: []
 
 Start with the work the agent must do. Who decides the next step? Which data must survive a restart? How will you monitor costs and protect those data?
 
-Many tools combine **agent logic** (planning, acting, calling tools), **orchestration** (loops, branches, retries, durable execution), **memory and state** (short- and long-term storage, retrieval, persistence), and **production operations** (monitoring, security, deployment, cost). The report recommends **3–5 components** with clear responsibilities. That makes testing and migration easier and reduces dependence on any one provider.
+Many tools combine several functions. **Agent logic** covers planning, acting and calling tools. **Orchestration** controls loops, branches, retries and durable execution. **Memory and state** cover short- and long-term storage, retrieval and persistence. **Production operations** include monitoring, security, deployment and cost management. The report recommends **3–5 components** with clear responsibilities. That makes testing and migration easier and reduces dependence on any one provider.
 
 **Where will the agent resume after a failure?** With **in-process orchestration**, a library such as LangChain, LlamaIndex, or Haystack lets you prototype quickly. LangChain, for example, offers one API across providers and many integrations. Long tasks usually need separate workers, queues, or a workflow engine to make runs reliable and repeatable. Operations should be idempotent so that retrying a successful step has no additional effect.
 
+Imagine that an agent saves a report but loses the connection before it gets confirmation. The agent retries the save. If the same report now appears twice, the retry had an extra effect. With an idempotent save, there would still be just one copy.
+
 With **durable orchestration**, an engine such as Temporal keeps an event history and uses it to recover after a failure. That makes it a good fit for long business processes with specific recovery requirements.
 
-**What must the system remember?** Working memory holds the current conversation. Long-term memory stores information for later retrieval, often through a vector or hybrid database. Operational state records where the workflow has reached.
+**What must the system remember?** Working memory holds the current conversation. Long-term memory stores information for later retrieval, often through a vector or hybrid database. Operational state records where the workflow has reached. In the example above, the chat history might still show the request to save the report. To resume safely, the system also needs a way to check whether the report is already there.
 
 Weaviate, Milvus, and the developer-oriented Chroma differ in scale, search features (hybrid queries and filters), security (RBAC and TLS), observability (Prometheus and OpenTelemetry), and operating costs.
 
@@ -233,7 +235,7 @@ Chroma
 ### Short Notes on Each Project
 
 **LangChain**
-LangChain is a library framework for building LLM applications and agents and simultaneously an "ecosystem," with LangGraph (controlled agent workflows) and LangSmith (observability/evals/deployment) separately featured.
+LangChain is a library and framework for building LLM applications and agents. It is also an "ecosystem," with separate tools for controlling agent workflows (LangGraph) and for observability, evaluation and deployment (LangSmith).
 
 Strengths: large integration layer and unified interface to providers; agent abstractions and tool calling; advanced observability and quality assessment platform (LangSmith). Weaknesses: in "pure form" doesn't provide durable execution; security/compliance and data governance depend on your architecture. Typical use cases: prototyping, conversational agents, RAG, tool-using agents; in production often combined with separate workflow engine for long processes. Maturity: active OSS and active product line. License: MIT.
 
@@ -253,14 +255,14 @@ AutoGen is a multi-agent framework, but the repository explicitly states **maint
 Strengths: strong multi-agent patterns and ecosystem tools (bench/studio). Weaknesses: support mode (without new features), prod security/auth requirements need to be built yourself (README has direct warning). Use cases: multi-agent research, fast prototyping of group chats, approach comparison via Bench. License: MIT (code).
 
 **Ray**
-Ray is a distributed runtime with tasks/actors/objects primitives and library ecosystem; official docs emphasize tasks and actors as basic concepts, and README — scaling Python/AI from laptop to cluster and Kubernetes. Ray Dashboard and Prometheus metrics documented for observability.
+Ray is a distributed runtime with an ecosystem of libraries. Its basic building blocks are tasks, actors and objects. The official documentation emphasizes tasks and actors. The README describes how to scale Python and AI workloads from a laptop to a cluster and Kubernetes. The documentation also covers Ray Dashboard and Prometheus metrics for monitoring.
 
 Strengths: throughput/parallelism, convenient as "compute layer" for agents, especially when many tool calls/subtasks exist and when GPU/cluster need exploitation. Weaknesses: doesn't replace durable workflow engine (state consistency and business process recovery remain on you). Use cases: parallel document processing for ingestion, distributed agents, LLM serving via Ray Serve. License: Apache-2.0.
 
 **Prefect**
 Prefect is a workflow orchestrator for Python: flow/task, schedules, retries, UI monitoring, self-hosted server or managed Cloud. Documentation and examples emphasize retry and observability.
 
-Strengths: convenience for data/automation flows, dynamic execution flexibility, UI and simplicity "raise server and look at graphs." Weaknesses: doesn't provide the same class of durable execution semantics as Temporal; not designed for ultra-low-latency loops. Use cases: RAG ingestion pipeline, periodic jobs, ETL/ELT, background agent tasks. License: Apache-2.0.
+Strengths: Prefect makes it easy to run data and automation workflows and adjust execution dynamically. Its UI makes it simple to "raise server and look at graphs." Weaknesses: Prefect does not offer the same durable execution semantics as Temporal. Prefect was not designed for ultra-low-latency loops. Use cases: RAG ingestion pipeline, periodic jobs, ETL/ELT, background agent tasks. License: Apache-2.0.
 
 **Temporal**
 Temporal is a durable execution platform: README emphasizes "resilient execution," automatic handling of intermittent failures and retries. Documentation explains Event History as durable journal surviving crashes. Choice of self-host or Temporal Cloud available.

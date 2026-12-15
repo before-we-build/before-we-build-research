@@ -18,7 +18,7 @@ caveat_ids: []
 
 # Civilian Career Role Families
 
-What would you actually do in a particular job? The catalog used by `civilian-career-advisor` groups roles by the work they involve. For example, when exploring a DevOps role, check how the team handles on-call duty and who takes responsibility for incidents.
+What would you actually do in a particular job? The catalog used by `civilian-career-advisor` groups roles by the work they involve. For example, when exploring a DevOps role, check how the team handles on-call duty and who takes responsibility for incidents. Imagine two openings with the same title. One team might rotate overnight shifts, while another might have a separate night team. Someone who can resolve incidents but cannot work nights would need to know which schedule applies.
 
 Start with skills, work samples, results and qualifications. Check the person’s preferences, constraints, location and pay requirements against current openings. The catalog covers only part of the labor market and cannot make selection decisions automatically.
 
@@ -91,7 +91,7 @@ Agreement with a type profile adds no confidence. Never use a typology result to
 <!-- section:source-claims -->
 ### What the Source Claims
 
-The catalog proposes grouping civilian roles by observable work-feature tags so that career conversations can compare actual demands rather than job titles alone.
+The catalog groups civilian jobs by features of the work you can check. Each tag suggests what to ask about when comparing jobs with similar titles.
 
 <!-- section:source-evidence -->
 ### Data or Evidence Provided

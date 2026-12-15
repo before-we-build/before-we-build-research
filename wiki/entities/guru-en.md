@@ -1,5 +1,5 @@
 ---
-title: Гуру
+title: Temporistics archetype 1E — Guru (Гуру)
 type: entity
 tags: [temporistics, eternity, 1st-position, guru]
 created: 2026-04-15
@@ -15,7 +15,7 @@ claim_status: [source-attribution, research-hypothesis]
 claims: []
 caveat_ids: []
 ---
-# Гуру (1 Вечность)
+# Temporistics archetype 1E — Guru (Гуру)
 
 English · [[guru-ru|Русский]] · [[guru-uk|Українська]]
 
@@ -27,7 +27,11 @@ In Temporistics, **1E** puts **Eternity** in position 1. This combination expres
 
 **Guru** is the traditional working name for **1E / Eternity**. It helps you remember this combination. It does not identify an observable category of people.
 
-The model suggests that a person may independently set the frame for organizing experience in this area.
+The hypothesis is that someone may decide for themselves what matters here and how to interpret it.
+
+Imagine neighbors planning a gathering in their courtyard. One organizer decides for themselves what makes meeting worthwhile even if the format changes.
+
+If someone specifically asked the organizer to do this, the request itself might explain the behavior. Check what happens when nobody asks.
 
 <!-- section:reading -->
 ## How to read it

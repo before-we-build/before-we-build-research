@@ -25,6 +25,8 @@ Languages: **English** | [[psychosophy-emotion-functions-ru|Русский]] | [
 
 How do we express feelings and respond to the mood of others?
 
+Imagine the neighbors have to announce that a gathering is canceled. Who chooses the words? Who asks how the news will sound to others? The person who wrote the message might simply have had access to the mailing list. That alone tells us little about how they handle feelings.
+
 Psychosophy calls this aspect **Emotion**. This **Before We Build research synthesis** compares its four positions to suggest what to observe and ask about. It cannot diagnose anyone, judge their spiritual life or rank their moral character. It is not a psychometric instrument.
 
 In Before We Build, Psychosophy describes the **operational level**. In a specific task, how does someone set priorities, allocate energy, handle pressure and organize action? We look at how they take the task apart and put the pieces together again (analysis and synthesis).
@@ -66,7 +68,7 @@ When expressing feelings, what does the person notice, prioritize, discuss or av
 <!-- section:core-pattern -->
 ### How this might look
 
-In the 1E hypothesis, a person sets a standard with confidence and expects others to follow it.
+Under the 1E hypothesis, a person confidently sets a standard for how to express feelings and expects others to follow it. For instance, they might insist that the announcement openly express regret about the cancellation.
 
 ```text
 notices emotion signals → sets a standard → expects a result → acts inside relationship and responsibility
@@ -100,7 +102,7 @@ notices emotion signals → sets a standard → expects a result → acts inside
 ### Examples
 
 - sets the emotional tone directly: “This is how I feel; this is the atmosphere.”
-- Healthy form: inspires and gives emotional energy, but may flood the room.
+- A lively account can inspire others. An intense display of emotion may also overwhelm some listeners.
 - Question to ask: where is this pattern serving love and responsibility, and where is it hiding fear, control, contempt, or passivity?
 
 <!-- section:helpful-questions -->
@@ -116,7 +118,7 @@ notices emotion signals → sets a standard → expects a result → acts inside
 <!-- section:core-pattern-2 -->
 ### How this might look
 
-In the 2E hypothesis, a person talks with others to work out what to do together.
+Under the 2E hypothesis, people discuss how best to express what they feel together. One neighbor might read the message aloud, ask how it sounds and adjust the tone with the group.
 
 ```text
 notices emotion signals → opens a shared process → keeps clarifying → acts inside relationship and responsibility
@@ -150,7 +152,7 @@ notices emotion signals → opens a shared process → keeps clarifying → acts
 ### Examples
 
 - tracks the emotional climate and helps others name feelings
-- Healthy form: comforts and enlivens, but may carry everyone’s mood.
+- Someone might comfort a friend or bring a conversation to life. They may also take on too much responsibility for everyone’s mood.
 - Question to ask: where is this pattern serving love and responsibility, and where is it hiding fear, control, contempt, or passivity?
 
 <!-- section:helpful-questions-2 -->
@@ -166,7 +168,7 @@ notices emotion signals → opens a shared process → keeps clarifying → acts
 <!-- section:core-pattern-3 -->
 ### How this might look
 
-In the 3E hypothesis, a person sees the issue as important but feels exposed and unsure.
+Under the 3E hypothesis, someone may care deeply about expressing feelings and still feel vulnerable doing so. They might worry that an expression of regret will sound insincere and revise the wording several times.
 
 ```text
 notices emotion signals → processes vulnerability → keeps clarifying → acts inside relationship and responsibility
@@ -200,7 +202,7 @@ notices emotion signals → processes vulnerability → keeps clarifying → act
 ### Examples
 
 - is sensitive to emotional rejection, awkwardness, coldness, or ridicule
-- Healthy form: needs permission to feel without theatrical pressure.
+- It can help to know that feelings are welcome even when someone shows little outward emotion. Avoid pressing for a dramatic reaction.
 - Question to ask: where is this pattern serving love and responsibility, and where is it hiding fear, control, contempt, or passivity?
 
 <!-- section:helpful-questions-3 -->
@@ -216,7 +218,7 @@ notices emotion signals → processes vulnerability → keeps clarifying → act
 <!-- section:core-pattern-4 -->
 ### How this might look
 
-In the 4E hypothesis, a person adopts a framework someone else offers and may give the issue little priority.
+Under the 4E hypothesis, someone may accept the way others propose to express feelings and give the matter little attention. They might agree to the suggested tone of the message and move on to finding another date.
 
 ```text
 notices emotion signals → accepts a frame → expects a result → acts inside relationship and responsibility
@@ -250,7 +252,7 @@ notices emotion signals → accepts a frame → expects a result → acts inside
 ### Examples
 
 - takes the surrounding emotional frame and adapts
-- Healthy form: needs a clear gentle atmosphere, not emotional neglect or manipulation.
+- A clear, gentle conversation can help. Someone’s silence gives others no reason to ignore their feelings or manipulate them.
 - Question to ask: where is this pattern serving love and responsibility, and where is it hiding fear, control, contempt, or passivity?
 
 <!-- section:helpful-questions-4 -->

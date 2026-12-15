@@ -29,7 +29,9 @@ Keep three limits in mind.
 - The available sources establish **no official names** for the groups.
 - The thematic labels below are **project/community shorthand**.
 
-Each group has a **stable set of types** and a dominant theme. A single leading aspect cannot identify the group on its own.
+Each group has a **stable set of types** and a dominant theme. The codes below use Cyrillic letters for Emotion (Э), Logic (Л), Volition (В) and Physics (Ф). The middle letters form the pair called “process.” The outer letters form the pair called “result.” Swap the order within either pair and the type code changes, but the sexta stays the same. Knowing the first letter alone therefore cannot identify a sexta.
+
+The strengths and blind spots below are project interpretations. They have yet to be established by observing the people these descriptions might fit.
 
 <!-- section:sexta-quadra-structure -->
 ## Sexta / Quadra Structure
@@ -173,7 +175,7 @@ This page records how the sources group and describe the types and which types b
 <!-- section:source-limitations -->
 ### Limitations
 
-Schools differ in how widely they accept this classification and what they call the groups. Circular reasoning and self-selection may distort the descriptions.
+Schools differ in how widely they accept this classification and what they call the groups. People who recognize themselves in a description may be more likely to volunteer their stories. If the description also determines who belongs in the group, citing that same description as evidence for the group makes the reasoning circular.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts

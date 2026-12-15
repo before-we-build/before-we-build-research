@@ -40,7 +40,7 @@ Under the later protocol, the available material was too limited to assign codes
 <!-- section:ontology-supersession -->
 ## How the definition of aspects has changed
 
-These Socionics candidates predate the BWB distinction between aspect operation and Model A position mode. They have not been recalculated under [[socionics-reality-modeling-en]] and must not be treated as evidence for the new ontology.
+The newer approach asks separately how a person might organize information (the aspect operation) and how they might use that operation (the position mode). These Socionics candidates predate the BWB distinction between aspect operation and Model A position mode. They have not been recalculated under [[socionics-reality-modeling-en]] and must not be treated as evidence for the new ontology.
 
 <!-- section:candidates-proposed-in-that-run -->
 ## Candidates in the first review
@@ -52,7 +52,7 @@ These Socionics candidates predate the BWB distinction between aspect operation 
 | Valerii Antoniuk | LSE / LSI, ESI | VLFE / LVFE | PFNE / FPNE | chairmanship strongly confounds office and observed style |
 | Ihor Bandura | EIE / ESE | EVLF / VELF | FPEN / PFEN | one spiritual-fatherhood item sets the dominant theme |
 
-In the current reading these are **tentative candidates**, and evidence for an exact code is insufficient.
+In the current reading these are **tentative candidates**, and evidence for an exact code is insufficient. The last column explains why. Organizing work, for instance, may be part of the job. The biography alone cannot tell us whether the same pattern recurs outside that role.
 
 <!-- section:what-was-directly-supported -->
 ## What was directly supported

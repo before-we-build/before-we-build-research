@@ -56,7 +56,7 @@ What can we ask on the strength of these observations? This hypothetical case sh
 <!-- section:observations -->
 ## Fact versus interpretation
 
-Facts in the case are the quoted statements, two postponed meetings, the job-offer deadline, the dependant, and the missing plan. “Mark fears commitment,” “Anna is controlling,” or either person's type are interpretations. They require evidence and must not be smuggled into the observation column.
+The facts include the quoted statements, two postponed meetings, the job-offer deadline, the dependant, and the missing plan. By contrast, “Mark fears commitment,” “Anna is controlling,” and claims about either person’s type are interpretations. They require evidence and must not be smuggled into the observation column.
 
 <!-- section:hypotheses -->
 ## Rival hypotheses
@@ -70,7 +70,7 @@ To distinguish these hypotheses, ask whether a care plan would bring Anna and Ma
 <!-- section:alternatives -->
 ## Context, power, and safety
 
-Also check finances, immigration rules, health, employment asymmetry, housing access, and the dependant's voice. If one person's livelihood or legal status is controlled by the other, apparent agreement may not be free consent. A safety concern pauses ordinary compatibility interpretation.
+Check finances, immigration rules, health and access to housing. How do Anna’s and Mark’s employment situations differ? What does the person who needs care have to say? If one partner controls the other’s livelihood or legal status, apparent agreement may not be free consent. Pause the usual discussion of compatibility if a safety concern arises.
 
 <!-- section:non-inferences -->
 ## What remains unknown—and why there is no score
@@ -89,7 +89,7 @@ We do not know the reliability of either account, the available resources, the a
 <!-- section:researcher-route -->
 ## For a researcher
 
-Turn each hypothesis into preregistered indicators and outcomes. Have independent coders distinguish observation, interpretation, level, and claim status. Record contradictory as well as supporting evidence.
+For each hypothesis, register in advance which indicators and outcomes you will track. Ask researchers to mark observations and interpretations independently of each other and to record each claim’s level and status. Keep evidence that contradicts the hypothesis alongside evidence that supports it.
 
 <!-- section:next-reading -->
 ## Next reading

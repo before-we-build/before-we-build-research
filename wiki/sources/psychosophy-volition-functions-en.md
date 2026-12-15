@@ -25,6 +25,8 @@ Languages: **English** | [[psychosophy-volition-functions-ru|Русский]] | 
 
 How do we discuss what we want and who takes responsibility for a decision?
 
+Suppose a neighbor takes charge of a courtyard gathering. Did they propose the plan themselves? Work it out with the group? Agree because it was their turn? Without those details, it is hard to tell how they usually make decisions.
+
 Psychosophy calls this aspect **Volition**. This **Before We Build research synthesis** compares its four positions to suggest what to observe and ask about. It cannot diagnose anyone, judge their spiritual life or rank their moral character. It is not a psychometric instrument.
 
 In Before We Build, Psychosophy describes the **operational level**. In a specific task, how does someone set priorities, allocate energy, handle pressure and organize action? We look at how they take the task apart and put the pieces together again (analysis and synthesis).
@@ -66,7 +68,7 @@ When making decisions, what does the person notice, prioritize, discuss or avoid
 <!-- section:core-pattern -->
 ### How this might look
 
-In the 1V hypothesis, a person sets a standard with confidence and expects others to follow it.
+Under the 1V hypothesis, someone confidently sets a standard for making decisions and expects others to follow it. For instance, a neighbor might propose giving each person a task and expect them to decide how to carry it out.
 
 ```text
 notices volition signals → sets a standard → expects a result → acts inside relationship and responsibility
@@ -100,7 +102,7 @@ notices volition signals → sets a standard → expects a result → acts insid
 ### Examples
 
 - sets direction quickly: “This is the decision; now we act.”
-- Healthy form: creates direction and protects from drift, but can overpower others if not listening.
+- Someone may help the group choose a direction and stick to it. If they stop listening, they may discourage others from taking initiative.
 - Question to ask: where is this pattern serving love and responsibility, and where is it hiding fear, control, contempt, or passivity?
 
 <!-- section:helpful-questions -->
@@ -116,7 +118,7 @@ notices volition signals → sets a standard → expects a result → acts insid
 <!-- section:core-pattern-2 -->
 ### How this might look
 
-In the 2V hypothesis, a person talks with others to work out what to do together.
+Under the 2V hypothesis, a person discusses with others how to act together. An organizer might ask which responsibilities each neighbor is willing to take on and suggest sharing the work differently if someone falls behind.
 
 ```text
 notices volition signals → opens a shared process → keeps clarifying → acts inside relationship and responsibility
@@ -150,7 +152,7 @@ notices volition signals → opens a shared process → keeps clarifying → act
 ### Examples
 
 - asks: “What do you want, what do I want, and what can we responsibly choose?”
-- Healthy form: mediates decisions, but may carry everyone’s will-process.
+- Someone may help others reach an agreement. If everyone expects them to resolve every disagreement, they can end up carrying too much responsibility.
 - Question to ask: where is this pattern serving love and responsibility, and where is it hiding fear, control, contempt, or passivity?
 
 <!-- section:helpful-questions-2 -->
@@ -166,7 +168,7 @@ notices volition signals → opens a shared process → keeps clarifying → act
 <!-- section:core-pattern-3 -->
 ### How this might look
 
-In the 3V hypothesis, a person sees the issue as important but feels exposed and unsure.
+Under the 3V hypothesis, someone may care deeply about having a say yet feel unsure of themselves and vulnerable to pressure. They might want to propose a plan but wonder whether they have the right to speak for the group.
 
 ```text
 notices volition signals → processes vulnerability → keeps clarifying → acts inside relationship and responsibility
@@ -200,7 +202,7 @@ notices volition signals → processes vulnerability → keeps clarifying → ac
 ### Examples
 
 - asks internally: “Do I have the right to want this? Am I being weak, proud, selfish, or controlled?”
-- Healthy form: needs respectful clarification, not humiliation or manipulation.
+- Ask respectfully what the person is ready to take on. Humiliation and manipulation are unacceptable.
 - Question to ask: where is this pattern serving love and responsibility, and where is it hiding fear, control, contempt, or passivity?
 
 <!-- section:helpful-questions-3 -->
@@ -216,7 +218,7 @@ notices volition signals → processes vulnerability → keeps clarifying → ac
 <!-- section:core-pattern-4 -->
 ### How this might look
 
-In the 4V hypothesis, a person adopts a framework someone else offers and may give the issue little priority.
+Under the 4V hypothesis, someone may accept the proposed arrangements and pay little attention to who makes a particular decision. They might be happy for others to set the date. That gives nobody the right to decide whether they will attend.
 
 ```text
 notices volition signals → accepts a frame → expects a result → acts inside relationship and responsibility
@@ -250,7 +252,7 @@ notices volition signals → accepts a frame → expects a result → acts insid
 ### Examples
 
 - may say: “If the direction is clear, I can follow and contribute.”
-- Healthy form: needs a healthy frame, not domination or passivity.
+- It may help to agree on responsibilities so that each person has a say and takes care of their share of the work. Watch for both domination and passivity.
 - Question to ask: where is this pattern serving love and responsibility, and where is it hiding fear, control, contempt, or passivity?
 
 <!-- section:helpful-questions-4 -->

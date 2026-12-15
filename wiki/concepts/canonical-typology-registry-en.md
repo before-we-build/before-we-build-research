@@ -22,6 +22,8 @@ Use this registry to check how to write a code and which tradition supplied its 
 
 The registry makes no claim that the typologies are scientifically valid. It neither describes character nor assigns cognitive processes to positions.
 
+Check which table you need before you read a letter. The Cyrillic letter В stands for Will in Psychosophy and Eternity in Temporistics. Seeing the letter alone will not tell you which meaning to use.
+
 <!-- section:1-psychosophy-formulas-and-afanasyev-tradition-aliases -->
 ## 1. Psychosophy formulas and Afanasyev-tradition aliases
 

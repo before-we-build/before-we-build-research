@@ -27,7 +27,7 @@ caveat_ids: []
 <!-- section:the-strategic-choice -->
 ## The Strategic Choice
 
-The authors distinguish two ways AI can take part in psychological care.
+Who decides what to do with an AI suggestion? The authors of this Perspective article distinguish two ways of using artificial intelligence (AI) in psychological care. They use Psypilot to illustrate their preferred approach.
 1. **Substitutive AI** fully automates therapeutic tasks.
 2. **Copilot AI** helps a psychologist carry them out.
 
@@ -56,7 +56,8 @@ The authors present Psypilot as an AI platform that supports clinical work in **
 ### The Copilot Principle
 > "Framing AI as workflow-embedded decision support rather than autonomous care"
 
-BWB applies this principle to dating and relationships.
+BWB applies this principle to dating and relationships. If an assistant summarizes a conversation, a person needs to be able to trace a statement back to the original words, correct it, reject it or delete it. Repeating an interpretation in a summary gives us no independent evidence for it.
+
 - AI suggests, human decides
 - AI summarizes and organizes, human verifies
 - AI suggests questions, human interprets and decides what to discuss
@@ -118,7 +119,7 @@ This page describes the system, the risks the authors identify, and what they sa
 <!-- section:source-limitations -->
 ### Limitations
 
-The study context, tasks, model version, evaluator design, and professional oversight limit generalization to relationship discernment.
+The authors describe a particular model version, set of tasks, setting and evaluation procedure. The approach relies on professional oversight. A person weighing a relationship decision may be working in quite different conditions, so the conclusions may not carry over.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts

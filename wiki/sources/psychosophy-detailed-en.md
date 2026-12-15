@@ -27,6 +27,10 @@ How do two people agree on goals, divide roles, and decide how to act? Alexander
 
 BWB uses the positions described below to frame hypotheses about how people analyze a task, combine information, and organize action. The descriptions and examples do not establish a person's traits or determine compatibility.
 
+The model separates the **aspect** (what the decision concerns) from the **position** (how someone might approach it). The letters in a type code stand for Logic (Л, L), Emotion (Э, E), Volition (В, V) and Physics (Ф, F). Their order gives the positions. Physics here covers practical needs and resources. Volition concerns who sets the direction and takes responsibility.
+
+While reading the accounts below, distinguish analysis from synthesis. Which constraints does each person notice? How do they put those constraints together into a plan? If one person offers a plan and the other accepts, check whether both were free to disagree. Acceptance under pressure would change the interpretation.
+
 **Key source.** The Russian original is available at psychosophy.ru. Rob Collopy later created the English adaptation "Attitudinal Psyche". That name refers to one branch of the tradition.
 
 From bestsocionics.com: *"The structure of psychosophy was first described by the author of typology, Russian writer Alexander Afanasiev, in his book 'Syntax of Love'. The fundamental basis in psychosophy is a model, represented by four functions, set by unique combinations of three pairs of properties."*
@@ -460,7 +464,7 @@ Some source descriptions use strong language about neglecting bodily needs under
 <!-- section:function-properties-explained -->
 ## Function Properties Explained
 
-The following distinctions come from the article on function properties at bestsocionics.com. They describe the school's proposed model. Even where the source uses categorical language, these distinctions cannot establish who has the power to influence another person.
+The following distinctions come from the article on function properties at bestsocionics.com. They describe the school's proposed model. Even where the source uses categorical language, these distinctions cannot establish who has the power to influence another person. In this vocabulary, “subjective” means more likely to set one's own terms for approaching the task. “Objective” means more receptive to an approach suggested by someone else. These labels tell us nothing about the accuracy of a judgment or the worth of a person.
 
 <!-- section:subjective-vs-objective -->
 ### Subjective vs Objective
@@ -508,7 +512,7 @@ The following distinctions come from the article on function properties at bests
 
 From "Accentuations/Subtypes of Functions of PY Types" (Scribd):
 
-In this account, an accentuation describes which property of a function stands out. Different properties may stand out in different cases.
+In this account, an accentuation describes which property of a function stands out. Different properties may stand out in different cases. This is an unofficial extension. The number of accentuations, the criteria for distinguishing them and the reliability of those distinctions need separate checks. If every apparent exception can be given a new label after the fact, no observation can challenge the model.
 
 **Example with 4V:**
 1. **Weak:** Goes with flow, no independent decisions, subject to any influence
@@ -533,7 +537,7 @@ In this account, an accentuation describes which property of a function stands o
 
 **1 + 4 in the same aspect**
 
-The proposed benefit depends on whether both people freely agree to the division of work.
+The proposed benefit depends on whether both people freely agree to the division of work. In these pairings the numbers describe how each person might approach the same aspect of a task. A pairing called “good” below is a possible way of sharing work, never a recommendation to choose a particular partner.
 
 - One assembles, other accepts without interference
 - Examples: 1L + 4L, 1V + 4V, 1F + 4F

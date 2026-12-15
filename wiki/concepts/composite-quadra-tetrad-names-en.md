@@ -23,7 +23,7 @@ To form a composite name, choose one Socionics quadra, one Psychosophy group, an
 <!-- section:1-combinatorial-space -->
 ## 1. Combinatorial space
 
-The current registry contains four Socionics quadras, six Psychosophy groups, and six Temporistics tetrads. Their Cartesian product contains `4 × 6 × 6 = 144` composite codes. This number describes labels, not natural population classes.
+The register lists four Socionics quadras, six Psychosophy groups and six Temporistics tetrads. Take each quadra in turn, pair it with every group and combine each pair with every tetrad. This gives the Cartesian product, `4 × 6 × 6 = 144` composite codes. It counts labels. It tells us nothing about whether people naturally fall into these groups.
 
 <!-- section:2-status-of-names -->
 ## 2. Status of names
@@ -61,7 +61,7 @@ Working translations support navigation. They do not turn a source metaphor into
 | P5 | Consumer society |
 | P6 | Reorganization of society |
 
-These names summarize community sources and require attribution when used substantively.
+These names summarise terms used in the community. Cite the source when drawing on the meaning of a name.
 
 <!-- section:temporistics -->
 ### Temporistics
@@ -80,7 +80,7 @@ These names summarize community sources and require attribution when used substa
 
 Machine code: `S{1–4}-P{1–6}-T{1–6}`.
 
-A human-readable record lists the three attributed names without adding a psychological characteristic. For example:
+To read the code, look up each number in its own table. Write the three names from the sources together and leave out any psychological description.
 
 ```text
 S4-P2-T4 — Delta / Household organization / Проводники

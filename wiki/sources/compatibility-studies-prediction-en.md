@@ -36,7 +36,7 @@ Start with [[compatibility-research-catalog-en]] or return to [[human-compatibil
 
 **Finding in plain language:** Models could partly identify people who tended to desire others and people who tended to attract interest.
 
-They could not predict the additional attraction unique to a particular pairing from the available questionnaires. General popularity and a specific spark are different outcomes.
+They could not predict the additional attraction unique to a particular pairing from the available questionnaires. General popularity and a specific spark are different outcomes. Suppose you like most of the people you meet and nearly everyone likes your date. The harder prediction is whether you will like that particular person even more than those general tendencies would suggest.
 
 **Limits:** This result concerns these measures, models and brief encounters. It establishes neither permanent unpredictability nor the impossibility of learning from subsequent interaction.
 
@@ -153,7 +153,7 @@ Teaching interaction skills can change measured outcomes; a larger change in com
 
 **Finding in plain language:** Controlled effects were small for relationship quality (d = .114) and skills (.132). Effects on relationship stability, parenting and child well-being were not statistically significant.
 
-Before-and-after studies gave larger estimates. Feeling better after a program is therefore insufficient to show how much the program itself contributed.
+Before-and-after studies gave larger estimates. Feeling better after a program is therefore insufficient to show how much the program itself contributed. Imagine that participants report fewer arguments afterward. If similar couples who skipped the program report the same improvement, what part of the change could we attribute to the program?
 
 **Limits:** Outcomes and studies were heterogeneous; the findings concern this program setting. A nonsignificant pooled effect does not prove exactly zero benefit for every subgroup.
 

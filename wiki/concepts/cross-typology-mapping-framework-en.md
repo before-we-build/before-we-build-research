@@ -23,6 +23,8 @@ caveat_ids: []
 
 Can we compare Temporistics, Psychosophy, and Socionics with more widely used trait models? The project proposes a way to explore possible links and test them with survey data. The diagrams and tables describe a research plan. They do not report simulations or establish a standard for converting between systems.
 
+Look at ILI in the first table. It has two possible matches in MBTI, INTP and INTJ. Which should you choose? The row alone cannot tell you. A survey could check how often each pairing occurs.
+
 <!-- section:pipeline-architecture -->
 ## Pipeline Architecture
 
@@ -102,7 +104,7 @@ The proposed comparison gives different weights to functions in the 4-aspect str
 <!-- section:combined-temporistics-socionics-predicts-satisfaction-better-than-either-alone -->
 ### Combined Temporistics + Socionics predicts satisfaction better than either alone
 - **Method:** OASIS-platform interviews and structured surveys with 200 real couples
-- **Metric:** Multi-factor regression, cross-validated
+- **Metric:** Multi-factor regression with cross-validation. Researchers set aside a different part of the data on each round. Each time they fit the model on the remaining data and check how accurately it predicts satisfaction for the couples they held out.
 - **Expected:** test whether combined features improve prediction over single-system baselines
 
 <!-- section:tooling-reference -->

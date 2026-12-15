@@ -29,7 +29,7 @@ sources: [raw/socionics/augustinaviciute-information-metabolism-provenance.md]
 <!-- section:overview -->
 ## Overview
 
-Which ideas come from Augustinavičiūtė’s own work, and which belong to the Before We Build reconstruction? Her writings trace the idea of information selection back to early Socionics. They do not establish the validity of the model’s constructs.
+What did Augustinavičiūtė propose, and what did Before We Build reconstruct? The founder of Socionics already asked how people select information. Her writings show how she described that selection. Can we distinguish the processes in her model when we observe people in practice? The texts alone cannot answer that question.
 
 <!-- section:source-claims -->
 ## What the sources claim
@@ -38,7 +38,7 @@ In Augustinavičiūtė’s account, the psyche distinguishes information about d
 
 Her descriptions draw on the language of energy and space. She writes about potential and kinetic energy, activity, excitation, time, space, objective ratios, attraction and repulsion.
 
-To compare the elements, BWB draws three distinctions from the sources. Does the description concern an object or a field? Is it static or dynamic? Does it refer to an internal or external property? The table shows how these distinctions combine for each element.
+To compare the elements, BWB draws three distinctions from the sources. Does the description concern an object or a field? Is it static or dynamic? Does it refer to an internal or external property? The table shows how these distinctions combine for each element. Compare Ne and Se. Both describe an object in a static state. Ne concerns its internal properties and Se its external ones.
 
 | Element | Classification based on the sources |
 |---|---|
@@ -54,7 +54,7 @@ To compare the elements, BWB draws three distinctions from the sources. Does the
 <!-- section:source-evidence -->
 ## What evidence is provided
 
-The founder sets out her ideas in the 1995 “Model of Information Metabolism,” “On the Dual Nature of Humanity,” and the discussion of statics and dynamics. These texts show where the concepts came from and how she used the terms. They do not establish psychometric reliability, a causal mechanism or predictive validity.
+The founder sets out her ideas in the 1995 “Model of Information Metabolism,” “On the Dual Nature of Humanity,” and the discussion of statics and dynamics. These texts show where the concepts came from and how she used the terms. They leave three questions unanswered. Would repeated measurements give consistent results? What would cause the proposed differences? How accurately could the model predict an outcome?
 
 <!-- section:source-limitations -->
 ## Limitations

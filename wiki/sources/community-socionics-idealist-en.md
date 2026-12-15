@@ -28,7 +28,7 @@ caveat_ids: []
 
 **We could not verify the reported Socionics discussions in the six archived snapshots.** Four captures from 2011 show the same page about exhibition stands. A fifth snapshot from that year contains corrupted text. The 2003 page is titled “Idea List. Наука бизнесу и бизнес науке.”
 
-An earlier summary attributed descriptions of experiences, observations and community discussions to **idealist.ru**. The table records how that summary classified the material. These labels cannot establish the origin of the self-reports or the validity of any psychometric measure. Several URLs point to an image proxy, limiting the available context.
+An earlier summary attributed descriptions of experiences, observations and community discussions to **idealist.ru**. The table records how that summary classified the material. These labels cannot establish the origin of the self-reports or the validity of any psychometric measure. Several URLs point to an image proxy, limiting the available context. Take the first row. The earlier summary classified the entry as an observation. To find out what someone actually reported, we would need to find the relevant passage on the archived page. The label alone cannot tell us what anyone said.
 
 Original records are in `raw/socionics/community-sources/idealist_ru/`.
 
@@ -47,7 +47,7 @@ Original records are in `raw/socionics/community-sources/idealist_ru/`.
 <!-- section:key-aspect-processing-findings -->
 ### Hypotheses from the earlier summary
 
-- **Individual differences.** The summary suggests that people differ considerably in which functions they describe as especially pronounced and how they cope with difficulties they associate with the third and fourth positions.
+- **Individual differences.** The summary suggests that people vary considerably in which functions they describe as especially pronounced. It suggests they also differ considerably in how they cope with difficulties they associate with the third and fourth positions.
 - **Lasting tension.** The summary attributes some persistent friction to differences at the operational or strategic level. That interpretation does not show that Socionics predicts what happens at either level.
 
 <!-- section:integration-into-the-before-we-build-ontology -->
@@ -71,7 +71,7 @@ The summary refers to discussions and self-reports. The attribution is unverifie
 <!-- section:source-limitations -->
 ### Limitations
 
-Even with a verified source, self-selection, self-typing, shared jargon, moderation and hindsight could limit generalization.
+Even if we found the original posts, we would still have to ask how far the accounts apply beyond the forum. People choose whether to post and may assign themselves a type. Shared jargon, moderation and hindsight can also shape what appears in the discussion.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts

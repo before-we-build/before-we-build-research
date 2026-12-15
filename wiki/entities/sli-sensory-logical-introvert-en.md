@@ -40,8 +40,12 @@ The code has no diagnostic use here. It does not identify an MBTI type, provide 
 
 In the first entry, **Si** names the aspect. The digit gives its position in Model A. Read the other entries the same way.
 
-| Position | Aspect | Proposed operation | How the operation may be used | What to check |
-|---:|---|---|---|---|
+Imagine neighbors planning a gathering in their courtyard. One organizer weighs the wind and noise together to work out where people could sit and talk comfortably and suggests moving the chairs.
+
+This illustrates the proposed operation Si in the first row. To check the position, ask what the organizer usually relies on to make sense of a new situation. A specific assignment on this occasion might itself have directed their attention.
+
+| Position | Aspect | Proposed operation | How the operation may be used | What to check | Other possible explanations |
+|---:|---|---|---|---|---|
 | 1 | Si | integrate simultaneous conditions and their effects on state, quality, and environmental fit | stable foreground framing | Does the represented condition match experienced or observed state? | expertise, task cues, role, language, health, stress, or familiarity |
 | 2 | Te | link actions and methods to observable changes and results, updating procedure from feedback | flexible situational production | Does the method reproduce the result after feedback changes? | expertise, task cues, role, language, health, stress, or familiarity |
 | 3 | Ni | organize sequential processes into trajectory, temporal relations, pace, and transitions | norm-guided, effortful application | Does the inferred timing and direction still fit the sequence? | expertise, task cues, role, language, health, stress, or familiarity |

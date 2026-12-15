@@ -44,14 +44,14 @@ Typological interpretation cannot override any of these boundaries.
 | **Yellow** | high cost, uncertainty, or effect on long-term direction | stages, reversibility, trial period, outside counsel, review date |
 | **Red** | requirements are mutually exclusive, or coercion or danger is present | boundary, refusal, distance, or ending the shared project; not an arithmetic middle |
 
-A red zone does not necessarily mean one person is worse. It means no freely acceptable shared decision currently exists.
+A red zone means there is currently no shared decision both people can freely accept. That alone does not necessarily mean one person is worse than the other.
 
 <!-- section:3-four-level-check -->
 ## 3. Four-level check
 
 - **Foundation:** which duty, consent, dignity, or safety condition is involved?
-- **Strategic:** how does the option affect shared temporal and life direction?
-- **Operational:** who decides, bears the cost, acts, and revises the agreement?
+- **Strategic:** how would this choice change the direction of our life together and the timing of our plans?
+- **Operational:** who decides, who bears the costs, who acts and who can revise the agreement?
 - **Tactical:** what information and explanatory form does each person need?
 
 For each question, consider health, money, law, culture, power and anyone who depends on either person.
@@ -63,7 +63,7 @@ Record what each person proposed, whether each could refuse and how they shared 
 
 A type pattern may suggest a way to talk. It cannot establish a person’s inner “structure” or vulnerability, or show that a union is impossible.
 
-Rival explanations include missing skill, an unclear agreement, fatigue, trauma, constrained resources, unequal power, or incorrect facts. Test them before a typological explanation.
+Before turning to typology, check whether the difficulty could come from a missing skill, an unclear agreement, fatigue, trauma, limited resources, unequal power or an error about the facts.
 
 <!-- section:5-illustrative-example -->
 ## 5. Illustrative example

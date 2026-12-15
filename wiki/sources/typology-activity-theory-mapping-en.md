@@ -29,6 +29,10 @@ caveat_ids: []
 
 **A:** BWB pairs Socionics with **operation**, Psychosophy with **action** and Temporistics with **activity**. This is the project’s working interpretation. The literature has not established it as a general rule.
 
+Suppose neighbors want to keep their community garden alive. That motive gives the **activity** its direction. Today’s **action** is to agree on a watering schedule. To find gaps, they compare available days on a shared calendar. This method is an **operation**. If the calendar goes offline, they can compare paper notes instead. The method changes while the goal stays the same.
+
+The names can be confusing. In BWB, *operational* refers to organizing the action. Leontiev’s *operation* corresponds to the tactical level in this analogy.
+
 ---
 
 <!-- section:activity-theory-leontiev-s-hierarchy -->
@@ -220,12 +224,12 @@ BWB compares Leontiev’s hierarchy with definitions from each of the three typo
 <!-- section:source-limitations -->
 ### Limitations
 
-The systems were developed for different purposes, terms are not equivalent, and a useful organizational analogy does not establish shared ontology or causality.
+The authors built these systems for different purposes. Even when the terms sound alike, the comparison cannot show that both systems describe the same processes or that one process causes another.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
 
-BWB accepts the mapping as an explicit information-architecture heuristic that keeps the three typologies and value-moral foundation separate.
+BWB uses this analogy to organize its questions. Each typology has its own role, and questions about values and moral obligations remain separate.
 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open

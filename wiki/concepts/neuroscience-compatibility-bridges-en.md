@@ -25,7 +25,9 @@ How do two people imagine a shared future, act under pressure or clear up a misu
 
 The **value-moral foundation** sets normative standards. We assess it through observable conduct. It cannot be located in a brain network.
 
-These are **process-level analogies**, not validation of Socionics, Psychosophy, or Temporistics.
+Imagine two people planning a move. Each draws on memories of a previous move to picture the first week in a new city. Memory research can suggest what to look for. Which details from the past do they use in their plans? What do they change to fit the new circumstances?
+
+This is how **process-level analogies** work. Similarities between questions cannot validate Socionics, Psychosophy or Temporistics.
 
 Do not use this page for direct brain-type mapping.
 
@@ -133,7 +135,9 @@ At the operational level, can two people organize their work, divide roles and e
 <!-- section:executive-control-action-selection -->
 ### Executive Control / Action Selection
 
-Executive control research studies working memory, inhibition, task switching, goal maintenance, conflict monitoring, and action selection.
+Suppose someone else has rented the apartment both people wanted. How do they keep the alternatives in mind, resist taking the first place on offer and return to the search without losing sight of their goal?
+
+Questions like these come up in research on executive control. The field studies working memory, inhibition, task switching, goal maintenance, conflict monitoring and action selection.
 
 Useful concepts:
 
@@ -257,7 +261,9 @@ Limit:
 <!-- section:conversation-turn-taking-and-synchrony -->
 ### Conversation, Turn-Taking, And Synchrony
 
-Interaction research studies how people align in speech, timing, prediction, repair, gaze, gesture, and physiological or neural synchrony.
+As they discuss the next apartment, one person mentions the monthly rent and the other assumes that includes utilities. When do they notice the misunderstanding? Who asks for clarification, and how do they establish what the figure covers?
+
+Researchers call this kind of clarification conversational repair. They also study how people predict one another’s actions and coordinate speech, timing, gaze and gestures. They examine how closely changes in each person’s physiology or brain activity line up in time.
 
 Useful concepts:
 

@@ -27,7 +27,7 @@ The target “type” is a model hypothesis about perception and experience orga
 
 A questionnaire can look precise and still measure the wrong thing. The answers may reflect social desirability, community stereotypes, verbal style, mood or an earlier self-typing. That apparent precision can lead people to trust the result too much.
 
-The goal is to build instruments that translate typological hypotheses into measurable constructs while preserving empirical caution.
+Start by defining the **construct**, the precise idea a test is meant to measure. Suppose a researcher wants to know whether people revise an opinion when new facts emerge. Simply agreeing that it is wise to do so could reflect a wish to give the approved answer. What evidence would show whether they actually reconsider? Designing the test means turning a hypothesis into something measurable while staying clear about how much the evidence can tell us.
 
 <!-- section:scope -->
 ## Scope
@@ -185,7 +185,7 @@ No single item format should be treated as sufficient for final type inference.
 2. **Operational definition** — specify what would count as evidence for the construct.
 3. **Initial item pool** — create broad, redundant item coverage.
 4. **Expert review** — domain + psychometric review for wording, theory alignment, and contamination.
-5. **Cognitive pretesting** — interview participants about comprehension and response process.
+5. **Cognitive pretesting** — interview participants to find out how they understood each question and how they chose their answer.
 6. **Pilot study** — estimate distributions, missingness, variance, and basic dimensionality.
 7. **Item reduction** — remove weak, redundant, unstable, or ambiguous items.
 8. **Validation study** — test reliability, structure, convergent/discriminant validity, and decision rules.
@@ -252,7 +252,7 @@ Common threats include:
 - circular validation against prior type assignments;
 - construct contamination from Big Five-like traits, intelligence, status, mood, or ideology;
 - self-typing bias from participant familiarity with typology systems;
-- demand characteristics in typology communities;
+- demand characteristics in typology communities, where participants may guess what researchers expect and adjust their answers accordingly.
 - overfitting small enthusiast samples;
 - translation drift across languages;
 - category inflation from weak dimensional evidence.

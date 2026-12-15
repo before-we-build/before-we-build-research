@@ -26,7 +26,7 @@ caveat_ids: []
 <!-- section:key-point-for-before-we-build -->
 ## Key Point for Before We Build
 
-Two people may feel they share thoughts, feelings or beliefs across a wide range of topics. The authors call this **generalized shared reality**. Even strangers can experience it.
+Two people may feel they share thoughts, feelings or beliefs across a wide range of topics. The authors call this **generalized shared reality**. Even strangers can experience it. The word *generalized* matters here. Agreeing on a single point tells us little about whether people feel they see the world alike across topics.
 
 BWB asks how people build a picture of the world together and check their understanding. That link to the project’s tactical level is a hypothesis. An earlier summary overstated the evidence. The authors did not test Socionics or establish a single primary purpose of communication.
 
@@ -37,7 +37,7 @@ Across 9 studies, the authors examined how close partners and strangers experien
 
 1. **What did the researchers measure?** A sense of sharing a view of the world was distinguishable from relationship satisfaction, emotional closeness and perceived partner responsiveness.
 2. **What did couples report?** People with a stronger sense of shared reality tended to report greater closeness and commitment. The earlier BWB summary also linked this to confidence and security.
-3. **What happened when doubts arose?** When an experiment challenged partners’ sense that they perceived things alike, couples with a strong initial sense of shared reality were more likely to reaffirm it in conversation. For example, they voiced agreement or finished each other’s thoughts.
+3. **What happened when doubts arose?** An experiment challenged partners’ sense that they saw things alike. Couples who initially felt a strong sense of shared reality were more likely to reaffirm it in conversation. For example, they voiced agreement or finished each other’s thoughts.
 4. **How can this happen between strangers?** Even in a first conversation, people can feel that they understand each other. They clarify what they both know and what each means (grounding).
 
 <!-- section:relevance-to-before-we-build -->
@@ -80,7 +80,7 @@ The nine studies used surveys, daily diaries, laboratory observations of behavio
 <!-- section:source-limitations -->
 ### Limitations
 
-People report how similar their views seem to them. Even partners who agree completely can share a mistake or a bias.
+People report how similar their views seem to them. Even partners who agree completely can share a mistake or a bias. A recording can show that someone voiced agreement. To check whether the claim was true, we would need evidence about the event they were discussing.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
@@ -90,7 +90,7 @@ BWB treats a sense of shared reality as a potential resource. Clarifying what ea
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open
 
-Whether classical Socionics aspect distinctions (e.g. structural logic vs. experiential ethics) represent the actual latent cognitive dimensions through which shared reality is negotiated remains an unproven hypothesis.
+Classical Socionics distinguishes aspects such as structural logic and experiential ethics. Whether those distinctions describe the underlying mental processes people use to build a shared view remains an unproven hypothesis.
 
 <!-- section:bwb-rejected-or-historical -->
 ### Rejected or Historical-Only

@@ -25,7 +25,7 @@ caveat_ids: []
 <!-- section:purpose -->
 ## Purpose
 
-The protocol tests whether a provisional hypothesis about a type pattern of perception or experience organization survives criticism. It does not describe the whole personality, establish a natural predisposition, or turn public material into a spiritual, moral, pastoral, diagnostic, or staffing assessment. People lead the process; AI may only help organize verified records and formulate questions. See [[typology-reconceptualization-en]].
+When a public figure repeatedly speaks or acts in a certain way, could the job or the occasion explain it? The protocol tests whether a provisional hypothesis about a type pattern of perception or experience organization survives criticism. It does not describe the whole personality, establish a natural predisposition, or turn public material into a spiritual, moral, pastoral, diagnostic, or staffing assessment. People lead the process; AI may only help organize verified records and formulate questions. See [[typology-reconceptualization-en]].
 
 <!-- section:corpus-sufficiency-gates -->
 ## What can the available material support?
@@ -93,7 +93,7 @@ The traditional descriptions below are system hypotheses, not established facts:
 | EPFN / PEFN | meaning organizes history or history organizes meaning | Christian vocabulary |
 | FNPE / NFPE | future mission organizes the present or place discloses the future | founding churches |
 
-These questions guide data collection; the topic of a statement is not itself the answer.
+Use the middle column to decide what evidence to seek and the last column to check what else might explain it. A pastor who teaches may need to discuss both conscience and consistency. The topic alone cannot distinguish between the proposed codes.
 
 <!-- section:qualitative-confidence-assessment -->
 ## Qualitative confidence assessment

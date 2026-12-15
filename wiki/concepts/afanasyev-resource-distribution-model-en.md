@@ -23,7 +23,7 @@ caveat_ids: []
 
 When does someone set a standard, help others work together, feel tense or accept an existing approach? At the operational level, Before We Build asks whether the order of Volition, Logic, Emotion and Physics might suggest where each response occurs more often. This is the project’s reading of Alexander Afanasyev’s Psychosophy.
 
-Psychosophy is not treated here as a validated psychometric model. “Resource” is a metaphor for attention, confidence, priority, and readiness to act—not measurable energy or an established causal mechanism.
+How much attention does someone give a decision? What priority do they give it? How confident do they feel, and how ready are they to act? “Resource” is a metaphor for these four things. It implies no measurable energy or established cause. BWB does not treat Psychosophy as a validated way to measure psychological characteristics.
 
 <!-- section:what-is-attributed-to-the-source -->
 ## What is attributed to the source
@@ -59,7 +59,7 @@ A research hypothesis requires recurring episodes across different conditions:
 - where someone states a ready standard without prompting;
 - where they ask questions and help another person shape a decision;
 - where evaluation triggers disproportionate tension or repeated checking;
-- where they willingly accept another person's organization while retaining a right to object;
+- when they willingly follow someone else’s plan while keeping the right to object;
 - how the pattern changes with fatigue, power, risk, and role changes.
 
 One behaviour is insufficient: enjoying debate does not establish a Logic position, expressiveness an Emotion position, modesty a Volition position, or illness and poverty a Physics position.

@@ -24,12 +24,16 @@ caveat_ids: [no-relationship-fate, context-required, consent-required, not-abili
 
 Two people describe the same situation differently. What did each notice or miss, and how did they explain it to the other person? This glossary explores possible patterns of exchange in the terms of Model A.
 
+Suppose one neighbor comes back from a meeting saying the courtyard will close for repairs. Another says no date has been set. Both reports could be accurate. Check whether they were answering the same question. The group might have approved the repairs while leaving the date open.
+
 <!-- section:overview -->
 ## Overview
 
 Socionics commonly distinguishes **14 relation classes**. Benefit and Supervision are asymmetric, so their direction must be named.
 
 Each person sees only part of what happens. Before We Build asks how two people select and connect information, and how they use these operations in different Model A positions. These hypotheses concern **tactical information exchange** alone. They cannot predict success in relationships, careers or marriage. See [[socionics-reality-modeling-en|how the model works]].
+
+Ask each person to restate the decision and say what is still open. If the neighbors heard different parts of the meeting, that alone might explain the difference in their accounts. This exchange cannot establish a relation class.
 
 <!-- section:relation-types -->
 ## Relation Types
@@ -183,7 +187,7 @@ Terms such as `strong`, `weak`, `valued`, and `vulnerable` come from Model A. Us
 <!-- section:canonical-label-policy -->
 ## Canonical Label Policy
 
-The names in the table are the primary project labels. Request/Social Order, Revision/Audit, Cooperation/Look-a-like, Illusionary, Contrary, Comparative, and Partial duality remain searchable aliases rather than extra classes. A name is never a rating of relationship quality.
+The table uses one main name for each class. You may also find these names in searches — Request/Social Order, Revision/Audit, Cooperation/Look-a-like, Illusionary, Contrary, Comparative and Partial duality. They refer to the same classes. A name says nothing about the quality of a relationship.
 
 <!-- section:see-also -->
 ## See Also

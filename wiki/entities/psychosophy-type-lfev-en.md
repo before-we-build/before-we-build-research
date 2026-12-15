@@ -35,15 +35,19 @@ Read the code from left to right. Each letter names an aspect. The number gives 
 <!-- section:reading -->
 ## How to read the positions
 
-- **1. Logic** — a person may independently set the frame for organizing experience in this area.
-- **2. Physics** — a person may work out an approach with others and adapt it as they go.
-- **3. Emotion** — a person may be particularly sensitive to possible errors here, checking for them and revising their approach.
-- **4. Will** — a person may accept a proposed frame or rely on outside support to maintain it.
+Imagine neighbors planning a gathering in their courtyard. Here is how each position might look for one of the organizers. The list follows the order of the code. The events could happen in any order.
+
+- **1. Logic** (independent judgment). The organizer chooses criteria for comparing venues and explains why one suits the gathering better.
+- **2. Physics** (discussion and adjustment). The organizer tries different table layouts with the neighbors and adjusts the plan with them if space feels tight.
+- **3. Emotion** (sensitivity to errors and rechecking). The organizer takes particular care to avoid giving offense and rereads the invitation to see if the tone needs softening.
+- **4. Will** (accepting a suggestion or relying on help). The organizer accepts the proposed division of work or asks others for help sticking to the agreement.
+
+If the group assigned these duties in advance, the role itself might explain the same actions. Check what recurs when the duties change.
 
 <!-- section:caveat -->
 ## Important
 
-Treat this result as provisional. Compare it with other possible results and look for both recurring examples and counterexamples. Consider the person’s role, skills, stress, health and culture, as well as the circumstances of each episode.
+Treat this code as a provisional interpretation. Compare it with alternatives and look for both recurring examples and counterexamples. Consider the person’s role, skills, stress, health and culture, as well as the circumstances of each episode.
 
 The code does not determine character, morality, dignity, safety, profession, or relationship outcome.
 

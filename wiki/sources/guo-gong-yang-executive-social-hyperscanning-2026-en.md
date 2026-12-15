@@ -26,9 +26,13 @@ caveat_ids: []
 <!-- section:key-point-for-before-we-build -->
 ## Key Point for Before We Build
 
-How does acute stress affect two people working together? In this experiment, partners pressed buttons together. Researchers saw changes in the signals recorded from both participants. They found no statistically significant effect of stress on how well the partners performed the cooperative task.
+How does acute stress affect people working together? In this experiment, participants pressed buttons in pairs. Researchers recorded signals from both people and saw changes in those signals.
 
-BWB asks whether compatibility involves the ability to regulate actions together, repair misunderstandings, and change roles under pressure. A fixed match between traits would miss these changes. The earlier summary interpreted the imaging results as support for this idea. The link to BWB's tactical and operational levels is the project's proposal.
+Did the pairs actually do better or worse on the task? The experiment did not give a clear answer. The difference in cooperative performance was not statistically significant. That leaves open the possibility of an effect.
+
+BWB asks how people help each other coordinate their actions, repair misunderstandings and switch roles under pressure. Comparing stable traits cannot show how these adjustments happen.
+
+An earlier project note took the imaging results as evidence for this connection. The button task did not measure how people cleared up misunderstandings in conversation. BWB proposed the link to its tactical and operational levels.
 
 <!-- section:main-content-of-the-article -->
 ## Main Content of the Article

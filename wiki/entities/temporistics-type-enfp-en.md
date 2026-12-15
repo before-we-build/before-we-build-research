@@ -35,15 +35,19 @@ Read the code from left to right. Each letter names an aspect. The number gives 
 <!-- section:reading -->
 ## How to read the positions
 
-- **1. Eternity** — a person may independently set the frame for organizing experience in this area.
-- **2. Present** — a person may work out an approach with others and adapt it as they go.
-- **3. Future** — a person may be particularly sensitive to possible errors here, checking for them and revising their approach.
-- **4. Past** — a person may accept a proposed frame or rely on outside support to maintain it.
+Imagine neighbors planning a gathering in their courtyard. Here is how each position might look for one of the organizers. The list follows the order of the code. The events could happen in any order.
+
+- **1. Eternity** (independent judgment). The organizer decides for themselves what makes meeting worthwhile even if the format changes.
+- **2. Present** (discussion and adjustment). The organizer talks through what is available in the courtyard now and adjusts that assessment with the neighbors.
+- **3. Future** (sensitivity to errors and rechecking). The organizer takes particular care to check for overlooked possibilities and revises their forecast.
+- **4. Past** (accepting a suggestion or relying on help). The organizer accepts the neighbors’ account of the last gathering or relies on their help to reconstruct it.
+
+If the group assigned these duties in advance, the role itself might explain the same actions. Check what recurs when the duties change.
 
 <!-- section:caveat -->
 ## Important
 
-Treat this result as provisional. Compare it with other possible results and look for both recurring examples and counterexamples. Consider the person’s role, skills, stress, health and culture, as well as the circumstances of each episode.
+Treat this code as a provisional interpretation. Compare it with alternatives and look for both recurring examples and counterexamples. Consider the person’s role, skills, stress, health and culture, as well as the circumstances of each episode.
 
 The code does not determine character, morality, dignity, safety, profession, or relationship outcome.
 

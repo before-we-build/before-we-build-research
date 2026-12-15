@@ -66,7 +66,7 @@ Names such as Ideologist, Samurai and Pioneer tell us how a school refers to typ
 <!-- section:2-4-community-signals -->
 ### 2.4 Community Signals
 
-Forum descriptions may generate questions, but they do not establish a stable consensus on a complete matrix.
+A forum account can suggest a question worth asking. Agreement among several contributors is too little to establish a consensus on the full table of relations.
 
 <!-- section:2-5-comparative-sources -->
 ### 2.5 Comparative Sources
@@ -76,14 +76,16 @@ Psychosophy provides a similar formal structure and Socionics a developed exampl
 <!-- section:3-core-assumptions -->
 ## 3. Core Assumptions
 
-The working position model says that the first position confidently sets a temporal frame, the second develops it flexibly, the third is experienced as vulnerable, and the fourth has lower salience and more often accepts an external frame. These are hypotheses about processes, not claims about dignity or maturity.
+How does the working model describe the positions? In the first position, a person might confidently set a way of looking at time. In the second they might develop it flexibly. In the third they may feel vulnerable. In the fourth this aspect may matter less, and they may more often adopt a perspective someone else suggests. These hypotheses about a process cannot establish anyone’s worth or maturity.
 
-The central question is whether a pair can build coherence around memory, present location, direction, and meaning—or whether a particular contact contributes to fragmentation.
+Suppose two people are discussing a move. What does each remember about their last attempt? What is possible now? Where do they want to go and why? Can they bring those answers together in a shared plan, or do they still have different plans in mind?
 
 <!-- section:4-structural-derivation-method -->
 ## 4. Structural Derivation Method
 
 For `EPNF = 1E,2P,3N,4F` and `FNPE = 1F,2N,3P,4E`, the `EPNF→FNPE` signature is `4321`. The digits are the positions of A's aspects in B. This is a code for a directed pair relation, not a type of person.
+
+Check the first digit. Start with E in the first code and find it in the second. It comes last, so the sequence starts with four. Even a flawless calculation cannot tell you whether the two people will agree on the move.
 
 <!-- section:4-1-signature-algorithm -->
 ### 4.1 Signature Algorithm

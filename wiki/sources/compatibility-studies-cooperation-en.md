@@ -53,11 +53,11 @@ This gives researchers an alternative to test alongside a type-based explanation
 
 **Question and design:** How do team members' Big Five characteristics relate to performance? Depending on the analysis, this meta-analysis covered 106–527 teams, distinguishing average trait levels from variation within a team.
 
-**Finding in plain language:** Higher average agreeableness and conscientiousness, and less variation in these characteristics, were associated with better performance. “What is the group's average?” and “How different are its members?” therefore require separate questions.
+**Finding in plain language:** Teams tended to perform better when average scores for agreeableness and conscientiousness were higher and when members differed less on those traits. Imagine two teams with the same average score for conscientiousness. In one team everyone scores close to that average. In the other, high and low scores balance each other out. Looking only at the average would hide that difference.
 
 **Limits:** The evidence base was small, and student and professional teams differed in tasks and time together. Correlations cannot establish a universally optimal composition.
 
-**For BWB:** Compare any proposed contribution of type patterns against measured traits, experience, and task demands. Specify how individual data become a team variable.
+**For BWB:** Specify how to combine individual scores into a team measure. Is it the average, the spread of scores or both? Compare what type patterns might tell us with what we already know from measured traits, experience and the demands of the task.
 
 The paper does not justify excluding a person from work or predicting a particular pair's success from a personality profile. Such a prediction would require a separate test on new data.
 
@@ -104,7 +104,7 @@ Trust ratings cannot replace evidence about consent or safe conduct, and they ca
 
 **Question and design:** Can training improve teamwork? The review included 51 articles, 72 controlled interventions, and 8,439 participants; it synthesized changes in teamwork and performance.
 
-**Finding in plain language:** Training improved both outcomes on average. Effects were medium-sized after outlier studies were removed. How people work together can therefore be studied as something that changes with practice.
+**Finding in plain language:** On average, training improved both how teams worked together and how well they performed. After the authors set aside studies with outlying results, the average effects were moderate. Researchers can study how teamwork changes with practice.
 
 **Limits:** Interventions and settings varied substantially. Having a control group does not make all included studies equally strong or establish durable benefits for every training program.
 

@@ -34,17 +34,21 @@ How much can we conclude from a statement? Before We Build distinguishes what th
 <!-- section:definition-and-scope -->
 ## Definition and scope
 
-Use these claim classes: project definition, normative rule, source attribution, research hypothesis, evidence-informed claim, empirically supported claim, contested claim, rejected claim, application guidance, and historical proposal. “Empirically supported” requires relevant and independently assessable evidence; it is not a synonym for plausible.
+Use the following claim classes. A statement can be a project definition, a normative rule, a source attribution or a research hypothesis. It can also be an evidence-informed claim, an empirically supported claim, a contested claim or a rejected claim. Two further classes are application guidance and historical proposal.
+
+“Empirically supported” requires relevant and independently assessable evidence. Plausibility alone is insufficient.
 
 <!-- section:shared-example -->
 ## Shared example
 
 “They postponed the move twice” is an observation. “They disagree about the future” is an interpretation. “A Temporistics pattern explains the disagreement” is a research hypothesis. “They should not move” is practical or normative guidance. Each step needs its own justification.
 
+Suppose they were waiting for paperwork both times. What changes? The number of postponements stays the same. We now have another possible explanation for the delay.
+
 <!-- section:observations -->
 ## What can be observed
 
-Documents, statements, recorded conduct, measurement results, and outcomes may be observed. Even these require provenance, time, population, context, and an account of missing evidence.
+You can examine documents, statements, recorded actions, measurements and outcomes. For each observation, record the source, when it was made, which population it concerns and the circumstances. What evidence is missing?
 
 <!-- section:hypotheses -->
 ## What remains a hypothesis

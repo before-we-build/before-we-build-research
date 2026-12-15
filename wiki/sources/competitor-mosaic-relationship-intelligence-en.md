@@ -75,6 +75,8 @@ It is not a direct relationship competitor, but it is a relevant assessment bran
 
 MosaicChats' policy covers messages from third parties and inferences about behavior and personality. BWB should require consent from everyone affected, set clear upload rules, collect only necessary data, and prohibit covert profiling. Keep the original text distinct from model inferences and provide for deletion of both source and derived data.
 
+Suppose someone offers to upload a private chat. The other person agreed to exchange messages. Did they also agree to have a service analyze them? BWB requires explicit consent from everyone involved before any upload.
+
 <!-- section:what-to-monitor -->
 ## What to Monitor
 
@@ -119,7 +121,7 @@ This review draws on public product descriptions and marketing materials. It lac
 <!-- section:source-limitations -->
 ### Limitations
 
-Marketing descriptions cannot establish accuracy, causal benefit, privacy practice in every deployment, or safety for high-risk relationship contexts.
+A product description tells us what the company promises. It cannot show how accurate the analysis is, whether using it causes an improvement, how every installation handles private data or whether it is safe to use in high-risk relationships.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
@@ -129,7 +131,7 @@ BWB accepts the competitor review as a product-boundary benchmark, especially fo
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open
 
-The accuracy, incremental benefit, privacy implementation, and harm profile of Mosaic's outputs remain open without independent evaluation.
+An independent evaluation would need to check accuracy, what extra benefit the service offers, whether privacy measures work in practice and what harm the results might cause. These questions remain open.
 
 <!-- section:bwb-rejected-or-historical -->
 ### Rejected or Historical-Only

@@ -27,7 +27,7 @@ English · [[ai-text-style-evidence-ru|Русский]] · [[ai-text-style-evide
 <!-- section:overview -->
 ## Overview
 
-Does a formulaic passage tell us who wrote it? Repeated transitions, vague claims and examples that explain little can make prose feel formulaic. BWB examines these problems in context. They cannot establish authorship.
+Does a formulaic passage tell us who wrote it? Repeated transitions, vague claims and examples that explain little can make prose feel formulaic. BWB looks at how each passage works in context. Suppose a paragraph begins with “therefore.” Does the conclusion actually follow from the previous paragraph? A missing step in the argument gives an editor something to fix. It tells us too little to identify the author.
 
 <!-- section:source-claims -->
 ## What the sources claim

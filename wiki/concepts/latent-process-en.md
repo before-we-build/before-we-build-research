@@ -52,6 +52,8 @@ In several discussions about moving, someone asks to compare long-term scenarios
 
 If we suggest that this pattern fits a type in Temporistics, we have a **type hypothesis**. If we suggest how the person organizes their experience of time to explain the pattern, we have a **latent-process hypothesis**. Neither step alone establishes why the person acted that way.
 
+Suppose this person is responsible for estimating costs several years ahead. The task itself could prompt the same questions. Do they still ask to compare long-term consequences when someone else handles the estimates?
+
 <!-- section:observations -->
 ## What observations to collect
 

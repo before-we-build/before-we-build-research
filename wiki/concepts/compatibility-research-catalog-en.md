@@ -43,7 +43,7 @@ Imagine two friends deciding to open a workshop. Research on similarity between 
 
 Begin with **what the researchers measured**. Was it attraction, a friendship tie, satisfaction, separation, conflict or task performance? Who took part? How long did the study last? What did the researchers compare?
 
-An association does not establish cause. A prediction that works in one sample may be less accurate in another.
+Suppose the friends trust each other and finish orders on time. Trust might help them coordinate, or a history of meeting deadlines might have built their trust. An association alone cannot tell us what caused what. Even a good prediction for one group of people may be less accurate for another.
 
 Entries provide the citation, question, method and sample, main finding, limitations, and relevance to BWB's research questions. Numerical estimates appear where they could be verified. A missing number does not mean a zero effect. Summaries based on abstracts are explicitly marked and do not replace reading the full text.
 

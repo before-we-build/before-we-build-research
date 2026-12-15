@@ -29,6 +29,8 @@ Typing describes one person at a time. Two results can suggest a hypothesis abou
 
 To test the hypothesis, follow a specific task over time. Record the context, how each person responds to the other and what happens as a result.
 
+Suppose the same colleague always catches scheduling errors. What happens if someone else takes charge of the calendar? If the new person starts spotting those errors, the way the team divides up the work may explain the pattern.
+
 <!-- section:2-socionics-relations -->
 ## 2. Socionics relations
 
@@ -64,7 +66,7 @@ In systems based on positions, it is more useful to describe who acts and how th
 | mutual complementarity | a wide range of roles to share | dependency and hidden hierarchy | can people switch roles and do both share the costs? |
 | asymmetric chain | clear hand-off of tasks or direction | unequal burden | both directions, power, and review rights |
 
-In Psychosophy the table concerns organizing action; in Temporistics it concerns organizing temporal and existential direction. The same positional pattern does not imply the same psychological mechanism.
+A position is the place a particular concern occupies in each system’s description of a person. In Psychosophy, use the table to ask how people organize an action. In Temporistics, ask how they understand where their lives are heading over time and what gives that direction meaning. Even when the positions match, the psychological processes may differ.
 
 <!-- section:4-rival-explanations -->
 ## 4. Rival explanations

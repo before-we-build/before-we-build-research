@@ -34,7 +34,9 @@ Each application may specify its own commitments and vocabulary. It must make cl
 <!-- section:definition-and-scope -->
 ## Definition and scope
 
-The core owns the ontology, four-level map, evidence rules, context and safety constraints, and validation programme. An application owns its domain, normative sources, audience, practices, and decision boundaries.
+The core defines the concepts and how they relate to one another (the ontology). It maps four levels, sets rules for assessing evidence, explains how context and safety limit what we can do, and lays out how to test the proposals.
+
+Each application specifies whom it serves, in what setting, which sources guide its judgments, what practices it uses and which decisions it can address.
 
 <!-- section:shared-example -->
 ## Shared example
@@ -56,7 +58,7 @@ The four-level architecture and typological mappings remain research proposals e
 <!-- section:alternatives -->
 ## Alternative explanations
 
-Other worldview or professional applications may operationalize the foundation differently while preserving dignity, consent, responsibility, and safety. Different commitments need not be treated as interchangeable or equally true.
+Other worldviews or professions may translate the value-moral foundation into different practical questions while preserving dignity, consent, responsibility and safety. That leaves room to disagree about whether different commitments are equally true or interchangeable.
 
 <!-- section:non-inferences -->
 ## What must not be inferred

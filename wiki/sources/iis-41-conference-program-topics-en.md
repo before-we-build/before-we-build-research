@@ -52,21 +52,21 @@ This note records only the selected talks below. It gives the speaker, original 
 <!-- section:before-we-build-summary-socionics-mbti-and-big-five -->
 ### Before We Build summary: Socionics, MBTI, and Big Five
 
-The conference program lists a talk by **A. V. Bukalov** comparing Socionics, Jungian typology, MBTI, and Big Five in terms of claimed psychophysiological correlates.
+**A. V. Bukalov** proposed comparing Socionics, Jungian typology, MBTI, and Big Five. Do the distinctions each model makes between people correspond to measurable differences in how their bodies respond? Such links, if found, would be psychophysiological correlates.
 
 **What the program establishes.** Bukalov proposed comparing typologies with a benchmark at an IIS conference. The listing cannot establish that Socionics or MBTI have psychophysiological correlates or that Big Five lacks them.
 
 <!-- section:before-we-build-summary-improving-typing-accuracy -->
 ### Before We Build summary: Improving Typing Accuracy
 
-The program lists a talk by **Yu. P. Minaev** on improving typing accuracy as practitioners master additional bipolar type traits.
+**Yu. P. Minaev** asked whether practitioners could identify types more accurately as they learned to use more bipolar traits. Each such trait describes a pair of opposites.
 
-**What the program establishes.** IIS speakers are discussing how accurately practitioners identify types and whether additional traits help. To assess any gain in accuracy, look for a separate paper, a description of the method, a dataset, or a validation study.
+**What the program establishes.** IIS speakers are discussing how accurately practitioners identify types and whether additional traits help. To assess any gain in accuracy, look for a separate paper, a description of the method, a dataset, or a validation study. In particular, what standard did the researchers use to decide whether someone had identified a type correctly?
 
 <!-- section:before-we-build-summary-ai-hallucinations-from-a-socionics-model-perspective -->
 ### Before We Build summary: AI Hallucinations from a Socionics Model Perspective
 
-The program lists a talk by **A. V. Bukalov** on the problem of AI hallucinations from the perspective of a Socionics model.
+The program lists a talk by **A. V. Bukalov** on the problem of AI hallucinations from the perspective of a Socionics model. A large language model can present invented information as fact. This kind of error is called a hallucination.
 
 **What the program establishes.** Some Socionics authors are exploring AI behavior and the reliability of large language models. To assess whether Socionics explains AI hallucinations, look for a substantive paper or dataset.
 

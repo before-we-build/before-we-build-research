@@ -29,7 +29,7 @@ English · [[afanasyev-model-ru|Русский]] · [[afanasyev-model-uk|Укр�
 <!-- section:definition -->
 ## Definition
 
-In Psychosophy, each of four aspects takes one of four positions. The aspects are **Will, Logic, Emotion and Physics**. A type code shows their order. It measures neither the person as a whole nor the strength of each aspect separately. Some traditions call Psychosophy Psyche-Yoga.
+Psychosophy divides experience into four areas called aspects. These are **Will, Logic, Emotion and Physics**. Each has its own place, or position, in a sequence of four. A type code records that order. It measures neither the person as a whole nor the strength of each aspect separately. Some traditions call Psychosophy Psyche-Yoga.
 
 <!-- section:aspects -->
 ## Four aspects
@@ -51,7 +51,7 @@ These are model domains. Their usefulness and boundaries require empirical testi
 <!-- section:position-claims -->
 ## Claims about positions
 
-Psychosophy schools commonly describe the first and fourth positions as result-oriented and the second and third as process-oriented; they also attach confidence, flexibility, vulnerability, or low priority to positions. These descriptions are attributed school claims, not established traits. Terms such as “excessive,” “weak,” or “inadequate” are especially liable to be mistaken for diagnosis or human value.
+Psychosophy schools commonly describe the first and fourth positions as result-oriented and the second and third as process-oriented. They also associate positions with confidence, flexibility, vulnerability or low priority. These are the schools’ interpretations. Researchers have yet to establish them as traits. Terms such as “excessive,” “weak,” or “inadequate” are especially easy to mistake for a diagnosis or a judgment of someone’s worth.
 
 <!-- section:bwb-interpretation -->
 ## Before We Build interpretation

@@ -20,7 +20,7 @@ caveat_ids: []
 
 Use this map to find online material for Before We Build research, add sources to the wiki and trace claims back to their origins.
 
-It is **not** a list of endorsed authorities. A listed resource only means: “this resource may be useful to inspect.” Any theoretical claim still needs source-specific verification before it is used in the wiki.
+Start with the topic, then read the last two columns together. They show what the resource can help you find and what to check before citing it. A listing means only that “this resource may be useful to inspect.” Verify each theoretical claim in its source before using it in the wiki.
 
 See also [[multilingual-translation-policy-en]], [[epistemic-status-and-inference-limits-en]], and [[epistemic-status-and-inference-limits-en]].
 
@@ -54,7 +54,7 @@ Use these labels consistently:
 <!-- section:reliability-labels -->
 ## Reliability Labels
 
-Assess reliability separately from source type.
+Assess reliability separately from source type. A school’s own publication can tell us exactly what its authors proposed. To find out whether the proposal holds in practice, we also need to examine how it was tested. Availability tells us only where and how we can read the material.
 
 | Label | Meaning |
 |------|---------|
@@ -194,14 +194,14 @@ Use this section for databases, forums, and theoretical frameworks that attempt 
 - **Type:** `project-hypothesis`
 - **System:** cross-system / psychosophy / socionics
 - **Useful for Before We Build:** keeps Psychosophy and Socionics from being collapsed merely because both can speak about “logic,” “process,” “structure,” or “action.”
-- **Working distinction:** Socionics is treated as a map of information modeling: how a person models a situation and interaction through information channels. For example, structural logic models through relations, correspondence, order, contradiction, classification, hierarchy, and rule-like structure; pragmatic/business logic models through processes, results, sequence of actions, resource conversion, efficiency, and applicability.
-- **Psychosophy distinction:** Psychosophy is treated as a map of inner action organization: what a person tries to synthesize, what they must analyze, and how much energy, confidence, tension, proof-demand, avoidance, or support-seeking appears around that process.
+- **Socionics** asks how a person builds a picture of a situation and of their interaction with others. What information do they select, condense and organize? What do they infer, and when do they revise that picture? Structural logic concerns relations, correspondence, order, contradictions, classification, hierarchies and rules. Pragmatic or business logic concerns processes, results, sequences of actions, how resources are transformed, efficiency and practical use.
+- **Psychosophy** asks how a person organizes an action. What do they need to examine separately (analysis)? What do they try to bring together into a decision (synthesis)? Consider how much effort this takes, how confident or tense they feel, whether they ask for evidence or support and what they avoid.
 - **Research caveat:** this is a Before We Build interpretive hypothesis, not an externally verified claim and not a deterministic description of a person. Use it as a translation layer for “typical character patterns, not fixed human types.”
 
 <!-- section:methodology-and-psychometrics -->
 ### Methodology and Psychometrics
 
-List resources on validation, reliability, construct validity and measurement invariance here. This section also covers personality assessment, compatibility outcomes and baseline models such as Big Five or HEXACO.
+List resources on validation, reliability, construct validity and measurement invariance here. This section also covers personality assessment, compatibility outcomes and baseline models such as Big Five or HEXACO. The practical questions are whether a measure gives consistent results, whether it captures the intended property and whether the results mean the same thing in the groups being compared. A baseline gives us a point of comparison for judging what another model adds.
 
 | Resource | URL | Type | Language | Useful for Before We Build | Caveat |
 |---|---|---|---|---|---|

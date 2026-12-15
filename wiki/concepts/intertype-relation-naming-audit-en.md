@@ -27,7 +27,7 @@ Can you tell from a relation’s name how the theory proposes it works? Before W
 <!-- section:1-executive-summary -->
 ## 1. Executive Summary
 
-Relation names should not be treated as neutral labels. They shape interpretation.
+Seeing **Conflict** in a table might lead you to expect an argument. In Socionics the name refers to a possible difficulty in exchanging information. To see whether that difficulty arises in a particular situation, look at what each person tells the other and how they understand it. The name itself can shape what we expect to see.
 
 The main finding is:
 
@@ -110,7 +110,7 @@ These labels can remain because they are source-backed in the Psychosophy tradit
 <!-- section:5-2-russian-technical-24-signature-labels -->
 ### 5.2 Russian technical 24-signature labels
 
-A later Russian technical extension, represented by the Typologies.ru / 4X_Pro article on interfunctional interactions, gives a full 24-signature notation and labels some signatures with informal names. These should be stored as **technical-extension synonyms**, not silently promoted to canonical Afanasyev labels.
+A later Russian article on function interactions by Typologies.ru / 4X_Pro lists all 24 signatures. A signature is a short code for a combination of function positions. The author gives some combinations informal names. Record these as **technical-extension synonyms**. Do not attribute them to Afanasyev as his canonical names.
 
 | Signature | Russian technical label / composition | Audit note |
 |---|---|---|
@@ -158,7 +158,7 @@ These names are useful comparative data, but they are not automatically equivale
 | Shared Wound | good mechanism name | keep as Shared Wound |
 | Full Complement | acceptable but must avoid “ideal” meaning | High Complementarity with Pressure Risk |
 
-Policy: Psychosophy should use hybrid names: traditional Greek label plus mechanism descriptor for classical relations; Russian technical labels and Attitudinal Psyche names may be recorded as source-specific synonyms; mechanism-first names remain preferred for user-facing Before We Build output.
+The naming policy recommends hybrid names for classical relations in Psychosophy. Each name pairs the traditional Greek label with a description of the mechanism. Russian technical labels and Attitudinal Psyche names may be recorded as source-specific synonyms. Before We Build still prefers names that describe the mechanism first in material for users.
 
 <!-- section:6-temporistics-naming-audit -->
 ## 6. Temporistics Naming Audit

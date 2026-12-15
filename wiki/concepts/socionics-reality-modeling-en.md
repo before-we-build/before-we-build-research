@@ -33,6 +33,8 @@ English · [[socionics-reality-modeling-ru|Русский]] · [[socionics-reali
 <!-- section:in-90-seconds -->
 ## In 90 seconds
 
+When people discuss a move, each may keep some details and leave others out. The resulting picture is a *partial representation*. Someone can use it to predict what will happen and revise it when new information comes in.
+
 How can people form different partial representations of the same world? Before We Build proposes that each Socionics aspect links a class of distinctions in reality to an operation that selects, compresses, organizes and updates information in a partial representation.
 
 **reality → aspectual selection → partial representation → inference or prediction → feedback → update**
@@ -94,12 +96,14 @@ The aspect specifies which differences and relations a partial representation at
 <!-- section:observations -->
 ## What can be observed
 
-Researchers can record what a person notices without prompting, preserves after compression, infers in a novel task, revises after contradictory feedback, and omits. Comparable tasks, error patterns, response time, confidence calibration, and transfer are stronger evidence than thematic preference alone.
+Record what a person notices without prompting, what they keep in a summary and what they leave out. What do they infer on a new task? What do they revise when feedback contradicts their conclusion?
+
+Across comparable tasks, check which errors recur, how long responses take, how closely confidence matches accuracy (calibration) and whether the pattern carries over to new tasks (transfer). These observations tell us more than interest in a topic alone.
 
 <!-- section:hypotheses -->
 ## What remains hypothetical
 
-It remains unestablished whether the eight operations are reliable constructs, whether Model A positions organize them, whether they improve prediction beyond expertise and standard cognitive measures, or whether any stable pattern has a natural basis.
+Can researchers reliably identify the eight proposed operations? Do Model A positions organize them? Do they improve predictions beyond what expertise and standard cognitive measures already tell us? Even if a pattern remains stable, does it have a natural basis? All these questions remain open.
 
 <!-- section:alternatives -->
 ## Alternative explanations

@@ -30,10 +30,12 @@ In a Kenyan field experiment, spouses who differed more in how much they valued 
 
 For BWB, this raises a question about how partners agree on when to spend and when to save. An earlier project note called the finding causal proof of BWB’s strategic level. The study did not test Temporistics or rule out other differences between couples.
 
+Suppose a couple keeps money for rent in an individual account. They forgo interest if a joint account would have paid more on the same amount over the same period. If both rates are equal, that choice costs them no interest. In either case, we still need to ask why they chose that account.
+
 <!-- section:main-content-of-the-article -->
 ## Main Content of the Article
 
-Married couples in rural Kenya could open joint and individual bank accounts. Schaner asked each spouse to choose between a smaller payment sooner and a larger one later. She used these responses to estimate discount factors and compared them with the couples’ actual savings decisions.
+Married couples in rural Kenya could open joint and individual bank accounts. Schaner asked each spouse to choose between a smaller payment sooner and a larger one later. The choices let her estimate a **discount factor** for each spouse, a measure of how much a later payment is worth to that person today. She then compared those estimates with the couples’ actual savings decisions.
 
 1. **Interest forgone.** Spouses with less similar preferences were more likely to use separate accounts even when the joint account paid more interest.
 2. **Control over money.** One spouse might want ready access to money while the other wants to save it for later. The earlier BWB summary linked this tension to mistrust and hiding money. The choice of account alone cannot reveal that motive.

@@ -45,7 +45,7 @@ The table offers possible themes for self-examination. It cannot assign a motive
 The Christian layer is governed first by Scripture, not typology:
 
 - for the past, repentance that produces change is distinguished from destructive hopelessness (2 Corinthians 7:10; 1 John 1:9; Romans 8:1);
-- for the present, faithfulness to one's neighbour and present responsibility is affirmed without requiring anyone to remain under abuse (Luke 10:27; Ephesians 5:15–16; 1 Thessalonians 4:11–12);
+- for the present, affirm faithfulness to one's neighbour and responsibility for the present. This never requires anyone to remain in an abusive situation (Luke 10:27, Ephesians 5:15–16, 1 Thessalonians 4:11–12).
 - for the future, wise planning acknowledges limited knowledge instead of demanding certainty (Matthew 6:34; James 4:13–15; Proverbs 3:5–6);
 - for eternity, openness to God and meaning does not require performative “spirituality” (Matthew 6:33; Colossians 3:1–2; Romans 12:2).
 
@@ -54,13 +54,15 @@ Genesis 3:1–6, John 8:44, 2 Corinthians 10:5, and 1 Thessalonians 5:21 provide
 <!-- section:research-hypothesis-painful-overgeneralization -->
 ## Research hypothesis: painful overgeneralization
 
-BWB could test a narrower question. When a topic is especially painful, might someone take a few facts as grounds for a universal verdict?
+BWB could test a narrower idea. When a subject is especially painful, might a person draw a sweeping conclusion from a few facts? If a group turns me away, I know what happened in that group. I still know very little about how another group would receive me. The step worth examining is how a conclusion about one experience comes to cover every other possibility.
 
 ```text
 painful observations → generalization → conclusion about self, world, or path → protective action
 ```
 
-For example, a past error may become “I am permanently ruined,” rejection by one group “I belong nowhere,” one risk “the path must end badly,” or an experience of meaninglessness “there is no meaning.” These transitions occur without Temporistics too; any association with the third position requires separate testing.
+Consider how far a conclusion can reach. A person might look back at one error and think “I am permanently ruined,” or face rejection by one group and conclude “I belong nowhere,” for example. One risk may lead to the thought “the path must end badly,” and one experience of meaninglessness to “there is no meaning.”
+
+These leaps can also occur independently of Temporistics. Whether they have any connection to the third position requires separate testing.
 
 Researchers should observe evidence quality, number of alternatives considered, calibration of confidence, and willingness to update after new data. The hypothesis weakens if independent typing is unreliable, the effect does not replicate, or anxiety and life history explain it better.
 

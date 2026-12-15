@@ -36,8 +36,7 @@ Use symmetric paths:
 - `page-ru.md`
 - `page-uk.md`
 
-There is no unsuffixed canonical language page and no silent fallback to a
-different language.
+Every filename carries a language suffix. There is no master page without one. If a version is missing, never silently substitute a page in a different language.
 
 <!-- section:metadata -->
 ## Shared metadata
@@ -59,6 +58,8 @@ are recorded in `wiki/slug-migrations.json`; redirect stubs are not kept.
 ## Semantic review
 
 Automated checks cover structure. A reviewer must compare the claims and their degree of certainty across all three versions. Check that no conclusion appears in only one language. Choose wording that sounds natural in each language, even when that means departing from a literal translation.
+
+Suppose one version says discussing expenses may help two people reach agreement. If another says it will definitely help, the translation has turned a possibility into a promise. Even if all the sections match, that sentence needs a revision.
 
 <!-- section:caveat -->
 ## Caveat

@@ -25,6 +25,8 @@ Languages: **English** | [[psychosophy-logic-functions-ru|Русский]] | [[p
 
 How do we weigh arguments and decide when we have enough evidence?
 
+Suppose neighbors are choosing a venue. Someone asks why the group picked this particular hall. They might want a convincing reason, a chance to compare options together or help checking their own conclusion. Perhaps the group simply asked them to justify the choice. The same question allows several explanations.
+
 Psychosophy calls this aspect **Logic**. This **Before We Build research synthesis** compares its four positions to suggest what to observe and ask about. It cannot diagnose anyone, judge their spiritual life or rank their moral character. It is not a psychometric instrument.
 
 In Before We Build, Psychosophy describes the **operational level**. In a specific task, how does someone set priorities, allocate energy, handle pressure and organize action? We look at how they take the task apart and put the pieces together again (analysis and synthesis).
@@ -66,7 +68,7 @@ When weighing arguments, what does the person notice, prioritize, discuss or avo
 <!-- section:core-pattern -->
 ### How this might look
 
-In the 1L hypothesis, a person sets a standard with confidence and expects others to follow it.
+Under the 1L hypothesis, someone confidently sets a standard for what counts as a sufficient reason and expects others to use it too. For example, they might insist that everyone include all rental costs when comparing venues.
 
 ```text
 notices logic signals → sets a standard → expects a result → acts inside relationship and responsibility
@@ -100,7 +102,7 @@ notices logic signals → sets a standard → expects a result → acts inside r
 ### Examples
 
 - states conclusions sharply: “This is true; the argument is settled.”
-- Healthy form: gives clear doctrine or analysis, but may dismiss questions too quickly.
+- Someone may explain a doctrine or work through a difficult question clearly, yet close the discussion while others still have doubts.
 - Question to ask: where is this pattern serving love and responsibility, and where is it hiding fear, control, contempt, or passivity?
 
 <!-- section:helpful-questions -->
@@ -116,7 +118,7 @@ notices logic signals → sets a standard → expects a result → acts inside r
 <!-- section:core-pattern-2 -->
 ### How this might look
 
-In the 2L hypothesis, a person talks with others to work out what to do together.
+Under the 2L hypothesis, a person works through the arguments with others to decide what to do together. If neighbors favor different venues, they might ask each person to explain why and work out together what to compare.
 
 ```text
 notices logic signals → opens a shared process → keeps clarifying → acts inside relationship and responsibility
@@ -150,7 +152,7 @@ notices logic signals → opens a shared process → keeps clarifying → acts i
 ### Examples
 
 - asks: “Let us examine the arguments and clarify terms together.”
-- Healthy form: teaches and learns dialogically, but may over-discuss.
+- Someone can teach and learn in the same conversation. Sometimes the discussion goes on longer than it needs to.
 - Question to ask: where is this pattern serving love and responsibility, and where is it hiding fear, control, contempt, or passivity?
 
 <!-- section:helpful-questions-2 -->
@@ -166,7 +168,7 @@ notices logic signals → opens a shared process → keeps clarifying → acts i
 <!-- section:core-pattern-3 -->
 ### How this might look
 
-In the 3L hypothesis, a person sees the issue as important but feels exposed and unsure.
+Under the 3L hypothesis, justifying a decision matters a great deal, yet a person may doubt their reasoning and feel vulnerable to criticism. They might recheck a calculation for fear of missing a cost. A recent change to the estimate could also explain the extra check.
 
 ```text
 notices logic signals → processes vulnerability → keeps clarifying → acts inside relationship and responsibility
@@ -200,7 +202,7 @@ notices logic signals → processes vulnerability → keeps clarifying → acts 
 ### Examples
 
 - fears looking stupid, inconsistent, deceived, or intellectually exposed
-- Healthy form: needs careful reasoning without mockery.
+- It helps when someone is willing to go through the reasoning carefully and take doubts seriously without ridicule.
 - Question to ask: where is this pattern serving love and responsibility, and where is it hiding fear, control, contempt, or passivity?
 
 <!-- section:helpful-questions-3 -->
@@ -216,7 +218,7 @@ notices logic signals → processes vulnerability → keeps clarifying → acts 
 <!-- section:core-pattern-4 -->
 ### How this might look
 
-In the 4L hypothesis, a person adopts a framework someone else offers and may give the issue little priority.
+Under the 4L hypothesis, a person may accept someone else’s reasoning and give further analysis little priority. For instance, once the neighbors explain how they compared rental costs, that explanation may be enough for this person.
 
 ```text
 notices logic signals → accepts a frame → expects a result → acts inside relationship and responsibility
@@ -250,7 +252,7 @@ notices logic signals → accepts a frame → expects a result → acts inside r
 ### Examples
 
 - accepts a trusted explanation or workable model and moves on
-- Healthy form: needs reliable sources and simple checks, not intellectual shaming.
+- Offer a reliable source and a simple way to check the conclusion. Avoid shaming anyone for a gap in their knowledge.
 - Question to ask: where is this pattern serving love and responsibility, and where is it hiding fear, control, contempt, or passivity?
 
 <!-- section:helpful-questions-4 -->

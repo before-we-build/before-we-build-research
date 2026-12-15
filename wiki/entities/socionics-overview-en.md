@@ -32,6 +32,8 @@ page_role: entity
 <!-- claim:socionics-tactical-model -->
 What does someone keep when summarizing information? What do they infer, share and revise? Before We Build (BWB) uses Socionics to explore **how people model and exchange information** at the tactical level. This working hypothesis does not cover all communication, explain an entire personality or predict relationship outcomes.
 
+Imagine neighbors choosing where to meet. One notices it is quieter by the wall and suggests moving the tables there. What did they notice? How did they connect the noise level to ease of conversation? How did they use that conclusion? Perhaps they noticed the noise today only because someone asked them to find a quiet spot.
+
 Socionics is a typological tradition associated with Aušra Augustinavičiūtė, Jungian ideas about type, information metabolism and Model A. BWB uses a code to summarize a proposed pattern of information modeling. It does not classify personalities.
 
 In BWB’s provisional interpretation, an aspect pairs **content** (the distinctions and relations retained) with an **operation** (what someone does with that information). Together they contribute to a partial picture of the world we share, a picture we can revise. A position in Model A suggests how the operation might be used. See [[socionics-reality-modeling-en]].

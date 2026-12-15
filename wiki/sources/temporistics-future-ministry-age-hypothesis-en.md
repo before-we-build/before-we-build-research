@@ -57,7 +57,7 @@ The association remains untested. The report gives no counts, comparison groups,
 
 This page sets out the question and reviews related research. Church ministry is one application of the broader Before We Build framework. This report cannot establish a pattern across churches or in other forms of help.
 
-A further working hypothesis asks whether ministry format helps explain the apparent age pattern.
+In Temporistics, a Future position describes how someone might form or adopt a plan. Perhaps what draws volunteers to a programme is how they get to plan their work. Would the same volunteer still choose youth mentoring if the programme for older adults offered the same way of working?
 
 <!-- section:source-claims -->
 ## What the sources claim
@@ -103,7 +103,7 @@ Memorable cases can give the impression of a pattern. So can knowing a volunteer
 <!-- claim:ministry-age-distinct-constructs -->
 Keep Future position, orientation toward future consequences, perceived time remaining, generativity, and beneficiary age separate. Positions 1F/4F do not mean a long time horizon; 2F/3F do not mean a short one. Older people have future trajectories too.
 
-Temporistics remains a hypothesis about latent processes of abduction, induction, and deduction in temporal/existential experience. BWB accepts this report as a question for research, alongside contextual explanations.
+BWB treats the report as a research question and considers explanations specific to the setting. In BWB, Temporistics concerns how people might make sense of time and life experience. They might propose a possible explanation (abduction), draw a general pattern from several events (induction) or work out what follows from a general rule (deduction). These are hypotheses about processes we cannot observe directly.
 
 <!-- section:bwb-contested -->
 ## What remains untested
@@ -143,7 +143,7 @@ The following are imagined counter-scenarios, not collected cases:
 - A 1F candidate creates a project for older people.
 - A 3F candidate avoids older-adult contact when it increases anxiety.
 
-Measure age and format separately. Within the same age group, compare a clear-direction project with responsive individual accompaniment; within the same format, compare age groups. Measure these features independently and allow their combination. Keep creating a direction distinct from accepting one. The format hypothesis predicts differences that follow these features across beneficiary ages.
+Compare different formats for the same age group, then compare different ages within the same format. If format matters, we might see the same pattern among people serving young and older members. Record clear project goals and flexible individual support separately, since a programme can offer both. Also distinguish volunteers who set the direction from those who adopt an existing plan.
 
 With adequate independent measures, a precise null or reversed association with format would weaken this explanation. A persistent age association without a format association would also challenge it. A positive finding would still not justify typing or ministry assignment.
 

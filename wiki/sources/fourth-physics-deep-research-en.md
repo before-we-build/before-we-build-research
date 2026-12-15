@@ -18,7 +18,7 @@ caveat_ids: []
 
 # Fourth Physics (4Ф) in Psychosophy
 
-What does it mean to place Physics in the 4th position in A. Yu. Afanasyev's Psychosophy? This review traces how sources in that tradition describe the position.
+What does it mean to place Physics in the 4th position in A. Yu. Afanasyev's Psychosophy? This review traces how sources in that tradition describe the position. Here the discussion of Physics focuses on bodily comfort and material preferences. Read the lists below as descriptions from the school. They cannot tell you what a person looks like or establish anything about their libido, mental state, health or physiology.
 
 <!-- section:overview -->
 ## Overview
@@ -79,7 +79,7 @@ Psychosophy sources call Fourth Physics the "least significant" function in a ty
 <!-- section:accentuations -->
 ## Accentuations
 
-Some community sources distinguish three possible accentuations of 4Ф. They propose that each describes a different way the function might appear. These descriptions need separate verification.
+Some community sources describe three possible variations of 4Ф, called *accentuations*. Each highlights a different feature, such as sticking to a familiar routine or readily adopting someone else’s habits. Each proposed distinction needs separate testing.
 
 <!-- section:accuntation-1-unconsciousness-resultativity -->
 ### Accuntation 1: Unconsciousness (Resultativity)
@@ -145,7 +145,7 @@ Health, medication, disability, stress, culture, poverty, and habit can explain 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
 
-BWB accepts only cautious conversation prompts about practical needs, routines, autonomy, and requested support.
+BWB uses these descriptions only to suggest careful questions about practical needs, routines, autonomy and the support a person wants. Suppose someone lets their partner choose between two dishes for dinner. They might be happy with either choice or simply tired that evening. Ask what they would prefer today and whether they want help. Their past choices cannot answer for them.
 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open

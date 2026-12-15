@@ -25,7 +25,7 @@ caveat_ids: []
 <!-- section:hypothesized-pattern -->
 ## Hypothesized Pattern
 
-Could social orientation vary with the position of Eternity (1E-4E) in Temporistics? The table sets out the proposed relationship.
+Could social orientation vary with the position of Eternity (1E-4E) in Temporistics? Here Eternity concerns where people find meaning in life. The proposed link depends on an extra assumption. How people arrive at a principle might be related to whose interests they consider when acting on it. The table gives the predictions.
 
 | Position | Type Name | Reasoning Direction | Predicted Orientation |
 |-----------|----------|---------------------|---------------------|
@@ -37,6 +37,8 @@ Could social orientation vary with the position of Eternity (1E-4E) in Temporist
 **Notation:** Use **E** for Eternity (not V). Example: `EPNF` = Eternity > Past > Now > Future.
 
 **Important caveat:** No published Temporistics source in the current project corpus directly links Eternity position to altruism, collectivism, allocentrism, or individualism.
+
+Suppose someone helps a neighbor carry groceries. They might be following a general rule about mutual aid. They might also remember struggling with heavy bags themselves and only later decide that neighbors should help one another. The same act fits either account. It cannot reveal the person’s Eternity position or establish a lasting preference for group interests.
 
 ---
 
@@ -106,7 +108,7 @@ Eternity aspect in Temporistics answers "Why am I?" — questions of meaning, pu
 <!-- section:the-hypothesis -->
 ## The Hypothesis
 
-**Hypothesis:** Individuals with Eternity in the **first or fourth position** (1E, 4E) in Temporistics may display higher levels of allocentrism/collectivism than those with Eternity in the **second or third position** (2E, 3E).
+**Hypothesis:** The comparison uses two groups in Temporistics. In one, Eternity occupies the **first or fourth position** (1E, 4E). In the other, it occupies the **second or third position** (2E, 3E). People in the first group may show higher levels of allocentrism/collectivism than those in the second.
 
 **Mechanism:**
 - Deductive reasoning (from meaning → to self) creates connection to external framework
@@ -119,6 +121,8 @@ Eternity aspect in Temporistics answers "Why am I?" — questions of meaning, pu
 ## Testing This Hypothesis
 
 **Required Research**
+
+A fair test would assess Eternity positions independently of the social choices being studied. If helping a neighbor counted toward both assessments, the way we assigned positions could create the very association we set out to test.
 
 1. **Collect Temporistics types** for participants (1E-4E positions)
 2. **Measure** allocentrism/idiocentrism scales:

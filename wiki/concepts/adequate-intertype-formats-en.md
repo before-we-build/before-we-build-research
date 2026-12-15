@@ -30,11 +30,11 @@ First describe the task: close daily life, a joint decision, project, learning, 
 - what information each person must receive and transmit;
 - which roles and authority are set by context;
 - where errors recur;
-- whether format translation, training, or distance helps;
+- whether it helps to present the same information differently, get training or keep more distance;
 - whether each person may refuse and revise the contact;
 - whether dignity, safety, and reciprocity remain intact.
 
-The typological name is only one rival hypothesis.
+Suppose two colleagues keep missing a deadline they agreed on verbally. They could try writing down the date and asking each other what must be ready by then. If that helps, they have learned something about how to communicate the deadline. Their proposed type relation is still only one possible explanation for the mix-up.
 
 <!-- section:2-qualitative-relation-map -->
 ## 2. Qualitative relation map

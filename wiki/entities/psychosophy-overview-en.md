@@ -30,6 +30,8 @@ page_role: entity
 <!-- claim:psychosophy-operational-model -->
 Who makes a decision? How do people explain it, express their feelings and share the work? Before We Build (BWB) uses Psychosophy to explore **how people organize joint action**. This operational hypothesis covers agency, emotional expression, reasons, material resources, effort and pressure.
 
+Imagine neighbors planning a courtyard gathering. Who will take responsibility? What makes this a good location? How can the invitation make people feel welcome? Are there enough chairs? These questions illustrate Will, Logic, Emotion and Physics respectively. The same person could handle all four tasks.
+
 Psychosophy is a typological theory associated with Alexander Afanasyev and *Syntax of Love*. It does not explain the whole personality or determine how a relationship will turn out. Each code summarizes a possible predisposition in how someone uses analysis and synthesis to organize action. It does not classify personalities.
 
 Whether any such predisposition has a natural basis is a separate hypothesis that has yet to be validated. Learning, role, culture, current state, stress and context could also explain the pattern.

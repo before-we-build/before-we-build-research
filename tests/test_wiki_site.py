@@ -8,7 +8,7 @@ from contextlib import redirect_stdout
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from build_wiki_site import build_site, render_markdown_to_html
+from build_wiki_site import WIKI_CSS, build_site, render_markdown_to_html
 
 
 class WikiSiteReadabilityTests(unittest.TestCase):
@@ -41,6 +41,15 @@ class WikiSiteReadabilityTests(unittest.TestCase):
         self.assertIn("<p>Введение</p>", rendered)
         self.assertIn("первая\nвторая</code></pre>", rendered)
         self.assertIn("<td>2</td>", rendered)
+
+    def test_table_words_stay_whole_inside_the_scroll_container(self):
+        html = self.render("| Позиция | Аспект |\n|---|---|\n| 1 | Ne |")
+        self.assertIn('<div class="table-container"><table>', html)
+        self.assertIn("<th>Позиция</th>", html)
+        self.assertIn("<td>Ne</td>", html)
+        table_css = WIKI_CSS.split(".table-container {", 1)[1].split("}", 1)[0]
+        self.assertIn("overflow-x: auto", table_css)
+        self.assertIn("overflow-wrap: normal", table_css)
 
     def test_built_root_and_nested_pages_have_readable_working_navigation(self):
         with tempfile.TemporaryDirectory() as directory:

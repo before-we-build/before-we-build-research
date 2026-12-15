@@ -25,7 +25,7 @@ Before We Build draws on neuroscience to frame hypotheses about mechanisms, desi
 <!-- section:jung-s-cognitive-functions-and-brain-region-claims -->
 ## Jung's Cognitive Functions and Brain-Region Claims
 
-Some authors, including Katherine Benziger and Dario Nardi, have proposed correlations between Jungian function language and broad brain areas. Treat these as speculative source claims rather than established neuroscience.
+Katherine Benziger, Dario Nardi and other authors have suggested possible links between the mental functions Jung described and broad areas of the brain. These proposed links remain speculative.
 
 | Source claim | Proposed broad area | Status |
 |--------------|---------------------|--------|
@@ -53,7 +53,7 @@ This section is retained only as source-history context.
 
 Remembering an event, noticing one’s current state and imagining a future event involve distinct processes in distributed networks. Researchers also study how people construct abstract meaning. These distinctions do not place the Temporistics aspects Past, Present, Future or Eternity in specific regions.
 
-The earlier note discusses the hippocampus, medial temporal lobe, posterior and anterior cingulate cortices, prefrontal cortex and default mode network. Several regions can contribute to the same task, and a region can contribute to several tasks.
+The earlier note discusses the hippocampus, medial temporal lobe, posterior and anterior cingulate cortices, prefrontal cortex and default mode network. Several regions can contribute to the same task, and a region can contribute to several tasks. Suppose the same region is active when someone remembers a trip and when they imagine their next one. Knowing only that the region is active would tell us too little to distinguish those tasks, let alone identify a type.
 
 <!-- section:emotion-processing-and-brain-regions -->
 ## Emotion Processing and Brain Regions
@@ -104,7 +104,7 @@ Historical authors proposed analogies between Jungian or typological language an
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-The page attributes books, neuroscience papers, and meta-analyses; it contains no independent neuroimaging data or validated BWB biomarker.
+This review draws on books, neuroscience papers and analyses that pool results across studies (meta-analyses). It presents no independent brain imaging data or validated biological marker for BWB.
 
 <!-- section:source-limitations -->
 ### Limitations

@@ -72,7 +72,7 @@ Only recurring themes lend the hypotheses any support. These include organisatio
 
 Every inference is weaker because material may be staged or edited for a website, and church offices make similar demands on different people. There is little spontaneous speech to examine and no self-report.
 
-A topic must not substitute for a function: teaching does not establish Logic, a leadership office Volition, expressive preaching Emotion, or a mission project Future. Each code would require episodes of choice, error, conflict, role change, and decision revision.
+A biography can tell us that someone teaches. That fact alone cannot tell us what position to assign to the function called Logic. The same caution applies to leadership and Volition, expressive preaching and Emotion, or a mission project and Future. To assess any code we would need accounts of choices, mistakes, conflicts, changes of role and decisions the person reconsidered.
 
 <!-- section:what-to-collect-next -->
 ## What to collect next
@@ -80,7 +80,7 @@ A topic must not substitute for a function: teaching does not establish Logic, a
 - full interviews and sermons across genres and years;
 - exact quotations with date, link, and context;
 - episodes in which a person explains a choice, acknowledges error, or responds to uncertainty;
-- independent blind coding of observations before revealing name and office;
+- independent reviewers who classify the observations before learning the person’s name or office (blind coding);
 - evidence that differentiates primary and alternative codes;
 - explicit alternatives: role, theological school, culture, age, crisis, and editing.
 

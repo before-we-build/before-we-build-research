@@ -50,12 +50,12 @@ The following table is BWB's interpretation, not a canonical definition of the s
 | 3rd | tense search for an explanation (inductive/abductive signal gathering) | a person keenly seeks hypotheses, notices contradictions in causes or meaning, delays closure | anxiety, trauma, situational uncertainty |
 | 4th | accepting or delegating an external frame | a person readily uses an existing route from tradition/partner while remaining able to revise it | trust, lack of knowledge, low topic importance |
 
-Deduction, induction, and abduction may name operations within a task. They are not established entities of the positions and should not be moved into a canonical registry.
+A person may work out what follows from an assumption (deduction), generalize from repeated events (induction) or suggest a plausible explanation (abduction). These terms can describe steps in a task. We do not know that any step belongs to a particular position, so keep such pairings out of the canonical registry.
 
 <!-- section:biopsychological-motivational-parallels -->
 ### Biopsychological motivational parallels (Cloninger, Gray)
 
-As a heuristic model of cognitive resource allocation, the four-position structure shares structural analogies with basic systems of behavioral motivation (Cloninger's TCI and Gray/McNaughton's RST):
+How might a person divide their attention and effort among these tasks? BWB uses the four positions as a working model of how people allocate cognitive resources. Its structure invites comparison with models of behavioural motivation, Cloninger's TCI and Gray/McNaughton's RST.
 
 | Position | Motivational-regulatory mode | Biopsychological analogy | Manifestation in aspect domain |
 |---|---|---|---|

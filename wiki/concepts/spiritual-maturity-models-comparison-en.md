@@ -18,7 +18,7 @@ caveat_ids: []
 
 # Comparison of Christian Spiritual-Maturity Models
 
-This page compares biblical images, discipleship models, spiritual-formation traditions, and developmental psychology of faith. It does not combine them into one scale or turn any external model into a marriage-readiness test.
+What might spiritual growth look like? A biblical image can show how a Christian ought to live. A psychologist might ask how a person’s understanding of faith changes over time. Here we compare biblical images, models of discipleship, traditions of spiritual formation and the developmental psychology of faith. We do not combine them into a single scale or use any external model as a test of readiness for marriage.
 
 <!-- section:1-biblical-reference-points -->
 ## 1. Biblical reference points
@@ -57,7 +57,7 @@ For Christian discernment BWB uses several evidence classes rather than a rank:
 - sustained church relationships and a checkable reputation;
 - absence of spiritual authority used for coercion.
 
-No class gives complete access to a person's heart. Time, context, several witnesses, and visible uncertainty are required.
+Consider what happens when keeping a promise becomes costly. Knowing what someone says they believe tells us only part of the story. Even seeing what they do cannot reveal everything in their heart. Take time, consider the circumstances, hear from several witnesses and say what remains uncertain.
 
 <!-- section:4-rival-explanations -->
 ## 4. Rival explanations

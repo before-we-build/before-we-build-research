@@ -52,7 +52,7 @@ Big Five excels at classifying and describing traits. Before We Build aims to mo
 - **Psychosophy → latent processes of synthesis and analysis in action**
 - **Temporistics → latent processes of abduction, induction, and deduction in temporal/existential experience**
 
-These mappings are proposed heuristics, not established psychometric facts.
+These are working ideas. For example, someone thinking about the future might suggest a possible explanation (abduction). They might look for a pattern across past cases (induction) or ask what must follow if a rule applies (deduction). Researchers have yet to establish that these mappings measure how people think.
 
 <!-- section:4-where-big-five-is-stronger -->
 ## 4. Where Big Five Is Stronger
@@ -91,15 +91,15 @@ Use these levels to describe recurring conflicts, propose hypotheses about a pai
 <!-- section:5-2-process-level-explanation -->
 ### 5.2 Process-level explanation
 
-Big Five may say that one person is high in Conscientiousness or low in Agreeableness. Before We Build tries to ask a more process-oriented question: what kind of latent mechanism might generate the observed pattern?
+Big Five might tell you someone scores high on Conscientiousness or low on Agreeableness. Before We Build asks whether a process we cannot see directly might explain a pattern we can see. Suppose two colleagues argue each time they set a deadline.
 
-For example:
+What might explain their disagreement?
 
-- Is the conflict about information framing?
-- Is it about decision pressure and role ownership?
-- Is it about different temporal horizons and meaning structures?
+- Do they present the same information differently?
+- Does someone feel pressured to decide? Is it clear whose job it is to decide?
+- How far ahead is each person looking? What does the deadline mean to each of them?
 
-This does not make Before We Build more validated. It makes it potentially more explanatory for interpersonal design.
+Knowing where the disagreement starts might help them plan how to work together. Asking these questions gives Before We Build a possible explanatory role. It provides no extra evidence that the model is valid.
 
 <!-- section:5-3-role-fit-and-division-of-labor -->
 ### 5.3 Role clarity and division of labor

@@ -27,7 +27,11 @@ In Temporistics, **3N** puts **Present** in position 3. This combination express
 
 **Exile** is the traditional working name for **3N / Present**. It helps you remember this combination. It does not identify an observable category of people.
 
-The model suggests that someone may be especially sensitive to possible errors here, checking for them and revising their approach.
+The hypothesis is that someone may be especially sensitive to possible mistakes, double-check their reasoning and change their approach.
+
+Imagine neighbors planning a gathering in their courtyard. One organizer takes particular care to check for anything overlooked in the current situation and updates their assessment if things have changed.
+
+If someone specifically asked the organizer to do this, the request itself might explain the behavior. Check what happens when nobody asks.
 
 <!-- section:reading -->
 ## How to read it

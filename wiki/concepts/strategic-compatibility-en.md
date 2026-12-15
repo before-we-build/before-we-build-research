@@ -39,7 +39,7 @@ This level concerns the place of a shared undertaking in each person's life: how
 <!-- section:inclusion-exclusion -->
 ## What belongs here — and what does not
 
-Include horizon, continuity, sequencing of life periods, interpretation of past commitments, future scenarios, and enduring meaning. Exclude moral worth, non-negotiable duties, routine scheduling, and all practical execution.
+How far ahead does each person look? That span is their **time horizon**. Ask how one stage of life leads to the next, which commitments from the past still matter and how each person understands them. What might happen in the future, and what would still matter then? This level excludes moral worth, non-negotiable duties, routine scheduling and the practical work of carrying out a decision.
 
 <!-- section:latent-construct -->
 ## What process might explain this?
@@ -55,7 +55,7 @@ This also includes looking back for causes, asking what might have happened unde
 <!-- section:shared-example -->
 ## Shared example
 
-One partner treats relocation as a temporary experiment; the other understands it as a decisive stage in a lifelong path. They may agree on the city and duties yet still need to reconcile the meaning and horizon of the move.
+One partner treats relocation as a temporary experiment; the other understands it as a decisive stage in a lifelong path. They may agree on the city and duties yet still need to reconcile the meaning and horizon of the move. A useful question is what happens at the end of the year. Will they decide then whether to stay, or are they already counting on staying?
 
 <!-- section:observations -->
 ## What can be observed

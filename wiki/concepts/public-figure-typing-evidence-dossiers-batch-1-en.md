@@ -32,9 +32,9 @@ caveat_ids: [no-retrospective-recalculation]
 <!-- section:status -->
 ## Status
 
-This register collects the first sources and observations. The proposed types are still open questions. We still lack enough full-length material, blind coding and agreement among independent reviewers.
+This register collects the first sources and observations. The proposed types remain open questions. We still need more full-length material, blind coding (describing the evidence without seeing the proposed type) and agreement among independent reviewers.
 
-The codes show which possibilities researchers still need to distinguish. They cannot tell us who these people are or justify spiritual, moral or staffing assessments.
+The codes show which possibilities researchers still need to distinguish. They cannot tell us who these people are or justify spiritual, moral or staffing assessments. Read each observation alongside the alternative explanation. A biography can document musical training, for instance. That training alone cannot establish how someone handles emotion.
 
 <!-- section:ontology-supersession -->
 ## Ontology supersession notice

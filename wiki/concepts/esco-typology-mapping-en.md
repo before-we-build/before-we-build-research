@@ -41,7 +41,9 @@ Start with the job. List the qualifications, tasks, tools, physical conditions, 
 <!-- section:research-question -->
 ## The narrower research question
 
-A future study could ask whether predefined indicators from Socionics, Psychosophy, or Temporistics consistently add information beyond established predictors. This is the question of **incremental validity**. A type alone gives no grounds to assume that someone prefers technical work, tolerates pressure, communicates well, or keeps a particular time horizon in mind.
+Suppose we already know how someone did on a work sample. What more could a typology tell us about how they might perform on the job?
+
+A future study could choose indicators from Socionics, Psychosophy or Temporistics in advance and check whether they consistently add information beyond what established factors already predict. This is the question of **incremental validity**. A type alone tells us too little to infer whether someone likes technical work, tolerates pressure, communicates well or how far ahead they plan.
 
 <!-- section:study-order -->
 ## Safe study order

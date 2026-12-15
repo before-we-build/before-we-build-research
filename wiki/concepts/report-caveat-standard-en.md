@@ -20,7 +20,7 @@ caveat_ids: []
 
 Use the caveats below in every report Before We Build generates. They apply to personal preparation maps, shared conversation maps, notes for review with a church and future formats for specific audiences.
 
-Place the caveat near the beginning, before you interpret differences, tensions, uncertainties or next steps.
+Place the caveat near the beginning, before you interpret differences, tensions, uncertainties or next steps. Readers should know from the outset which questions the report can help them discuss and which decisions remain theirs.
 
 - In a short report, you may use the compact version.
 - In a long report, use the standard version. Near the end, you may add a reminder in one sentence.
@@ -118,4 +118,4 @@ Both localized drafts need native-speaker review before public use.
 <!-- section:report-composer-implementation-rule -->
 ## Report-composer implementation rule
 
-A report composer should attach one of these caveat blocks before any generated interpretation. If a report section later says “recommended,” “risk,” “concern,” “difference,” or “next step,” the surrounding copy must still keep the caveat true: the system offers questions and preparation, not certainty, spiritual judgment, or a decision.
+Place one of these caveats before any interpretation the system generates. Check the wording around “recommended,” “risk,” “concern,” “difference,” or “next step,” wherever those phrases appear later. Does it still help the reader prepare questions for discussion? It must leave room for uncertainty and must never pass spiritual judgment or decide for the reader.

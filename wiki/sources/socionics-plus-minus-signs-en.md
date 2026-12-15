@@ -33,7 +33,7 @@ According to Wikisocion:
 - **Alpha and Gamma**: irrational functions are given `+`, rational functions `-`
 - **Beta and Delta**: irrational functions are given `-`, rational functions `+`
 
-This is a rule about the sign convention within a type's structure, not a claim that one sign is stronger or better.
+To read the rule, first find the type’s group (quadra). Then check the element. Sensing and intuition count as irrational, logic and ethics as rational. These labels tell you which sign to write. They say nothing about strength, quality or moral worth.
 
 <!-- section:alternate-names -->
 ## Alternate Names
@@ -66,7 +66,7 @@ Wikisocion frames this as a convention for separating two "versions" of the same
 <!-- section:type-specific-derivation-example-sli -->
 ## Type-Specific Derivation Example: SLI
 
-For **SLI**, the current project uses the following source-backed derivation:
+Consider **SLI**. In the list below, Si stands for sensing and Te for logic. That is why the same rule gives them opposite signs. The project derives the signs from its sources as follows.
 
 1. `SLI` belongs to **Delta** quadra.
 2. In the Wikisocion convention, **Beta and Delta** give:
@@ -106,7 +106,7 @@ Later Socionics traditions claim that plus/minus signs specify scale, direction,
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-The page records attributed rules, alternate names, and a type-specific derivation example; it provides no independent validation dataset.
+The page shows which rules and names the sources use and how to apply a rule to one type. There are no independent data here to check whether the signs correspond to differences in behavior.
 
 <!-- section:source-limitations -->
 ### Limitations

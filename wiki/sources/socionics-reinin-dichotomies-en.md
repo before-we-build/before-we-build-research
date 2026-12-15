@@ -23,6 +23,8 @@ caveat_ids: []
 
 The four Jungian dichotomies divide types into groups. Reinin dichotomies add further ways to group the types. Socionics schools disagree about how useful these distinctions are and whether they are valid.
 
+Take the label *asking*. Wikisocion lists it for SLI. Suppose a colleague asks a string of questions at a meeting. Perhaps the colleague joined the project yesterday. To test the label, we would need to specify in advance what behavior we expect and compare people in similar circumstances. Confidence in a table entry tells us little about that prediction.
+
 <!-- section:classical-wikisocion-position -->
 ## Classical / Wikisocion Position
 
@@ -125,7 +127,7 @@ BWB accepts the formal definitions as historical model content and as candidates
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open
 
-Reliability, factorial structure, discriminant validity, and reproducibility of individual dichotomies remain contested.
+Can researchers measure each distinction consistently (reliability)? How do the indicators group together (factor structure)? Can the measures tell different traits apart (discriminant validity)? Can other studies reproduce the findings? All remain open questions.
 
 <!-- section:bwb-rejected-or-historical -->
 ### Rejected or Historical-Only

@@ -25,6 +25,8 @@ What happens in the brain when people analyze or combine information in a labora
 
 BWB uses *analysis* to mean distinguishing and keeping track of relevant elements, rules, constraints, or relations. *Synthesis* means combining them into a higher-order relation, a judgment of value, an interpretation, or a plan of action. Neither term names a single recognized brain module.
 
+To see the difference, consider the planning puzzle in the table. Keeping track of which moves the rules allow counts as analysis. Combining permissible moves into a plan counts as synthesis. A person may need both to solve the same puzzle.
+
 <!-- section:evidence-ledger -->
 ## Evidence ledger
 
@@ -61,12 +63,14 @@ BWB uses *analysis* to mean distinguishing and keeping track of relevant element
 
 During a task, functional MRI usually records the BOLD signal. This delayed, indirect measure reflects local changes in blood oxygenation associated with neural activity. It cannot show a thought, trait, latent process, or ATP use directly. PET, EEG/MEG, lesion studies, behavioral observations, and connectivity analyses each address different questions.
 
+A neural correlate is a pattern of activity associated with a task. If the same pattern appears during several tasks, seeing the pattern alone cannot tell us which task someone was doing. This is why each finding in the table comes with a limit.
+
 <!-- section:safe-project-use -->
 ## Safe project use
 
 - Use these results to design domain-specific tasks and candidate outcome
   measures.
-- Treat the findings as mechanism-adjacent context, not type markers.
+- Use the findings to ask how a process might work. They cannot identify a person’s type.
 - Pre-register any claim that a project scale predicts task performance or
   neural measures; compare it with non-typological explanations such as
   ability, training, stress, sleep, current mood, and task familiarity.

@@ -26,7 +26,7 @@ caveat_ids: []
 <!-- section:key-point-for-before-we-build -->
 ## Key Point for Before We Build
 
-In data from 11,196 couples, a person's own reports about the relationship explained 45% of the variance in how satisfied they were at the start of the study. Predicting how their satisfaction would change proved much harder.
+How satisfied were people with their relationships at the start of the study? Across 11,196 couples, participants’ own reports about their relationships explained 45% of the variance in satisfaction. Variance measures how much the ratings differed across participants. This percentage tells us nothing about the odds that a particular couple will stay together. Predicting how satisfaction would change proved much harder.
 
 BWB chooses to forgo fixed compatibility scores and automated matching by typological profile. The earlier project summary overstated the evidence when it described this study as validating that decision.
 
@@ -36,11 +36,11 @@ BWB chooses to forgo fixed compatibility scores and automated matching by typolo
 <!-- section:1-relationship-variables-versus-individual-traits -->
 ### 1. Relationship Variables Versus Individual Traits
 
-The researchers applied Random Forest models to 43 longitudinal datasets. The studies collected 2,413 measures at baseline, mostly through self-reports.
+The researchers used Random Forest models to analyze 43 longitudinal datasets. These studies followed the same couples over time. At the first assessment the researchers collected 2,413 measures, mostly from participants’ own accounts.
 
 The models predicted the same person's baseline satisfaction using different sets of information. Individual differences such as personality traits, self-esteem, and attachment accounted for 19% of the variance using the person's own responses, 5% using their partner's, and 21% using both.
 
-Reports about the relationship itself accounted for 45% using the person's responses and 15% using the partner's. These are separate estimates (Fig. 2). The relationship variables included perceived partner commitment, appreciation, sexual satisfaction, perceived partner satisfaction, and conflict.
+Reports about the relationship itself accounted for 45% using the person's responses and 15% using the partner's. These are separate estimates (Fig. 2). The relationship variables included perceived partner commitment, appreciation, sexual satisfaction, perceived partner satisfaction, and conflict. Adding the percentages together would count any information the reports share twice.
 
 <!-- section:2-failure-of-trait-combination-algorithms -->
 ### 2. What do individual traits add?
@@ -67,7 +67,7 @@ Baseline reports were much less useful for predicting change in satisfaction ove
 
 1. BWB does not calculate a fixed compatibility score from individual personality questionnaires.
 2. The earlier summary treated the findings as decisive evidence for conversational approaches over matching by traits. This study did not test those approaches against each other.
-3. BWB typologies (Socionics, Psychosophy, Temporistics) must remain heuristic models of latent coordination processes, never used as predictive matchmaking filters.
+3. BWB uses Socionics, Psychosophy and Temporistics to suggest how people might coordinate their actions. These ideas about processes we cannot observe directly must never serve as filters for choosing partners.
 
 <!-- section:see-also -->
 ## See Also

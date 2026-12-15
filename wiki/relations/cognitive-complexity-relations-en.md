@@ -40,6 +40,8 @@ A complex model can sometimes include a simpler one as a special case. That alon
 
 Imagine that one person knows the subject better and the other can explain it more clearly. Who understands whom more easily? Language, status, motivation and empathy may change the answer. The difference may even disappear.
 
+Suppose an engineer explains why a launch has to wait. A colleague repeats every technical term correctly. Can they also say what would allow the launch to go ahead? If so, we learn something about how well they understood this explanation. It tells us little about their general ability.
+
 <!-- section:qualitative-difference-patterns -->
 ## Qualitative Difference Patterns
 
@@ -63,12 +65,12 @@ Skills and knowledge may amplify, mask, or distort a proposed information contac
 <!-- section:psychosophy -->
 ### Psychosophy
 
-The Logic position is a project hypothesis about how logical material is organized, not a measure of IQ. Proposed `2L↔3L` support must be checked in real episodes rather than inferred from a label.
+BWB uses the position of Logic to propose how a person organizes an argument. It does not measure IQ. To check whether `2L↔3L` might help people support each other, look at a specific exchange. What did one person do and how did that help the other?
 
 <!-- section:temporistics -->
 ### Temporistics
 
-Prioritizing Future is not the same as being able to plan complex long-term systems. Time horizon may depend on role, experience, resources, and cognitive load.
+Someone who gives the Future high priority may still find it difficult to plan how a complex system will work years from now. How far ahead they look may depend on their role, experience, resources and cognitive load. For example, how much information do they have to juggle at once?
 
 <!-- section:ethics-safeguards-and-prohibited-inferences -->
 ## Ethics, Safeguards, and Prohibited Inferences

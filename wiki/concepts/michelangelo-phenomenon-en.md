@@ -20,6 +20,8 @@ caveat_ids: []
 
 Can a close partner help someone become the person they want to be? In social psychology, the **Michelangelo phenomenon** is a model of how a partner’s perceptions and actions might help someone move toward their own ideal self. The metaphor gives no one permission to “shape” another person without consent.
 
+Imagine you want to feel more confident speaking in public. At your request, your partner listens as you rehearse a talk and points out where your argument gets hard to follow. What if you have no desire to speak in public and your partner decided you should learn? The same rehearsal could feel like pressure. Who chose the goal, and can you change your mind?
+
 <!-- section:1-proposed-mechanism -->
 ## 1. Proposed mechanism
 
@@ -31,7 +33,7 @@ Researchers distinguish five questions.
 4. Does the person later move closer to those goals or further away?
 5. What happens to the individual and to the relationship?
 
-The theory proposes connections among these stages. Particular causal claims depend on study design, population, measurement, and replication.
+The theory proposes links between these stages. To judge a claim about cause and effect, check how the study was designed, who took part, what was measured and how, and whether the result was replicated.
 
 <!-- section:2-what-can-be-observed -->
 ## 2. What can be observed
@@ -43,7 +45,7 @@ The theory proposes connections among these stages. Particular causal claims dep
 | Behaviour | time, resources, invitations, criticism, obstruction | meaning depends on context and consent |
 | Outcome | goal progress, well-being, relationship measures | association alone does not isolate the partner's effect |
 
-Alternative explanations include selection of already similar partners, shared resources, changing opportunities, maturation, social approval, and regression to the mean.
+People may have chosen partners who were already similar to them. Shared resources, changing opportunities, maturation and social approval could also play a role. Another possibility is regression to the mean. After an unusually high or low result, the next measurement may fall closer to the average even without the partner’s involvement.
 
 <!-- section:3-affirmation-and-coercion -->
 ## 3. Affirmation and coercion

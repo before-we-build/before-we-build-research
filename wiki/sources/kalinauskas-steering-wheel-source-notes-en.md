@@ -21,7 +21,7 @@ caveat_ids: []
 <!-- section:overview -->
 ## Overview
 
-In Socionics, the **Kalinauskas steering wheel** (**штурвал Калинаускаса**) is one school's way of describing functions, their positions, and how they interact.
+In Socionics, the **Kalinauskas steering wheel** (**штурвал Калинаускаса**) is one school's way of describing functions, their positions, and how they interact. Each position has a label that tells you what role the school assigns to a function there. The labels come in pairs. The one called “Проблемы” (Problems) concerns vulnerability in self-evaluation. Its counterpart, “Решения” (Solutions), concerns ways of protecting self-esteem.
 
 The online sources differ in how close they are to the author's account. The most direct text appears on a third-party copy of the book. A dedicated site offers the clearest overview, but it draws on Grigory Reinin's lectures and published material and is a secondary source.
 
@@ -104,7 +104,7 @@ These notes identify the sources, explain their terminology, and include diagram
 <!-- section:source-limitations -->
 ### Limitations
 
-The model's vocabulary, translation, and relation to other typology schools can be ambiguous, and formal coherence is not empirical confirmation.
+Different schools may use the same term or translation for different ideas. Even if all the labels fit together logically, we still need independent observations to tell whether people actually behave as the scheme suggests.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts

@@ -35,6 +35,8 @@ The project combines three codes to describe its **core typological profile**.
 
 Read the profile as a **hypothesis about latent processes**. Compare each proposed pattern with observed behaviour and consider other explanations. The profile cannot describe the whole person, determine their future, or assign them a job. The linked page discusses applications separately.
 
+Imagine a team reviewing a service outage. What information did someone keep when summarising the problem? How did they help decide who would do what? How did they use past incidents to plan ahead? Each question points to a different part of the profile. You can read the summary and the plan, but the processes that led to them remain open to interpretation. A team procedure could also explain what someone did.
+
 - [[civilian-profile-sli-elvf-vpnb-en]] — civilian career profile
 
 <!-- section:research-goal -->
@@ -60,7 +62,7 @@ Code convention: this English page uses English codes as primary. Russian and Uk
 <!-- section:typological-group-memberships -->
 ## Typological Group Memberships
 
-This profile belongs to three larger typological groups. These group memberships summarize a proposed orientation only; they do not establish abilities or role fit. Applied role translation belongs in contextual application pages.
+Each code belongs to a larger group in its own system. The three group names summarise possible priorities. They cannot tell us what someone can do or which role suits them. The application pages consider particular roles in context.
 
 | System | Group | Group logic | Core orientation |
 |--------|-------|-------------|------------------|
@@ -217,13 +219,13 @@ Dimensionality is retained here only as an attributed school layer: `1Si—4D`, 
 <!-- section:model-a-caveat -->
 #### Model A Caveat
 
-- The profile page now includes source-backed function dichotomies and dimensionality.
+- The sources describe how the school divides functions into opposing groups (function dichotomies) and assigns each a dimensionality.
 - Function signs are acknowledged as a **Wikisocion plus/minus convention**, but are not used here as a practical recommendation layer.
 
 <!-- section:socionics-takeaway -->
 #### Socionics Takeaway
 
-- research question: whether Si condition-integration and Te feedback-based method revision recur in the proposed foreground/flexible modes
+- Does the person repeatedly focus on how several conditions work together (Si)? When they see the results, do they adjust the method to suit the situation (Te)? These are the proposed foreground and flexible modes to investigate.
 - competing evidence: direct work samples, training, role expectations, health, stress, language, culture, and context
 - non-inference: the SLI code does not establish technical ability, work style, or occupational fit
 - neither claim establishes ability or role fit without behavioral and contextual evidence
@@ -281,7 +283,7 @@ Notes:
 <!-- section:temporistics -->
 ### Temporistics
 
-- Tetra and position meanings are used as source-backed where available.
+- Where sources are available, we use their descriptions of the tetrad and its positions.
 - Broader applied conclusions remain more exploratory than the core type labels.
 
 <!-- section:2-psychosophy -->
@@ -317,7 +319,7 @@ Notes:
 #### Accentuation Notes
 
 - No separate accentuation has been typed yet.
-- Most important observed constraint: **3V should not be over-pressed**.
+- The most important observed constraint is that **3V should not be over-pressed**.
 - Hypothesis to test: clear tasks, low humiliation, technical usefulness, and explicit feedback may reduce avoidable strain.
 
 <!-- section:psychosophy-takeaway -->
@@ -346,7 +348,7 @@ The Conductors tetra is defined by the pair **Future + Eternity** (EN: F + E; RU
 - **Eternity:** meaning, worldview, principles, and the question of what a system ultimately serves
 - **Future:** route, direction, movement, and the question of where the system is going
 
-Therefore the tetra signal is not just continuity. It is **meaning-bearing direction**: the profile tends to interpret routes, plans, and movement through the question of what larger meaning they carry.
+What larger purpose does a plan serve? The hypothesis is that someone may consider this question when deciding how to interpret a route, a plan or a change of direction. The term **meaning-bearing direction** links continuity with that sense of purpose.
 
 Applied consequences differ by context and are handled in:
 
@@ -419,14 +421,14 @@ Applied consequences differ by context and are handled in:
 
 - **1E**: can mobilize and communicate emotionally when needed
 - **2L**: strong working logic and structure-building
-- **3V**: sensitive to coercive pressure, status fights, and forced domination
+- **3V**: sensitive to coercive pressure, struggles over status and forced domination
 - **4F**: avoids making hardship or bodily discomfort the main point of the role
 
 <!-- section:emotion-ethics-boundary -->
 ### Emotion / Ethics Boundary
 
 - **Psychosophy 1E** means emotional state and expression are primary operational material: the profile can set tone from its own emotional frame.
-- **Socionics 4Fe** proposes a least-stable-under-pressure mode for tracking expressed-state dynamics; it does not establish emotional inability or dislike.
+- **Socionics 4Fe** concerns tracking changes in the feelings people express. The model proposes that this way of tracking them is the least stable under pressure. That does not show someone lacks emotional ability or dislikes emotion.
 - The two hypotheses are not logically contradictory, but neither can explain observed expression without direct evidence and alternatives.
 
 <!-- section:temporistics-signal -->

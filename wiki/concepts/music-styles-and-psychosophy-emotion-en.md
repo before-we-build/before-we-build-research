@@ -43,7 +43,9 @@ In Before We Build, Psychosophy Emotion describes how someone works with feeling
 <!-- claim:expert-assigned-emotion-groups-and-communication -->
 **Result-oriented and process-oriented Emotion.** Zvonaryova and Kovalenko (2022) studied 145 consultation clients. Using their own interview method, two experts agreed on each participant's position. The authors compared 89 participants assigned to positions 1 or 4 with 56 assigned to positions 2 or 3.
 
-The point-biserial correlation between group membership and self-reported steadiness in communication was *r* = .483 (*p* < .001). The scale had low internal consistency (Cronbach's α = .54).
+A song can illustrate the distinction in the model. A listener might want the result, a fully formed mood they can recognize right away. Or they might be interested in the process of following a feeling as it changes and finding a way to express it. The song is just an illustration. The study asked participants about communication.
+
+Was there a link between the experts’ classification and how participants rated their own steadiness in communication? The point-biserial correlation measures this association between group membership and a self-reported score. It was *r* = .483 (*p* < .001). Responses to different items on the scale did not track each other closely. The scale had low internal consistency (Cronbach’s α = .54).
 
 For self-reported energy for communication, the correlation was *r* = .238 (*p* = .004). For desires in communication it was *r* = −.064 (*p* = .441). The four positions appear separately in descriptive plots. [Zvonaryova & Kovalenko, 2022, pp. 122–126, Tables 2–3](https://rjep.ru/jour/index.php/rjep/article/download/112/57#page=10)
 
@@ -66,7 +68,7 @@ The categories were specified in advance, and the interview and questionnaire as
 
 The studies reviewed here provide no joint measurement of Emotion positions, musical behavior, and brain physiology. The proposed positions, the two-group split, and the genre examples below remain hypotheses for research on musical behavior.
 
-A broader literature review covers distinct lab tasks for telling emotions apart, combining emotional cues, and reappraising a situation. The search found no study that linked performance on those tasks or direct measures of brain activity to any of the four Emotion positions or to the 1E/4E and 2E/3E split. [Review of emotion processing (Russian)](https://github.com/before-we-build/before-we-build-research/blob/main/research/literature/emotion-processing-review-2026-11-22-ru.md#восприятие-обработка-синтез-и-анализ-эмоций)
+A broader literature review covers distinct lab tasks for telling emotions apart, combining emotional cues, and reappraising a situation. The search found no study linking task performance to any of the four Emotion positions or to the 1E/4E and 2E/3E split. Nor did it find a study linking direct measures of brain activity to either classification. [Review of emotion processing (Russian)](https://github.com/before-we-build/before-we-build-research/blob/main/research/literature/emotion-processing-review-2026-11-22-ru.md#восприятие-обработка-синтез-и-анализ-эмоций)
 
 <!-- section:basis-in-the-current-wiki -->
 ## Basis in the Current Wiki
@@ -75,10 +77,10 @@ From `psychosophy-detailed.md` and `emotion-vs-ethics-boundary.md`:
 
 The following position descriptions are model shorthand and research hypotheses, not established traits of a person.
 
-- **1E** — emotionally self-certain, abundant, expressive; the person sets the emotional frame.
-- **2E** — emotionally flexible and responsive; emotion is lived and adjusted in process with another person.
-- **3E** — emotionally vulnerable and self-conscious; emotion is important, but its expression may be constrained, painful, or carefully controlled.
-- **4E** — emotionally low-priority and receptive; the person more often enters an already given atmosphere than carries it as a central task.
+- **1E** — someone feels sure of their emotions, expresses a rich range of feelings vividly and sets the emotional tone.
+- **2E** — someone responds flexibly to another person’s feelings. They share the experience and adjust the mood together as it unfolds.
+- **3E** — feelings matter deeply, yet someone may feel vulnerable and self-conscious about showing them. Expressing a feeling can be difficult or painful, and they may take great care to control what they show.
+- **4E** — emotions have a lower priority. The person is more likely to pick up an existing mood than to make setting it their main task.
 
 <!-- section:how-to-read-a-musical-style -->
 ## How to Read a Musical Style
@@ -99,7 +101,7 @@ Start with **what the listener does with music**. Once you know the role music p
 
 Working order:
 
-1. **First identify the role of music for the person.** Does the music lead the state, co-tune it, provide a safe container for a difficult feeling, or simply create a ready environment?
+1. **Start with what music does for the listener.** Does it set the mood, help people tune in to each other, offer a safe way to experience a difficult feeling or simply provide a background?
 2. **Then check the result/process axis.** In the model, 1E and 4E more often involve taking in the music as a complete emotional form. With 2E and 3E, the listener more often explores a feeling as it unfolds, adjusting it, playing it out or cautiously expressing it.
 3. **Then check the subjective/objective axis.** With 1E and 2E, the listener more often takes the initiative in expressing their own mood. With 3E and 4E, they more often respond cautiously to an existing mood or look for a safe way to express themselves.
 4. **Only then look at genres.** Genres provide weak clues, not proof of position.

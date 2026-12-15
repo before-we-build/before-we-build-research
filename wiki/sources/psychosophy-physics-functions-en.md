@@ -25,6 +25,8 @@ Languages: **English** | [[psychosophy-physics-functions-ru|Русский]] | [
 
 Who notices when it is time to rest? Who decides how to spend the money? Psychosophy calls the aspect concerning the body and material life **Physics**. This Before We Build research synthesis compares its four positions.
 
+Imagine someone at a courtyard gathering is the first to notice there are too few chairs. What do they do next? Set out more chairs, ask where people would be comfortable or ask for help? Perhaps arranging the seating was simply their job that day. One incident cannot establish a position for Physics.
+
 Psychosophy concerns the **operational level**. We ask how a person analyses a task, fits the pieces together, sets priorities and puts a decision into practice. We also ask how the person acts under pressure.
 
 Use the descriptions to guide questions and observations. They cannot support medical or sexual diagnoses or judgments about a person’s morality or spiritual life.
@@ -69,6 +71,8 @@ Physics here tells us nothing about bodily strength. What does a person notice a
 ### Core pattern
 
 The 1F hypothesis describes a person who wants a clear outcome in matters of the body and material life. They may quickly judge what is enough, wasteful, comfortable or practical and what standard to maintain.
+
+In the courtyard example, someone might decide how much space to leave behind each chair and arrange the furniture accordingly.
 
 Before We Build often describes this pattern in 1F as **fast material synthesis**.
 
@@ -146,6 +150,8 @@ notices material variables → selects a standard → builds a practical result 
 
 In the 2F hypothesis, people work out how to meet physical and material needs together. They tend to ask questions, compare needs and adjust routines until they work for everyone.
 
+In the same courtyard, someone might invite guests to sit down, ask how comfortable they are and rearrange the chairs together to make room for everyone.
+
 Before We Build pattern:
 
 ```text
@@ -222,6 +228,8 @@ notices own and others' needs → discusses options → adapts routine → keeps
 
 The 3F hypothesis describes physical and material needs as important but sensitive matters. A person may be particularly sensitive to questions about their body, appearance, money, comfort, strength, health, sexuality and whether they measure up.
 
+Back in the courtyard, someone might repeatedly check the seating for fear of overlooking a guest’s needs. A changing guest count could also explain the repeated checks.
+
 Before We Build pattern:
 
 ```text
@@ -297,6 +305,8 @@ notices material vulnerability → analyzes adequacy → fears judgment or insuf
 ### Core pattern
 
 In the 4F hypothesis, bodily and material needs may get little attention until outside circumstances make them concrete. A person may adjust to existing conditions. Unless the situation calls for it, they may take little initiative in caring for themselves, organizing the household, planning spending, discussing comfort or setting daily routines for physical care.
+
+For example, someone might take the seat offered and start introducing guests to one another. Passing over the seating arrangements tells us little about their ability to organize the space.
 
 Before We Build pattern:
 

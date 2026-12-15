@@ -25,6 +25,8 @@ caveat_ids: []
 
 Temporistics describes how people relate to four aspects of time — past, present, future and eternity.
 
+Imagine considering a move. What did the last move teach you about yourself? Where do you fit in now? Where would the move take you? What would still give your life meaning if you changed cities? Each question concerns a different **aspect**. A **position** describes how someone might approach that question. For instance, you might set a direction yourself or work one out with someone else. A single decision cannot establish a position. A job offer might already dictate where you can go.
+
 The primary sources in this repository associate the theory with Dr. Radut / Nika Sherman and Alexander Latyshev. They credit Latyshev with the site name and much of the published material.
 
 **Key distinction from Psychosophy:** In this project's framing, Psychosophy deals with attitudinal differences across logic, emotion, will, and physics, while Temporistics deals with differences in temporal worldview. The structural parallel to Psychosophy is explicit in the source history, but many detailed latent-process labels below are this repo's schema overlay rather than canonical Temporistics terminology.
@@ -53,7 +55,7 @@ The primary sources in this repository associate the theory with Dr. Radut / Nik
 
 Following the same structure as Psychosophy:
 
-The position names are canonical. The latent-process labels in the table below are this repo's interpretive overlay.
+The position names come from the theory. BWB proposes the interpretations in the “Latent Process” column. Here a frame means the way someone decides which details matter and how they fit together. The names Painful and Blind give no basis for a diagnosis or a judgment about ability. Read the descriptions of partners below as proposals within the theory. They cannot tell us what a particular person needs.
 
 | Position | Name | Latent Process | Characteristic Phrase |
 |----------|------|---------------|---------------------|
@@ -605,7 +607,7 @@ BWB accepts the four-aspect vocabulary and position structure as strategic hypot
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open
 
-The latent constructs, indicators, type assignment, tetrad effects, and pair mechanisms remain contested.
+We still need to learn whether the proposed hidden processes exist, what would distinguish them in practice and how reliably a type could be assigned. Whether the tetrads make a difference and how the proposed patterns might affect an interaction also remain open questions.
 
 <!-- section:bwb-rejected-or-historical -->
 ### Rejected or Historical-Only

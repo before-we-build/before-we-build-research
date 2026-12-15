@@ -38,7 +38,7 @@ caveat_ids: []
 
 Can a public biography establish a person's code in Socionics, Psychosophy or Temporistics? None of the online tests, community instruments or text analysis methods reviewed here can do that.
 
-The most cautious approach is to gather several sources, record precise observations, use independent blind coding and test alternative explanations. People make the final decision.
+The most cautious approach starts with several sources. Reviewers independently record exactly what they observe without seeing the proposed code. This is called blind coding. Even if the reviewers agree, they still need to check whether the person’s role or the genre explains the pattern. People make the final decision.
 
 BWB's value-moral foundation is not typed at all. Faith, conduct, consent, safety, and responsibility are considered directly rather than inferred from the three typological systems.
 

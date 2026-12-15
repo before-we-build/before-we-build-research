@@ -27,7 +27,9 @@ When two people work together, who feels confident about a decision and who feel
 <!-- section:1-status-and-caveat -->
 ## 1. Status and Caveat
 
-The existence of 24 permutations and Afanasyev's models in *Syntax of Love* can be reliably attributed. The names **Eros, Philia, Pseudophilia, and Agape** have clearer source support than many later extensions. The complete BWB 24×24 matrix is a working structural reconstruction, not an empirically validated classification of outcomes.
+The sources document 24 permutations and Afanasyev’s models of relations in *Syntax of Love*. The names **Eros, Philia, Pseudophilia, and Agape** are easier to trace to sources than many later additions.
+
+BWB reconstructed a working 24×24 table of all combinations. It shows which positions line up. Its ability to predict relationship outcomes has not been established.
 
 <!-- section:2-theoretical-basis -->
 ## 2. Theoretical Basis
@@ -41,7 +43,9 @@ Compare the positions of the same aspects (**L**, **E**, **V**, **F**) in two co
 2. For each aspect, find the position of the same aspect in B.
 3. Record the positions of B in the order of A.
 
-For `LEVF → ELVF`, the result is `2134`. In the second code L comes second and E comes first. V and F stay in third and fourth place. The reverse signature may differ, so direction matters.
+For `LEVF → ELVF`, the result is `2134`. Find L in the second code. It comes second, so the first digit is two. E comes first, while V and F remain in third and fourth place.
+
+Reversing the comparison happens to give the same sequence here. Other pairs can give a different sequence in reverse. Always say whose code you started with.
 
 <!-- section:3-four-classical-models-from-syntax-of-love -->
 ## 3. Four Classical Models from "Syntax of Love"

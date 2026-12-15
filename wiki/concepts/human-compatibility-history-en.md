@@ -137,11 +137,7 @@ approaches continue to coexist.
 **Question.** Who is permitted to form a union, what do people owe one another,
 and what counts as good in a relationship?
 
-**Contribution.** The selected legal, ritual, religious, and philosophical
-sources—from the Code of Hammurabi and the Chinese *Yili* to the Quran,
-medieval canon law, and Aristotle’s *philia* (friendship and mutual
-affection)—make obligations, social context, and consequences for other people
-visible.
+**Contribution.** The selected legal, ritual, religious, and philosophical sources highlight obligations, social context, and consequences for other people. Examples include the Code of Hammurabi, the Chinese *Yili*, the Quran, medieval canon law, and Aristotle’s *philia* (friendship and mutual affection).
 
 **Boundary.** These sources do not provide a psychological forecast for a pair
 and do not represent every tradition. A formally recognized union may still be
@@ -179,22 +175,14 @@ another culture or era. Galton’s eugenic program joined measurement to racial,
 class prejudice, prejudice against people with disabilities, state exclusion,
 and reproductive coercion. For BWB, it is an anti-model.
 
-For the pair in the example, the first three lines offer norms, type-based
-descriptions, and measurable indicators. But their relocation decision unfolds
-not in a questionnaire but through interaction. That is where the next line
-turns.
+Back to the move. So far we have ways to describe the couple’s obligations and types and choose what to measure. But how will they reach a decision when the job has a firm start date and the visa is still uncertain? A questionnaire can only take us so far. The next line of research looks at how people act together.
 
 <!-- section:historical-line-interaction -->
 ### 4. From the individual to interaction—from the 1950s to the present
 
 **Question.** What happens between people, and can it change?
 
-**Contribution.** The interpersonal circumplex—a map of interaction organized
-around influence and closeness—attachment theory, interdependence theory,
-family systems, long-term observation of couples, and therapy shifted some
-attention toward mutual influence, stress, roles, time, and repair. Some
-research examines not only how people are selected but also how processes
-change.
+**Contribution.** The interpersonal circumplex maps interaction along two dimensions, influence and closeness. It helped shift some attention toward mutual influence, stress, roles, time, and repair. Attachment theory, interdependence theory, family systems, long-term observation of couples, and therapy also contributed to this shift. Some research examines both how people are selected and how processes change.
 
 **Boundary.** Some early studies relied on narrow samples or measured only
 initial attraction. An average intervention effect does not show which
@@ -226,14 +214,9 @@ still tells us nothing about long-term relationships.
 **Question.** Can a large set of features or the language of an interaction
 produce an individualized prediction?
 
-**Contribution.** In 2017 speed-dating studies, more than one hundred features
-measured before the meeting did not reliably predict which specific person
-someone would be especially attracted to after participants’ general
-tendencies were taken into account. In a 2020 analysis of 43 datasets, some
-assessments of existing romantic relationships were informative about their
-current, self-reported quality; change over time was harder to predict. A 2026
-study found modest additional information in language from a conversation that
-had already taken place.
+**Contribution.** In 2017 speed-dating studies, researchers measured more than one hundred features before people met. Once the researchers accounted for participants’ general tendencies, the features did not reliably predict who would feel especially attracted to whom.
+
+What can we learn about people who are already together? A 2020 analysis of 43 datasets found that some assessments helped describe how participants rated the current quality of their romantic relationships. Predicting change was harder. A 2026 study found a modest amount of additional information by examining the language people used in a conversation that had already taken place.
 
 **Boundary.** These findings do not establish automatic matching before a
 meeting, a causal mechanism, or durable benefits for well-being and safety.
@@ -281,11 +264,7 @@ self-description, and long-term relationships require separate evidence.
 <!-- section:hypotheses -->
 ## Interpretations and research hypotheses
 
-One interpretation of the history is that progress did not lead toward a
-universal key, but toward **separating the questions**: introduction from
-relationship maintenance, individual characteristics from the interaction of
-a particular pair, current state from change, and description from ethical
-acceptability.
+One way to read this history is that progress meant **separating the questions**, with no movement toward a universal key. Introducing people and maintaining a relationship are different tasks. We can distinguish individual characteristics from how a particular pair interacts, current state from change, and description from ethical acceptability.
 
 A second hypothesis is that observing people during a concrete task,
 disagreement, strain, and repair may add useful information to a static
@@ -337,12 +316,9 @@ disability, or ancestry to rank human worth and rights.
 <!-- section:harm-classifications-and-platforms -->
 ### Harms of classifications and platforms
 
-BWB also rejects the idea that a type is a person’s unchanging essence and
-therefore determines ability, destiny, virtue, or eligibility for love, work,
-participation in church, care, and citizenship. It is unacceptable to hide fear or violence
-inside an aggregate score, collect data opaquely or derive sensitive
-conclusions from indirect data, manipulate rankings, or automatically exclude
-people without a legitimate, proportionate, and contestable justification.
+BWB also rejects the idea that a type is a person’s unchanging essence. A type does not determine someone’s abilities, destiny or virtue. It cannot decide who is entitled to love, work, participation in church, care or citizenship.
+
+It is unacceptable to hide fear or violence inside an aggregate score, collect data opaquely or derive sensitive conclusions from indirect data. Manipulating rankings is also unacceptable. People must never be excluded automatically without a legitimate, proportionate, and contestable justification.
 
 Consent and safety are required conditions. Strengths in other areas cannot
 compensate for their absence.
@@ -378,10 +354,7 @@ In the relocation example, this looks like the following:
    exist? This is a normative frame, not a typology or a scale of human worth.
 2. **Strategic level / Temporistics:** What future does each person want, what
    counts as timely, and how do they connect the past, present, and possible
-   future? In technical terms, BWB links this level to proposed processes of
-   abduction—seeking the best explanation, induction—generalizing from
-   observations, and deduction—deriving consequences from accepted premises—in
-   temporal and existential experience.
+   future? BWB links this level to three proposed processes in temporal and existential experience. Abduction means seeking the best explanation. Induction means generalizing from observations. Deduction means deriving consequences from accepted premises.
 3. **Operational level / Psychosophy:** How should paperwork, income,
    decisions, burdens, and care be distributed? Here BWB investigates proposed
    processes of analysis, synthesis, and action organization.

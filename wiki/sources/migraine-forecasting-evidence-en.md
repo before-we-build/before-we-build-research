@@ -55,7 +55,7 @@ The report included no case count, verified diagnoses, comparison cases, forecas
 
 Radut's preserved Captain description attributes sensitivity to changes, goal setting, routes toward goals, and attention to progress to first Future. It also allows imagined or unrealistic goals. “Forecaster” is the user's descriptor, not an established alias in this source. 1F specifies one aspect-position combination, not a full type.
 
-Sedley proposes a predictive-processing account of migraine. Interoception studies concern perception and evaluation of bodily signals; diary studies concern anticipation of one's own headache. These authors did not validate a Temporistics position or superior prediction of external events.
+Sedley proposes an explanation of migraine based on predictive processing. Here a prediction is an expectation about an incoming sensory signal. Interoception studies ask how people sense and judge signals from inside their bodies. Diary studies ask whether people can anticipate their own headaches. None of these studies establishes a position in Temporistics or shows that people with migraine predict external events more accurately.
 
 <!-- section:source-evidence -->
 ## Evidence supplied
@@ -74,13 +74,13 @@ Sedley proposes a predictive-processing account of migraine. Interoception studi
 
 The studies differ in whom they recruited, how they selected participants, what tasks they used, and which phase of the attack they studied.
 
-Koreki found a gap between questionnaire answers and task performance. This gap does not directly measure a neural prediction-error signal. The subgroup results lost statistical significance after correction for false discoveries. Jones found an overall difference in confidence across groups, but no pairwise comparison remained significant after correction.
+Koreki found a gap between questionnaire answers and task performance. This gap does not directly measure a neural prediction-error signal. The subgroup results lost statistical significance after correction for false discoveries. Jones found an overall difference in confidence across groups, but no pairwise comparison remained significant after correction. When researchers run many comparisons, chance alone can make some differences look convincing. The corrections account for this risk.
 
 These results establish neither a universal deficit nor a universal advantage in sensing bodily signals. They also leave the causal mechanism open.
 
 Other possible explanations include age, sex, sleep, stress, anxiety, medication, attack burden, occupation, forecasting practice, symptom awareness, retrospective reinterpretation, and selection of memorable examples. Assessors who know a person's migraine status when assigning 1F could create the very association under study.
 
-To interpret warnings, check the denominator. Of all warnings, how many correctly predicted a headache? Of all attacks, how many came with a warning? These proportions answer different questions.
+Start with all recorded warnings. What proportion of these warnings were followed by a headache? This is the positive predictive value. Now start with all attacks. What fraction had a warning recorded beforehand? This is sensitivity. Warnings can be right most of the time even if many attacks come without a recorded warning.
 
 <!-- section:bwb-accepts -->
 ## What BWB accepts

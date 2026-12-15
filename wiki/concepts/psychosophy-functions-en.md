@@ -25,12 +25,12 @@ caveat_ids: [not-competence, context-required]
 
 How do people decide where to focus their attention as they act? Before We Build uses Psychosophy functions to explore **how people distribute attention and make the most of limited cognitive resources**. These functions do not rank abilities or describe fixed personality traits.
 
-Each type orders four aspects (Volition, Logic, Emotion and Physics). In this model some processes take priority in action while others recede.
+Each type arranges four aspects (Volition, Logic, Emotion and Physics) in a particular order. The aspect tells us which part of the task we are considering. Its position suggests which processes might take priority and which might recede as the person acts.
 
 <!-- section:two-modes-in-each-aspect -->
 ## Synthesis and Analysis in Each Aspect
 
-The model distinguishes two ways of working with each aspect. In **synthesis**, a person takes in the whole and settles on a result with a sense of certainty. In **analysis**, they examine the conditions, weigh details and explore how to proceed.
+In each aspect the model distinguishes two ways of working. In **synthesis**, a person takes in the whole and feels sure of the result. In **analysis**, they examine conditions, weigh details and explore how to proceed. In Logic, for instance, the difference is between reaching a conclusion and checking the reasoning behind it.
 
 | Aspect | Synthesis Mode (Whole / Result / Closure) | Analysis Mode (Details / Process / Negotiation) |
 |---|---|---|
@@ -66,12 +66,12 @@ When two people work together, how might the way each of them acts help or hinde
 
 How do the four positions manifest in everyday practice? Consider a team organizing a community charity event or renovating a youth center:
 
-- **1st Position (Monolithic Synthesis):** A person with 1st Volition quickly resolves the vector: "We host it here, the date is fixed, we book this venue." They do not lose time in endless hesitation, providing the team with a clear operational anchor.
+- **1st Position (Monolithic Synthesis):** A person with 1st Volition quickly decides what to do. They tell the team, "We host it here, the date is fixed, we book this venue." The team gets a clear starting point without a long delay.
 - **2nd Position (Dialogic Balance):** A partner with 2nd Logic sits down with a notepad. They willingly examine counterarguments, calculate several budget options, and patiently work through complex items. They enjoy the analytical process itself without imposing dogma.
 - **3rd Position (Anxious Micro-analysis):** A participant with 3rd Physics is genuinely worried about the physical details: "What if the seating is uncomfortable? Are there enough power outlets? Have the food supplies been inspected?". Their micro-analysis fixates on potential risks, making it difficult to reach self-directed closure. They need their concerns validated and examined collaboratively rather than dismissed.
 - **4th Position (Receptive Synthesis):** A partner with 4th Emotion is comfortable with the mood others set. They join in warmly when people are cheerful and work steadily when things are quiet. Leaving others to set the tone saves them mental effort.
 
-How might this division of work help? In this example, the participants with 2nd Logic and 2nd Physics help turn the concerns associated with the 3rd position into a checklist. They check the physical details together on site. That gives the team reliable answers and helps everyone work together without burning out.
+How do those concerns become a checklist? Suppose a colleague with 2nd Physics joins the participant with 2nd Logic. Together they list the concerns of the participant in the 3rd position and decide what they can check on site. They visit the hall and work through the list. This can give the team reliable answers and help everyone work together without burning out.
 
 <!-- section:creationist-complementarity -->
 ## Creationist Design of Mutual Interdependence

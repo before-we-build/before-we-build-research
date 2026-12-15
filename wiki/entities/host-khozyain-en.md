@@ -27,7 +27,11 @@ In Temporistics, **1N** puts **Present** in position 1. This combination express
 
 **Host** is the traditional working name for **1N / Present**. It helps you remember this combination. It does not identify an observable category of people.
 
-The model suggests that a person may independently set the frame for organizing experience in this area.
+The hypothesis is that someone may decide for themselves what matters here and how to interpret it.
+
+Imagine neighbors planning a gathering in their courtyard. One organizer decides for themselves which current conditions in the courtyard matter most for the gathering.
+
+If someone specifically asked the organizer to do this, the request itself might explain the behavior. Check what happens when nobody asks.
 
 <!-- section:reading -->
 ## How to read it

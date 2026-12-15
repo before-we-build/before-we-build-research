@@ -49,7 +49,7 @@ If a result shows a single best match plus alternatives, read it as a ranked hyp
 - **Top-3** = the three most plausible candidates worth reviewing together.
 - Nearby candidates often mean the profile is not sharply separated yet.
 
-In practice, compare the Top-3 pages and ask which description best explains repeated patterns over time, not just mood or recent stress.
+Compare the Top-3 pages against what you keep doing over time. Suppose a description fits how carefully you planned a move during a stressful week. Do you plan as carefully when things are calm? If the description fits only that week, your mood or recent stress may tell you more than the ranking does.
 
 <!-- section:clarity-labels -->
 ## Clarity Labels

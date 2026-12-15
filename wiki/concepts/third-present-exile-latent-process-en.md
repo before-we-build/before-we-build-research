@@ -76,7 +76,7 @@ This is not abstract confidence in the future or identity. It is confidence of b
 - My actions matter now.
 - I can interact with this environment.
 
-When 3rd Present is wounded, that fruit is lost. The person may feel present physically, but not existentially included.
+In the article’s account, when 3rd Present is wounded, that confidence is lost. Imagine sitting in a team meeting, following the discussion and still feeling like an outsider. You may be physically there without feeling that you have a part in what is happening. The feeling alone cannot tell you why.
 
 <!-- section:the-serpent-s-lie -->
 ## The Serpent's Lie

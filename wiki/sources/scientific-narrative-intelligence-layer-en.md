@@ -44,9 +44,9 @@ SNIL scores the text on a scale of 0–100 (Scientific Popularization Score). If
 ## What data or evidence is provided
 
 The sources describe what happened when a text on latent processes ([[latent-process-en]]) went through every stage of SNIL.
-1. Reader focus-group simulation recorded an initial completion forecast of 79.8% (~80%) and pinpointed critical retention drop-off hazard triggers.
-2. Independent OpenAI Codex CLI review via `codex exec -s read-only` uncovered subtle certainty inflation in factor analysis interpretation (covariance models shared variance but does not prove a material entity) and misalignment with the 5 BWB inference levels.
-3. Following Director arbitration and targeted patches, the final score reached 95.2 / 100, and projected completion rose to 88–92%.
+1. The simulated focus group predicted that 79.8% (~80%) of readers would finish the text. It also flagged passages where readers seemed most likely to stop.
+2. An independent OpenAI Codex CLI review via `codex exec -s read-only` found that the text overstated what factor analysis can show. A model can use covariance to describe how measurements vary together. This alone cannot prove that a physical mechanism exists behind the pattern. The review also found a mismatch with BWB’s 5 levels of inference.
+3. After the Director settled the disputed points and the team revised those passages, the final score reached 95.2 / 100. The predicted share of readers who would finish rose to 88–92%.
 
 <!-- section:source-limitations -->
 ## Limitations
@@ -58,12 +58,12 @@ To run SNIL, the agents must share the relevant context and have access to an in
 <!-- section:bwb-accepts -->
 ## What BWB accepts
 
-BWB adopts the SNIL methodology as a project standard for creating public-facing popular science expositions of its theoretical constructs. Accepted components include: the 5-step explanation engine (intuition $\to$ example $\to$ model $\to$ term $\to$ boundaries), mandatory demarcation of analogy failure boundaries, and the five-level ladder of epistemic inference.
+BWB uses SNIL as its standard for explaining its theories to the public. The 5 steps follow this order (intuition $\to$ example $\to$ model $\to$ term $\to$ boundaries). Writers must say where each analogy breaks down and use BWB’s five levels of inference to distinguish what the evidence shows from what the writer proposes.
 
 <!-- section:bwb-contested -->
 ## What remains contested or open
 
-Open questions include the scalability of the multi-agent pipeline to full-length books and interactive courses, as well as the empirical calibration of simulated hazard rates against real web analytics (scroll heatmaps and completion metrics).
+Can the agents work together on a whole book or an interactive course? To find out how well the simulation predicts where readers stop, we would also need to compare its estimates with actual scrolling patterns and completion rates.
 
 <!-- section:bwb-rejected-or-historical -->
 ## What is rejected or historical

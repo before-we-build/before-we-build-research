@@ -38,7 +38,7 @@ caveat_ids: []
 <!-- section:what-the-source-explicitly-claims -->
 ## What the Source Explicitly Claims
 
-In the abstract, Bukalov asks whether research on brain structures involved in self-awareness could guide a search for physical correlates of the Socionics information model.
+In the abstract, Bukalov asks whether research on brain structures involved in self-awareness could guide a search for physical correlates of the Socionics information model. A physical correlate here would be a measurable feature of the brain that consistently goes with a function described by the model. Whether any such link exists remains open.
 
 He suggests that **8(16) specialized neural structures** might correspond to Jung’s psychic functions or to Aušra Augustinavičiūtė’s functions of information metabolism. He proposes that neurophysiological methods might one day detect these structures.
 
@@ -59,7 +59,7 @@ Before We Build treats this as **one Socionics school’s hypothesis about a pos
 
 Neuroscientists generally study cognition as activity distributed across networks. They cannot simply assign each typological function to one brain area.
 
-Possible points of comparison include attention, executive control, salience, prediction, processing information about oneself and social cognition. For each comparison, researchers would need to specify what they would observe or measure.
+Possible points of comparison include attention, executive control, salience, prediction, processing information about oneself and social cognition. For each comparison, researchers would need to specify what they would observe or measure. Suppose people differ on a task that requires attention. How would we tell whether the difference reflects the function described in the model or simply how tired they were?
 
 **A cautious summary**
 
@@ -79,7 +79,7 @@ Bukalov proposes possible neurocognitive or neurophysiological correlates of inf
 
 Other pages may describe Bukalov’s hypothesis as part of the IIS school’s research program. The paper documents the history of attempts to give Socionics a natural-science basis.
 
-It does not justify claiming that neuroscience has proved the functions of information metabolism, identified eight or sixteen Socionic structures, validated Model A biologically or made it possible to type people from brain activity.
+The paper gives no grounds to claim that neuroscientists have proved the existence of information metabolism functions or identified eight or sixteen Socionic structures. Nor does it show that neuroscience has validated Model A biologically or made it possible to type people from brain activity.
 
 <!-- section:related-wiki-pages -->
 ## Related Wiki Pages

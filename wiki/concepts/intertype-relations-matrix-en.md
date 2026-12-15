@@ -23,6 +23,8 @@ caveat_ids: []
 
 Use this matrix to look up what Socionics calls a relation between two types. Within the theory, each label describes how the two might exchange information at the tactical level. The matrix **does not provide empirically calibrated compatibility scores** or guarantee a relationship outcome.
 
+Take the **Identity** row. Suppose two people read a rental listing and immediately agree on what they like about the apartment. Could they both overlook the same detail, such as an extra charge for heating? That would illustrate a shared blind spot. The coincidence alone tells us nothing about their types.
+
 <!-- section:quick-reference-relation-classes-not-scores -->
 ## Quick Reference — Relation Classes, Not Scores
 

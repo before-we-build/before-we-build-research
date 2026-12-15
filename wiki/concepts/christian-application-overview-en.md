@@ -49,7 +49,7 @@ When two people consider moving, the application helps them ask these questions.
 <!-- section:observations -->
 ## What can be observed
 
-The map can record stated beliefs, cited texts, advice received, decisions, conduct, repair, areas of agreement, unresolved questions, and whether each person can participate freely.
+A conversation map is a record of what each person says, what they agree on and which questions remain open. It can include the beliefs they describe, passages they cite and advice they receive. It can also show what they decided, what they did, how they tried to repair harm and whether each person could participate freely.
 
 <!-- section:hypotheses -->
 ## What remains a hypothesis
@@ -64,7 +64,7 @@ A disagreement attributed to type may instead concern doctrine, conscience, sin,
 <!-- section:non-inferences -->
 ## What must not be inferred
 
-No profile establishes faith, salvation, sanctification, calling, permission to marry, guilt, innocence, abuse, or God's hidden will. AI may summarize, organize, and propose questions; it may not simulate or predict a person.
+No profile establishes faith, salvation, sanctification, calling, permission to marry, guilt, innocence, abuse or God’s hidden will. AI may summarise and organise the discussion and suggest questions. It must never simulate a person or predict how they will behave.
 
 <!-- section:conversation-questions -->
 ## Questions for conversation

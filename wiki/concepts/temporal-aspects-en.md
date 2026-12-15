@@ -23,6 +23,8 @@ caveat_ids: []
 
 Temporistics distinguishes four ways of relating to time. It calls them the aspects of Past, Present, Future and Eternity.
 
+Imagine changing jobs. What led you to leave? What resources do you have now? How might the new job work out? What makes this change meaningful in the long run? These questions illustrate the four aspects in order. Asking any one of them tells us little about a lasting pattern.
+
 <!-- section:the-four-aspects -->
 ## The Four Aspects
 
@@ -49,7 +51,7 @@ Looking back to ask what caused an event is retrospective causal analysis (Past)
 <!-- section:academic-foundations -->
 ## Academic Foundations and Literature
 
-The four thinking processes operationalized in Before We Build correspond to established cognitive mechanisms in cognitive science and psychology:
+Before We Build describes the four thinking processes in terms of what researchers could observe. BWB relates them to established mechanisms studied in cognitive science and psychology. Evidence for those mechanisms alone cannot confirm the proposed arrangement of aspects.
 
 - **Past ($P$) — Causal Reasoning and Counterfactual Simulation:**
   - *Pearl, J. (2009).* *Causality: Models, Reasoning, and Inference* (2nd ed.). Cambridge University Press. [DOI: 10.1017/CBO9780511803161](https://doi.org/10.1017/CBO9780511803161)
@@ -67,7 +69,7 @@ The four thinking processes operationalized in Before We Build correspond to est
 - **Trait Time Perspective:**
   - *Zimbardo, P. G., & Boyd, J. N. (1999).* Putting time in perspective: A valid, reliable individual-differences metric. *Journal of Personality and Social Psychology*, 77(6), 1271–1288. [DOI: 10.1037/0022-3514.77.6.1271](https://doi.org/10.1037/0022-3514.77.6.1271)
 
-It is critical to distinguish cognitive domains of temporal aspects ($P, N, F, E$) from dispositional temperament traits. Motivational exploratory drive (*Novelty Seeking* in Cloninger's TCI, *BAS* in Gray's RST) or error sensitivity (*Harm Avoidance* / *BIS*) map in BWB to *positional modes of resource allocation* (positions 1 and 3), rather than being monopolized by any single temporal aspect (see [[temporistics-cognitive-resource-routing-creation-model-en]]).
+It is critical to distinguish cognitive domains of temporal aspects ($P, N, F, E$) from dispositional temperament traits. Consider motivational exploratory drive (*Novelty Seeking* in Cloninger's TCI, *BAS* in Gray's RST) or error sensitivity (*Harm Avoidance* / *BIS*). BWB links these traits to *positional modes of resource allocation* (positions 1 and 3). In this model, neither trait belongs exclusively to a single temporal aspect (see [[temporistics-cognitive-resource-routing-creation-model-en]]).
 
 See [[neural-correlates-analysis-synthesis-2026-en]] for the complete neuroimaging and cognitive evidence ledger.
 

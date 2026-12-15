@@ -25,6 +25,8 @@ caveat_ids: []
 <!-- section:evidence-tiers -->
 ## Evidence Tiers
 
+Start with the claim you want to check. A review can tell you how a theory describes teamwork. To find out whether teams actually work better, look at what the study measured. Suppose a team gets a higher *predicted* score after a change in membership. We would still need to observe how the new team works before concluding that performance improved.
+
 | Tier | What belongs here | How to use it |
 |------|-------------------|---------------|
 | **Peer-reviewed academic** | Journal articles and formal reviews | Strongest external support available in this topic area |
@@ -87,7 +89,7 @@ Cognitive Systems Research, 47, 1-11.
 | **Evidence Tier** | Preprint / exploratory |
 
 **Contribution:**
-- Argues that some Jungian-style typological distinctions can be modeled within trait space
+- Argues that some distinctions between Jungian types can be described by combinations of trait scores. A trait score expresses how much of a characteristic someone shows.
 - Relevant to trait-versus-type integration debates
 - Useful as exploratory methodology, not as settled validation of MBTI or Socionics
 
@@ -176,7 +178,7 @@ Common methodological concerns across Socionics research:
 1. Lack of a standardized, high-reliability typing procedure
 2. Limited independent replication
 3. Heavy dependence on internal community literature
-4. Weak mainstream acceptance in differential and personality psychology
+4. Socionics has gained little acceptance among researchers who study personality and individual differences.
 
 This means that publication existence alone should not be confused with strong scientific validation.
 
@@ -259,12 +261,12 @@ The roster can be incomplete, names and affiliations change, and a contribution 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
 
-BWB accepts the roster as attribution and a route to primary sources or relevant expertise.
+BWB uses this list to check who did what and to find original publications or specialists in the field.
 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open
 
-The quality, relevance, independence, and current status of each contribution remain open to document-level review.
+Each publication still needs a separate check. How sound is the work? Does it address our question? Was it independent? Do its conclusions still hold?
 
 <!-- section:bwb-rejected-or-historical -->
 ### Rejected or Historical-Only

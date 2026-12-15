@@ -27,7 +27,7 @@ caveat_ids: [not-neural-module, not-ability, source-axis-conflict]
 
 In Socionics, Model A assigns an information element, also called an information aspect, to each position. BWB tentatively interprets each aspect through two questions. **Which distinctions does a partial model preserve?** **How does it organize them?** An aspect cannot tell us whether someone is good, bad, moral, intelligent, emotional or practical.
 
-In Before We Build, information elements are treated as heuristic categories of tactical information modeling. They are not scientifically established modules of the mind.
+A partial model leaves some details of a situation out. BWB uses information elements as a guide to studying how people construct these models in the moment, a process BWB calls tactical information modeling. Researchers have yet to establish that such elements correspond to distinct modules of the mind.
 
 <!-- section:four-information-signs -->
 ## Four Information Signs
@@ -62,7 +62,14 @@ The wiki's raw source currently uses BS/CS/BI/CI/BL/CL/BE/CE naming. Many Socion
 <!-- section:source-axis-audit -->
 ## Source-axis audit
 
-Founder-text auditing yields an attributed object/field × static/dynamic × internal/external scaffold. The resulting coordinates are Ne internal-object-static, Se external-object-static, Fe internal-object-dynamic, Te external-object-dynamic, Ni internal-field-dynamic, Si external-field-dynamic, Fi internal-field-static, and Ti external-field-static. `raw/socionics/information-aspects.md` differs for Si, Ne, Fi, and Fe; it remains archived rather than silently corrected. See [[augustinaviciute-information-metabolism-foundations-en]].
+In the founder’s texts, the project identifies three distinctions. Do we mean an object or a field? Are we describing a state or a change (static or dynamic)? Is the feature internal or external?
+
+- **Object, static.** Ne is internal. Se is external.
+- **Object, dynamic.** Fe is internal. Te is external.
+- **Field, dynamic.** Ni is internal. Si is external.
+- **Field, static.** Fi is internal. Ti is external.
+
+The archived file `raw/socionics/information-aspects.md` gives different coordinates for Si, Ne, Fi and Fe. We have preserved the file as it was. See [[augustinaviciute-information-metabolism-foundations-en]].
 
 <!-- section:bwb-operation-map -->
 ## BWB operation map
@@ -78,7 +85,7 @@ Founder-text auditing yields an attributed object/field × static/dynamic × int
 | Ti | preserve structural relations, classifications, constraints, and invariants |
 | Fi | preserve subjective significance, attraction, need, distance, and acceptability |
 
-These operations are research hypotheses, not translations of a single source passage. See [[socionics-reality-modeling-en]].
+Notice the difference between Te and Ti. Linking a method to the result it produced differs from working out which rule holds across cases. Both operations could concern the same topic. These operations are research hypotheses, not translations of a single source passage. See [[socionics-reality-modeling-en]].
 
 <!-- section:property-dimensions -->
 ## Property Dimensions

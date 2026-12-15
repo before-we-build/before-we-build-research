@@ -62,7 +62,7 @@ Their proposed correspondence is a research hypothesis, not an established brain
 <!-- section:shared-example -->
 ## Shared example
 
-For the move, one partner shares a spreadsheet of costs while the other needs a narrative of neighbourhood life and hidden risks. The task is to build a shared decision model, not to declare one information form superior.
+For the move, one partner shares a spreadsheet of costs while the other needs a narrative of neighbourhood life and hidden risks. The task is to build a shared decision model, not to declare one information form superior. Suppose they learn that the last bus leaves before the evening shift ends. Can each explain how that changes the trip home and the budget? An updated travel cost in the spreadsheet is something they can both check. It tells them little on its own about either person’s type.
 
 <!-- section:observations -->
 ## What can be observed

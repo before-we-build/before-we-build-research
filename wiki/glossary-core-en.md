@@ -52,13 +52,13 @@ An **application** adapts the framework to a specific domain and worldview. It i
 <!-- section:observations -->
 ## Evidence terms
 
-**Observation** — a recorded statement, event, behaviour, measurement, or outcome with provenance.
+An **observation** is a record of something someone said or did, an event, a measurement or an outcome. Include the source. Suppose the messages about a move show that someone asked twice about housing costs.
 
-**Indicator** — an observable feature defined as possible evidence about a construct.
+An **indicator** is an observable sign chosen in advance as possible evidence about a concept under study. For example, researchers might decide to record questions about costs as a possible sign of attention to the budget.
 
-**Interpretation** — a proposed meaning assigned to observations.
+An **interpretation** proposes what an observation might mean. Perhaps the person is worried about costs. They might also have missed the first reply.
 
-**Evidence** — information relevant to supporting, challenging, or distinguishing a claim; relevance does not guarantee quality.
+**Evidence** can support a claim, challenge it or help distinguish between explanations. Even when a piece of information is relevant, its quality still needs checking.
 
 <!-- section:hypotheses -->
 ## Model terms
@@ -69,9 +69,9 @@ An **application** adapts the framework to a specific domain and worldview. It i
 
 A **type pattern** is a brief, revisable account of how a specific process might recur. It is part of the model. We cannot observe it directly, use it to describe a whole personality or sort people into categories.
 
-**Latent construct** — a proposed variable inferred from indicators.
+A **latent construct** is a proposed variable we infer from indicators. We can read the questions about costs in the messages. We can only estimate indirectly how much attention the person pays to the budget.
 
-**Latent process** — a proposed unobserved process that may explain a recurring pattern; not an established causal mechanism.
+A **latent process** is something we propose might be happening out of view to explain a recurring pattern. Whether it actually causes the pattern is a separate question that needs testing.
 
 **Natural-predisposition hypothesis** — the further, unvalidated proposal that a type pattern partly reflects a natural predisposition. It does not establish biological innateness, fixity, or independence from learning, role, culture, state, stress, and context.
 

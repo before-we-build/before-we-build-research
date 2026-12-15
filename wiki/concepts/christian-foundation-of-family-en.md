@@ -68,12 +68,12 @@ Socionics, Psychosophy and Temporistics propose different models of processes we
 
 They cannot reveal anyone’s heart, moral character, salvation or calling. Nor can they establish safety or identify God’s choice of a spouse.
 
-**Biblical grounding:** Matthew 7:16–20 directs attention to fruit; 1 Samuel 16:7 warns against reducing a person to outward appearance; Galatians 5:22–23 names fruit of the Spirit rather than a profile.
+**Biblical grounding.** Matthew 7:16–20 directs attention to fruit. 1 Samuel 16:7 warns against reducing a person to outward appearance. Galatians 5:22–23 names the fruit of the Spirit. A profile is no substitute for that fruit.
 
 <!-- section:safety-and-counsel -->
 ## Safety, forgiveness, and counsel
 
-Forgiveness does not require concealing abuse, abandoning a safety plan, removing consequences, or restoring trust without evidence of change. Church counsel should support truth, agency, accountability, and appropriate professional or legal help; it must not become coercion or surveillance.
+Forgiveness does not require anyone to hide abuse, give up a safety plan, remove consequences or restore trust without evidence of change. Church counsel should help people tell the truth, make their own decisions, take responsibility and get professional or legal help when appropriate. It must never become coercion or surveillance.
 
 If violence, coercive control, exploitation, threats, or inability to consent is present, safety takes precedence over typological conversation. A pastor, clinician, advocate, or legal professional contributes within their competence; no one profile replaces that work.
 
@@ -97,7 +97,7 @@ James 4:13–15 and Proverbs 16:9 caution against claiming control over outcomes
 - How do we respond to truth, correction, refusal, and responsibility?
 - Can either person say no without punishment, spiritual pressure, or withdrawal of care?
 - How do we repair harm, seek counsel, and distinguish forgiveness from premature trust?
-- Which concern is a Christian normative question, which is contextual, and which is only a typological hypothesis?
+- Which part of the question concerns what Christians ought to do? Which part depends on circumstances? Where do we have only a hypothesis about type?
 
 <!-- section:next-reading -->
 ## Next reading

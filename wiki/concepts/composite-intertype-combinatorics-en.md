@@ -48,6 +48,8 @@ Picking one code from each row produces `16 × 24 × 24 = 9,216` possible triple
 
 Relationships, however, involve two people. What happens when we pair two profiles together?
 
+Imagine a table with the same list of profiles along the top and down the side. Each cell pairs a row with a column. Turning the pair around moves you to a different cell unless the profiles match. Matching profiles lie on the diagonal. If order does not matter, count off-diagonal cells in pairs and decide separately whether to keep the diagonal.
+
 <!-- section:2-pairs-of-profiles -->
 ## 2. Pairs of profiles
 

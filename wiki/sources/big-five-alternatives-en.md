@@ -30,6 +30,8 @@ The Big Five has dominated personality psychology since the 1990s. Why look beyo
 1. **What does the model cover?** Another model may identify a separate dimension, such as Honesty-Humility in HEXACO.
 2. **What can it predict?** A narrow trait can sometimes predict a specific outcome better than a broad domain can.
 
+Suppose you want to predict who will keep meeting notes in order. Conscientiousness is a broad factor that includes both orderliness and self-discipline. Would knowing someone’s level of orderliness improve a prediction based on the broad factor alone? That takes a separate test.
+
 ---
 
 <!-- section:major-alternative-models -->
@@ -287,7 +289,7 @@ The reviewed literature argues that HEXACO, 16PF, PEN, RST, and narrower trait m
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-The page cites model-defining and comparative publications and summarizes their factor structures; it contributes no new participant dataset.
+This review draws on publications that introduce and compare the models. It shows which traits each model groups together. It adds no new participant data.
 
 <!-- section:source-limitations -->
 ### Limitations

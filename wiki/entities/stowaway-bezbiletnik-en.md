@@ -27,9 +27,13 @@ In Temporistics, **3F** puts **Future** in position 3. This combination expresse
 
 **Stowaway** is the traditional working name for **3F / Future**. It helps you remember this combination. It does not identify an observable category of people.
 
-The model suggests that someone may be especially sensitive to possible errors here, checking for them and revising their approach.
+The hypothesis is that someone may be especially sensitive to possible mistakes, double-check their reasoning and change their approach.
 
-One hypothesis concerns **existential techno-skepticism**. Someone might watch risks closely, worry that the consequences of innovation could get out of control, and pay particular attention to protecting people’s ability to act for themselves (see [[temporistics-future-technology-attitudes-en]]).
+Imagine neighbors planning a gathering in their courtyard. One organizer takes particular care to check for overlooked possibilities and revises their forecast.
+
+If someone specifically asked the organizer to do this, the request itself might explain the behavior. Check what happens when nobody asks.
+
+One hypothesis concerns **existential techno-skepticism**. Someone might watch for risks and worry that the consequences of innovation could get out of control. They might pay particular attention to protecting people’s ability to act for themselves (see [[temporistics-future-technology-attitudes-en]]).
 
 <!-- section:reading -->
 ## How to read it

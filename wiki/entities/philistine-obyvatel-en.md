@@ -27,7 +27,11 @@ In Temporistics, **3E** puts **Eternity** in position 3. This combination expres
 
 **Philistine** is the traditional working name for **3E / Eternity**. It helps you remember this combination. It does not identify an observable category of people.
 
-The model suggests that someone may be especially sensitive to possible errors here, checking for them and revising their approach.
+The hypothesis is that someone may be especially sensitive to possible mistakes, double-check their reasoning and change their approach.
+
+Imagine neighbors planning a gathering in their courtyard. One organizer checks particularly carefully whether preparations have obscured the purpose of meeting and reconsiders what makes it worthwhile.
+
+If someone specifically asked the organizer to do this, the request itself might explain the behavior. Check what happens when nobody asks.
 
 <!-- section:reading -->
 ## How to read it

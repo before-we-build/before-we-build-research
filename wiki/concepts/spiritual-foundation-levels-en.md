@@ -42,7 +42,7 @@ These texts define normative questions for the Christian application. They are n
 | Typological hypothesis | a possible information, action, or temporal-experience pattern | faith, moral maturity, or God's will about marriage |
 | Observable conduct | decisions, responsibility, harm, repair, longitudinal consistency | the whole heart or final spiritual status |
 
-It is safer to speak about **observable spiritual direction and trajectory** than to assign a level or rank to a person.
+It is safer to ask what guides someone’s choices and how those choices change over time. That is what **observable spiritual direction and trajectory** mean here. If someone acknowledges harm, for example, what do they do later to rebuild trust? An answer gives us something to discuss without assigning anyone a spiritual rank.
 
 <!-- section:3-four-areas-of-inquiry -->
 ## 3. Four areas of inquiry
@@ -70,7 +70,7 @@ These descriptions are a question map, not four pair types.
 <!-- section:5-rival-explanations-and-risks -->
 ## 5. Rival explanations and risks
 
-New faith, trauma, illness, conflict with an unsafe community, cultural language, lack of mentoring, or fear may affect observations. Conversely, religious activity may coexist with control, deception, and failure to repair. Time, several sources, and attention to power are needed.
+What you see may reflect how recently someone came to faith, trauma, illness, a conflict with an unsafe community, the language of their culture, a lack of mentoring or fear. Someone can be active in religious life and still control or deceive others and fail to repair harm. Allow time, consult several sources and pay attention to who holds power.
 
 Spiritual language must not be used to force someone into a relationship, keep them in danger, prevent help-seeking, or compel submission to a partner's private interpretation.
 

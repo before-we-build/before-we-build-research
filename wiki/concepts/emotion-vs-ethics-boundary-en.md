@@ -18,7 +18,7 @@ caveat_ids: []
 
 # Emotion vs Ethics Boundary
 
-**Emotion in Psychosophy** and **Ethics in Socionics** can both come up when we discuss feelings, reactions, expression, or the atmosphere between people. The distinction lies in what we are trying to explain. Each model proposes a different latent process.
+Imagine you made your friends laugh. How did you choose the tone of your joke when you felt nervous yourself? How did you tell from their reactions that the tension had eased? **Emotion in Psychosophy** helps frame the first question and **Ethics in Socionics** the second. Both models discuss feelings, reactions, expression and the atmosphere between people. Each proposes a different latent process. Laughter alone cannot tell us how it happened.
 
 <!-- section:short-rule -->
 ## Short Rule
@@ -75,7 +75,7 @@ Position changes the process:
 | 3E | anxiously analyzes expression and may doubt emotional adequacy |
 | 4E | prefers a ready emotional frame and low emotional self-management burden |
 
-So **1E** does not mean "good at reading Fe information" in Socionics. It means the person tends to treat emotional expression and atmosphere as a primary operational material and can assemble an emotional frame themselves.
+In Psychosophy, **1E** means someone tends to rely first on emotional expression and atmosphere when deciding how to act. They can set the emotional tone themselves. This does not mean they are "good at reading Fe information" in Socionics.
 
 More source-aligned shorthand:
 
@@ -161,7 +161,7 @@ There is no contradiction if the systems are separated correctly:
 Practical translation:
 
 - The person may speak emotionally and set tone when it comes from their own frame.
-- The same person may become overloaded when a group demands constant emotional performance, atmosphere management, or mood-reading on command.
+- That same person may feel overwhelmed if the group expects them to keep showing emotion, manage the atmosphere or read the room on demand.
 
 <!-- section:common-mistakes -->
 ## Common Mistakes

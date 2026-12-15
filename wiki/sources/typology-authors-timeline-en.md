@@ -25,6 +25,8 @@ caveat_ids: []
 <!-- section:chronological-overview -->
 ## Chronological Overview
 
+Myers and Briggs drew on Jung when they developed the MBTI. Augustinavičiūtė also drew on Jung when she developed Socionics. A shared influence explains why the systems use some of the same words. To tell whether those words mean the same thing, compare the authors’ definitions. Dates alone cannot settle the question.
+
 ```
 1921       Jung — Psychological Types
 1940s      Myers & Briggs — MBTI (drawing on Jung)
@@ -299,12 +301,12 @@ Dates, translations, editions, priority claims, and school lineage can be incomp
 <!-- section:bwb-accepts -->
 ### What BWB Accepts
 
-BWB accepts the timeline as provenance and historical orientation.
+BWB uses the timeline to trace ideas to their sources and place them in their historical context.
 
 <!-- section:bwb-contested -->
 ### What Remains Contested or Open
 
-Exact influence, priority, authorship, and the interpretation of particular transitions remain open where primary sources are unavailable.
+When primary sources are missing, it can be hard to tell who first proposed an idea, who influenced whom and how later authors changed it.
 
 <!-- section:bwb-rejected-or-historical -->
 ### Rejected or Historical-Only

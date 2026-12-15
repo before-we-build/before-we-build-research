@@ -1,5 +1,5 @@
 ---
-title: Автор
+title: Temporistics archetype 1P — Author (Автор)
 type: entity
 tags: [temporistics, past, 1st-position, author]
 created: 2026-04-15
@@ -15,7 +15,7 @@ claim_status: [source-attribution, research-hypothesis]
 claims: []
 caveat_ids: []
 ---
-# Автор (1 Прошлое)
+# Temporistics archetype 1P — Author (Автор)
 
 English · [[avtor-author-ru|Русский]] · [[avtor-author-uk|Українська]]
 
@@ -27,7 +27,11 @@ In Temporistics, **1P** puts **Past** in position 1. This combination expresses 
 
 **Author** is the traditional working name for **1P / Past**. It helps you remember this combination. It does not identify an observable category of people.
 
-The model suggests that a person may independently set the frame for organizing experience in this area.
+The hypothesis is that someone may decide for themselves what matters here and how to interpret it.
+
+Imagine neighbors planning a gathering in their courtyard. One organizer decides for themselves which lesson from the last gathering matters this time.
+
+If someone specifically asked the organizer to do this, the request itself might explain the behavior. Check what happens when nobody asks.
 
 <!-- section:reading -->
 ## How to read it

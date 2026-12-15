@@ -27,7 +27,11 @@ In Temporistics, **2N** puts **Present** in position 2. This combination express
 
 **Local** is the traditional working name for **2N / Present**. It helps you remember this combination. It does not identify an observable category of people.
 
-The model suggests that people may develop a shared approach through discussion and adjust it as circumstances change.
+The hypothesis is that someone may develop a view with others and revise it as circumstances change.
+
+Imagine neighbors planning a gathering in their courtyard. One organizer talks through what is available in the courtyard now and adjusts that assessment with the neighbors.
+
+If someone specifically asked the organizer to do this, the request itself might explain the behavior. Check what happens when nobody asks.
 
 <!-- section:reading -->
 ## How to read it

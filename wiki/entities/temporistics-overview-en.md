@@ -30,6 +30,8 @@ page_role: entity
 <!-- claim:temporistics-strategic-model -->
 How do people connect their past, their present situation and the direction they want to take? What gives that direction meaning? Before We Build (BWB) uses Temporistics to explore these questions through a working hypothesis about **how people frame time and meaning at the strategic level**.
 
+Imagine neighbors planning another courtyard gathering. What worked last time? What is the courtyard like now? How might the next gathering go? And what makes it worth meeting at all? Temporistics calls this last question Eternity. It asks what might still matter even if the plans change.
+
 The tradition is attributed to Alexander Latyshev and Nika Sherman. It draws on ideas about time and existence and on the four positions of Psychosophy. It offers no system of values, complete account of personality or prediction of relationship outcomes.
 
 How does someone use abduction, induction and deduction to organize temporal and existential experience? Each code summarizes a hypothesis about a possible predisposition to do this in a particular way. The code does not define a personality type.

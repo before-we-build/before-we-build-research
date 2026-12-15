@@ -27,7 +27,11 @@ In Temporistics, **2F** puts **Future** in position 2. This combination expresse
 
 **Steersman** is the traditional working name for **2F / Future**. It helps you remember this combination. It does not identify an observable category of people.
 
-The model suggests that people may develop a shared approach through discussion and adjust it as circumstances change.
+The hypothesis is that someone may develop a view with others and revise it as circumstances change.
+
+Imagine neighbors planning a gathering in their courtyard. One organizer discusses with the neighbors how the gathering might go and revises the possible scenarios as they talk.
+
+If someone specifically asked the organizer to do this, the request itself might explain the behavior. Check what happens when nobody asks.
 
 A proposed attitude to technology is **instrumental techno-skepticism**. Someone might see technology as a flexible tool for a particular situation, continually assess and adjust its use, and set limits on how much to rely on it (see [[temporistics-future-technology-attitudes-en]]).
 

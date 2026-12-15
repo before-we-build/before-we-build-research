@@ -38,7 +38,7 @@ Which model could answer a particular research question about compatibility? Thi
 - **Interaction models** test whether the effect of one feature depends on another.
 - **Longitudinal models** track change, feedback and the time until an event.
 
-Model choice follows the construct and decision, not convenience.
+What do you want to measure, and what decision will depend on it? Let the answers guide your choice of model, even if another model is easier to use.
 
 <!-- section:shared-example -->
 ## Shared example
@@ -49,8 +49,8 @@ A relocation study could measure factual accuracy and how evenly people share th
 ## Measurement pipeline
 
 - **Define the construct.** Specify what to measure, write indicators and check how well they cover the construct (content validity).
-- **Pilot the instrument.** Check how participants interpret it in a cognitive pilot. Estimate reliability and test factor structure and measurement invariance.
-- **Validate and calibrate.** Compare results with external criteria. Use separate data for calibration.
+- **Pilot the instrument.** Ask participants how they understood the tasks (a cognitive pilot). Estimate how consistent the results are (reliability). Check which items group together (factor structure) and whether they measure the same thing in the same way across groups (measurement invariance).
+- **Validate and calibrate.** Compare results with external criteria. Use separate data to align the model’s predictions with observed outcomes (calibration).
 - **Test and monitor.** Test on held-out and external samples. Keep checking for drift and harm.
 
 <!-- section:hypotheses -->

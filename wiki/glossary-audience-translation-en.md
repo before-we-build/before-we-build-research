@@ -31,9 +31,11 @@ Use this guide for first explanations. For precise definitions, see the [[glossa
 <!-- section:governing-rule -->
 ## Governing Rule
 
-Research terms describe a proposed architecture. Public language should describe what a person can responsibly observe, discuss, and decide next.
+Researchers need to know how the proposed model works. For a first introduction, start with what people can notice, discuss and decide for themselves.
 
-For Christian readers, lead toward Scripture, character, prayer, wisdom, church community, honest conversation, and mature counsel. For a general audience, lead toward clarity, dignity, consent, safety, evidence, responsibility, and human judgment.
+Suppose a note refers to “allocation of responsibility.” When discussing a move, ask who will call the landlord and who will check the lease. Someone might have taken on these tasks for just one week. That tells us little about who usually makes decisions.
+
+With Christian readers, start from Scripture. Discuss character, prayer, wisdom, church community, honest conversation and mature counsel. For a general audience, explain what evidence people have and how they can exercise their own judgment responsibly while protecting clarity, dignity, consent and safety.
 
 No public term may turn a typological hypothesis into an identity verdict, moral rank, safety decision, or promised relationship outcome.
 
@@ -164,7 +166,9 @@ Replace labels with questions whenever the label is not necessary:
 <!-- section:strong-non-claims -->
 ## Strong Non-Claims
 
-Before We Build does not claim to reveal a person's essence, determine morality, guarantee compatibility, diagnose a relationship, calculate a current pair score, predict another person, or replace Scripture, prayer, consent, safety practice, mature counsel, professional care, or human judgment.
+Before We Build makes no claim to reveal who someone really is, judge their morality or predict what they will do. It offers no guarantee of compatibility, relationship diagnosis or current score for a pair.
+
+It cannot replace Scripture, prayer, consent, safety practices, mature counsel, professional care or human judgment.
 
 <!-- section:related-pages -->
 ## Related Pages

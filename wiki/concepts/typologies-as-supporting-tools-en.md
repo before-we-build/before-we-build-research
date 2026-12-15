@@ -36,7 +36,9 @@ A typology cannot diagnose someone's spiritual condition, describe the whole per
 <!-- section:definition-and-scope -->
 ## Definition and scope
 
-A **type** is a model hypothesis or compact description of a proposed pattern, not an observable object or a kind of human being. A **latent process** is inferred from indicators and remains a research hypothesis, not an established causal mechanism. The application must keep both terms subordinate to direct observation, Scripture-grounded discernment, consent, safety, and accountable counsel.
+Suppose someone keeps postponing a decision. You can check when the decision was put off. What led to each delay is a separate question.
+
+A **type** briefly describes a pattern the model suggests. We cannot observe a type directly or use it to sort people into kinds. A **latent process** is what might explain a pattern. We infer it from clues, and its role as a cause remains a research hypothesis. In the Christian application, direct observation, discernment grounded in Scripture, consent, safety and accountable counsel take priority over both ideas.
 
 <!-- section:possible-use -->
 ## What typologies may help with

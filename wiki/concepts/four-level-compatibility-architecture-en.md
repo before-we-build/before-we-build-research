@@ -63,6 +63,8 @@ Observe people’s actions and the outcomes. Listen to what they say about their
 <!-- section:hypotheses -->
 ## What still needs testing
 
+Suppose both agree that they still need to help their relative. They have yet to decide who will visit and when. That is a question about sharing the work. If either person questions the commitment to help in the first place, a visiting schedule alone will not settle it.
+
 Considering possible causes of disagreement separately may help people ask more precise questions. We do not yet know whether the typologies accurately describe the proposed processes or can predict outcomes when two people interact.
 
 <!-- section:alternatives -->

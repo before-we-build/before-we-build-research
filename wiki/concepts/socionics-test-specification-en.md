@@ -34,7 +34,9 @@ English · [[socionics-test-specification-ru|Русский]] · [[socionics-tes
 <!-- section:construct-frame -->
 ## Construct frame
 
-The target is the BWB hypothesis in [[socionics-reality-modeling-en]]: an aspect pairs a class of distinctions with an operation for selecting, compressing, organizing, inferring from, and updating a partial representation of one shared world. Aspect evidence and Model A position evidence are separate constructs and must not be inferred from the same thematic preference.
+Suppose someone works out the rules of an unfamiliar system. Which details did they pick out, and how did they infer the rule? Do they use this approach regularly, or only with a prompt? The first question concerns the aspect. The second asks about its use in a Model A position. A preference for a topic alone cannot answer either question.
+
+The hypothesis under study comes from [[socionics-reality-modeling-en]]. BWB pairs a class of distinctions with an operation in each aspect. The operation describes how someone selects and condenses information, organizes it, draws inferences and revises a partial picture of the world we share. The aspect and the position are separate constructs. Each needs its own evidence.
 
 <!-- section:measurement-facets -->
 ## Four measurement facets
@@ -109,7 +111,12 @@ Never report an overall ability score, innateness score, compatibility score, ca
 <!-- section:validation -->
 ## Validation requirements
 
-Use cognitive pretesting, blinded coding, inter-rater reliability where relevant, test-retest designs, factor/model comparison, measurement invariance across EN/RU/UK and relevant groups, convergent and discriminant measures, held-out prediction, external replication, calibration, harm review, and preregistered failure thresholds.
+Preregister the thresholds for deciding that the test has failed. Review possible harms.
+
+- **Do people understand the tasks as intended?** Use cognitive pretesting.
+- **Are the results consistent?** Use blinded coding and a test–retest design. Where relevant, check agreement among independent raters (inter-rater reliability).
+- **What does the test measure?** Compare factor models and other candidate models. Use convergent and discriminant measures. Check whether the test measures the same thing in EN/RU/UK and across relevant groups (measurement invariance).
+- **Do the predictions hold up?** Check predictions on held-out data, assess calibration and seek external replication.
 
 <!-- section:caveats -->
 ## Caveats

@@ -1,5 +1,5 @@
 ---
-title: Критик
+title: Temporistics archetype 3P — Critic (Критик)
 type: entity
 tags: [temporistics, past, 3rd-position, critic]
 created: 2026-04-15
@@ -15,7 +15,7 @@ claim_status: [source-attribution, research-hypothesis]
 claims: []
 caveat_ids: []
 ---
-# Критик (3 Прошлое)
+# Temporistics archetype 3P — Critic (Критик)
 
 English · [[kritik-critic-ru|Русский]] · [[kritik-critic-uk|Українська]]
 
@@ -27,7 +27,11 @@ In Temporistics, **3P** puts **Past** in position 3. This combination expresses 
 
 **Critic** is the traditional working name for **3P / Past**. It helps you remember this combination. It does not identify an observable category of people.
 
-The model suggests that someone may be especially sensitive to possible errors here, checking for them and revising their approach.
+The hypothesis is that someone may be especially sensitive to possible mistakes, double-check their reasoning and change their approach.
+
+Imagine neighbors planning a gathering in their courtyard. One organizer takes particular care to check their memory of a past argument and revises their explanation if necessary.
+
+If someone specifically asked the organizer to do this, the request itself might explain the behavior. Check what happens when nobody asks.
 
 <!-- section:reading -->
 ## How to read it

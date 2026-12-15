@@ -20,11 +20,11 @@ caveat_ids: []
 
 In BWB, a type is a model’s hypothesis about a pattern in how people perceive and organize experience. It does not classify personalities. Perception here goes beyond the senses. It includes selection, ordering, interpretation and the way processes are organized. See [[typology-reconceptualization-en]].
 
-Socionics, Psychosophy and Temporistics may use the same word for different constructs. Before We Build models the three proposed domains of processes separately.
+Imagine a colleague presenting a plan. What information did they include? Who will carry out the plan? Where could it take the team over the years? The same *plan* raises very different questions. Likewise, Socionics, Psychosophy and Temporistics can use the same word for different concepts. Before We Build studies each proposed set of processes separately.
 
 - **Socionics / tactical level:** hypotheses about information modelling.
 - **Psychosophy / operational level:** hypotheses about analysis and synthesis in action.
-- **Temporistics / strategic level:** hypotheses about abductive, inductive, and deductive organization of temporal and existential experience (causal analysis of Past, situational reasoning of Present, scenario modeling of Future, and meaning-making of Eternity).
+- **Temporistics / strategic level:** hypotheses about abductive, inductive, and deductive organization of temporal and existential experience. These cover causal analysis of Past, situational reasoning of Present, scenario modeling of Future, and meaning-making of Eternity.
 
 These mappings are the project's working architecture, not proof that the three systems are empirically independent.
 

@@ -54,7 +54,7 @@ One disagreement about moving can involve all four levels.
 <!-- section:observations -->
 ## What can be observed
 
-Identify the sentence, decision, behaviour, and outcome before assigning a level. A whole person, relationship, or conflict is rarely located at only one level.
+Pick out the exact words, decision, action and outcome before choosing a level. In the example, the promise to provide care tells us what the two people owe their parent. Who will arrange the care is a question about dividing up the work. A single level rarely covers a whole person, relationship or conflict.
 
 <!-- section:hypotheses -->
 ## What remains a hypothesis
@@ -64,7 +64,7 @@ For now, these boundaries give us a consistent way to describe different questio
 <!-- section:alternatives -->
 ## Alternative explanations
 
-An apparent level conflict can result from missing resources, institutional rules, health, stress, unequal authority, or ambiguous language. Reclassify when new evidence changes the function of the issue.
+A disagreement that seems to belong to one level may have another explanation. Check for limited resources, institutional rules, health concerns, stress, unequal authority or ambiguous language. If new evidence shows the issue plays a different role, reconsider which level fits.
 
 <!-- section:non-inferences -->
 ## What must not be inferred

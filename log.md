@@ -1979,3 +1979,9 @@ Updated the scientific-narrative skill and architecture reference to require six
 - Edited all 648 active pages in 216 language groups with the readability editor instructions. Reviewed the historical group without changing it. Preserved original source files and questionnaire wording.
 - Updated nine groups to distinguish project hypotheses from source findings, reconcile selected references and flag a counting discrepancy. See the [review report](reports/wiki-readability-2026-12-15.md) for evidence, diagnostics and remaining differences between languages.
 - Regenerated the wiki catalog and migration inventory.
+
+## [2026-12-15] editorial | Comprehension after one reading
+
+- Added a first-reading self-check to the readability editor and synchronized the generated adapters.
+- Revised all 648 active wiki pages. Left the three historical pages intact. Added concrete examples, explained alternative interpretations and restored the missing header in 48 tables without changing their data.
+- Updated four groups to clarify a research proposal and discrepancies in source summaries. Regenerated the catalog and inventory. The [review report](reports/wiki-first-reading-2026-12-15.md) records examples, checks and unresolved source differences. No readers participated.
