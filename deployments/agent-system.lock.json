@@ -15,11 +15,11 @@
   "projections": {
     ".agents/agents/agent-improvement-steward.md": "614b95a883241764b23e49f92a38ffac332c20e184ddbff7ff3b236500c1e4cb",
     ".agents/agents/empirical-claims-caveats-reviewer.md": "38f5fe04b181b70dc43ef27b5b3a5b0b4fd9ed2722acff6872101e36c5f6ef36",
-    ".agents/agents/readability-editor.md": "cafc7f375b2af51130fd142cd1f628a26abf4a7ca635cee786124fb7688d184b",
+    ".agents/agents/readability-editor.md": "91f3bff190db97d81d5debee7460d1ffe76c186be6c81298a400a0fe5bd2c29d",
     ".agents/agents/source-provenance-auditor.md": "2a865e8fc880b14c75fe92dc72277e0e7fa0f5c1efba4fa2269d15a70422acf3",
     ".claude/agents/agent-improvement-steward.md": "72aace0d979c2b8821ffa20c013346b3d766aeb28e6abe87b3153a2f96616c25",
     ".claude/agents/empirical-claims-caveats-reviewer.md": "9a1c78639a8d6ab197699d39cbc72cc9b1d36bb34bf3cb8d815b6bbf827774b8",
-    ".claude/agents/readability-editor.md": "ce26b9fd1ee2d12aa727b8ac162e2b5d3f425293c760947aac042c31da274559",
+    ".claude/agents/readability-editor.md": "ce51c44e65212f1cbc569b2984612612ebccb595a91cdc6ee60a370a8ec0075e",
     ".claude/agents/source-provenance-auditor.md": "15ba8df321fb8a8feefd0380b0bcb4d795213d9b970c3d29fe5c1543de6a4120",
     "CLAUDE.md": "fde669183720942b3f41d3b94b4c4eacf6784c98c2ceb0c547c2a6b5086b7ad8"
   }

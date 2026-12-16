@@ -1,0 +1,434 @@
+[
+  {
+    "slug": "michelangelo-phenomenon",
+    "ru": {
+      "title": "Подать знак или дослушать?",
+      "rounds": [
+        {
+          "scene": "«Скажи, где я тороплюсь», — просит ваша партнёрша перед репетицией доклада. На первом же графике вы едва за ней успеваете.",
+          "question": "Как подскажете ей, где стоит замедлиться?",
+          "choices": [
+            {
+              "text": "Подниму руку, как только она ускорится.",
+              "feedback": "Она сразу увидит, где вам стало трудно следить за мыслью. Если знак её отвлекает, можно договориться обсудить темп в конце."
+            },
+            {
+              "text": "Отмечу график и скажу в конце.",
+              "feedback": "Она сможет произнести весь доклад без перерыва. Запишите, на каких словах она ускорилась, чтобы потом показать ей это место."
+            }
+          ]
+        },
+        {
+          "scene": "Зал аплодирует. За кулисами партнёрша признаётся, что согласилась выступить только потому, что вам так хотелось.",
+          "question": "Организаторы зовут её снова. Что скажете ей?",
+          "choices": [
+            {
+              "text": "«Теперь, когда всё получилось, хочешь выступить ещё раз?»",
+              "feedback": "Напоминание об успехе может прозвучать как давление. Даже бурные аплодисменты не покажут, помогла ли ей репетиция с вами."
+            },
+            {
+              "text": "«А чего бы ты хотела, если бы всё зависело только от тебя?»",
+              "feedback": "Теперь она может назвать свою цель, даже если больше не хочет на сцену. Если она откажется, примите её ответ."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Чья это цель и можно ли передумать? Просьба помочь с репетицией ещё не значит, что человек сам хочет выступать.",
+      "twist": "После аплодисментов"
+    },
+    "en": {
+      "title": "Signal now or wait till the end?",
+      "rounds": [
+        {
+          "scene": "“Tell me where I rush,” your partner says as she starts rehearsing her talk. By the first chart you can barely keep up.",
+          "question": "How will you let her know where to slow down?",
+          "choices": [
+            {
+              "text": "I’ll raise my hand as soon as she speeds up.",
+              "feedback": "She’ll see exactly where you started losing the thread. If the signal distracts her, you can agree to talk about her pace at the end."
+            },
+            {
+              "text": "I’ll make a note of the chart and tell her at the end.",
+              "feedback": "She can run through the whole talk without stopping. Jot down the words where she sped up so you can point out the spot later."
+            }
+          ]
+        },
+        {
+          "scene": "The audience applauds. Backstage, your partner tells you she only agreed to give the talk because you wanted her to.",
+          "question": "The organizers invite her back. What do you say to her?",
+          "choices": [
+            {
+              "text": "“Now that it went so well, would you like to do it again?”",
+              "feedback": "Reminding her how well it went could feel like pressure. Even loud applause can’t tell you whether rehearsing with you helped."
+            },
+            {
+              "text": "“If it were entirely up to you, what would you like to do?”",
+              "feedback": "She can name her own goal, even if that means staying off the stage. If she says no, take her at her word."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Whose goal is it, and can the speaker change her mind? Asking for help with rehearsal doesn’t necessarily mean she wants to give the talk.",
+      "twist": "After the applause"
+    },
+    "uk": {
+      "title": "Подати знак чи дослухати?",
+      "rounds": [
+        {
+          "scene": "«Скажи, де я поспішаю», — просить ваша партнерка перед репетицією доповіді. Уже на першому графіку ви ледве встигаєте за її думкою.",
+          "question": "Як підкажете їй, де варто говорити повільніше?",
+          "choices": [
+            {
+              "text": "Підніму руку, щойно вона заговорить швидше.",
+              "feedback": "Вона одразу побачить, де вам стало важко стежити за її думкою. Якщо знак її відволікає, можна домовитися обговорити темп наприкінці."
+            },
+            {
+              "text": "Занотую, який це графік, і скажу наприкінці.",
+              "feedback": "Вона зможе виголосити всю доповідь без перерви. Запишіть, на яких словах вона заговорила швидше, щоб потім показати їй це місце."
+            }
+          ]
+        },
+        {
+          "scene": "Зала аплодує. За лаштунками партнерка зізнається, що погодилася виступити лише тому, що вам так хотілося.",
+          "question": "Організатори запрошують її знову. Що скажете їй?",
+          "choices": [
+            {
+              "text": "«Тепер, коли все вдалося, хочеш виступити ще раз?»",
+              "feedback": "Нагадування про успіх може прозвучати як тиск. Навіть бурхливі оплески не покажуть, чи допомогла їй репетиція з вами."
+            },
+            {
+              "text": "«А чого б ти хотіла, якби все залежало тільки від тебе?»",
+              "feedback": "Тепер вона може назвати власну мету, навіть якщо більше не хоче на сцену. Якщо вона відмовиться, прийміть її відповідь."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Чия це мета й чи можна передумати? Прохання допомогти з репетицією ще не означає, що людина сама хоче виступати.",
+      "twist": "Після оплесків"
+    }
+  },
+  {
+    "slug": "joel-eastwick-finkel-machine-learning-relationships-2020",
+    "ru": {
+      "title": "45 % — а подпись где?",
+      "rounds": [
+        {
+          "scene": "Друг случайно обрезал график на слайде для занятия. Остались «Первый опрос», «Удовлетворённость отношениями», 45 % и обрывок подписи «Разброс…».",
+          "question": "Как объясните эти 45 %?",
+          "choices": [
+            {
+              "text": "45 из 100 участников довольны отношениями.",
+              "feedback": "Так вы считаете людей. А модели по ответам самих участников об отношениях объяснили около 45 % разброса первых оценок удовлетворённости."
+            },
+            {
+              "text": "Модель объяснила часть различий в оценках.",
+              "feedback": "Одни люди были довольны отношениями больше, другие меньше. По ответам самих участников об отношениях модели объяснили около 45 % разброса первых оценок удовлетворённости."
+            }
+          ]
+        },
+        {
+          "scene": "На графике две модели. Ответы самого человека об отношениях объясняют около 45 % разброса первых оценок удовлетворённости, ответы партнёра — около 15 %.",
+          "question": "Друг уже набрал «45 + 15 = 60 %». Что ему ответить?",
+          "choices": [
+            {
+              "text": "«Погоди, а что получилось, когда учли ответы обоих?»",
+              "feedback": "По ответам обоих об отношениях модель объяснила около 46 % разброса первых оценок удовлетворённости. Убедительной прибавки к 45 % авторы не нашли (рис. 2)."
+            },
+            {
+              "text": "«Да, ведь это ответы двух разных людей».",
+              "feedback": "Допустим, оба упомянули одну и ту же ссору. Если сложить проценты из двух отдельных моделей, общую для них информацию можно учесть дважды."
+            }
+          ]
+        }
+      ],
+      "takeaway": "По первым ответам гораздо труднее было предсказать, как изменится удовлетворённость. По этим 45 % нельзя судить о шансах пары остаться вместе.",
+      "twist": "Можно ли сложить проценты?"
+    },
+    "en": {
+      "title": "45% of what?",
+      "rounds": [
+        {
+          "scene": "A friend accidentally cropped a chart on a slide for class. All you see is “First survey,” “Relationship satisfaction,” 45% and part of a label, “Variation…”",
+          "question": "How would you explain the 45%?",
+          "choices": [
+            {
+              "text": "45 out of 100 people were satisfied with their relationships.",
+              "feedback": "That counts people. The models used people’s own reports about their relationships to explain about 45% of the variation in initial satisfaction ratings."
+            },
+            {
+              "text": "The model explained some of the differences in ratings.",
+              "feedback": "Some people were more satisfied than others. Using their own reports about their relationships, models explained about 45% of the variation in initial satisfaction ratings."
+            }
+          ]
+        },
+        {
+          "scene": "The chart shows two models. People’s own relationship reports explain about 45% of the variation in initial satisfaction ratings and their partners’ about 15%.",
+          "question": "Your friend just typed “45 + 15 = 60%.” What do you say?",
+          "choices": [
+            {
+              "text": "“Hang on. What happened when they used both sets of answers?”",
+              "feedback": "With both partners’ reports about the relationship, the model explained about 46% of the variation in initial satisfaction. No clear gain over 45% emerged (Fig. 2)."
+            },
+            {
+              "text": "“Yes, the answers come from two different people.”",
+              "feedback": "Suppose both mention the same argument. Adding the percentages from separate models could count the information they share twice."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Predicting changes in satisfaction from that first survey was much harder. That 45% can’t tell you whether a couple will stay together.",
+      "twist": "Can you add the percentages?"
+    },
+    "uk": {
+      "title": "45 % — а де підпис?",
+      "rounds": [
+        {
+          "scene": "Друг випадково обрізав графік на слайді для заняття. Залишилися «Перше опитування», «Задоволеність стосунками», 45 % та уривок підпису «Розкид…».",
+          "question": "Як поясните ці 45 %?",
+          "choices": [
+            {
+              "text": "45 зі 100 учасників задоволені стосунками.",
+              "feedback": "Так ви рахуєте людей. А моделі за відповідями самих учасників про стосунки пояснили близько 45 % розкиду перших оцінок задоволеності."
+            },
+            {
+              "text": "Модель пояснила частину відмінностей в оцінках.",
+              "feedback": "Одні люди були більше задоволені стосунками, інші менше. За відповідями самих учасників про стосунки моделі пояснили близько 45 % розкиду перших оцінок задоволеності."
+            }
+          ]
+        },
+        {
+          "scene": "На графіку дві моделі. Відповіді самої людини про стосунки пояснюють близько 45 % розкиду перших оцінок задоволеності, відповіді партнера — близько 15 %.",
+          "question": "Друг уже набрав «45 + 15 = 60 %». Що йому відповісти?",
+          "choices": [
+            {
+              "text": "«Зачекай, а що вийшло, коли врахували відповіді обох?»",
+              "feedback": "За відповідями обох про стосунки модель пояснила близько 46 % розкиду перших оцінок задоволеності. Переконливого приросту порівняно з 45 % автори не виявили (рис. 2)."
+            },
+            {
+              "text": "«Так, адже це відповіді двох різних людей».",
+              "feedback": "Припустімо, обоє згадали ту саму сварку. Якщо додати відсотки з двох окремих моделей, спільну для них інформацію можна врахувати двічі."
+            }
+          ]
+        }
+      ],
+      "takeaway": "За першими відповідями значно важче було передбачити, як зміниться задоволеність. Із цих 45 % не дізнатися, які шанси має пара залишитися разом.",
+      "twist": "Чи можна додати відсотки?"
+    }
+  },
+  {
+    "slug": "guo-gong-yang-executive-social-hyperscanning-2026",
+    "ru": {
+      "title": "У обоих задержка сократилась?",
+      "rounds": [
+        {
+          "scene": "Вы играете на скорость. Задержка показывает, на сколько позже вы жмёте кнопку при смене задания, чем при его повторе (числа вымышленные).",
+          "question": "У вас задержка сократилась на 40 мс, у напарника не изменилась. На сколько сократилась средняя?",
+          "choices": [
+            {
+              "text": "На 20 мс.",
+              "feedback": "Даже если задержка у напарника не изменилась, его результат тоже учитывают. На двоих выходит 40 мс, в среднем на человека — 20 мс."
+            },
+            {
+              "text": "На 40 мс.",
+              "feedback": "На 40 мс сократилась ваша задержка. Для среднего возьмите оба изменения, 40 мс и 0 мс, и разделите их сумму на два — получится 20 мс."
+            }
+          ]
+        },
+        {
+          "scene": "Теперь другая вымышленная пара чаще выигрывает в игре с кнопками. При смене задания средняя задержка у них тоже сократилась на 20 мс.",
+          "question": "Могла ли у одного из них задержка вырасти?",
+          "choices": [
+            {
+              "text": "Вряд ли, ведь они ещё и чаще выигрывают.",
+              "feedback": "Победы у них общие. Если у одного задержка выросла на 10 мс, а у другого сократилась на 50 мс, в среднем по паре она всё равно сократилась на 20 мс."
+            },
+            {
+              "text": "Да, если у второго она сократилась достаточно сильно.",
+              "feedback": "Например, у одного на 10 мс больше, у второго на 50 мс меньше. В среднем на 20 мс меньше, хотя у одного из игроков задержка выросла."
+            }
+          ]
+        }
+      ],
+      "takeaway": "В группе стресса учёные заметили связь. Чем сильнее у пары сокращалась средняя задержка, тем больше обычно прибавлялось побед. Причину эта связь не раскрывает.",
+      "twist": "Что скрывает среднее?"
+    },
+    "en": {
+      "title": "Did both delays shrink?",
+      "rounds": [
+        {
+          "scene": "You’re playing a reaction game. The delay is how much longer it takes to press a button when switching tasks than when repeating one (made-up numbers).",
+          "question": "Your delay drops by 40 ms and your teammate’s stays the same. How much does the average drop?",
+          "choices": [
+            {
+              "text": "By 20 ms.",
+              "feedback": "Your teammate’s result still counts even though it didn’t change. A total drop of 40 ms works out to 20 ms per person on average."
+            },
+            {
+              "text": "By 40 ms.",
+              "feedback": "That’s how much your delay fell. Add both changes, 40 ms and 0 ms, then divide by two to get an average drop of 20 ms."
+            }
+          ]
+        },
+        {
+          "scene": "Now imagine another pair winning more often in a button game. In this made-up example, their average delay when switching tasks also fell by 20 ms.",
+          "question": "Could one player’s delay have gone up?",
+          "choices": [
+            {
+              "text": "Probably not, since they’re also winning more often.",
+              "feedback": "The wins belong to the pair. If one player’s delay rose by 10 ms and the other’s fell by 50 ms, their average still fell by 20 ms."
+            },
+            {
+              "text": "Yes, if the other player’s delay dropped enough.",
+              "feedback": "Try 10 ms more for one player and 50 ms less for the other. That’s 20 ms less on average, even though one player’s extra delay grew."
+            }
+          ]
+        }
+      ],
+      "takeaway": "In the study’s stress group, pairs with larger drops in average delay tended to gain more wins. That link alone can’t tell us what caused the extra wins.",
+      "twist": "What does the average hide?"
+    },
+    "uk": {
+      "title": "В обох затримка скоротилася?",
+      "rounds": [
+        {
+          "scene": "Ви граєте на швидкість. Затримка показує, на скільки пізніше ви натискаєте кнопку, коли змінюєте завдання, ніж коли повторюєте його (числа вигадані).",
+          "question": "У вас затримка скоротилася на 40 мс, у напарника не змінилася. На скільки скоротилася середня?",
+          "choices": [
+            {
+              "text": "На 20 мс.",
+              "feedback": "Навіть якщо затримка в напарника не змінилася, його результат теж враховують. На двох виходить 40 мс, у середньому на людину — 20 мс."
+            },
+            {
+              "text": "На 40 мс.",
+              "feedback": "На 40 мс скоротилася ваша затримка. Щоб знайти середнє, візьміть обидві зміни, 40 мс і 0 мс, і поділіть суму на два — вийде 20 мс."
+            }
+          ]
+        },
+        {
+          "scene": "Тепер інша вигадана пара частіше виграє в грі з кнопками. Під час перемикання між завданнями середня затримка в них теж скоротилася на 20 мс.",
+          "question": "Чи могла в одного з них затримка зрости?",
+          "choices": [
+            {
+              "text": "Навряд чи, адже вони ще й частіше виграють.",
+              "feedback": "Перемоги в них спільні. Якщо в одного затримка зросла на 10 мс, а в другого скоротилася на 50 мс, то в середньому для пари вона все одно скоротилася на 20 мс."
+            },
+            {
+              "text": "Так, якщо в другого вона скоротилася достатньо сильно.",
+              "feedback": "Наприклад, в одного на 10 мс більше, у другого на 50 мс менше. У середньому на 20 мс менше, хоча в одного з гравців затримка зросла."
+            }
+          ]
+        }
+      ],
+      "takeaway": "У групі стресу вчені помітили зв’язок. Що більше в пари скорочувалася середня затримка, то більше зазвичай додавалося перемог. Цей зв’язок не пояснює причини.",
+      "twist": "Що приховує середнє?"
+    }
+  },
+  {
+    "slug": "rossignac-milon-bolger-higgins-merged-minds-2021",
+    "ru": {
+      "title": "Мы видим одно и то же?",
+      "rounds": [
+        {
+          "scene": "Вы с незнакомкой обсуждаете в чате два нечётких снимка. Её последнее сообщение — «Мы с тобой будто увидели одно и то же».",
+          "question": "Что вы можете записать, опираясь только на её слова?",
+          "choices": [
+            {
+              "text": "Вы оба одинаково поняли, что происходит на снимках.",
+              "feedback": "Допустим, на снимке вы оба заметили поднятую руку. Она могла увидеть прощание, а вы — приветствие."
+            },
+            {
+              "text": "Ей показалось, что вы одинаково поняли снимки.",
+              "feedback": "Она рассказала о своём впечатлении. Чтобы узнать, совпали ли ваши версии, попробуйте по отдельности описать, что случилось в кадре."
+            }
+          ]
+        },
+        {
+          "scene": "Вы листаете чат с незнакомкой. Сразу после вопроса «Видишь руку у окна?» вы оба написали одно и то же — «Она машет на прощание».",
+          "question": "Какую фразу можно подтвердить перепиской?",
+          "choices": [
+            {
+              "text": "После вопроса вы оба назвали жест прощанием.",
+              "feedback": "Порядок сообщений виден в чате. Чтобы узнать, действительно ли человек прощался, пригодились бы кадры до и после снимка."
+            },
+            {
+              "text": "Вопрос помог вам обоим увидеть в жесте прощание.",
+              "feedback": "Вы могли подумать о прощании ещё до вопроса. В исследовании 3 авторы не описали отдельного подсчёта таких вопросов, да и само их число не показало бы, помогли ли они."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Ощущение общей картины мира касается самых разных тем. Одного совпадения мнений о снимке мало, чтобы о нём судить. К тому же вы оба можете ошибаться.",
+      "twist": "Рука в окне"
+    },
+    "en": {
+      "title": "Did we see the same thing?",
+      "rounds": [
+        {
+          "scene": "You’re chatting with a stranger about two blurry photos. Her last message reads, “It felt like we saw exactly the same thing.”",
+          "question": "What can you put in your notes based on her words alone?",
+          "choices": [
+            {
+              "text": "You both interpreted the photos the same way.",
+              "feedback": "Suppose you both spotted a raised hand. She might have seen a goodbye while you saw a greeting."
+            },
+            {
+              "text": "She felt that you interpreted the photos the same way.",
+              "feedback": "She’s telling you about her impression. To see if your accounts match, try writing down what happened in the photos separately."
+            }
+          ]
+        },
+        {
+          "scene": "You scroll back through the chat with the stranger. Right after she asked “See the hand by the window?” you both wrote “She’s waving goodbye.”",
+          "question": "Which claim can the chat log confirm?",
+          "choices": [
+            {
+              "text": "After the question, you both called the gesture a goodbye.",
+              "feedback": "The chat shows the order of the messages. To check whether the person was actually saying goodbye, it would help to see what happened just before and after the photo."
+            },
+            {
+              "text": "The question helped you both see the gesture as a goodbye.",
+              "feedback": "You might have thought of a goodbye before she asked. The authors of Study 3 describe no separate count of such questions, and a count alone couldn’t show if they helped."
+            }
+          ]
+        }
+      ],
+      "takeaway": "A sense of shared reality spans many topics. Agreement about one photo tells you little about that feeling, and you could both be mistaken.",
+      "twist": "A hand at the window"
+    },
+    "uk": {
+      "title": "Ми бачимо те саме?",
+      "rounds": [
+        {
+          "scene": "Ви з незнайомкою обговорюєте в чаті два нечіткі знімки. Її останнє повідомлення — «Ми з тобою наче побачили те саме».",
+          "question": "Що ви можете занотувати, спираючись лише на її слова?",
+          "choices": [
+            {
+              "text": "Ви обоє однаково зрозуміли, що відбувається на знімках.",
+              "feedback": "Припустімо, на знімку ви обоє помітили підняту руку. Вона могла побачити прощання, а ви — привітання."
+            },
+            {
+              "text": "Їй здалося, що ви однаково зрозуміли знімки.",
+              "feedback": "Вона поділилася своїм враженням. Щоб дізнатися, чи збігаються ваші версії, спробуйте окремо описати, що сталося в кадрі."
+            }
+          ]
+        },
+        {
+          "scene": "Ви гортаєте чат із незнайомкою. Одразу після запитання «Бачиш руку біля вікна?» ви обоє написали те саме — «Вона махає рукою на прощання».",
+          "question": "Яку фразу можна підтвердити листуванням?",
+          "choices": [
+            {
+              "text": "Після запитання ви обоє назвали жест прощанням.",
+              "feedback": "У чаті видно послідовність повідомлень. Щоб дізнатися, чи людина справді прощалася, у пригоді стали б кадри до й після знімка."
+            },
+            {
+              "text": "Запитання допомогло вам обом побачити в жесті прощання.",
+              "feedback": "Ви могли подумати про прощання ще до запитання. Автори дослідження 3 не описали окремого підрахунку таких запитань, а сама їхня кількість не показала б, чи допомогли вони."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Відчуття спільної картини світу стосується багатьох тем. Згоди щодо одного знімка замало, щоб судити про це відчуття. Ви обоє можете помилятися.",
+      "twist": "Рука у вікні"
+    }
+  }
+]

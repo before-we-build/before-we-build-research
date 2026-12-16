@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any
 
 from wiki_reader import reading_route
+from wiki_stories import TEXT as STORY_TEXT, article_entry, build_stories, load_stories
 from wiki_quality_common import (
     REPO_ROOT,
     WikiPage,
@@ -409,6 +410,10 @@ def build_site(output_dir: Path = DEFAULT_OUTPUT_DIR):
             groups[group_id] = {}
         groups[group_id][page.language or "uk"] = page
 
+    stories = load_stories(groups)
+    story_ids = {story["slug"] for story in stories}
+    build_stories(output_dir, stories, groups, slug_map)
+
     # Search index data
     search_index = []
 
@@ -495,6 +500,7 @@ def build_site(output_dir: Path = DEFAULT_OUTPUT_DIR):
         </div>
         <div class="sidebar-nav">
           <a href="{depth}index.html" class="sidebar-hub-link">📚 {dict_i18n["wiki"]}</a>
+          <a href="{depth}stories-{lang}.html#episodes" class="story-library">{STORY_TEXT[lang]["title"]} →</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">{dict_i18n["categories"]["concepts"]}</div>
             <ul>
@@ -523,6 +529,7 @@ def build_site(output_dir: Path = DEFAULT_OUTPUT_DIR):
           </header>
 
           <div class="reading-tools">
+            {article_entry(page.translation_group, story_ids, depth, lang)}
             {toc_html}
             <details class="wiki-audio" hidden><summary>{dict_i18n["listen"]}</summary></details>
           </div>
@@ -604,6 +611,15 @@ def build_site(output_dir: Path = DEFAULT_OUTPUT_DIR):
       <h1>База знань Before We Build</h1>
       <p class="lead">Як двом людям домовлятися, приймати рішення та робити спільну справу? Почніть із прикладів і питань для розмови. Типологічні пояснення тут — гіпотези, які потребують перевірки.</p>
       <p><a href="start-here-uk.html">Почати тут</a> · <a href="start-here-ru.html">Начать здесь</a> · <a href="start-here-en.html">Start here</a></p>
+      <div class="story-invite">
+        <img src="story-art/start-here.svg" alt="" width="180" height="105">
+        <div><strong>Історії з вибором</strong>
+          <p>Двоє планують переїзд. Як би ви вчинили на їхньому місці?</p>
+          <a href="stories-uk.html" lang="uk">Почати</a>
+          <a href="stories-ru.html" lang="ru">Начать</a>
+          <a href="stories-en.html" lang="en">Play in English</a>
+        </div>
+      </div>
       <div class="search-box hub-search">
         <input type="search" id="wikiSearchInput" placeholder="Пошук по всій базі знань (поняття, типи, шкали)..." />
         <div id="searchResults" class="search-dropdown" hidden></div>

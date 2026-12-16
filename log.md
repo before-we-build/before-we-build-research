@@ -1991,3 +1991,9 @@ Updated the scientific-narrative skill and architecture reference to require six
 - Added optional multimodal explanations to the readability editor and rebuilt the four adapters.
 - Added reading routes for 216 active groups on the website and device-based speech controls. Ten groups now include a fictional conversation, a diagram and a question with a separate explanation in English, Russian and Ukrainian.
 - Revised four research summaries and two project descriptions. Regenerated the catalog and inventory. The [review](reports/wiki-reading-options-2026-12-16.md) links to the examples, source checks and limits of testing.
+
+## [2026-12-16] editorial | Interactive stories
+
+- Added ten [illustrated stories](https://before-we-build.github.io/wiki/stories-en.html#episodes) in English, Russian and Ukrainian. Each of the twenty turns gives two choices with separate explanations. Readers can compare both, skip ahead or open the article. Four stories link to the original studies.
+- Added three optional sliders for the moving quote, the last bus and a pair’s mean change in switching delay. The stopwatch exercise uses invented numbers. The website stores only the IDs of explored turns for the browser tab.
+- Updated the [readability editor](.agents/roles/readability-editor.md) and its generated adapters. Reviewed the distinction between an observation and an inference. Tested the story navigation, disclosures, translations and calculations. Comprehension, recall and interest have not been measured with readers.

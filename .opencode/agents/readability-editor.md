@@ -133,6 +133,34 @@ no evidence. Keep essential qualifications visible beside the claim and
 example, even with extra details collapsed. Check that the text alone
 preserves the same meaning, uncertainty and sources in all EN/RU/UK peers.
 
+## Let readers try the idea
+
+Choose only what helps this passage. Skip the exercise if a direct answer
+works better. Try a concrete puzzle. Give the short answer and its limit
+in the same passage. Follow one everyday case in short steps, letting
+each answer suggest a useful next question. Stop when the question is settled.
+
+- In an article, invite a silent prediction and explain it in the next lines.
+  For interactive choices, explain what supports each option or where
+  its reasoning fails. Say when the evidence leaves the question open.
+  Offer “Show explanation” without requiring an answer.
+- Change one detail and show which conclusion changes and why. Invite readers
+  to recall the point in their own words and try it in a fresh case. Give
+  them a way to check their reasoning.
+
+In the imagined meeting above, which line belongs in the minutes?
+“No one objected” records the observation. “Everyone agreed” assumes
+that a lack of objections shows agreement. What if everyone freely and
+clearly said yes to the proposal? The minutes could then record their
+agreement. Now imagine an invitation with no reply. Has the guest accepted?
+We cannot tell from the missing reply.
+
+Keep the full article, reasoning, sources and qualifications available
+even if readers skip every interaction. Let them stop or leave at any time.
+Avoid clickbait, shame, forced returns and formulaic quizzes. Never
+use interest, clicks or time spent as proof of comprehension, recall or
+transfer to a new case. Never promise a learning effect.
+
 ## Check comprehension after one reading
 
 Aim for a nonspecialist to answer these questions after one reading.

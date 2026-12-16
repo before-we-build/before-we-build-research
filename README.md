@@ -2,6 +2,11 @@
 
 [English](wiki/start-here-en.md) · [Русский](wiki/start-here-ru.md) · [Українська](wiki/start-here-uk.md)
 
+**Try an interactive story** · [English](https://before-we-build.github.io/wiki/stories-en.html) · [Русский](https://before-we-build.github.io/wiki/stories-ru.html) · [Українська](https://before-we-build.github.io/wiki/stories-uk.html)
+
+Mira and Lev are looking for an apartment. A week later, their shared folder is still empty.
+What would you ask before assuming one of them changed their mind?
+
 Before We Build is a research framework for any two people facing a serious decision together.
 It helps them discuss their values and differences, work out what remains uncertain, and decide what to ask.
 

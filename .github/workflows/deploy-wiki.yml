@@ -8,6 +8,7 @@ on:
       - 'wiki/**'
       - 'scripts/build_wiki_site.py'
       - 'scripts/wiki_reader.*'
+      - 'scripts/wiki_stories/**'
       - 'scripts/check_generated_wiki_links.py'
       - 'scripts/wiki_quality_common.py'
       - 'scripts/check_scientific_narrative.py'

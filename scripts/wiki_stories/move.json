@@ -1,0 +1,650 @@
+[
+  {
+    "slug": "start-here",
+    "ru": {
+      "title": "В папке «Квартиры» пусто",
+      "rounds": [
+        {
+          "scene": "В пятницу Мира заглядывает в общую папку «Квартиры». За неделю Лев не добавил ни одной ссылки.",
+          "question": "Мира набирает «Ты передумал?» и стирает. Что отправить?",
+          "choices": [
+            {
+              "text": "Ты всё ещё хочешь переехать?",
+              "feedback": "«Да, хочу переехать. Вот бы балкон, чтобы наш лимон наконец увидел солнце». Почему папка пуста, пока загадка."
+            },
+            {
+              "text": "Что ты уже успел посмотреть?",
+              "feedback": "Лев присылает скриншот с девятью закладками. Оказалось, он всю неделю искал жильё, а ссылки сохранял у себя."
+            }
+          ]
+        },
+        {
+          "scene": "Лев пересылает Мире девять ссылок из своих закладок. В чате над ними — вчерашнее сообщение Миры «Берём до 15 тысяч».",
+          "question": "Как выяснить, одинаково ли они поняли «до 15 тысяч»?",
+          "choices": [
+            {
+              "text": "Переспросить, на какой сумме они вчера сошлись.",
+              "feedback": "Оба пишут «15 тысяч». Пока непонятно, включил ли кто-то в эту сумму счета за свет и воду."
+            },
+            {
+              "text": "Показать квартиру за 14 тысяч плюс две за коммуналку.",
+              "feedback": "Мира готова ехать на просмотр, а Лев насчитал 16 тысяч и вычеркнул квартиру. Он включил в сумму и коммуналку."
+            }
+          ]
+        }
+      ],
+      "takeaway": "По пустой папке не понять, передумал ли Лев переезжать. Когда дойдёте до цифр, спросите друг друга, какие расходы каждый включил в бюджет.",
+      "twist": "Входит ли свет в эти 15 тысяч?"
+    },
+    "en": {
+      "title": "An empty folder called “Apartments”",
+      "rounds": [
+        {
+          "scene": "On Friday, Mira checks the folder she shares with Lev. He hasn’t added a single apartment listing all week.",
+          "question": "Mira types “Having second thoughts?” and deletes it. What could she send?",
+          "choices": [
+            {
+              "text": "Do you still want to move?",
+              "feedback": "“Yes, I want to move. I’d love a balcony where our lemon tree could finally get some sun.” The empty folder is still a mystery."
+            },
+            {
+              "text": "What have you looked at so far?",
+              "feedback": "Lev sends a screenshot of nine bookmarks. He’s been hunting all week, saving the listings in his browser."
+            }
+          ]
+        },
+        {
+          "scene": "Lev sends Mira nine links from his bookmarks. Just above them in the chat is Mira’s message from yesterday, “Let’s go up to 15,000.”",
+          "question": "How can they tell if “up to 15,000” means the same thing to both of them?",
+          "choices": [
+            {
+              "text": "Ask what number they settled on yesterday.",
+              "feedback": "They both type “15,000”. It’s still unclear whether either of them included the electricity and water bills."
+            },
+            {
+              "text": "Show Lev a place that costs 14,000 plus 2,000 for utilities.",
+              "feedback": "Mira’s ready to book a viewing. Lev crosses it off because he includes utilities in the limit, and that brings the total to 16,000."
+            }
+          ]
+        }
+      ],
+      "takeaway": "An empty folder can’t tell you if Lev’s changed his mind about moving. When you talk numbers, ask each other which costs you’ve included.",
+      "twist": "Does that include electricity?"
+    },
+    "uk": {
+      "title": "У папці «Квартири» порожньо",
+      "rounds": [
+        {
+          "scene": "У п’ятницю Міра зазирає до спільної папки «Квартири». За тиждень Лев не додав жодного посилання.",
+          "question": "Міра набирає «Ти передумав?» і стирає. Що надіслати?",
+          "choices": [
+            {
+              "text": "Ти досі хочеш переїхати?",
+              "feedback": "«Так, хочу переїхати. От би балкон, щоб наш лимон нарешті побачив сонце». Чому папка порожня, поки що загадка."
+            },
+            {
+              "text": "Що ти вже встиг подивитися?",
+              "feedback": "Лев надсилає знімок екрана з дев’ятьма закладками. Виявляється, він увесь тиждень шукав житло, а посилання зберігав у себе."
+            }
+          ]
+        },
+        {
+          "scene": "Лев пересилає Мірі дев’ять посилань зі своїх закладок. Над ними в чаті — вчорашнє повідомлення Міри «Беремо до 15 тисяч».",
+          "question": "Як з’ясувати, чи однаково вони зрозуміли «до 15 тисяч»?",
+          "choices": [
+            {
+              "text": "Перепитати, на якій сумі вони вчора зійшлися.",
+              "feedback": "Обоє пишуть «15 тисяч». Поки незрозуміло, чи хтось із них урахував у цій сумі плату за світло й воду."
+            },
+            {
+              "text": "Показати квартиру за 14 тисяч плюс дві за комунальні послуги.",
+              "feedback": "Міра готова їхати на огляд, а Лев нарахував 16 тисяч і викреслив квартиру. Він урахував і комунальні послуги."
+            }
+          ]
+        }
+      ],
+      "takeaway": "З порожньої папки не дізнаєшся, чи передумав Лев переїжджати. Коли дійдете до цифр, запитайте одне одного, які витрати кожен заклав у бюджет.",
+      "twist": "Чи входить світло в ці 15 тисяч?"
+    }
+  },
+  {
+    "slug": "strategic-compatibility",
+    "ru": {
+      "title": "Где будет зимовать лимон?",
+      "rounds": [
+        {
+          "scene": "Квартира с балконом, договор на год. Мира выбирает кадку для лимона, а Лев предлагает сохранить коробки для переезда обратно.",
+          "question": "Какой вопрос поможет понять, на год они едут или насовсем?",
+          "choices": [
+            {
+              "text": "Где наш лимон будет зимовать через два года?",
+              "feedback": "«На этом балконе», — говорит Мира. «Если мы тут останемся», — добавляет Лев, и Мира впервые слышит это «если»."
+            },
+            {
+              "text": "Аренда на год нас обоих устраивает?",
+              "feedback": "Оба кивают. Для Льва это год на пробу, для Миры — первый из многих."
+            }
+          ]
+        },
+        {
+          "scene": "Хозяин снизит цену, если снять квартиру на два года. Такой срок устраивает и Миру, и Льва.",
+          "question": "Как проверить, договорились ли они и о том, что будет потом?",
+          "choices": [
+            {
+              "text": "Отметить в календаре день, когда обсудят продление.",
+              "feedback": "Оба обводят одно и то же воскресенье. Только Мира собирается обсуждать квартиру, а Лев ещё и то, оставаться ли в городе."
+            },
+            {
+              "text": "Пусть каждый допишет «Через два года мы решим…»",
+              "feedback": "Лев пишет «остаться ли в городе». Мира удивляется. «Я думала, мы уже решили остаться. Я хотела выбрать район»."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Есть ли у вас решение, которое один уже считает обещанием, а другой ещё хочет обсудить?",
+      "twist": "А если сразу на два года?"
+    },
+    "en": {
+      "title": "Where will the lemon tree spend winter?",
+      "rounds": [
+        {
+          "scene": "The apartment has a balcony and a one-year lease. Mira’s picking out a pot for their lemon tree, and Lev wants to keep the boxes for the move back.",
+          "question": "Which question gets at whether they’re moving for a year or for good?",
+          "choices": [
+            {
+              "text": "Where will our lemon tree spend the winter two years from now?",
+              "feedback": "“On this balcony,” says Mira. Lev adds, “If we’re still here,” and it’s the first time Mira’s heard that “if”."
+            },
+            {
+              "text": "Are we both happy with a one-year lease?",
+              "feedback": "They both nod. For Lev it’s a trial year, for Mira the first of many."
+            }
+          ]
+        },
+        {
+          "scene": "The landlord offers a discount for a two-year lease. Two years sounds good to both Mira and Lev.",
+          "question": "How can they check if they agree on what comes next?",
+          "choices": [
+            {
+              "text": "Pick a date to talk about renewing the lease.",
+              "feedback": "They circle the same Sunday. Mira plans to talk about the apartment, while Lev still wants to discuss whether to stay in the city."
+            },
+            {
+              "text": "Write separate endings for “In two years we’ll decide…”",
+              "feedback": "Lev writes “whether to stay in the city.” Mira looks up. “I thought we’d decided to stay. I wanted to pick a neighbourhood.”"
+            }
+          ]
+        }
+      ],
+      "takeaway": "Is there a decision one of you already counts as a promise and the other still wants to talk through?",
+      "twist": "What about a two-year lease?"
+    },
+    "uk": {
+      "title": "Де зимуватиме лимон?",
+      "rounds": [
+        {
+          "scene": "Квартира з балконом, договір на рік. Міра вибирає діжку для лимона, а Лев пропонує зберегти коробки для переїзду назад.",
+          "question": "Яке запитання допоможе з’ясувати, на рік вони їдуть чи назавжди?",
+          "choices": [
+            {
+              "text": "Де наш лимон зимуватиме за два роки?",
+              "feedback": "«На цьому балконі», — каже Міра. «Якщо ми тут залишимося», — додає Лев, і Міра вперше чує це «якщо»."
+            },
+            {
+              "text": "Оренда на рік нас обох влаштовує?",
+              "feedback": "Обоє кивають. Для Лева це рік на пробу, а для Міри — перший із багатьох."
+            }
+          ]
+        },
+        {
+          "scene": "Власник знизить ціну, якщо орендувати квартиру на два роки. Такий строк влаштовує і Міру, і Лева.",
+          "question": "Як перевірити, чи домовились вони й про те, що буде потім?",
+          "choices": [
+            {
+              "text": "Позначити в календарі день, коли обговорять продовження оренди.",
+              "feedback": "Обоє обводять ту саму неділю. Тільки Міра збирається обговорити квартиру, а Лев ще й те, чи залишатися в місті."
+            },
+            {
+              "text": "Хай кожен допише «За два роки ми вирішимо…»",
+              "feedback": "Лев пише «чи залишатися в місті». Міра дивується. «Я думала, ми вже вирішили залишитись. Я хотіла вибрати район»."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Чи є у вас рішення, яке хтось із вас уже вважає обіцянкою, а хтось іще хоче обговорити?",
+      "twist": "А якщо одразу на два роки?"
+    }
+  },
+  {
+    "slug": "value-moral-compatibility",
+    "ru": {
+      "title": "А кто придёт в воскресенье?",
+      "rounds": [
+        {
+          "scene": "Лев каждый вечер готовит ужин отцу. «Я помогу», — пишет его сестра, узнав, что Лев и Мира переезжают.",
+          "question": "Кому Мира предложит позвонить сначала?",
+          "choices": [
+            {
+              "text": "Папе. «Пап, с чем тебе нужна помощь по вечерам?»",
+              "feedback": "«Стоять у плиты тяжело, а разогреть я и сам могу». Теперь можно обсудить, кто мог бы привозить готовую еду."
+            },
+            {
+              "text": "Сестре. «Если хочешь помочь, в какие дни тебе удобно?»",
+              "feedback": "«Могу в субботу и воскресенье». Лев вписывает два ужина в календарь, ещё пять дней пока пустуют."
+            }
+          ]
+        },
+        {
+          "scene": "На будни папа выбрал доставку, на выходные вызвалась сестра. «Воскресенья я всё-таки не потяну», — пишет она после пробной субботы.",
+          "question": "Что Лев может предложить отцу на воскресенье?",
+          "choices": [
+            {
+              "text": "Пап, как насчёт доставки ещё и по воскресеньям?",
+              "feedback": "Папа переворачивает меню и показывает строчку «Воскресенье — выходной». Надо успеть попробовать другую доставку, пока Лев рядом."
+            },
+            {
+              "text": "Пап, хочешь, я спрошу у тёти Зои?",
+              "feedback": "«Спроси, я люблю её пироги». Папа согласился на звонок, а тётя Зоя пока ничего не обещала."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Кто на что согласился? Если кто-то скажет «Я больше не могу», как вы примете отказ и позаботитесь о том, кто ждёт помощи?",
+      "twist": "Сестра передумала"
+    },
+    "en": {
+      "title": "Who’s coming on Sunday?",
+      "rounds": [
+        {
+          "scene": "Lev cooks dinner for his dad every night. When his sister hears he and Mira are moving away, she texts, “I can help.”",
+          "question": "Who could Mira suggest calling first?",
+          "choices": [
+            {
+              "text": "Dad. “What do you need a hand with in the evenings?”",
+              "feedback": "“Standing at the stove is hard, but I can heat food up myself.” Now they can look at who could bring over cooked meals."
+            },
+            {
+              "text": "His sister. “If you’d like to help, which days would work?”",
+              "feedback": "“I can do Saturdays and Sundays.” Lev puts two dinners on the calendar, leaving five days blank."
+            }
+          ]
+        },
+        {
+          "scene": "Dad picks weekday meal deliveries and Lev’s sister offers to cook at weekends. After a trial run on Saturday she texts, “I can’t do Sundays after all.”",
+          "question": "What could Lev suggest for Sunday?",
+          "choices": [
+            {
+              "text": "Dad, how about getting dinner delivered on Sundays too?",
+              "feedback": "Dad flips the menu over and points to “Closed Sundays”. They’ll need to try another service while Lev’s still nearby."
+            },
+            {
+              "text": "Dad, would you like me to ask Aunt Zoe?",
+              "feedback": "“Go on, I love her pies.” Dad’s happy for Lev to call, but Aunt Zoe hasn’t promised anything yet."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Who agreed to do what? If someone says “I can’t keep doing this”, how will you respect that and still look after the person counting on help?",
+      "twist": "A change of heart"
+    },
+    "uk": {
+      "title": "А хто прийде в неділю?",
+      "rounds": [
+        {
+          "scene": "Лев щовечора готує татові вечерю. «Я допоможу», — пише його сестра, дізнавшись, що Лев і Міра переїжджають.",
+          "question": "Кому Міра запропонує зателефонувати спершу?",
+          "choices": [
+            {
+              "text": "Татові. «Тату, з чим тобі допомогти вечорами?»",
+              "feedback": "«Стояти біля плити важко, а розігріти я й сам можу». Тепер можна обговорити, хто міг би привозити готову їжу."
+            },
+            {
+              "text": "Сестрі. «Якщо хочеш допомогти, у які дні тобі зручно?»",
+              "feedback": "«Можу в суботу й неділю». Лев вписує дві вечері в календар, ще п’ять днів поки порожні."
+            }
+          ]
+        },
+        {
+          "scene": "На будні тато вибрав доставку, на вихідні зголосилася сестра. «У неділю я все-таки не зможу», — пише вона після пробної суботи.",
+          "question": "Що Лев може запропонувати татові на неділю?",
+          "choices": [
+            {
+              "text": "Тату, як щодо доставки ще й щонеділі?",
+              "feedback": "Тато перегортає меню й показує, що в неділю служба доставки не працює. Доведеться шукати іншу, поки Лев іще поруч."
+            },
+            {
+              "text": "Тату, хочеш, я запитаю в тітки Зої?",
+              "feedback": "«Запитай, я люблю її пироги». Тато погодився на дзвінок, а тітка Зоя поки нічого не обіцяла."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Хто на що погодився? Якщо хтось скаже «Я більше не можу», як ви приймете відмову й подбаєте про того, хто чекає на допомогу?",
+      "twist": "Сестра передумала"
+    }
+  },
+  {
+    "slug": "operational-compatibility",
+    "ru": {
+      "title": "Сколько стоит пятый этаж?",
+      "rounds": [
+        {
+          "scene": "В смете на перевозку Лев заметил строчку «до подъезда». Мира посмотрела на диван и вспомнила, что в новом доме нет лифта.",
+          "question": "Как узнать, во сколько обойдётся переезд на пятый этаж?",
+          "choices": [
+            {
+              "text": "Мира узнает цену за этаж, Лев прибавит подъём к смете.",
+              "feedback": "Грузчиков двое, каждый берёт по 100 за этаж. Прежде чем записать сумму, Лев перезванивает уточнить, считают ли они первый этаж."
+            },
+            {
+              "text": "Лев попросит цену за весь переезд с подъёмом дивана.",
+              "feedback": "«До двери квартиры на пятом — 2400». Теперь у Миры есть сумма, которую можно сравнить с их бюджетом."
+            }
+          ]
+        },
+        {
+          "scene": "Лев может сам подтвердить заказ до 2500. За перевозку с подъёмом просят 2400, но Мира замечает ещё 200 за разборку дивана.",
+          "question": "Что проверить до того, как Лев подтвердит заказ?",
+          "choices": [
+            {
+              "text": "Пройдёт ли диван в дверь целиком?",
+              "feedback": "Не хватает четырёх сантиметров. С разборкой выйдет 2600, и Льву придётся снова обсудить цену с Мирой."
+            },
+            {
+              "text": "Можно ли разобрать диван самим?",
+              "feedback": "«Конечно, только к утру». В смете снова 2400, зато теперь надо решить, кто найдёт инструменты и время."
+            }
+          ]
+        }
+      ],
+      "takeaway": "До какой суммы можно подтвердить заказ в одиночку? Когда стоит перезвонить и ещё раз обсудить цену вдвоём?",
+      "twist": "Ещё 200 за диван"
+    },
+    "en": {
+      "title": "What does the fifth floor cost?",
+      "rounds": [
+        {
+          "scene": "Lev spots “to the building entrance” on the moving quote. Mira looks at the sofa and remembers there’s no lift in the new building.",
+          "question": "How can they price the move to the fifth floor?",
+          "choices": [
+            {
+              "text": "Mira checks the rate per floor and Lev adds it to the quote.",
+              "feedback": "The two movers each charge 100 per floor. Before he writes down the total, Lev calls back to ask whether they count the entrance level."
+            },
+            {
+              "text": "Lev asks for one price including carrying the sofa upstairs.",
+              "feedback": "“Right to your apartment door on the fifth floor, 2,400.” Now Mira has a figure to compare with their budget."
+            }
+          ]
+        },
+        {
+          "scene": "They’ve agreed Lev can book on his own up to 2,500. The quote is 2,400 including the stairs, but Mira spots an extra 200 to take the sofa apart.",
+          "question": "What could they check before Lev books?",
+          "choices": [
+            {
+              "text": "Will the sofa fit through the door in one piece?",
+              "feedback": "It’s four centimetres too wide. Taking it apart brings the quote to 2,600, so Lev needs to check back with Mira."
+            },
+            {
+              "text": "Can we take it apart ourselves?",
+              "feedback": "“Sure, as long as it’s ready by morning.” They’re back down to 2,400, but who has the tools and the time?"
+            }
+          ]
+        }
+      ],
+      "takeaway": "What’s the most either of you can agree to pay alone? When would you call each other to talk the price over again?",
+      "twist": "An extra 200 for the sofa"
+    },
+    "uk": {
+      "title": "Скільки коштує п’ятий поверх?",
+      "rounds": [
+        {
+          "scene": "У кошторисі на перевезення Лев помітив рядок «до під’їзду». Міра глянула на диван і згадала, що в новому будинку немає ліфта.",
+          "question": "Як дізнатися, у скільки обійдеться переїзд на п’ятий поверх?",
+          "choices": [
+            {
+              "text": "Міра дізнається ціну за поверх, Лев додасть підйом до кошторису.",
+              "feedback": "Вантажників двоє, кожен бере по 100 за поверх. Перш ніж записати суму, Лев телефонує ще раз, щоб уточнити, чи рахують вони перший поверх."
+            },
+            {
+              "text": "Лев попросить назвати ціну за весь переїзд із підйомом дивана.",
+              "feedback": "«До дверей квартири на п’ятому — 2400». Тепер Міра має суму, яку можна порівняти з їхнім бюджетом."
+            }
+          ]
+        },
+        {
+          "scene": "Лев може сам підтвердити замовлення до 2500. За перевезення з підйомом просять 2400, але Міра помічає ще 200 за розбирання дивана.",
+          "question": "Що перевірити, перш ніж Лев підтвердить замовлення?",
+          "choices": [
+            {
+              "text": "Чи пройде диван у двері, якщо його не розбирати?",
+              "feedback": "Бракує чотирьох сантиметрів. З розбиранням вийде 2600, тож Леву доведеться знову обговорити ціну з Мірою."
+            },
+            {
+              "text": "Чи можна розібрати диван самотужки?",
+              "feedback": "«Звісно, тільки до ранку». У кошторисі знову 2400, зате тепер треба вирішити, хто знайде інструменти й час."
+            }
+          ]
+        }
+      ],
+      "takeaway": "До якої суми можна підтвердити замовлення самостійно? Коли варто зателефонувати й іще раз обговорити ціну вдвох?",
+      "twist": "Ще 200 за диван"
+    }
+  },
+  {
+    "slug": "tactical-compatibility",
+    "ru": {
+      "title": "Три минуты в запасе",
+      "rounds": [
+        {
+          "scene": "В десять вечера Мира закрывает магазин, через десять минут уходит последний автобус. Лев сверился с картой — до остановки семь минут.",
+          "question": "Как проверить, есть ли у Миры три минуты в запасе?",
+          "choices": [
+            {
+              "text": "Засечь время от двери магазина до остановки.",
+              "feedback": "Ровно семь минут, как на карте. Но во сколько Мира выходит из магазина, когда сама сдаёт кассу?"
+            },
+            {
+              "text": "Включить секундомер в десять и выключить на остановке.",
+              "feedback": "Пять минут на кассу, ещё семь на дорогу. Когда Мира приходит на остановку, автобус уже две минуты как ушёл."
+            }
+          ]
+        },
+        {
+          "scene": "По субботам Мира сама сдаёт кассу и не успевает на автобус. На четыре такие поездки домой Лев заложил по 20 за билет.",
+          "question": "Как теперь пересчитать дорогу домой?",
+          "choices": [
+            {
+              "text": "Заменить четыре билета четырьмя поездками на такси.",
+              "feedback": "Одна поездка стоит 200. За четыре вечера выйдет 800 вместо 80, так что добавить нужно 720."
+            },
+            {
+              "text": "Посмотреть, на чём ещё можно уехать после десяти.",
+              "feedback": "Мира находит ночной трамвай за 30. Если она на него успевает, за четыре вечера придётся доплатить всего 40."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Лев знал расписание, Мира — сколько времени уходит на кассу. Какую деталь в вашем общем плане пока знает только один из вас?",
+      "twist": "Четыре субботы без автобуса"
+    },
+    "en": {
+      "title": "Three minutes to spare",
+      "rounds": [
+        {
+          "scene": "Mira shuts the shop at ten at night and the last bus leaves ten minutes later. Lev checks the map and it’s a seven-minute walk to the stop.",
+          "question": "How can they check if Mira really has three minutes to spare?",
+          "choices": [
+            {
+              "text": "Time the walk from the shop door to the stop.",
+              "feedback": "Seven minutes, just as the map says. But when does Mira get out of the shop on nights she has to count the till?"
+            },
+            {
+              "text": "Start the timer at ten and stop it at the bus stop.",
+              "feedback": "Five minutes to count the till, seven more to walk. Mira reaches the stop two minutes after the bus has left."
+            }
+          ]
+        },
+        {
+          "scene": "Mira only counts the till on Saturdays, so that’s when she misses the bus. Lev budgeted 20 a ticket for four Saturday rides home.",
+          "question": "How could they update the cost of getting home?",
+          "choices": [
+            {
+              "text": "Replace four bus tickets with four taxi rides.",
+              "feedback": "A taxi ride costs 200. That’s 800 for four nights instead of 80, so they need to add 720."
+            },
+            {
+              "text": "Look for another way home after ten.",
+              "feedback": "Mira finds a night tram that costs 30. If she can catch it, that’s just 40 extra for all four nights."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Lev knew the timetable and Mira knew how long it took to count the till. What detail in your shared plan does only one of you know?",
+      "twist": "Four Saturdays without a bus"
+    },
+    "uk": {
+      "title": "Три хвилини в запасі",
+      "rounds": [
+        {
+          "scene": "О десятій вечора Міра зачиняє крамницю, за десять хвилин від’їжджає останній автобус. Лев звірився з мапою — до зупинки сім хвилин.",
+          "question": "Як перевірити, чи справді Міра має три хвилини в запасі?",
+          "choices": [
+            {
+              "text": "Заміряти час від дверей крамниці до зупинки.",
+              "feedback": "Рівно сім хвилин, як на мапі. Але о котрій Міра виходить із крамниці, коли сама здає касу?"
+            },
+            {
+              "text": "Увімкнути секундомір о десятій і вимкнути на зупинці.",
+              "feedback": "П’ять хвилин на касу, ще сім на дорогу. Коли Міра приходить на зупинку, автобус уже дві хвилини як поїхав."
+            }
+          ]
+        },
+        {
+          "scene": "Щосуботи Міра сама здає касу й не встигає на автобус. На чотири такі поїздки додому Лев заклав по 20 за квиток.",
+          "question": "Як тепер перерахувати витрати на дорогу додому?",
+          "choices": [
+            {
+              "text": "Замінити чотири квитки чотирма поїздками на таксі.",
+              "feedback": "Одна поїздка коштує 200. За чотири вечори вийде 800 замість 80, тож додати треба 720."
+            },
+            {
+              "text": "Подивитися, чим іще можна поїхати після десятої.",
+              "feedback": "Міра знаходить нічний трамвай за 30. Якщо вона на нього встигає, за чотири вечори доведеться доплатити лише 40."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Лев знав розклад, Міра — скільки часу йде на касу. Про яку деталь вашого спільного плану знає лише хтось один із вас?",
+      "twist": "Чотири суботи без автобуса"
+    }
+  },
+  {
+    "slug": "latent-process",
+    "ru": {
+      "title": "И снова «А через три года?»",
+      "rounds": [
+        {
+          "scene": "Мира попросила Льва прикинуть расходы на несколько лет вперёд. «А через три года?» — спрашивает он и про аренду, и про проезд, и про интернет.",
+          "question": "Как проверить, почему Лев всё время спрашивает про три года?",
+          "choices": [
+            {
+              "text": "Послушать, о чём он спросит, когда бюджет возьмёт на себя Мира.",
+              "feedback": "Теперь за расчёты отвечает Мира. Если Лев снова спросит «А через три года?», вряд ли дело только в том, что ему поручили считать расходы."
+            },
+            {
+              "text": "Посмотреть, спрашивал ли он про три года, когда они выбирали квартиру.",
+              "feedback": "«А сколько будет стоить аренда через три года?» — писал Лев в чате. Он уже задавал этот вопрос, но и тогда мог прикидывать расходы."
+            }
+          ]
+        },
+        {
+          "scene": "Бюджет теперь ведёт Мира. Лев поворачивает кадку с лимоном и вдруг спрашивает, поместится ли дерево на балконе через три года.",
+          "question": "На этот раз речь о дереве. Что спросить у Льва?",
+          "choices": [
+            {
+              "text": "Ты раньше выращивал лимоны?",
+              "feedback": "«Да, один так вымахал, что пришлось отдать соседям». Может, Лев просто не хочет снова расставаться с деревом."
+            },
+            {
+              "text": "А что ты хочешь решить сейчас?",
+              "feedback": "«Брать кадку побольше или такую же, как та, что треснула». Лев заглядывает на три года вперёд ради сегодняшней покупки."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Один и тот же вопрос можно услышать трижды и всё ещё не знать, почему его задали. Что могло бы изменить вашу догадку?",
+      "twist": "Снова про лимон"
+    },
+    "en": {
+      "title": "“And in three years?” Again.",
+      "rounds": [
+        {
+          "scene": "Mira asks Lev to estimate expenses for the next few years. “What about three years from now?” he asks about rent, bus fares and even broadband.",
+          "question": "How could you find out why Lev keeps asking about three years from now?",
+          "choices": [
+            {
+              "text": "Listen for what he asks when Mira takes over the budget.",
+              "feedback": "Now Mira’s the one doing the sums. If Lev still asks “What about three years from now?”, there’s probably more to it than his budgeting task."
+            },
+            {
+              "text": "Check if he asked about three years ahead when they were apartment hunting.",
+              "feedback": "“What will the rent be in three years?” Lev wrote in the chat. He’s asked before, but he might have been working out costs then too."
+            }
+          ]
+        },
+        {
+          "scene": "Mira’s doing the budget now. Lev turns the pot with the lemon tree and suddenly asks if the tree will still fit on the balcony in three years.",
+          "question": "This time it’s about a tree. What could you ask Lev?",
+          "choices": [
+            {
+              "text": "Have you grown lemon trees before?",
+              "feedback": "“Yes, one got so big I had to give it to the neighbours.” Maybe Lev just doesn’t want to part with another tree."
+            },
+            {
+              "text": "What are you trying to decide right now?",
+              "feedback": "“Should I replace this cracked pot with a bigger one?” Lev’s looking three years ahead to pick a pot today."
+            }
+          ]
+        }
+      ],
+      "takeaway": "You can hear the same question three times and still wonder why someone asked it. What would make you rethink your guess?",
+      "twist": "Back to the lemon tree"
+    },
+    "uk": {
+      "title": "І знову «А через три роки?»",
+      "rounds": [
+        {
+          "scene": "Міра попросила Лева прикинути витрати на кілька років уперед. «А через три роки?» — запитує він і про оренду, і про проїзд, і про інтернет.",
+          "question": "Як перевірити, чому Лев щоразу запитує про три роки?",
+          "choices": [
+            {
+              "text": "Послухати, про що він запитає, коли бюджет візьме на себе Міра.",
+              "feedback": "Тепер за розрахунки відповідає Міра. Якщо Лев знову запитає «А через три роки?», навряд чи річ лише в тому, що йому доручили рахувати витрати."
+            },
+            {
+              "text": "Перевірити, чи запитував він про три роки, коли вони вибирали квартиру.",
+              "feedback": "«А скільки коштуватиме оренда через три роки?» — писав Лев у чаті. Він уже ставив це запитання, але й тоді міг прикидати витрати."
+            }
+          ]
+        },
+        {
+          "scene": "Бюджет тепер веде Міра. Лев повертає діжку з лимоном і раптом запитує, чи поміститься дерево на балконі через три роки.",
+          "question": "Цього разу йдеться про дерево. Що запитати в Лева?",
+          "choices": [
+            {
+              "text": "Ти раніше вирощував лимони?",
+              "feedback": "«Аякже, один так виріс, що довелося віддати сусідам». Може, Лев просто не хоче знову прощатися з деревом."
+            },
+            {
+              "text": "А що ти хочеш вирішити зараз?",
+              "feedback": "«Брати більшу діжку чи таку саму, як та, що тріснула». Лев зазирає на три роки вперед заради сьогоднішньої покупки."
+            }
+          ]
+        }
+      ],
+      "takeaway": "Можна тричі почути те саме запитання й досі не знати, чому його поставили. Що могло б змінити вашу здогадку?",
+      "twist": "І знову про лимон"
+    }
+  }
+]

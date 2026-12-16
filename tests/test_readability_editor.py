@@ -78,6 +78,46 @@ class ReadabilityEditorTests(unittest.TestCase):
             with self.subTest(requirement=requirement):
                 self.assertRegex(check, requirement)
 
+    def interactive_section(self):
+        role = read(f'.agents/roles/{EDITOR}.md')
+        section = role.partition('## Let readers try the idea')[2].split('\n## ')[0]
+        return ' '.join(section.lower().split())
+
+    def test_readers_can_predict_compare_and_try_a_new_case(self):
+        section = self.interactive_section()
+        for requirement in (
+            r'concrete puzzle.*short answer and its limit in the same passage',
+            r'one everyday case in short steps.*useful next question',
+            r'silent prediction.*explain it in the next lines',
+            r'what supports each option.*reasoning fails.*evidence leaves the question open',
+            r'change one detail.*which conclusion changes and why',
+            r'recall the point in their own words.*fresh case.*check their reasoning',
+        ):
+            with self.subTest(requirement=requirement):
+                self.assertRegex(section, requirement)
+
+    def test_skipping_exercises_preserves_the_article_and_its_limits(self):
+        section = self.interactive_section()
+        for requirement in (
+            r'skip the exercise if a direct answer works better',
+            r'show explanation.*without requiring an answer',
+            r'full article, reasoning, sources and qualifications.*skip every interaction',
+            r'stop or leave at any time.*avoid clickbait, shame, forced returns',
+            r'never use interest, clicks or time spent as proof of comprehension, recall or transfer',
+            r'never promise a learning effect',
+        ):
+            with self.subTest(requirement=requirement):
+                self.assertRegex(section, requirement)
+
+    def test_meeting_example_changes_the_evidence_before_the_conclusion(self):
+        section = self.interactive_section()
+        self.assertRegex(
+            section,
+            r'imagined meeting.*no one objected.*observation.*everyone agreed.*assumes'
+            r'.*everyone freely and clearly said yes.*could then record their agreement'
+            r'.*invitation with no reply.*cannot tell',
+        )
+
     def test_first_reading_requires_explanation_transfer_and_limits(self):
         # Check the editing instructions, not any reader's comprehension.
         role = read(f'.agents/roles/{EDITOR}.md')
