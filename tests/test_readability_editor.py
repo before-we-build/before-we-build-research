@@ -38,6 +38,46 @@ class ReadabilityEditorTests(unittest.TestCase):
                 adapter = read(f'{host}/agents/{EDITOR}.md')
                 self.assertTrue(adapter.strip().endswith(canonical))
 
+    def multimodal_section(self):
+        role = read(f'.agents/roles/{EDITOR}.md')
+        return role.partition('## Multimodal explanations for wiki readers')[2].split('\n## ')[0]
+
+    def test_multimodal_options_address_specific_difficulties(self):
+        section = self.multimodal_section()
+        options = {}
+        for item in section.split('\n- **')[1:]:
+            name, _, instruction = item.partition('.**')
+            options[name] = ' '.join(instruction.split('\n\n')[0].split())
+
+        expected = {
+            'See it': r'diagram.*in text.*cause',
+            'Hear it': r'dialogue.*aloud',
+            'Try it': r'change one detail.*what follows',
+            'Follow the logic': r'observation to conclusion.*assumption',
+            'Connect it': r'familiar.*analogy stops',
+            'Recognize a feeling': r'possible experience.*without assigning.*motive',
+            'Use it': r'practical question or decision',
+            'Check the evidence': r'source supports.*what else.*uncertain',
+        }
+        self.assertEqual(options.keys(), expected.keys())
+        for name, requirement in expected.items():
+            with self.subTest(option=name):
+                self.assertRegex(options[name], requirement)
+
+    def test_multimodal_limits_survive_optional_details(self):
+        section = self.multimodal_section()
+        check = ' '.join(section.lower().split())
+        for requirement in (
+            r'use none if the passage is clear.*never turn.*eight required sections'
+            r'.*classify readers by learning style or promise better comprehension',
+            r'imagine a meeting.*nobody objects.*does everyone agree.*cannot tell',
+            r'invented illustration supplies no evidence',
+            r'qualifications visible beside the claim and example.*details collapsed',
+            r'text alone preserves.*meaning, uncertainty and sources.*en/ru/uk peers',
+        ):
+            with self.subTest(requirement=requirement):
+                self.assertRegex(check, requirement)
+
     def test_first_reading_requires_explanation_transfer_and_limits(self):
         # Check the editing instructions, not any reader's comprehension.
         role = read(f'.agents/roles/{EDITOR}.md')

@@ -3,7 +3,7 @@ title: Latent Process
 type: concept
 tags: [latent-process, methodology, inference]
 created: 2026-04-24
-updated: 2026-12-15
+updated: 2026-12-16
 lang: en
 translation_group: latent-process
 semantic_version: 3
@@ -32,6 +32,25 @@ English · [[latent-process-ru|Русский]] · [[latent-process-uk|Укра�
 Someone keeps asking what will happen several years from now. We can hear the questions. But we do not yet know why they ask them.
 
 One possibility is that the questions reflect how this person organizes their experience of time. We call the proposed internal process **latent** because we cannot observe it directly. Before We Build treats this explanation as a hypothesis to test. Assigning a type cannot establish that the process exists.
+
+<details>
+<summary>A fictional conversation · Why look three years ahead?</summary>
+
+**A question about the future** → **A role on the team** → **A change of role**
+
+— How much will this cost in three years?
+
+— Did they ask you to work out the costs again?
+
+**Suppose someone else takes over the estimates. What would you look for?**
+
+<details>
+<summary>Compare your answer</summary>
+
+If the original budget planner still asks about the future, the task alone probably doesn’t explain why. Compare what they ask in other situations. Repetition alone can’t tell you what internal process led to these questions.
+
+</details>
+</details>
 
 <!-- section:definition-and-scope -->
 ## Observation and explanation are different steps

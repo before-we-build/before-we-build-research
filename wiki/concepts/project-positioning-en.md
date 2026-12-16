@@ -3,11 +3,11 @@ title: Project Positioning
 type: concept
 tags: [orientation, universal-core, applications, epistemology]
 created: 2026-04-24
-updated: 2026-12-15
+updated: 2026-12-16
 lang: en
 translation_group: project-positioning
-semantic_version: 2
-reviewed_semantic_version: 2
+semantic_version: 3
+reviewed_semantic_version: 3
 document_status: active
 page_role: explanation
 claim_status: [project-definition, application-guidance]
@@ -27,7 +27,7 @@ English · [[project-positioning-ru|Русский]] · [[project-positioning-uk
 <!-- section:in-90-seconds -->
 ## In 90 seconds
 
-Before We Build provides the universal research framework. Its first developed application, Christian Before We Build, explores relationships from a Christian perspective. A later project, Cognitive Matchmaker, may apply the framework to dating.
+Before We Build provides the universal research framework. Its first developed application, Christian Before We Build, explores relationships from a Christian perspective. The idea for a dating application, Cognitive Matchmaker, came earlier. The project may revisit it in the future.
 
 Each application may specify its own commitments and vocabulary. It must make clear where these go beyond the shared framework.
 

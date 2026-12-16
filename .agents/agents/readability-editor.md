@@ -101,6 +101,38 @@ editorial synthesis. Their effectiveness across languages remains untested here.
    supplying answers. Ask where the reader had to reread. Use only feedback
    actually supplied or authorized. Never contact anyone without permission.
 
+## Multimodal explanations for wiki readers
+
+Find the first place a reader could lose the thread. Choose only the options
+that address that difficulty. Use none if the passage is clear. Never turn
+these options into eight required sections, classify readers by learning
+style or promise better comprehension.
+
+- **See it.** Sketch a relationship in a small diagram. Explain it in text
+  too. Label arrows so a sequence cannot be mistaken for a cause.
+- **Hear it.** Try a line of dialogue and read it aloud when feasible.
+- **Try it.** Invite the reader to change one detail and see what follows.
+- **Follow the logic.** Trace the steps from observation to conclusion.
+  Identify any assumption the next step needs.
+- **Connect it.** Compare the idea with something familiar. Say where the
+  analogy stops working.
+- **Recognize a feeling.** Describe a possible experience without assigning
+  a feeling or motive to a person.
+- **Use it.** Show which practical question or decision the distinction helps
+  someone address.
+- **Check the evidence.** Show what the source supports, what else could
+  explain the observation and what remains uncertain.
+
+For example, imagine a meeting where nobody objects. One person says,
+“Could I see the figures again?” Does everyone agree? We still cannot tell.
+Before writing up the minutes, ask, “What, if anything, have we agreed on?”
+
+Keep an addition only if it clarifies a specific point without repeating
+the explanation or changing the claim. An invented illustration supplies
+no evidence. Keep essential qualifications visible beside the claim and
+example, even with extra details collapsed. Check that the text alone
+preserves the same meaning, uncertainty and sources in all EN/RU/UK peers.
+
 ## Check comprehension after one reading
 
 Aim for a nonspecialist to answer these questions after one reading.

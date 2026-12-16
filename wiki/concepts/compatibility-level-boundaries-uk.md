@@ -3,11 +3,11 @@ title: Межі рівнів сумісності
 type: concept
 tags: [compatibility, boundaries, disambiguation]
 created: 2026-07-26
-updated: 2026-12-15
+updated: 2026-12-16
 lang: uk
 translation_group: compatibility-level-boundaries
-semantic_version: 2
-reviewed_semantic_version: 2
+semantic_version: 3
+reviewed_semantic_version: 3
 document_status: active
 page_role: explanation
 claim_status: [project-definition, normative-rule, research-hypothesis]
@@ -54,7 +54,7 @@ sources: [AGENTS.md]
 <!-- section:observations -->
 ## Що можна спостерігати
 
-Перш ніж обрати рівень, виокремте конкретну фразу, рішення, учинок і результат. У прикладі обіцянка піклуватися про батька показує, що двоє зобов’язалися робити. Питання про те, хто організує догляд, уже стосується розподілу роботи. Одного рівня рідко вистачає, щоб описати людину, стосунки чи конфлікт загалом.
+Перш ніж обрати рівень, виокремте конкретну фразу, рішення, учинок і результат. У прикладі обіцянка піклуватися про батька показує, що двоє зобов’язалися робити. Питання про те, хто організує догляд, уже стосується розподілу роботи. Одна суперечка може стосуватися одразу кількох рівнів.
 
 <!-- section:hypotheses -->
 ## Що залишається гіпотезою

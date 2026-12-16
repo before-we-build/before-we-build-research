@@ -1985,3 +1985,9 @@ Updated the scientific-narrative skill and architecture reference to require six
 - Added a first-reading self-check to the readability editor and synchronized the generated adapters.
 - Revised all 648 active wiki pages. Left the three historical pages intact. Added concrete examples, explained alternative interpretations and restored the missing header in 48 tables without changing their data.
 - Updated four groups to clarify a research proposal and discrepancies in source summaries. Regenerated the catalog and inventory. The [review report](reports/wiki-first-reading-2026-12-15.md) records examples, checks and unresolved source differences. No readers participated.
+
+## [2026-12-16] editorial | More ways to read wiki articles
+
+- Added optional multimodal explanations to the readability editor and rebuilt the four adapters.
+- Added reading routes for 216 active groups on the website and device-based speech controls. Ten groups now include a fictional conversation, a diagram and a question with a separate explanation in English, Russian and Ukrainian.
+- Revised four research summaries and two project descriptions. Regenerated the catalog and inventory. The [review](reports/wiki-reading-options-2026-12-16.md) links to the examples, source checks and limits of testing.

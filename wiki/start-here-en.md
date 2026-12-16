@@ -3,7 +3,7 @@ title: Start Here
 type: concept
 tags: [orientation, navigation, universal-core]
 created: 2026-08-30
-updated: 2026-12-15
+updated: 2026-12-16
 lang: en
 translation_group: start-here
 semantic_version: 2
@@ -30,6 +30,25 @@ English · [[start-here-ru|Русский]] · [[start-here-uk|Українсь�
 Two people want to build something together: a relationship, a family, a project, or a business. What should they talk through before making an important decision?
 
 A **conversation map** is a set of questions that Before We Build suggests taking one at a time. Start with commitments and personal boundaries. Then discuss your plans, how to share the work and how you understand each other. The map is part of a research approach. It cannot diagnose anyone or decide whether you are compatible.
+
+<details>
+<summary>A fictional conversation · Why hasn’t the search started?</summary>
+
+**Rental listings** → **A guess** → **A question**
+
+— You haven’t looked at any listings yet. Have you changed your mind about moving?
+
+— I was waiting for us to agree on how much rent we can afford.
+
+**What if you both agreed on a budget a week ago?**
+
+<details>
+<summary>Compare your answer</summary>
+
+Ask what got in the way of starting the search. Even if someone hasn’t looked at any listings yet, that alone doesn’t mean they’ve changed their mind about moving.
+
+</details>
+</details>
 
 <!-- section:definition-and-scope -->
 ## Who it is for

@@ -3,11 +3,11 @@ title: Позиціонування проєкту
 type: concept
 tags: [orientation, universal-core, applications, epistemology]
 created: 2026-04-24
-updated: 2026-12-15
+updated: 2026-12-16
 lang: uk
 translation_group: project-positioning
-semantic_version: 2
-reviewed_semantic_version: 2
+semantic_version: 3
+reviewed_semantic_version: 3
 document_status: active
 page_role: explanation
 claim_status: [project-definition, application-guidance]
@@ -27,7 +27,7 @@ sources: [AGENTS.md]
 <!-- section:in-90-seconds -->
 ## За 90 секунд
 
-Before We Build — універсальне дослідницьке ядро проєкту. Перше розроблене застосування, Christian Before We Build, розглядає стосунки з християнського погляду. У майбутньому на тій самій основі може з’явитися напрям для знайомств — Cognitive Matchmaker.
+Before We Build — універсальне дослідницьке ядро проєкту. Перше розроблене застосування, Christian Before We Build, розглядає стосунки з християнського погляду. Ідея сервісу знайомств Cognitive Matchmaker виникла раніше. У майбутньому проєкт може повернутися до її втілення.
 
 Кожне застосування може мати власні зобов’язання й мову. Якщо вони виходять за межі спільного ядра, це треба прямо зазначити.
 

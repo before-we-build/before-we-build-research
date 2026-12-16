@@ -7,6 +7,7 @@ import re
 from pathlib import Path
 from typing import Any
 
+from wiki_reader import reading_route
 from wiki_quality_common import (
     REPO_ROOT,
     WikiPage,
@@ -24,7 +25,15 @@ I18N = {
         "calculator": "Калькулятор",
         "wiki": "База знань",
         "search_placeholder": "Пошук по базі знань...",
-        "toc": "Зміст статті",
+        "toc": "Зміст",
+        "listen": "Послухати",
+        "primary_nav": "Основна навігація",
+        "roles": {
+            "explanation": "Пояснення", "entity": "Довідка", "relation": "Відносини",
+            "source-summary": "Огляд джерела", "research-appendix": "Додаток до дослідження",
+            "hub": "Огляд", "application": "Застосування",
+        },
+        "statuses": {"active": "Актуальна стаття", "historical": "Архів", "draft": "Чернетка"},
         "metadata": "Метадані статті",
         "status": "Статус",
         "version": "Версія",
@@ -45,7 +54,15 @@ I18N = {
         "calculator": "Calculator",
         "wiki": "Knowledge Base",
         "search_placeholder": "Search knowledge base...",
-        "toc": "Table of contents",
+        "toc": "Contents",
+        "listen": "Listen",
+        "primary_nav": "Main navigation",
+        "roles": {
+            "explanation": "Explanation", "entity": "Reference", "relation": "Relations",
+            "source-summary": "Source summary", "research-appendix": "Research appendix",
+            "hub": "Overview", "application": "Application",
+        },
+        "statuses": {"active": "Current article", "historical": "Archive", "draft": "Draft"},
         "metadata": "Article metadata",
         "status": "Status",
         "version": "Version",
@@ -66,7 +83,15 @@ I18N = {
         "calculator": "Калькулятор",
         "wiki": "База знаний",
         "search_placeholder": "Поиск по базе знаний...",
-        "toc": "Содержание статьи",
+        "toc": "Содержание",
+        "listen": "Послушать",
+        "primary_nav": "Основная навигация",
+        "roles": {
+            "explanation": "Объяснение", "entity": "Справка", "relation": "Отношения",
+            "source-summary": "Обзор источника", "research-appendix": "Приложение к исследованию",
+            "hub": "Обзор", "application": "Применение",
+        },
+        "statuses": {"active": "Актуальная статья", "historical": "Архив", "draft": "Черновик"},
         "metadata": "Метаданные статьи",
         "status": "Статус",
         "version": "Версия",
@@ -108,6 +133,9 @@ def render_markdown_to_html(
     html_out: list[str] = []
     toc: list[dict[str, str]] = []
     
+    section = ""
+    anchors: set[str] = set()
+    details_depth = 0
     in_code_block = False
     code_lang = ""
     code_lines: list[str] = []
@@ -166,11 +194,6 @@ def render_markdown_to_html(
         line = lines[i]
         stripped = line.strip()
 
-        # HTML Comments / section markers
-        if stripped.startswith("<!--") and stripped.endswith("-->"):
-            i += 1
-            continue
-
         # Code block
         if stripped.startswith("```"):
             close_open_structures()
@@ -196,14 +219,55 @@ def render_markdown_to_html(
             i += 1
             continue
 
+        if stripped.startswith("<!--") and stripped.endswith("-->"):
+            marker = re.fullmatch(r"<!--\s*section:([\w.-]+)\s*-->", stripped)
+            section = marker[1] if marker else ""
+            i += 1
+            continue
+
+        # Only the literal, attribute-free disclosure syntax is supported.
+        # Markdown and the website share the same example, question and answer.
+        if stripped == "<details>" and i + 1 < len(lines):
+            summary = re.fullmatch(r"<summary>(.+)</summary>", lines[i + 1].strip())
+            if summary:
+                close_open_structures()
+                kind = "reading-answer" if details_depth else "reading-scene"
+                html_out.append(f'<details class="{kind}"><summary>{html.escape(summary[1])}</summary>')
+                details_depth += 1
+                i += 2
+                continue
+        if stripped == "</details>" and details_depth:
+            close_open_structures()
+            html_out.append("</details>")
+            details_depth -= 1
+            i += 1
+            continue
+        if details_depth == 1:
+            flow = re.fullmatch(r"\*\*([^*]+)\*\* → \*\*([^*]+)\*\* → \*\*([^*]+)\*\*", stripped)
+            if flow:
+                close_open_structures()
+                steps = "".join(f"<li>{html.escape(step)}</li>" for step in flow.groups())
+                html_out.append(f'<ol class="reading-steps">{steps}</ol>')
+                i += 1
+                continue
+
         # Headings
         if stripped.startswith("#"):
             close_open_structures()
             level = len(stripped.split()[0])
             heading_text = stripped.lstrip("#").strip()
             anchor_id = re.sub(r"[^\w\-_]+", "-", heading_text.lower()).strip("-")
+            # Keep the first existing anchor when a heading repeats.
+            base = anchor_id or "section"
+            anchor_id = base
+            suffix = 1
+            while anchor_id in anchors:
+                suffix += 1
+                anchor_id = f"{base}-{suffix}"
+            anchors.add(anchor_id)
             if level in (2, 3):
-                toc.append({"level": str(level), "id": anchor_id, "title": heading_text})
+                toc.append({"level": str(level), "id": anchor_id, "title": heading_text, "section": section})
+            section = ""
             html_out.append(f'<h{level} id="{html.escape(anchor_id)}">{transform_inline(heading_text)} <a class="anchor-link" href="#{html.escape(anchor_id)}" aria-hidden="true">#</a></h{level}>')
             i += 1
             continue
@@ -295,18 +359,27 @@ def render_markdown_to_html(
         # Paragraph
         close_open_structures()
         paragraph = [stripped]
+        hard_break = line.endswith("  ")
         i += 1
         while i < len(lines):
             following = lines[i].strip()
-            if (not following or following.startswith(("#", ">", "```", "<!--", "- ", "* "))
+            if (not following or following.startswith(("#", ">", "```", "<!--", "- ", "* ", "<details>", "</details>"))
                     or re.match(r"^\d+[.)]\s", following)
                     or following.startswith("|") or following.endswith("|")):
                 break
-            paragraph.append(following)
+            if hard_break:
+                paragraph.append(following)
+            else:
+                paragraph[-1] += " " + following
+            hard_break = lines[i].endswith("  ")
             i += 1
-        html_out.append(f"<p>{transform_inline(' '.join(paragraph))}</p>")
+        attrs = ' class="reading-line"' if details_depth == 1 and stripped.startswith("— ") else ""
+        content = "<br/>".join(transform_inline(part) for part in paragraph)
+        html_out.append(f"<p{attrs}>{content}</p>")
 
     close_open_structures()
+    if details_depth:
+        raise ValueError("Unclosed <details> in wiki article")
     return "\n".join(html_out), toc
 
 
@@ -366,16 +439,25 @@ def build_site(output_dir: Path = DEFAULT_OUTPUT_DIR):
         toc_html = ""
         if toc:
             toc_items = "".join(f'<li class="toc-level-{t["level"]}"><a href="#{t["id"]}">{html.escape(t["title"])}</a></li>' for t in toc)
-            toc_html = f'<details class="page-toc"><summary>{dict_i18n["toc"]}</summary><nav><ul>{toc_items}</ul></nav></details>'
+            route = ""
+            if page.metadata.get("document_status") == "active":
+                route = reading_route(toc, lang, page.translation_group)
+            toc_html = (f'<details class="page-toc"><summary>{dict_i18n["toc"]}</summary>'
+                        f'<nav>{route}<ul>{toc_items}</ul></nav></details>')
 
         # Metadata badges
         meta_badges = []
         if page.metadata.get("page_role"):
-            meta_badges.append(f'<span class="badge badge-role">{html.escape(str(page.metadata["page_role"]))}</span>')
+            role = str(page.metadata["page_role"])
+            role_label = dict_i18n["roles"].get(role, role)
+            meta_badges.append(f'<span class="badge badge-role">{html.escape(role_label)}</span>')
         if page.metadata.get("semantic_version"):
             meta_badges.append(f'<span class="badge badge-version">v{html.escape(str(page.metadata["semantic_version"]))}</span>')
         if page.metadata.get("document_status"):
-            meta_badges.append(f'<span class="badge badge-status">{html.escape(str(page.metadata["document_status"]))}</span>')
+            status = str(page.metadata["document_status"])
+            status_label = dict_i18n["statuses"].get(status, status)
+            meta_badges.append(f'<span class="badge badge-status" data-status="{html.escape(status)}">'
+                               f'{html.escape(status_label)}</span>')
 
         meta_html = " ".join(meta_badges)
 
@@ -394,7 +476,7 @@ def build_site(output_dir: Path = DEFAULT_OUTPUT_DIR):
   </head>
   <body class="wiki-body">
     <header class="hero tests-hero">
-      <nav class="nav" aria-label="Основна навігація">
+      <nav class="nav" aria-label="{dict_i18n["primary_nav"]}">
         <a class="brand" href="{depth}../index.html"><span class="ichthys-mark" aria-label="ΙΧΘΥΣ">ΙΧΘΥΣ</span><b>Before We Build</b></a>
         <div class="nav-links">
           <a href="{depth}../index.html">{dict_i18n["tests"]}</a>
@@ -408,11 +490,11 @@ def build_site(output_dir: Path = DEFAULT_OUTPUT_DIR):
     <div class="wiki-container">
       <aside class="wiki-sidebar">
         <div class="search-box">
-          <input type="search" id="wikiSearchInput" placeholder="{dict_i18n["search_placeholder"]}" aria-label="Search" />
+          <input type="search" id="wikiSearchInput" placeholder="{dict_i18n["search_placeholder"]}" aria-label="{dict_i18n["search_placeholder"]}" />
           <div id="searchResults" class="search-dropdown" hidden></div>
         </div>
         <div class="sidebar-nav">
-          <a href="{depth}index.html" class="sidebar-hub-link">📚 {dict_i18n["home"]} Wiki</a>
+          <a href="{depth}index.html" class="sidebar-hub-link">📚 {dict_i18n["wiki"]}</a>
           <div class="sidebar-section">
             <div class="sidebar-heading">{dict_i18n["categories"]["concepts"]}</div>
             <ul>
@@ -440,11 +522,14 @@ def build_site(output_dir: Path = DEFAULT_OUTPUT_DIR):
             <h1>{html.escape(title)}</h1>
           </header>
 
+          <div class="reading-tools">
+            {toc_html}
+            <details class="wiki-audio" hidden><summary>{dict_i18n["listen"]}</summary></details>
+          </div>
           <div class="article-layout">
             <div class="article-body">
               {content_html}
             </div>
-            {toc_html}
           </div>
         </article>
       </main>
@@ -455,6 +540,7 @@ def build_site(output_dir: Path = DEFAULT_OUTPUT_DIR):
     </footer>
 
     <script src="{depth}wiki-search.js"></script>
+    <script src="{depth}wiki-reader.js"></script>
     <script>
       if ('serviceWorker' in navigator) {{
         window.addEventListener('load', () => {{
@@ -585,7 +671,9 @@ def build_site(output_dir: Path = DEFAULT_OUTPUT_DIR):
   </body>
 </html>"""
     (output_dir / "index.html").write_text(index_uk_html, encoding="utf-8")
-    (output_dir / "wiki.css").write_text(WIKI_CSS, encoding="utf-8")
+    reader_css = Path(__file__).with_name("wiki_reader.css").read_text(encoding="utf-8")
+    (output_dir / "wiki.css").write_text(WIKI_CSS + reader_css, encoding="utf-8")
+    (output_dir / "wiki-reader.js").write_bytes(Path(__file__).with_name("wiki_reader.js").read_bytes())
     (output_dir / "wiki-search.js").write_text(WIKI_SEARCH_JS, encoding="utf-8")
 
     print(f"Successfully generated static wiki site in {output_dir}!")
@@ -741,24 +829,6 @@ WIKI_CSS = """
 h2:hover .anchor-link,
 h3:hover .anchor-link {
   opacity: 1;
-}
-
-.page-toc {
-  order: -1;
-  width: 100%;
-  box-sizing: border-box;
-  font-size: 0.85rem;
-  background: var(--surface-soft);
-  padding: 16px;
-  border-radius: var(--radius-md);
-}
-
-.page-toc summary {
-  cursor: pointer;
-  font-weight: 600;
-  margin: 0 0 10px 0;
-  font-size: 0.9rem;
-  color: var(--primary-dark);
 }
 
 .page-toc ul {
@@ -1007,11 +1077,6 @@ th {
   }
   .article-layout {
     flex-direction: column;
-  }
-  .page-toc {
-    order: -1;
-    position: static;
-    width: 100%;
   }
   .wiki-article {
     padding: 24px 18px;

@@ -3,7 +3,7 @@ title: Value-Moral Compatibility
 type: concept
 tags: [compatibility, values, morality, safety]
 created: 2026-07-26
-updated: 2026-12-15
+updated: 2026-12-16
 lang: en
 translation_group: value-moral-compatibility
 semantic_version: 2
@@ -30,6 +30,25 @@ English · [[value-moral-compatibility-ru|Русский]] · [[value-moral-comp
 Can we rely on each other when keeping a promise becomes difficult? This is the central question of value-moral compatibility. Before making a shared commitment, two people need to discuss what they owe each other, which differences they can accept, and whether each can safely say no.
 
 Before We Build treats values, conduct, consent, responsibility, reciprocity, repair, and non-negotiable boundaries as its foundation. Typologies cannot answer these questions or measure a person's worth.
+
+<details>
+<summary>A fictional conversation · Who agreed to help?</summary>
+
+**Dad needs help** → **Who’s willing?** → **What can they manage?**
+
+— Who’s going to visit Dad every day after we move?
+
+— My sister said he really does need help.
+
+**What if your sister offered to come by in the mornings?**
+
+<details>
+<summary>Compare your answer</summary>
+
+Now you have a specific offer. Ask Dad if morning visits would work for him and check with your sister whether she can come every day. Everyone needs to be free to say no.
+
+</details>
+</details>
 
 <!-- section:definition-and-scope -->
 ## Definition and scope

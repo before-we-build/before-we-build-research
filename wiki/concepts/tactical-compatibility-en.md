@@ -3,7 +3,7 @@ title: Tactical Compatibility
 type: concept
 tags: [compatibility, tactical, socionics]
 created: 2026-08-30
-updated: 2026-12-15
+updated: 2026-12-16
 lang: en
 translation_group: tactical-compatibility
 semantic_version: 2
@@ -32,6 +32,25 @@ English · [[tactical-compatibility-ru|Русский]] · [[tactical-compatibil
 Two people can discuss the same move and still be answering different questions. One brings a cost table; the other asks what daily life in the neighbourhood will be like. Tactical compatibility concerns how they share what they notice, check their understanding, and correct mistakes together.
 
 Socionics offers proposed explanations for these differences. It is a language for research questions, not a complete account of communication or a verdict on the relationship.
+
+<details>
+<summary>A fictional conversation · Can you catch the last bus?</summary>
+
+**End of shift** → **Last bus** → **Cost**
+
+— I’ve budgeted for the bus fare home.
+
+— But the last bus leaves half an hour before my shift ends.
+
+**What if the last bus left ten minutes after the shift ended?**
+
+<details>
+<summary>Compare your answer</summary>
+
+Check whether ten minutes is enough to walk to the stop. Then work out together how much the trip home would cost. The timetable alone can’t tell you whether this route will work.
+
+</details>
+</details>
 
 <!-- section:definition-and-scope -->
 ## Definition and scope

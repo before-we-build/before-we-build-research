@@ -3,12 +3,12 @@ title: Michelangelo Phenomenon
 type: concept
 tags: [interpersonal-relations, social-psychology, ideal-self, partner-affirmation]
 created: 2026-08-25
-updated: 2026-12-15
+updated: 2026-12-16
 lang: en
 sources: [wiki/concepts/sociological-compatibility-analogues-en.md, wiki/concepts/four-level-compatibility-architecture-en.md]
 translation_group: michelangelo-phenomenon
-semantic_version: 1
-reviewed_semantic_version: 1
+semantic_version: 2
+reviewed_semantic_version: 2
 document_status: active
 page_role: explanation
 claim_status: [project-definition, research-hypothesis]
@@ -22,10 +22,29 @@ Can a close partner help someone become the person they want to be? In social ps
 
 Imagine you want to feel more confident speaking in public. At your request, your partner listens as you rehearse a talk and points out where your argument gets hard to follow. What if you have no desire to speak in public and your partner decided you should learn? The same rehearsal could feel like pressure. Who chose the goal, and can you change your mind?
 
+<details>
+<summary>A fictional conversation · Whose goal is it?</summary>
+
+**Your own goal** → **A request** → **Feedback**
+
+— Could you listen to my talk and tell me where I’m rushing?
+
+— Sure. Should I signal right away or wait until the end?
+
+**What if your partner wants you to give the talk and you don’t?**
+
+<details>
+<summary>Compare your answer</summary>
+
+Ask who chose the goal and whether you can say no. A rehearsal you didn’t choose can feel like pressure. Even if the talk goes well, that alone won’t tell you whether rehearsing with your partner helped.
+
+</details>
+</details>
+
 <!-- section:1-proposed-mechanism -->
 ## 1. Proposed mechanism
 
-Researchers distinguish five questions.
+At Before We Build, we use five questions to explain the model.
 
 1. What goals does the person name for their ideal self?
 2. How does their partner understand those goals?
@@ -33,7 +52,7 @@ Researchers distinguish five questions.
 4. Does the person later move closer to those goals or further away?
 5. What happens to the individual and to the relationship?
 
-The theory proposes links between these stages. To judge a claim about cause and effect, check how the study was designed, who took part, what was measured and how, and whether the result was replicated.
+[Drigotas and colleagues (1999)](https://pubmed.ncbi.nlm.nih.gov/10474210/) found an association between feeling supported by a partner and moving closer to one’s own ideal self. To judge a claim about cause and effect, check how the study was designed, who took part, what was measured and how, and whether the result was replicated.
 
 <!-- section:2-what-can-be-observed -->
 ## 2. What can be observed

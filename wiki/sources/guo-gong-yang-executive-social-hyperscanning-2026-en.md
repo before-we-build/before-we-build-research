@@ -3,12 +3,12 @@ title: "Acute Stress Impacts Executive-Social Function: Evidence From Prefrontal
 type: source
 tags: [neuroscience, fnirs, hyperscanning, stress, executive-function, dyadic-coordination, academic]
 created: 2026-09-04
-updated: 2026-12-15
+updated: 2026-12-16
 lang: en
 sources: [https://doi.org/10.1002/brb3.71214, raw/general/guo-gong-yang-executive-social-hyperscanning-2026.md]
 translation_group: guo-gong-yang-executive-social-hyperscanning-2026
-semantic_version: 2
-reviewed_semantic_version: 2
+semantic_version: 3
+reviewed_semantic_version: 3
 document_status: active
 page_role: source-summary
 claim_status: [source-attribution]
@@ -28,11 +28,30 @@ caveat_ids: []
 
 How does acute stress affect people working together? In this experiment, participants pressed buttons in pairs. Researchers recorded signals from both people and saw changes in those signals.
 
-Did the pairs actually do better or worse on the task? The experiment did not give a clear answer. The difference in cooperative performance was not statistically significant. That leaves open the possibility of an effect.
+Did stress affect how well the pairs worked together? The researchers compared how performance changed from the first session to the second. They found no statistically significant difference in that change between the stress and control groups (§3.3.2). An effect is still possible.
 
 BWB asks how people help each other coordinate their actions, repair misunderstandings and switch roles under pressure. Comparing stable traits cannot show how these adjustments happen.
 
 An earlier project note took the imaging results as evidence for this connection. The button task did not measure how people cleared up misunderstandings in conversation. BWB proposed the link to its tactical and operational levels.
+
+<details>
+<summary>A fictional conversation · Did we both get faster?</summary>
+
+**Two participants** → **Pair average** → **Change**
+
+— We won more often. Does that mean I got faster at switching tasks?
+
+— They used our average in this analysis. It can’t tell you what changed for you.
+
+**Try some made-up numbers. If the delay in switching tasks drops by 40 ms for one person and stays the same for the other, how does the average change?**
+
+<details>
+<summary>Compare your answer</summary>
+
+The average delay drops by 20 ms. In the stress group, pairs whose average delay fell more tended to gain more wins. That connection doesn’t tell us what caused the extra wins.
+
+</details>
+</details>
 
 <!-- section:main-content-of-the-article -->
 ## Main Content of the Article
@@ -40,7 +59,9 @@ An earlier project note took the imaging results as evidence for this connection
 <!-- section:1-executive-social-coupling-under-stress -->
 ### 1. Executive–Social Function Coupling Under Stress
 
-The authors proposed the *Executive–Social Function Coupling Hypothesis*. Participants who showed greater cognitive flexibility also performed better on the cooperative task. This association cannot establish that executive control and communication form a single system.
+The authors proposed the *Executive–Social Function Coupling Hypothesis*. They measured how much longer each person took to switch tasks than to repeat the same task. They then averaged this delay for the two people in each pair.
+
+In the stress group, pairs whose average delay fell more tended to gain more wins on the cooperative task (r = −0.509, p = 0.016). At baseline, the correlation between the delay and the number of wins did not reach statistical significance (r = −0.391, p = 0.072). See §3.5, Figure 8. The association between the changes cannot establish cause and effect or show that executive control and communication form a single system.
 
 <!-- section:2-fnirs-hyperscanning-and-prefrontal-activation -->
 ### 2. fNIRS Hyperscanning and Prefrontal Activation
@@ -52,7 +73,7 @@ When participants repeated several tasks, prefrontal activation tended to rise i
 <!-- section:3-inter-brain-synchrony-and-coordination-breakdown -->
 ### 3. What changed in interbrain synchrony?
 
-During cooperation, synchrony between participants’ signals (IBS) in the dorsolateral prefrontal cortex of both hemispheres changed more in the stress group. This might reflect an effort to compensate for the extra demands. That explanation remains unproven.
+During cooperation, the researchers compared how closely the two participants’ signals varied together (interbrain synchrony, IBS). The estimated change in synchrony was greater in the stress group at two recording sites over the dorsolateral prefrontal cortex, one in each hemisphere. After correction for multiple comparisons, the group × time interaction fell short of statistical significance at both sites (FDR-adjusted p > 0.05 for each, §3.4.2). The idea that participants were compensating for the extra demands remains a hypothesis.
 
 An early project note suggested that synchrony breaks down and communication fails when someone imposes a decision. The button-pressing task does not establish this.
 

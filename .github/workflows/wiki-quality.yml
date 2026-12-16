@@ -30,6 +30,9 @@ jobs:
       - name: Run quality-tool tests
         run: python -m unittest discover -s tests -v
 
+      - name: Test wiki reading controls
+        run: node --test tests/wiki_reader.test.js
+
       - name: Validate multilingual wiki contract
         run: python scripts/validate_wiki.py --strict
 

@@ -2780,7 +2780,7 @@
         },
         {
           "source": "wiki/concepts/value-moral-compatibility-en.md",
-          "line": 117,
+          "line": 136,
           "raw_target": "christian-application-overview-en",
           "resolved": "wiki/concepts/christian-application-overview-en.md",
           "ambiguous": []
@@ -2794,7 +2794,7 @@
         },
         {
           "source": "wiki/start-here-en.md",
-          "line": 106,
+          "line": 125,
           "raw_target": "christian-application-overview-en",
           "resolved": "wiki/concepts/christian-application-overview-en.md",
           "ambiguous": []
@@ -2942,7 +2942,7 @@
         },
         {
           "source": "wiki/concepts/value-moral-compatibility-ru.md",
-          "line": 117,
+          "line": 136,
           "raw_target": "christian-application-overview-ru",
           "resolved": "wiki/concepts/christian-application-overview-ru.md",
           "ambiguous": []
@@ -2956,7 +2956,7 @@
         },
         {
           "source": "wiki/start-here-ru.md",
-          "line": 106,
+          "line": 125,
           "raw_target": "christian-application-overview-ru",
           "resolved": "wiki/concepts/christian-application-overview-ru.md",
           "ambiguous": []
@@ -3104,7 +3104,7 @@
         },
         {
           "source": "wiki/concepts/value-moral-compatibility-uk.md",
-          "line": 117,
+          "line": 136,
           "raw_target": "christian-application-overview-uk",
           "resolved": "wiki/concepts/christian-application-overview-uk.md",
           "ambiguous": []
@@ -3118,7 +3118,7 @@
         },
         {
           "source": "wiki/start-here-uk.md",
-          "line": 106,
+          "line": 125,
           "raw_target": "christian-application-overview-uk",
           "resolved": "wiki/concepts/christian-application-overview-uk.md",
           "ambiguous": []
@@ -3924,8 +3924,8 @@
       "translation_group": "compatibility-level-boundaries",
       "document_status": "active",
       "page_role": "explanation",
-      "semantic_version": 2,
-      "reviewed_semantic_version": 2,
+      "semantic_version": 3,
+      "reviewed_semantic_version": 3,
       "claim_status": [
         "project-definition",
         "normative-rule",
@@ -4042,7 +4042,7 @@
         },
         {
           "source": "wiki/concepts/operational-compatibility-en.md",
-          "line": 144,
+          "line": 163,
           "raw_target": "compatibility-level-boundaries-en",
           "resolved": "wiki/concepts/compatibility-level-boundaries-en.md",
           "ambiguous": []
@@ -4063,7 +4063,7 @@
         },
         {
           "source": "wiki/concepts/strategic-compatibility-en.md",
-          "line": 121,
+          "line": 140,
           "raw_target": "compatibility-level-boundaries-en",
           "resolved": "wiki/concepts/compatibility-level-boundaries-en.md",
           "ambiguous": []
@@ -4744,8 +4744,8 @@
       "translation_group": "compatibility-level-boundaries",
       "document_status": "active",
       "page_role": "explanation",
-      "semantic_version": 2,
-      "reviewed_semantic_version": 2,
+      "semantic_version": 3,
+      "reviewed_semantic_version": 3,
       "claim_status": [
         "project-definition",
         "normative-rule",
@@ -4855,7 +4855,7 @@
         },
         {
           "source": "wiki/concepts/operational-compatibility-ru.md",
-          "line": 144,
+          "line": 163,
           "raw_target": "compatibility-level-boundaries-ru",
           "resolved": "wiki/concepts/compatibility-level-boundaries-ru.md",
           "ambiguous": []
@@ -4876,7 +4876,7 @@
         },
         {
           "source": "wiki/concepts/strategic-compatibility-ru.md",
-          "line": 121,
+          "line": 140,
           "raw_target": "compatibility-level-boundaries-ru",
           "resolved": "wiki/concepts/compatibility-level-boundaries-ru.md",
           "ambiguous": []
@@ -5557,8 +5557,8 @@
       "translation_group": "compatibility-level-boundaries",
       "document_status": "active",
       "page_role": "explanation",
-      "semantic_version": 2,
-      "reviewed_semantic_version": 2,
+      "semantic_version": 3,
+      "reviewed_semantic_version": 3,
       "claim_status": [
         "project-definition",
         "normative-rule",
@@ -5668,7 +5668,7 @@
         },
         {
           "source": "wiki/concepts/operational-compatibility-uk.md",
-          "line": 144,
+          "line": 163,
           "raw_target": "compatibility-level-boundaries-uk",
           "resolved": "wiki/concepts/compatibility-level-boundaries-uk.md",
           "ambiguous": []
@@ -5689,7 +5689,7 @@
         },
         {
           "source": "wiki/concepts/strategic-compatibility-uk.md",
-          "line": 121,
+          "line": 140,
           "raw_target": "compatibility-level-boundaries-uk",
           "resolved": "wiki/concepts/compatibility-level-boundaries-uk.md",
           "ambiguous": []
@@ -6445,7 +6445,7 @@
         },
         {
           "source": "wiki/concepts/latent-process-en.md",
-          "line": 92,
+          "line": 111,
           "raw_target": "compatibility-measurement-methods-en",
           "resolved": "wiki/concepts/compatibility-measurement-methods-en.md",
           "ambiguous": []
@@ -6599,7 +6599,7 @@
         },
         {
           "source": "wiki/concepts/latent-process-ru.md",
-          "line": 92,
+          "line": 111,
           "raw_target": "compatibility-measurement-methods-ru",
           "resolved": "wiki/concepts/compatibility-measurement-methods-ru.md",
           "ambiguous": []
@@ -6753,7 +6753,7 @@
         },
         {
           "source": "wiki/concepts/latent-process-uk.md",
-          "line": 92,
+          "line": 111,
           "raw_target": "compatibility-measurement-methods-uk",
           "resolved": "wiki/concepts/compatibility-measurement-methods-uk.md",
           "ambiguous": []
@@ -6963,7 +6963,7 @@
         },
         {
           "source": "wiki/start-here-en.md",
-          "line": 99,
+          "line": 118,
           "raw_target": "compatibility-measurement-roadmap-en",
           "resolved": "wiki/concepts/compatibility-measurement-roadmap-en.md",
           "ambiguous": []
@@ -7138,7 +7138,7 @@
         },
         {
           "source": "wiki/start-here-ru.md",
-          "line": 99,
+          "line": 118,
           "raw_target": "compatibility-measurement-roadmap-ru",
           "resolved": "wiki/concepts/compatibility-measurement-roadmap-ru.md",
           "ambiguous": []
@@ -7313,7 +7313,7 @@
         },
         {
           "source": "wiki/start-here-uk.md",
-          "line": 99,
+          "line": 118,
           "raw_target": "compatibility-measurement-roadmap-uk",
           "resolved": "wiki/concepts/compatibility-measurement-roadmap-uk.md",
           "ambiguous": []
@@ -10063,7 +10063,7 @@
         },
         {
           "source": "wiki/concepts/latent-process-en.md",
-          "line": 97,
+          "line": 116,
           "raw_target": "epistemic-status-and-inference-limits-en",
           "resolved": "wiki/concepts/epistemic-status-and-inference-limits-en.md",
           "ambiguous": []
@@ -10189,7 +10189,7 @@
         },
         {
           "source": "wiki/start-here-en.md",
-          "line": 99,
+          "line": 118,
           "raw_target": "epistemic-status-and-inference-limits-en",
           "resolved": "wiki/concepts/epistemic-status-and-inference-limits-en.md",
           "ambiguous": []
@@ -10346,7 +10346,7 @@
         },
         {
           "source": "wiki/concepts/latent-process-ru.md",
-          "line": 97,
+          "line": 116,
           "raw_target": "epistemic-status-and-inference-limits-ru",
           "resolved": "wiki/concepts/epistemic-status-and-inference-limits-ru.md",
           "ambiguous": []
@@ -10472,7 +10472,7 @@
         },
         {
           "source": "wiki/start-here-ru.md",
-          "line": 99,
+          "line": 118,
           "raw_target": "epistemic-status-and-inference-limits-ru",
           "resolved": "wiki/concepts/epistemic-status-and-inference-limits-ru.md",
           "ambiguous": []
@@ -10629,7 +10629,7 @@
         },
         {
           "source": "wiki/concepts/latent-process-uk.md",
-          "line": 97,
+          "line": 116,
           "raw_target": "epistemic-status-and-inference-limits-uk",
           "resolved": "wiki/concepts/epistemic-status-and-inference-limits-uk.md",
           "ambiguous": []
@@ -10755,7 +10755,7 @@
         },
         {
           "source": "wiki/start-here-uk.md",
-          "line": 99,
+          "line": 118,
           "raw_target": "epistemic-status-and-inference-limits-uk",
           "resolved": "wiki/concepts/epistemic-status-and-inference-limits-uk.md",
           "ambiguous": []
@@ -11244,7 +11244,7 @@
         },
         {
           "source": "wiki/concepts/tactical-compatibility-en.md",
-          "line": 128,
+          "line": 147,
           "raw_target": "evidence-workflow-and-walkthrough-en",
           "resolved": "wiki/concepts/evidence-workflow-and-walkthrough-en.md",
           "ambiguous": []
@@ -11363,7 +11363,7 @@
         },
         {
           "source": "wiki/concepts/tactical-compatibility-ru.md",
-          "line": 128,
+          "line": 147,
           "raw_target": "evidence-workflow-and-walkthrough-ru",
           "resolved": "wiki/concepts/evidence-workflow-and-walkthrough-ru.md",
           "ambiguous": []
@@ -11482,7 +11482,7 @@
         },
         {
           "source": "wiki/concepts/tactical-compatibility-uk.md",
-          "line": 128,
+          "line": 147,
           "raw_target": "evidence-workflow-and-walkthrough-uk",
           "resolved": "wiki/concepts/evidence-workflow-and-walkthrough-uk.md",
           "ambiguous": []
@@ -11908,7 +11908,7 @@
         },
         {
           "source": "wiki/concepts/michelangelo-phenomenon-en.md",
-          "line": 93,
+          "line": 112,
           "raw_target": "four-level-compatibility-architecture-en",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-en.md",
           "ambiguous": []
@@ -11922,7 +11922,7 @@
         },
         {
           "source": "wiki/concepts/tactical-compatibility-en.md",
-          "line": 128,
+          "line": 147,
           "raw_target": "four-level-compatibility-architecture-en",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-en.md",
           "ambiguous": []
@@ -11957,21 +11957,21 @@
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-en.md",
-          "line": 79,
+          "line": 100,
           "raw_target": "four-level-compatibility-architecture-en",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-en.md",
-          "line": 75,
+          "line": 95,
           "raw_target": "four-level-compatibility-architecture-en",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-en.md",
-          "line": 62,
+          "line": 81,
           "raw_target": "four-level-compatibility-architecture-en",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-en.md",
           "ambiguous": []
@@ -11999,7 +11999,7 @@
         },
         {
           "source": "wiki/start-here-en.md",
-          "line": 104,
+          "line": 123,
           "raw_target": "four-level-compatibility-architecture-en",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-en.md",
           "ambiguous": []
@@ -12127,7 +12127,7 @@
         },
         {
           "source": "wiki/concepts/michelangelo-phenomenon-ru.md",
-          "line": 93,
+          "line": 112,
           "raw_target": "four-level-compatibility-architecture-ru",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-ru.md",
           "ambiguous": []
@@ -12141,7 +12141,7 @@
         },
         {
           "source": "wiki/concepts/tactical-compatibility-ru.md",
-          "line": 128,
+          "line": 147,
           "raw_target": "four-level-compatibility-architecture-ru",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-ru.md",
           "ambiguous": []
@@ -12176,21 +12176,21 @@
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-ru.md",
-          "line": 79,
+          "line": 100,
           "raw_target": "four-level-compatibility-architecture-ru",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-ru.md",
-          "line": 75,
+          "line": 95,
           "raw_target": "four-level-compatibility-architecture-ru",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-ru.md",
-          "line": 62,
+          "line": 81,
           "raw_target": "four-level-compatibility-architecture-ru",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-ru.md",
           "ambiguous": []
@@ -12218,7 +12218,7 @@
         },
         {
           "source": "wiki/start-here-ru.md",
-          "line": 104,
+          "line": 123,
           "raw_target": "four-level-compatibility-architecture-ru",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-ru.md",
           "ambiguous": []
@@ -12346,7 +12346,7 @@
         },
         {
           "source": "wiki/concepts/michelangelo-phenomenon-uk.md",
-          "line": 93,
+          "line": 112,
           "raw_target": "four-level-compatibility-architecture-uk",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-uk.md",
           "ambiguous": []
@@ -12360,7 +12360,7 @@
         },
         {
           "source": "wiki/concepts/tactical-compatibility-uk.md",
-          "line": 128,
+          "line": 147,
           "raw_target": "four-level-compatibility-architecture-uk",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-uk.md",
           "ambiguous": []
@@ -12395,21 +12395,21 @@
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-uk.md",
-          "line": 79,
+          "line": 100,
           "raw_target": "four-level-compatibility-architecture-uk",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-uk.md",
-          "line": 75,
+          "line": 95,
           "raw_target": "four-level-compatibility-architecture-uk",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-uk.md",
-          "line": 62,
+          "line": 81,
           "raw_target": "four-level-compatibility-architecture-uk",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-uk.md",
           "ambiguous": []
@@ -12437,7 +12437,7 @@
         },
         {
           "source": "wiki/start-here-uk.md",
-          "line": 104,
+          "line": 123,
           "raw_target": "four-level-compatibility-architecture-uk",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-uk.md",
           "ambiguous": []
@@ -13911,28 +13911,28 @@
         },
         {
           "source": "wiki/concepts/latent-process-en.md",
-          "line": 92,
+          "line": 111,
           "raw_target": "compatibility-measurement-methods-en",
           "resolved": "wiki/concepts/compatibility-measurement-methods-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/latent-process-en.md",
-          "line": 97,
+          "line": 116,
           "raw_target": "epistemic-status-and-inference-limits-en",
           "resolved": "wiki/concepts/epistemic-status-and-inference-limits-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/latent-process-en.md",
-          "line": 97,
+          "line": 116,
           "raw_target": "scientific-narrative-intelligence-layer-en",
           "resolved": "wiki/sources/scientific-narrative-intelligence-layer-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/latent-process-en.md",
-          "line": 97,
+          "line": 116,
           "raw_target": "typology-reconceptualization-en",
           "resolved": "wiki/concepts/typology-reconceptualization-en.md",
           "ambiguous": []
@@ -14116,28 +14116,28 @@
         },
         {
           "source": "wiki/concepts/latent-process-ru.md",
-          "line": 92,
+          "line": 111,
           "raw_target": "compatibility-measurement-methods-ru",
           "resolved": "wiki/concepts/compatibility-measurement-methods-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/latent-process-ru.md",
-          "line": 97,
+          "line": 116,
           "raw_target": "epistemic-status-and-inference-limits-ru",
           "resolved": "wiki/concepts/epistemic-status-and-inference-limits-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/latent-process-ru.md",
-          "line": 97,
+          "line": 116,
           "raw_target": "scientific-narrative-intelligence-layer-ru",
           "resolved": "wiki/sources/scientific-narrative-intelligence-layer-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/latent-process-ru.md",
-          "line": 97,
+          "line": 116,
           "raw_target": "typology-reconceptualization-ru",
           "resolved": "wiki/concepts/typology-reconceptualization-ru.md",
           "ambiguous": []
@@ -14321,28 +14321,28 @@
         },
         {
           "source": "wiki/concepts/latent-process-uk.md",
-          "line": 92,
+          "line": 111,
           "raw_target": "compatibility-measurement-methods-uk",
           "resolved": "wiki/concepts/compatibility-measurement-methods-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/latent-process-uk.md",
-          "line": 97,
+          "line": 116,
           "raw_target": "epistemic-status-and-inference-limits-uk",
           "resolved": "wiki/concepts/epistemic-status-and-inference-limits-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/latent-process-uk.md",
-          "line": 97,
+          "line": 116,
           "raw_target": "scientific-narrative-intelligence-layer-uk",
           "resolved": "wiki/sources/scientific-narrative-intelligence-layer-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/latent-process-uk.md",
-          "line": 97,
+          "line": 116,
           "raw_target": "typology-reconceptualization-uk",
           "resolved": "wiki/concepts/typology-reconceptualization-uk.md",
           "ambiguous": []
@@ -14440,7 +14440,7 @@
         },
         {
           "source": "wiki/start-here-en.md",
-          "line": 104,
+          "line": 123,
           "raw_target": "main-idea-en",
           "resolved": "wiki/concepts/main-idea-en.md",
           "ambiguous": []
@@ -14582,7 +14582,7 @@
         },
         {
           "source": "wiki/start-here-ru.md",
-          "line": 104,
+          "line": 123,
           "raw_target": "main-idea-ru",
           "resolved": "wiki/concepts/main-idea-ru.md",
           "ambiguous": []
@@ -14724,7 +14724,7 @@
         },
         {
           "source": "wiki/start-here-uk.md",
-          "line": 104,
+          "line": 123,
           "raw_target": "main-idea-uk",
           "resolved": "wiki/concepts/main-idea-uk.md",
           "ambiguous": []
@@ -15064,8 +15064,8 @@
       "translation_group": "michelangelo-phenomenon",
       "document_status": "active",
       "page_role": "explanation",
-      "semantic_version": 1,
-      "reviewed_semantic_version": 1,
+      "semantic_version": 2,
+      "reviewed_semantic_version": 2,
       "claim_status": [
         "project-definition",
         "research-hypothesis"
@@ -15110,21 +15110,28 @@
       "outbound_links": [
         {
           "source": "wiki/concepts/michelangelo-phenomenon-en.md",
-          "line": 93,
+          "line": 55,
+          "raw_target": "https://pubmed.ncbi.nlm.nih.gov/10474210/",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/michelangelo-phenomenon-en.md",
+          "line": 112,
           "raw_target": "four-level-compatibility-architecture-en",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/michelangelo-phenomenon-en.md",
-          "line": 93,
+          "line": 112,
           "raw_target": "sociological-compatibility-analogues-en",
           "resolved": "wiki/concepts/sociological-compatibility-analogues-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/michelangelo-phenomenon-en.md",
-          "line": 93,
+          "line": 112,
           "raw_target": "value-moral-compatibility-en",
           "resolved": "wiki/concepts/value-moral-compatibility-en.md",
           "ambiguous": []
@@ -15138,8 +15145,8 @@
       "translation_group": "michelangelo-phenomenon",
       "document_status": "active",
       "page_role": "explanation",
-      "semantic_version": 1,
-      "reviewed_semantic_version": 1,
+      "semantic_version": 2,
+      "reviewed_semantic_version": 2,
       "claim_status": [
         "project-definition",
         "research-hypothesis"
@@ -15177,21 +15184,28 @@
       "outbound_links": [
         {
           "source": "wiki/concepts/michelangelo-phenomenon-ru.md",
-          "line": 93,
+          "line": 55,
+          "raw_target": "https://pubmed.ncbi.nlm.nih.gov/10474210/",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/michelangelo-phenomenon-ru.md",
+          "line": 112,
           "raw_target": "four-level-compatibility-architecture-ru",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/michelangelo-phenomenon-ru.md",
-          "line": 93,
+          "line": 112,
           "raw_target": "sociological-compatibility-analogues-ru",
           "resolved": "wiki/concepts/sociological-compatibility-analogues-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/michelangelo-phenomenon-ru.md",
-          "line": 93,
+          "line": 112,
           "raw_target": "value-moral-compatibility-ru",
           "resolved": "wiki/concepts/value-moral-compatibility-ru.md",
           "ambiguous": []
@@ -15205,8 +15219,8 @@
       "translation_group": "michelangelo-phenomenon",
       "document_status": "active",
       "page_role": "explanation",
-      "semantic_version": 1,
-      "reviewed_semantic_version": 1,
+      "semantic_version": 2,
+      "reviewed_semantic_version": 2,
       "claim_status": [
         "project-definition",
         "research-hypothesis"
@@ -15244,21 +15258,28 @@
       "outbound_links": [
         {
           "source": "wiki/concepts/michelangelo-phenomenon-uk.md",
-          "line": 93,
+          "line": 55,
+          "raw_target": "https://pubmed.ncbi.nlm.nih.gov/10474210/",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/michelangelo-phenomenon-uk.md",
+          "line": 112,
           "raw_target": "four-level-compatibility-architecture-uk",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/michelangelo-phenomenon-uk.md",
-          "line": 93,
+          "line": 112,
           "raw_target": "sociological-compatibility-analogues-uk",
           "resolved": "wiki/concepts/sociological-compatibility-analogues-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/michelangelo-phenomenon-uk.md",
-          "line": 93,
+          "line": 112,
           "raw_target": "value-moral-compatibility-uk",
           "resolved": "wiki/concepts/value-moral-compatibility-uk.md",
           "ambiguous": []
@@ -16761,7 +16782,7 @@
         },
         {
           "source": "wiki/concepts/strategic-compatibility-en.md",
-          "line": 121,
+          "line": 140,
           "raw_target": "operational-compatibility-en",
           "resolved": "wiki/concepts/operational-compatibility-en.md",
           "ambiguous": []
@@ -16791,14 +16812,14 @@
         },
         {
           "source": "wiki/concepts/operational-compatibility-en.md",
-          "line": 144,
+          "line": 163,
           "raw_target": "compatibility-level-boundaries-en",
           "resolved": "wiki/concepts/compatibility-level-boundaries-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/operational-compatibility-en.md",
-          "line": 144,
+          "line": 163,
           "raw_target": "tactical-compatibility-en",
           "resolved": "wiki/concepts/tactical-compatibility-en.md",
           "ambiguous": []
@@ -16909,7 +16930,7 @@
         },
         {
           "source": "wiki/concepts/strategic-compatibility-ru.md",
-          "line": 121,
+          "line": 140,
           "raw_target": "operational-compatibility-ru",
           "resolved": "wiki/concepts/operational-compatibility-ru.md",
           "ambiguous": []
@@ -16939,14 +16960,14 @@
         },
         {
           "source": "wiki/concepts/operational-compatibility-ru.md",
-          "line": 144,
+          "line": 163,
           "raw_target": "compatibility-level-boundaries-ru",
           "resolved": "wiki/concepts/compatibility-level-boundaries-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/operational-compatibility-ru.md",
-          "line": 144,
+          "line": 163,
           "raw_target": "tactical-compatibility-ru",
           "resolved": "wiki/concepts/tactical-compatibility-ru.md",
           "ambiguous": []
@@ -17050,7 +17071,7 @@
         },
         {
           "source": "wiki/concepts/strategic-compatibility-uk.md",
-          "line": 121,
+          "line": 140,
           "raw_target": "operational-compatibility-uk",
           "resolved": "wiki/concepts/operational-compatibility-uk.md",
           "ambiguous": []
@@ -17080,14 +17101,14 @@
         },
         {
           "source": "wiki/concepts/operational-compatibility-uk.md",
-          "line": 144,
+          "line": 163,
           "raw_target": "compatibility-level-boundaries-uk",
           "resolved": "wiki/concepts/compatibility-level-boundaries-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/operational-compatibility-uk.md",
-          "line": 144,
+          "line": 163,
           "raw_target": "tactical-compatibility-uk",
           "resolved": "wiki/concepts/tactical-compatibility-uk.md",
           "ambiguous": []
@@ -17101,8 +17122,8 @@
       "translation_group": "project-positioning",
       "document_status": "active",
       "page_role": "explanation",
-      "semantic_version": 2,
-      "reviewed_semantic_version": 2,
+      "semantic_version": 3,
+      "reviewed_semantic_version": 3,
       "claim_status": [
         "project-definition",
         "application-guidance"
@@ -17233,8 +17254,8 @@
       "translation_group": "project-positioning",
       "document_status": "active",
       "page_role": "explanation",
-      "semantic_version": 2,
-      "reviewed_semantic_version": 2,
+      "semantic_version": 3,
+      "reviewed_semantic_version": 3,
       "claim_status": [
         "project-definition",
         "application-guidance"
@@ -17365,8 +17386,8 @@
       "translation_group": "project-positioning",
       "document_status": "active",
       "page_role": "explanation",
-      "semantic_version": 2,
-      "reviewed_semantic_version": 2,
+      "semantic_version": 3,
+      "reviewed_semantic_version": 3,
       "claim_status": [
         "project-definition",
         "application-guidance"
@@ -20500,7 +20521,7 @@
         },
         {
           "source": "wiki/concepts/michelangelo-phenomenon-en.md",
-          "line": 93,
+          "line": 112,
           "raw_target": "sociological-compatibility-analogues-en",
           "resolved": "wiki/concepts/sociological-compatibility-analogues-en.md",
           "ambiguous": []
@@ -20528,14 +20549,14 @@
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-en.md",
-          "line": 81,
+          "line": 102,
           "raw_target": "sociological-compatibility-analogues-en",
           "resolved": "wiki/concepts/sociological-compatibility-analogues-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-en.md",
-          "line": 81,
+          "line": 101,
           "raw_target": "sociological-compatibility-analogues-en",
           "resolved": "wiki/concepts/sociological-compatibility-analogues-en.md",
           "ambiguous": []
@@ -20674,7 +20695,7 @@
         },
         {
           "source": "wiki/concepts/michelangelo-phenomenon-ru.md",
-          "line": 93,
+          "line": 112,
           "raw_target": "sociological-compatibility-analogues-ru",
           "resolved": "wiki/concepts/sociological-compatibility-analogues-ru.md",
           "ambiguous": []
@@ -20702,14 +20723,14 @@
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-ru.md",
-          "line": 81,
+          "line": 102,
           "raw_target": "sociological-compatibility-analogues-ru",
           "resolved": "wiki/concepts/sociological-compatibility-analogues-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-ru.md",
-          "line": 81,
+          "line": 101,
           "raw_target": "sociological-compatibility-analogues-ru",
           "resolved": "wiki/concepts/sociological-compatibility-analogues-ru.md",
           "ambiguous": []
@@ -20848,7 +20869,7 @@
         },
         {
           "source": "wiki/concepts/michelangelo-phenomenon-uk.md",
-          "line": 93,
+          "line": 112,
           "raw_target": "sociological-compatibility-analogues-uk",
           "resolved": "wiki/concepts/sociological-compatibility-analogues-uk.md",
           "ambiguous": []
@@ -20876,14 +20897,14 @@
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-uk.md",
-          "line": 81,
+          "line": 102,
           "raw_target": "sociological-compatibility-analogues-uk",
           "resolved": "wiki/concepts/sociological-compatibility-analogues-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-uk.md",
-          "line": 81,
+          "line": 101,
           "raw_target": "sociological-compatibility-analogues-uk",
           "resolved": "wiki/concepts/sociological-compatibility-analogues-uk.md",
           "ambiguous": []
@@ -23376,14 +23397,14 @@
         },
         {
           "source": "wiki/concepts/tactical-compatibility-en.md",
-          "line": 41,
+          "line": 60,
           "raw_target": "socionics-reality-modeling-en",
           "resolved": "wiki/concepts/socionics-reality-modeling-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/tactical-compatibility-en.md",
-          "line": 128,
+          "line": 147,
           "raw_target": "socionics-reality-modeling-en",
           "resolved": "wiki/concepts/socionics-reality-modeling-en.md",
           "ambiguous": []
@@ -23807,14 +23828,14 @@
         },
         {
           "source": "wiki/concepts/tactical-compatibility-ru.md",
-          "line": 41,
+          "line": 60,
           "raw_target": "socionics-reality-modeling-ru",
           "resolved": "wiki/concepts/socionics-reality-modeling-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/tactical-compatibility-ru.md",
-          "line": 128,
+          "line": 147,
           "raw_target": "socionics-reality-modeling-ru",
           "resolved": "wiki/concepts/socionics-reality-modeling-ru.md",
           "ambiguous": []
@@ -24238,14 +24259,14 @@
         },
         {
           "source": "wiki/concepts/tactical-compatibility-uk.md",
-          "line": 41,
+          "line": 60,
           "raw_target": "socionics-reality-modeling-uk",
           "resolved": "wiki/concepts/socionics-reality-modeling-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/tactical-compatibility-uk.md",
-          "line": 128,
+          "line": 147,
           "raw_target": "socionics-reality-modeling-uk",
           "resolved": "wiki/concepts/socionics-reality-modeling-uk.md",
           "ambiguous": []
@@ -25380,7 +25401,7 @@
         },
         {
           "source": "wiki/concepts/value-moral-compatibility-en.md",
-          "line": 117,
+          "line": 136,
           "raw_target": "strategic-compatibility-en",
           "resolved": "wiki/concepts/strategic-compatibility-en.md",
           "ambiguous": []
@@ -25410,14 +25431,14 @@
         },
         {
           "source": "wiki/concepts/strategic-compatibility-en.md",
-          "line": 121,
+          "line": 140,
           "raw_target": "compatibility-level-boundaries-en",
           "resolved": "wiki/concepts/compatibility-level-boundaries-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/strategic-compatibility-en.md",
-          "line": 121,
+          "line": 140,
           "raw_target": "operational-compatibility-en",
           "resolved": "wiki/concepts/operational-compatibility-en.md",
           "ambiguous": []
@@ -25507,7 +25528,7 @@
         },
         {
           "source": "wiki/concepts/value-moral-compatibility-ru.md",
-          "line": 117,
+          "line": 136,
           "raw_target": "strategic-compatibility-ru",
           "resolved": "wiki/concepts/strategic-compatibility-ru.md",
           "ambiguous": []
@@ -25537,14 +25558,14 @@
         },
         {
           "source": "wiki/concepts/strategic-compatibility-ru.md",
-          "line": 121,
+          "line": 140,
           "raw_target": "compatibility-level-boundaries-ru",
           "resolved": "wiki/concepts/compatibility-level-boundaries-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/strategic-compatibility-ru.md",
-          "line": 121,
+          "line": 140,
           "raw_target": "operational-compatibility-ru",
           "resolved": "wiki/concepts/operational-compatibility-ru.md",
           "ambiguous": []
@@ -25634,7 +25655,7 @@
         },
         {
           "source": "wiki/concepts/value-moral-compatibility-uk.md",
-          "line": 117,
+          "line": 136,
           "raw_target": "strategic-compatibility-uk",
           "resolved": "wiki/concepts/strategic-compatibility-uk.md",
           "ambiguous": []
@@ -25664,14 +25685,14 @@
         },
         {
           "source": "wiki/concepts/strategic-compatibility-uk.md",
-          "line": 121,
+          "line": 140,
           "raw_target": "compatibility-level-boundaries-uk",
           "resolved": "wiki/concepts/compatibility-level-boundaries-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/strategic-compatibility-uk.md",
-          "line": 121,
+          "line": 140,
           "raw_target": "operational-compatibility-uk",
           "resolved": "wiki/concepts/operational-compatibility-uk.md",
           "ambiguous": []
@@ -25750,7 +25771,7 @@
         },
         {
           "source": "wiki/concepts/operational-compatibility-en.md",
-          "line": 144,
+          "line": 163,
           "raw_target": "tactical-compatibility-en",
           "resolved": "wiki/concepts/tactical-compatibility-en.md",
           "ambiguous": []
@@ -25794,28 +25815,28 @@
         },
         {
           "source": "wiki/concepts/tactical-compatibility-en.md",
-          "line": 41,
+          "line": 60,
           "raw_target": "socionics-reality-modeling-en",
           "resolved": "wiki/concepts/socionics-reality-modeling-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/tactical-compatibility-en.md",
-          "line": 128,
+          "line": 147,
           "raw_target": "evidence-workflow-and-walkthrough-en",
           "resolved": "wiki/concepts/evidence-workflow-and-walkthrough-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/tactical-compatibility-en.md",
-          "line": 128,
+          "line": 147,
           "raw_target": "four-level-compatibility-architecture-en",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/tactical-compatibility-en.md",
-          "line": 128,
+          "line": 147,
           "raw_target": "socionics-reality-modeling-en",
           "resolved": "wiki/concepts/socionics-reality-modeling-en.md",
           "ambiguous": []
@@ -25894,7 +25915,7 @@
         },
         {
           "source": "wiki/concepts/operational-compatibility-ru.md",
-          "line": 144,
+          "line": 163,
           "raw_target": "tactical-compatibility-ru",
           "resolved": "wiki/concepts/tactical-compatibility-ru.md",
           "ambiguous": []
@@ -25938,28 +25959,28 @@
         },
         {
           "source": "wiki/concepts/tactical-compatibility-ru.md",
-          "line": 41,
+          "line": 60,
           "raw_target": "socionics-reality-modeling-ru",
           "resolved": "wiki/concepts/socionics-reality-modeling-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/tactical-compatibility-ru.md",
-          "line": 128,
+          "line": 147,
           "raw_target": "evidence-workflow-and-walkthrough-ru",
           "resolved": "wiki/concepts/evidence-workflow-and-walkthrough-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/tactical-compatibility-ru.md",
-          "line": 128,
+          "line": 147,
           "raw_target": "four-level-compatibility-architecture-ru",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/tactical-compatibility-ru.md",
-          "line": 128,
+          "line": 147,
           "raw_target": "socionics-reality-modeling-ru",
           "resolved": "wiki/concepts/socionics-reality-modeling-ru.md",
           "ambiguous": []
@@ -26038,7 +26059,7 @@
         },
         {
           "source": "wiki/concepts/operational-compatibility-uk.md",
-          "line": 144,
+          "line": 163,
           "raw_target": "tactical-compatibility-uk",
           "resolved": "wiki/concepts/tactical-compatibility-uk.md",
           "ambiguous": []
@@ -26082,28 +26103,28 @@
         },
         {
           "source": "wiki/concepts/tactical-compatibility-uk.md",
-          "line": 41,
+          "line": 60,
           "raw_target": "socionics-reality-modeling-uk",
           "resolved": "wiki/concepts/socionics-reality-modeling-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/tactical-compatibility-uk.md",
-          "line": 128,
+          "line": 147,
           "raw_target": "evidence-workflow-and-walkthrough-uk",
           "resolved": "wiki/concepts/evidence-workflow-and-walkthrough-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/tactical-compatibility-uk.md",
-          "line": 128,
+          "line": 147,
           "raw_target": "four-level-compatibility-architecture-uk",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/tactical-compatibility-uk.md",
-          "line": 128,
+          "line": 147,
           "raw_target": "socionics-reality-modeling-uk",
           "resolved": "wiki/concepts/socionics-reality-modeling-uk.md",
           "ambiguous": []
@@ -31473,7 +31494,7 @@
         },
         {
           "source": "wiki/concepts/latent-process-en.md",
-          "line": 97,
+          "line": 116,
           "raw_target": "typology-reconceptualization-en",
           "resolved": "wiki/concepts/typology-reconceptualization-en.md",
           "ambiguous": []
@@ -31543,7 +31564,7 @@
         },
         {
           "source": "wiki/start-here-en.md",
-          "line": 75,
+          "line": 94,
           "raw_target": "typology-reconceptualization-en",
           "resolved": "wiki/concepts/typology-reconceptualization-en.md",
           "ambiguous": []
@@ -31655,7 +31676,7 @@
         },
         {
           "source": "wiki/concepts/latent-process-ru.md",
-          "line": 97,
+          "line": 116,
           "raw_target": "typology-reconceptualization-ru",
           "resolved": "wiki/concepts/typology-reconceptualization-ru.md",
           "ambiguous": []
@@ -31725,7 +31746,7 @@
         },
         {
           "source": "wiki/start-here-ru.md",
-          "line": 75,
+          "line": 94,
           "raw_target": "typology-reconceptualization-ru",
           "resolved": "wiki/concepts/typology-reconceptualization-ru.md",
           "ambiguous": []
@@ -31837,7 +31858,7 @@
         },
         {
           "source": "wiki/concepts/latent-process-uk.md",
-          "line": 97,
+          "line": 116,
           "raw_target": "typology-reconceptualization-uk",
           "resolved": "wiki/concepts/typology-reconceptualization-uk.md",
           "ambiguous": []
@@ -31907,7 +31928,7 @@
         },
         {
           "source": "wiki/start-here-uk.md",
-          "line": 75,
+          "line": 94,
           "raw_target": "typology-reconceptualization-uk",
           "resolved": "wiki/concepts/typology-reconceptualization-uk.md",
           "ambiguous": []
@@ -32631,14 +32652,14 @@
         },
         {
           "source": "wiki/start-here-en.md",
-          "line": 99,
+          "line": 118,
           "raw_target": "validation-program-en",
           "resolved": "wiki/concepts/validation-program-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-en.md",
-          "line": 105,
+          "line": 124,
           "raw_target": "validation-program-en",
           "resolved": "wiki/concepts/validation-program-en.md",
           "ambiguous": []
@@ -32799,14 +32820,14 @@
         },
         {
           "source": "wiki/start-here-ru.md",
-          "line": 99,
+          "line": 118,
           "raw_target": "validation-program-ru",
           "resolved": "wiki/concepts/validation-program-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-ru.md",
-          "line": 105,
+          "line": 124,
           "raw_target": "validation-program-ru",
           "resolved": "wiki/concepts/validation-program-ru.md",
           "ambiguous": []
@@ -32967,14 +32988,14 @@
         },
         {
           "source": "wiki/start-here-uk.md",
-          "line": 99,
+          "line": 118,
           "raw_target": "validation-program-uk",
           "resolved": "wiki/concepts/validation-program-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-uk.md",
-          "line": 105,
+          "line": 124,
           "raw_target": "validation-program-uk",
           "resolved": "wiki/concepts/validation-program-uk.md",
           "ambiguous": []
@@ -33093,7 +33114,7 @@
         },
         {
           "source": "wiki/concepts/michelangelo-phenomenon-en.md",
-          "line": 93,
+          "line": 112,
           "raw_target": "value-moral-compatibility-en",
           "resolved": "wiki/concepts/value-moral-compatibility-en.md",
           "ambiguous": []
@@ -33144,14 +33165,14 @@
         },
         {
           "source": "wiki/concepts/value-moral-compatibility-en.md",
-          "line": 117,
+          "line": 136,
           "raw_target": "christian-application-overview-en",
           "resolved": "wiki/concepts/christian-application-overview-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/value-moral-compatibility-en.md",
-          "line": 117,
+          "line": 136,
           "raw_target": "strategic-compatibility-en",
           "resolved": "wiki/concepts/strategic-compatibility-en.md",
           "ambiguous": []
@@ -33240,7 +33261,7 @@
         },
         {
           "source": "wiki/concepts/michelangelo-phenomenon-ru.md",
-          "line": 93,
+          "line": 112,
           "raw_target": "value-moral-compatibility-ru",
           "resolved": "wiki/concepts/value-moral-compatibility-ru.md",
           "ambiguous": []
@@ -33291,14 +33312,14 @@
         },
         {
           "source": "wiki/concepts/value-moral-compatibility-ru.md",
-          "line": 117,
+          "line": 136,
           "raw_target": "christian-application-overview-ru",
           "resolved": "wiki/concepts/christian-application-overview-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/value-moral-compatibility-ru.md",
-          "line": 117,
+          "line": 136,
           "raw_target": "strategic-compatibility-ru",
           "resolved": "wiki/concepts/strategic-compatibility-ru.md",
           "ambiguous": []
@@ -33387,7 +33408,7 @@
         },
         {
           "source": "wiki/concepts/michelangelo-phenomenon-uk.md",
-          "line": 93,
+          "line": 112,
           "raw_target": "value-moral-compatibility-uk",
           "resolved": "wiki/concepts/value-moral-compatibility-uk.md",
           "ambiguous": []
@@ -33438,14 +33459,14 @@
         },
         {
           "source": "wiki/concepts/value-moral-compatibility-uk.md",
-          "line": 117,
+          "line": 136,
           "raw_target": "christian-application-overview-uk",
           "resolved": "wiki/concepts/christian-application-overview-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/value-moral-compatibility-uk.md",
-          "line": 117,
+          "line": 136,
           "raw_target": "strategic-compatibility-uk",
           "resolved": "wiki/concepts/strategic-compatibility-uk.md",
           "ambiguous": []
@@ -59810,7 +59831,7 @@
         },
         {
           "source": "wiki/start-here-en.md",
-          "line": 107,
+          "line": 126,
           "raw_target": "glossary-core-en",
           "resolved": "wiki/glossary-core-en.md",
           "ambiguous": []
@@ -59974,7 +59995,7 @@
         },
         {
           "source": "wiki/start-here-ru.md",
-          "line": 107,
+          "line": 126,
           "raw_target": "glossary-core-ru",
           "resolved": "wiki/glossary-core-ru.md",
           "ambiguous": []
@@ -60138,7 +60159,7 @@
         },
         {
           "source": "wiki/start-here-uk.md",
-          "line": 107,
+          "line": 126,
           "raw_target": "glossary-core-uk",
           "resolved": "wiki/glossary-core-uk.md",
           "ambiguous": []
@@ -63680,14 +63701,14 @@
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-en.md",
-          "line": 76,
+          "line": 96,
           "raw_target": "butler-temporal-interpersonal-emotion-systems-2011-en",
           "resolved": "wiki/sources/butler-temporal-interpersonal-emotion-systems-2011-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-en.md",
-          "line": 63,
+          "line": 82,
           "raw_target": "butler-temporal-interpersonal-emotion-systems-2011-en",
           "resolved": "wiki/sources/butler-temporal-interpersonal-emotion-systems-2011-en.md",
           "ambiguous": []
@@ -63780,14 +63801,14 @@
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-ru.md",
-          "line": 76,
+          "line": 96,
           "raw_target": "butler-temporal-interpersonal-emotion-systems-2011-ru",
           "resolved": "wiki/sources/butler-temporal-interpersonal-emotion-systems-2011-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-ru.md",
-          "line": 63,
+          "line": 82,
           "raw_target": "butler-temporal-interpersonal-emotion-systems-2011-ru",
           "resolved": "wiki/sources/butler-temporal-interpersonal-emotion-systems-2011-ru.md",
           "ambiguous": []
@@ -63880,14 +63901,14 @@
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-uk.md",
-          "line": 76,
+          "line": 96,
           "raw_target": "butler-temporal-interpersonal-emotion-systems-2011-uk",
           "resolved": "wiki/sources/butler-temporal-interpersonal-emotion-systems-2011-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-uk.md",
-          "line": 63,
+          "line": 82,
           "raw_target": "butler-temporal-interpersonal-emotion-systems-2011-uk",
           "resolved": "wiki/sources/butler-temporal-interpersonal-emotion-systems-2011-uk.md",
           "ambiguous": []
@@ -66031,7 +66052,7 @@
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-en.md",
-          "line": 80,
+          "line": 100,
           "raw_target": "competitor-mosaic-relationship-intelligence-en",
           "resolved": "wiki/sources/competitor-mosaic-relationship-intelligence-en.md",
           "ambiguous": []
@@ -66116,7 +66137,7 @@
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-ru.md",
-          "line": 80,
+          "line": 100,
           "raw_target": "competitor-mosaic-relationship-intelligence-ru",
           "resolved": "wiki/sources/competitor-mosaic-relationship-intelligence-ru.md",
           "ambiguous": []
@@ -66201,7 +66222,7 @@
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-uk.md",
-          "line": 80,
+          "line": 100,
           "raw_target": "competitor-mosaic-relationship-intelligence-uk",
           "resolved": "wiki/sources/competitor-mosaic-relationship-intelligence-uk.md",
           "ambiguous": []
@@ -66481,7 +66502,7 @@
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-en.md",
-          "line": 78,
+          "line": 98,
           "raw_target": "fitzsimons-finkel-vandellen-transactive-goal-dynamics-2015-en",
           "resolved": "wiki/sources/fitzsimons-finkel-vandellen-transactive-goal-dynamics-2015-en.md",
           "ambiguous": []
@@ -66574,7 +66595,7 @@
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-ru.md",
-          "line": 78,
+          "line": 98,
           "raw_target": "fitzsimons-finkel-vandellen-transactive-goal-dynamics-2015-ru",
           "resolved": "wiki/sources/fitzsimons-finkel-vandellen-transactive-goal-dynamics-2015-ru.md",
           "ambiguous": []
@@ -66667,7 +66688,7 @@
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-uk.md",
-          "line": 78,
+          "line": 98,
           "raw_target": "fitzsimons-finkel-vandellen-transactive-goal-dynamics-2015-uk",
           "resolved": "wiki/sources/fitzsimons-finkel-vandellen-transactive-goal-dynamics-2015-uk.md",
           "ambiguous": []
@@ -66975,8 +66996,8 @@
       "translation_group": "guo-gong-yang-executive-social-hyperscanning-2026",
       "document_status": "active",
       "page_role": "source-summary",
-      "semantic_version": 2,
-      "reviewed_semantic_version": 2,
+      "semantic_version": 3,
+      "reviewed_semantic_version": 3,
       "claim_status": [
         "source-attribution"
       ],
@@ -67027,7 +67048,7 @@
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-en.md",
-          "line": 64,
+          "line": 83,
           "raw_target": "guo-gong-yang-executive-social-hyperscanning-2026-en",
           "resolved": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-en.md",
           "ambiguous": []
@@ -67043,28 +67064,28 @@
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-en.md",
-          "line": 79,
+          "line": 100,
           "raw_target": "four-level-compatibility-architecture-en",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-en.md",
-          "line": 80,
+          "line": 101,
           "raw_target": "neural-correlates-analysis-synthesis-2026-en",
           "resolved": "wiki/sources/neural-correlates-analysis-synthesis-2026-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-en.md",
-          "line": 81,
+          "line": 102,
           "raw_target": "sociological-compatibility-analogues-en",
           "resolved": "wiki/concepts/sociological-compatibility-analogues-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-en.md",
-          "line": 82,
+          "line": 103,
           "raw_target": "resource-map-en",
           "resolved": "wiki/sources/resource-map-en.md",
           "ambiguous": []
@@ -67078,8 +67099,8 @@
       "translation_group": "guo-gong-yang-executive-social-hyperscanning-2026",
       "document_status": "active",
       "page_role": "source-summary",
-      "semantic_version": 2,
-      "reviewed_semantic_version": 2,
+      "semantic_version": 3,
+      "reviewed_semantic_version": 3,
       "claim_status": [
         "source-attribution"
       ],
@@ -67130,7 +67151,7 @@
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-ru.md",
-          "line": 64,
+          "line": 83,
           "raw_target": "guo-gong-yang-executive-social-hyperscanning-2026-ru",
           "resolved": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-ru.md",
           "ambiguous": []
@@ -67146,28 +67167,28 @@
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-ru.md",
-          "line": 79,
+          "line": 100,
           "raw_target": "four-level-compatibility-architecture-ru",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-ru.md",
-          "line": 80,
+          "line": 101,
           "raw_target": "neural-correlates-analysis-synthesis-2026-ru",
           "resolved": "wiki/sources/neural-correlates-analysis-synthesis-2026-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-ru.md",
-          "line": 81,
+          "line": 102,
           "raw_target": "sociological-compatibility-analogues-ru",
           "resolved": "wiki/concepts/sociological-compatibility-analogues-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-ru.md",
-          "line": 82,
+          "line": 103,
           "raw_target": "resource-map-ru",
           "resolved": "wiki/sources/resource-map-ru.md",
           "ambiguous": []
@@ -67181,8 +67202,8 @@
       "translation_group": "guo-gong-yang-executive-social-hyperscanning-2026",
       "document_status": "active",
       "page_role": "source-summary",
-      "semantic_version": 2,
-      "reviewed_semantic_version": 2,
+      "semantic_version": 3,
+      "reviewed_semantic_version": 3,
       "claim_status": [
         "source-attribution"
       ],
@@ -67233,7 +67254,7 @@
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-uk.md",
-          "line": 64,
+          "line": 83,
           "raw_target": "guo-gong-yang-executive-social-hyperscanning-2026-uk",
           "resolved": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-uk.md",
           "ambiguous": []
@@ -67249,28 +67270,28 @@
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-uk.md",
-          "line": 79,
+          "line": 100,
           "raw_target": "four-level-compatibility-architecture-uk",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-uk.md",
-          "line": 80,
+          "line": 101,
           "raw_target": "neural-correlates-analysis-synthesis-2026-uk",
           "resolved": "wiki/sources/neural-correlates-analysis-synthesis-2026-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-uk.md",
-          "line": 81,
+          "line": 102,
           "raw_target": "sociological-compatibility-analogues-uk",
           "resolved": "wiki/concepts/sociological-compatibility-analogues-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-uk.md",
-          "line": 82,
+          "line": 103,
           "raw_target": "resource-map-uk",
           "resolved": "wiki/sources/resource-map-uk.md",
           "ambiguous": []
@@ -67512,8 +67533,8 @@
       "translation_group": "joel-eastwick-finkel-machine-learning-relationships-2020",
       "document_status": "active",
       "page_role": "source-summary",
-      "semantic_version": 2,
-      "reviewed_semantic_version": 2,
+      "semantic_version": 3,
+      "reviewed_semantic_version": 3,
       "claim_status": [
         "source-attribution"
       ],
@@ -67566,63 +67587,63 @@
       "outbound_links": [
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-en.md",
-          "line": 23,
+          "line": 24,
           "raw_target": "https://doi.org/10.1073/pnas.1917036117",
           "resolved": null,
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-en.md",
-          "line": 75,
+          "line": 95,
           "raw_target": "four-level-compatibility-architecture-en",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-en.md",
-          "line": 76,
+          "line": 96,
           "raw_target": "butler-temporal-interpersonal-emotion-systems-2011-en",
           "resolved": "wiki/sources/butler-temporal-interpersonal-emotion-systems-2011-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-en.md",
-          "line": 77,
+          "line": 97,
           "raw_target": "rossignac-milon-bolger-higgins-merged-minds-2021-en",
           "resolved": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-en.md",
-          "line": 78,
+          "line": 98,
           "raw_target": "fitzsimons-finkel-vandellen-transactive-goal-dynamics-2015-en",
           "resolved": "wiki/sources/fitzsimons-finkel-vandellen-transactive-goal-dynamics-2015-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-en.md",
-          "line": 79,
+          "line": 99,
           "raw_target": "schaner-intrahousehold-preference-heterogeneity-2015-en",
           "resolved": "wiki/sources/schaner-intrahousehold-preference-heterogeneity-2015-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-en.md",
-          "line": 80,
+          "line": 100,
           "raw_target": "competitor-mosaic-relationship-intelligence-en",
           "resolved": "wiki/sources/competitor-mosaic-relationship-intelligence-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-en.md",
-          "line": 81,
+          "line": 101,
           "raw_target": "sociological-compatibility-analogues-en",
           "resolved": "wiki/concepts/sociological-compatibility-analogues-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-en.md",
-          "line": 82,
+          "line": 102,
           "raw_target": "resource-map-en",
           "resolved": "wiki/sources/resource-map-en.md",
           "ambiguous": []
@@ -67636,8 +67657,8 @@
       "translation_group": "joel-eastwick-finkel-machine-learning-relationships-2020",
       "document_status": "active",
       "page_role": "source-summary",
-      "semantic_version": 2,
-      "reviewed_semantic_version": 2,
+      "semantic_version": 3,
+      "reviewed_semantic_version": 3,
       "claim_status": [
         "source-attribution"
       ],
@@ -67690,63 +67711,63 @@
       "outbound_links": [
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-ru.md",
-          "line": 23,
+          "line": 24,
           "raw_target": "https://doi.org/10.1073/pnas.1917036117",
           "resolved": null,
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-ru.md",
-          "line": 75,
+          "line": 95,
           "raw_target": "four-level-compatibility-architecture-ru",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-ru.md",
-          "line": 76,
+          "line": 96,
           "raw_target": "butler-temporal-interpersonal-emotion-systems-2011-ru",
           "resolved": "wiki/sources/butler-temporal-interpersonal-emotion-systems-2011-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-ru.md",
-          "line": 77,
+          "line": 97,
           "raw_target": "rossignac-milon-bolger-higgins-merged-minds-2021-ru",
           "resolved": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-ru.md",
-          "line": 78,
+          "line": 98,
           "raw_target": "fitzsimons-finkel-vandellen-transactive-goal-dynamics-2015-ru",
           "resolved": "wiki/sources/fitzsimons-finkel-vandellen-transactive-goal-dynamics-2015-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-ru.md",
-          "line": 79,
+          "line": 99,
           "raw_target": "schaner-intrahousehold-preference-heterogeneity-2015-ru",
           "resolved": "wiki/sources/schaner-intrahousehold-preference-heterogeneity-2015-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-ru.md",
-          "line": 80,
+          "line": 100,
           "raw_target": "competitor-mosaic-relationship-intelligence-ru",
           "resolved": "wiki/sources/competitor-mosaic-relationship-intelligence-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-ru.md",
-          "line": 81,
+          "line": 101,
           "raw_target": "sociological-compatibility-analogues-ru",
           "resolved": "wiki/concepts/sociological-compatibility-analogues-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-ru.md",
-          "line": 82,
+          "line": 102,
           "raw_target": "resource-map-ru",
           "resolved": "wiki/sources/resource-map-ru.md",
           "ambiguous": []
@@ -67760,8 +67781,8 @@
       "translation_group": "joel-eastwick-finkel-machine-learning-relationships-2020",
       "document_status": "active",
       "page_role": "source-summary",
-      "semantic_version": 2,
-      "reviewed_semantic_version": 2,
+      "semantic_version": 3,
+      "reviewed_semantic_version": 3,
       "claim_status": [
         "source-attribution"
       ],
@@ -67814,63 +67835,63 @@
       "outbound_links": [
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-uk.md",
-          "line": 23,
+          "line": 24,
           "raw_target": "https://doi.org/10.1073/pnas.1917036117",
           "resolved": null,
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-uk.md",
-          "line": 75,
+          "line": 95,
           "raw_target": "four-level-compatibility-architecture-uk",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-uk.md",
-          "line": 76,
+          "line": 96,
           "raw_target": "butler-temporal-interpersonal-emotion-systems-2011-uk",
           "resolved": "wiki/sources/butler-temporal-interpersonal-emotion-systems-2011-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-uk.md",
-          "line": 77,
+          "line": 97,
           "raw_target": "rossignac-milon-bolger-higgins-merged-minds-2021-uk",
           "resolved": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-uk.md",
-          "line": 78,
+          "line": 98,
           "raw_target": "fitzsimons-finkel-vandellen-transactive-goal-dynamics-2015-uk",
           "resolved": "wiki/sources/fitzsimons-finkel-vandellen-transactive-goal-dynamics-2015-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-uk.md",
-          "line": 79,
+          "line": 99,
           "raw_target": "schaner-intrahousehold-preference-heterogeneity-2015-uk",
           "resolved": "wiki/sources/schaner-intrahousehold-preference-heterogeneity-2015-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-uk.md",
-          "line": 80,
+          "line": 100,
           "raw_target": "competitor-mosaic-relationship-intelligence-uk",
           "resolved": "wiki/sources/competitor-mosaic-relationship-intelligence-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-uk.md",
-          "line": 81,
+          "line": 101,
           "raw_target": "sociological-compatibility-analogues-uk",
           "resolved": "wiki/concepts/sociological-compatibility-analogues-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-uk.md",
-          "line": 82,
+          "line": 102,
           "raw_target": "resource-map-uk",
           "resolved": "wiki/sources/resource-map-uk.md",
           "ambiguous": []
@@ -68670,7 +68691,7 @@
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-en.md",
-          "line": 80,
+          "line": 101,
           "raw_target": "neural-correlates-analysis-synthesis-2026-en",
           "resolved": "wiki/sources/neural-correlates-analysis-synthesis-2026-en.md",
           "ambiguous": []
@@ -68922,7 +68943,7 @@
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-ru.md",
-          "line": 80,
+          "line": 101,
           "raw_target": "neural-correlates-analysis-synthesis-2026-ru",
           "resolved": "wiki/sources/neural-correlates-analysis-synthesis-2026-ru.md",
           "ambiguous": []
@@ -69174,7 +69195,7 @@
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-uk.md",
-          "line": 80,
+          "line": 101,
           "raw_target": "neural-correlates-analysis-synthesis-2026-uk",
           "resolved": "wiki/sources/neural-correlates-analysis-synthesis-2026-uk.md",
           "ambiguous": []
@@ -72832,7 +72853,7 @@
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-en.md",
-          "line": 82,
+          "line": 103,
           "raw_target": "resource-map-en",
           "resolved": "wiki/sources/resource-map-en.md",
           "ambiguous": []
@@ -72846,14 +72867,14 @@
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-en.md",
-          "line": 82,
+          "line": 102,
           "raw_target": "resource-map-en",
           "resolved": "wiki/sources/resource-map-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-en.md",
-          "line": 65,
+          "line": 84,
           "raw_target": "resource-map-en",
           "resolved": "wiki/sources/resource-map-en.md",
           "ambiguous": []
@@ -72967,7 +72988,7 @@
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-ru.md",
-          "line": 82,
+          "line": 103,
           "raw_target": "resource-map-ru",
           "resolved": "wiki/sources/resource-map-ru.md",
           "ambiguous": []
@@ -72981,14 +73002,14 @@
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-ru.md",
-          "line": 82,
+          "line": 102,
           "raw_target": "resource-map-ru",
           "resolved": "wiki/sources/resource-map-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-ru.md",
-          "line": 65,
+          "line": 84,
           "raw_target": "resource-map-ru",
           "resolved": "wiki/sources/resource-map-ru.md",
           "ambiguous": []
@@ -73102,7 +73123,7 @@
         },
         {
           "source": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-uk.md",
-          "line": 82,
+          "line": 103,
           "raw_target": "resource-map-uk",
           "resolved": "wiki/sources/resource-map-uk.md",
           "ambiguous": []
@@ -73116,14 +73137,14 @@
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-uk.md",
-          "line": 82,
+          "line": 102,
           "raw_target": "resource-map-uk",
           "resolved": "wiki/sources/resource-map-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-uk.md",
-          "line": 65,
+          "line": 84,
           "raw_target": "resource-map-uk",
           "resolved": "wiki/sources/resource-map-uk.md",
           "ambiguous": []
@@ -73174,8 +73195,8 @@
       "translation_group": "rossignac-milon-bolger-higgins-merged-minds-2021",
       "document_status": "active",
       "page_role": "source-summary",
-      "semantic_version": 2,
-      "reviewed_semantic_version": 2,
+      "semantic_version": 3,
+      "reviewed_semantic_version": 3,
       "claim_status": [
         "source-attribution"
       ],
@@ -73209,7 +73230,7 @@
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-en.md",
-          "line": 77,
+          "line": 97,
           "raw_target": "rossignac-milon-bolger-higgins-merged-minds-2021-en",
           "resolved": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-en.md",
           "ambiguous": []
@@ -73225,28 +73246,28 @@
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-en.md",
-          "line": 62,
+          "line": 81,
           "raw_target": "four-level-compatibility-architecture-en",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-en.md",
-          "line": 63,
+          "line": 82,
           "raw_target": "butler-temporal-interpersonal-emotion-systems-2011-en",
           "resolved": "wiki/sources/butler-temporal-interpersonal-emotion-systems-2011-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-en.md",
-          "line": 64,
+          "line": 83,
           "raw_target": "guo-gong-yang-executive-social-hyperscanning-2026-en",
           "resolved": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-en.md",
-          "line": 65,
+          "line": 84,
           "raw_target": "resource-map-en",
           "resolved": "wiki/sources/resource-map-en.md",
           "ambiguous": []
@@ -73260,8 +73281,8 @@
       "translation_group": "rossignac-milon-bolger-higgins-merged-minds-2021",
       "document_status": "active",
       "page_role": "source-summary",
-      "semantic_version": 2,
-      "reviewed_semantic_version": 2,
+      "semantic_version": 3,
+      "reviewed_semantic_version": 3,
       "claim_status": [
         "source-attribution"
       ],
@@ -73295,7 +73316,7 @@
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-ru.md",
-          "line": 77,
+          "line": 97,
           "raw_target": "rossignac-milon-bolger-higgins-merged-minds-2021-ru",
           "resolved": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-ru.md",
           "ambiguous": []
@@ -73311,28 +73332,28 @@
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-ru.md",
-          "line": 62,
+          "line": 81,
           "raw_target": "four-level-compatibility-architecture-ru",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-ru.md",
-          "line": 63,
+          "line": 82,
           "raw_target": "butler-temporal-interpersonal-emotion-systems-2011-ru",
           "resolved": "wiki/sources/butler-temporal-interpersonal-emotion-systems-2011-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-ru.md",
-          "line": 64,
+          "line": 83,
           "raw_target": "guo-gong-yang-executive-social-hyperscanning-2026-ru",
           "resolved": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-ru.md",
-          "line": 65,
+          "line": 84,
           "raw_target": "resource-map-ru",
           "resolved": "wiki/sources/resource-map-ru.md",
           "ambiguous": []
@@ -73346,8 +73367,8 @@
       "translation_group": "rossignac-milon-bolger-higgins-merged-minds-2021",
       "document_status": "active",
       "page_role": "source-summary",
-      "semantic_version": 2,
-      "reviewed_semantic_version": 2,
+      "semantic_version": 3,
+      "reviewed_semantic_version": 3,
       "claim_status": [
         "source-attribution"
       ],
@@ -73381,7 +73402,7 @@
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-uk.md",
-          "line": 77,
+          "line": 97,
           "raw_target": "rossignac-milon-bolger-higgins-merged-minds-2021-uk",
           "resolved": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-uk.md",
           "ambiguous": []
@@ -73397,28 +73418,28 @@
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-uk.md",
-          "line": 62,
+          "line": 81,
           "raw_target": "four-level-compatibility-architecture-uk",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-uk.md",
-          "line": 63,
+          "line": 82,
           "raw_target": "butler-temporal-interpersonal-emotion-systems-2011-uk",
           "resolved": "wiki/sources/butler-temporal-interpersonal-emotion-systems-2011-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-uk.md",
-          "line": 64,
+          "line": 83,
           "raw_target": "guo-gong-yang-executive-social-hyperscanning-2026-uk",
           "resolved": "wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/rossignac-milon-bolger-higgins-merged-minds-2021-uk.md",
-          "line": 65,
+          "line": 84,
           "raw_target": "resource-map-uk",
           "resolved": "wiki/sources/resource-map-uk.md",
           "ambiguous": []
@@ -73467,7 +73488,7 @@
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-en.md",
-          "line": 79,
+          "line": 99,
           "raw_target": "schaner-intrahousehold-preference-heterogeneity-2015-en",
           "resolved": "wiki/sources/schaner-intrahousehold-preference-heterogeneity-2015-en.md",
           "ambiguous": []
@@ -73553,7 +73574,7 @@
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-ru.md",
-          "line": 79,
+          "line": 99,
           "raw_target": "schaner-intrahousehold-preference-heterogeneity-2015-ru",
           "resolved": "wiki/sources/schaner-intrahousehold-preference-heterogeneity-2015-ru.md",
           "ambiguous": []
@@ -73639,7 +73660,7 @@
         },
         {
           "source": "wiki/sources/joel-eastwick-finkel-machine-learning-relationships-2020-uk.md",
-          "line": 79,
+          "line": 99,
           "raw_target": "schaner-intrahousehold-preference-heterogeneity-2015-uk",
           "resolved": "wiki/sources/schaner-intrahousehold-preference-heterogeneity-2015-uk.md",
           "ambiguous": []
@@ -73722,7 +73743,7 @@
         },
         {
           "source": "wiki/concepts/latent-process-en.md",
-          "line": 97,
+          "line": 116,
           "raw_target": "scientific-narrative-intelligence-layer-en",
           "resolved": "wiki/sources/scientific-narrative-intelligence-layer-en.md",
           "ambiguous": []
@@ -73840,7 +73861,7 @@
         },
         {
           "source": "wiki/concepts/latent-process-ru.md",
-          "line": 97,
+          "line": 116,
           "raw_target": "scientific-narrative-intelligence-layer-ru",
           "resolved": "wiki/sources/scientific-narrative-intelligence-layer-ru.md",
           "ambiguous": []
@@ -73958,7 +73979,7 @@
         },
         {
           "source": "wiki/concepts/latent-process-uk.md",
-          "line": 97,
+          "line": 116,
           "raw_target": "scientific-narrative-intelligence-layer-uk",
           "resolved": "wiki/sources/scientific-narrative-intelligence-layer-uk.md",
           "ambiguous": []
@@ -77527,63 +77548,63 @@
         },
         {
           "source": "wiki/start-here-en.md",
-          "line": 75,
+          "line": 94,
           "raw_target": "typology-reconceptualization-en",
           "resolved": "wiki/concepts/typology-reconceptualization-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-en.md",
-          "line": 99,
+          "line": 118,
           "raw_target": "compatibility-measurement-roadmap-en",
           "resolved": "wiki/concepts/compatibility-measurement-roadmap-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-en.md",
-          "line": 99,
+          "line": 118,
           "raw_target": "epistemic-status-and-inference-limits-en",
           "resolved": "wiki/concepts/epistemic-status-and-inference-limits-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-en.md",
-          "line": 99,
+          "line": 118,
           "raw_target": "validation-program-en",
           "resolved": "wiki/concepts/validation-program-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-en.md",
-          "line": 104,
+          "line": 123,
           "raw_target": "four-level-compatibility-architecture-en",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-en.md",
-          "line": 104,
+          "line": 123,
           "raw_target": "main-idea-en",
           "resolved": "wiki/concepts/main-idea-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-en.md",
-          "line": 105,
+          "line": 124,
           "raw_target": "validation-program-en",
           "resolved": "wiki/concepts/validation-program-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-en.md",
-          "line": 106,
+          "line": 125,
           "raw_target": "christian-application-overview-en",
           "resolved": "wiki/concepts/christian-application-overview-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-en.md",
-          "line": 107,
+          "line": 126,
           "raw_target": "glossary-core-en",
           "resolved": "wiki/glossary-core-en.md",
           "ambiguous": []
@@ -77682,63 +77703,63 @@
         },
         {
           "source": "wiki/start-here-ru.md",
-          "line": 75,
+          "line": 94,
           "raw_target": "typology-reconceptualization-ru",
           "resolved": "wiki/concepts/typology-reconceptualization-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-ru.md",
-          "line": 99,
+          "line": 118,
           "raw_target": "compatibility-measurement-roadmap-ru",
           "resolved": "wiki/concepts/compatibility-measurement-roadmap-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-ru.md",
-          "line": 99,
+          "line": 118,
           "raw_target": "epistemic-status-and-inference-limits-ru",
           "resolved": "wiki/concepts/epistemic-status-and-inference-limits-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-ru.md",
-          "line": 99,
+          "line": 118,
           "raw_target": "validation-program-ru",
           "resolved": "wiki/concepts/validation-program-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-ru.md",
-          "line": 104,
+          "line": 123,
           "raw_target": "four-level-compatibility-architecture-ru",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-ru.md",
-          "line": 104,
+          "line": 123,
           "raw_target": "main-idea-ru",
           "resolved": "wiki/concepts/main-idea-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-ru.md",
-          "line": 105,
+          "line": 124,
           "raw_target": "validation-program-ru",
           "resolved": "wiki/concepts/validation-program-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-ru.md",
-          "line": 106,
+          "line": 125,
           "raw_target": "christian-application-overview-ru",
           "resolved": "wiki/concepts/christian-application-overview-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-ru.md",
-          "line": 107,
+          "line": 126,
           "raw_target": "glossary-core-ru",
           "resolved": "wiki/glossary-core-ru.md",
           "ambiguous": []
@@ -77837,63 +77858,63 @@
         },
         {
           "source": "wiki/start-here-uk.md",
-          "line": 75,
+          "line": 94,
           "raw_target": "typology-reconceptualization-uk",
           "resolved": "wiki/concepts/typology-reconceptualization-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-uk.md",
-          "line": 99,
+          "line": 118,
           "raw_target": "compatibility-measurement-roadmap-uk",
           "resolved": "wiki/concepts/compatibility-measurement-roadmap-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-uk.md",
-          "line": 99,
+          "line": 118,
           "raw_target": "epistemic-status-and-inference-limits-uk",
           "resolved": "wiki/concepts/epistemic-status-and-inference-limits-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-uk.md",
-          "line": 99,
+          "line": 118,
           "raw_target": "validation-program-uk",
           "resolved": "wiki/concepts/validation-program-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-uk.md",
-          "line": 104,
+          "line": 123,
           "raw_target": "four-level-compatibility-architecture-uk",
           "resolved": "wiki/concepts/four-level-compatibility-architecture-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-uk.md",
-          "line": 104,
+          "line": 123,
           "raw_target": "main-idea-uk",
           "resolved": "wiki/concepts/main-idea-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-uk.md",
-          "line": 105,
+          "line": 124,
           "raw_target": "validation-program-uk",
           "resolved": "wiki/concepts/validation-program-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-uk.md",
-          "line": 106,
+          "line": 125,
           "raw_target": "christian-application-overview-uk",
           "resolved": "wiki/concepts/christian-application-overview-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/start-here-uk.md",
-          "line": 107,
+          "line": 126,
           "raw_target": "glossary-core-uk",
           "resolved": "wiki/glossary-core-uk.md",
           "ambiguous": []

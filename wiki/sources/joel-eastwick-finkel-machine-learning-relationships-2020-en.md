@@ -3,12 +3,12 @@ title: "Machine learning uncovers the most robust self-report predictors of rela
 type: source
 tags: [machine-learning, relationship-quality, longitudinal, empirical, dyadic-prediction, academic]
 created: 2026-09-04
-updated: 2026-12-15
+updated: 2026-12-16
 lang: en
 sources: [https://doi.org/10.1073/pnas.1917036117, raw/general/joel-eastwick-finkel-machine-learning-relationships-2020.md]
 translation_group: joel-eastwick-finkel-machine-learning-relationships-2020
-semantic_version: 2
-reviewed_semantic_version: 2
+semantic_version: 3
+reviewed_semantic_version: 3
 document_status: active
 page_role: source-summary
 claim_status: [source-attribution]
@@ -18,7 +18,8 @@ caveat_ids: []
 
 # Machine learning uncovers the most robust self-report predictors of relationship quality across 43 longitudinal couples studies
 
-**Authors:** Samantha Joel, Paul W. Eastwick, Colleen J. Allison, ... Eli J. Finkel  
+**Authors:** Samantha Joel, Paul W. Eastwick, Colleen J. Allison et al.
+
 **Venue:** *Proceedings of the National Academy of Sciences (PNAS)*, 2020, 117 (32), pp. 19061–19071  
 **URL:** [https://doi.org/10.1073/pnas.1917036117](https://doi.org/10.1073/pnas.1917036117)  
 **Language:** English  
@@ -26,9 +27,28 @@ caveat_ids: []
 <!-- section:key-point-for-before-we-build -->
 ## Key Point for Before We Build
 
-How satisfied were people with their relationships at the start of the study? Across 11,196 couples, participants’ own reports about their relationships explained 45% of the variance in satisfaction. Variance measures how much the ratings differed across participants. This percentage tells us nothing about the odds that a particular couple will stay together. Predicting how satisfaction would change proved much harder.
+How satisfied were people with their relationships at the first survey? Across 43 studies of 11,196 couples, models using participants’ own answers about their relationships explained about 45% of the variance in their initial satisfaction ratings (Fig. 2). Variance measures how much the ratings differed across participants. This percentage tells us nothing about the odds that a particular couple will stay together. Predicting how satisfaction would change proved much harder.
 
 BWB chooses to forgo fixed compatibility scores and automated matching by typological profile. The earlier project summary overstated the evidence when it described this study as validating that decision.
+
+<details>
+<summary>A fictional conversation · What does 45% mean?</summary>
+
+**Survey answers** → **Variation in ratings** → **Limits of prediction**
+
+— Forty-five per cent. Is that how many couples will stay together?
+
+— What were the models trying to predict?
+
+**Does the same 45% apply to changes in satisfaction between surveys?**
+
+<details>
+<summary>Compare your answer</summary>
+
+No. Using participants’ own answers about their relationships, the models explained about 45% of the variation in their initial satisfaction ratings. Changes in those ratings were much harder to predict.
+
+</details>
+</details>
 
 <!-- section:main-content-of-the-article -->
 ## Main Content of the Article
@@ -92,12 +112,12 @@ The authors found that a person's own reports about their relationship were the 
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
 
-The authors used cross-validated Random Forest models to analyze 43 longitudinal datasets from several countries, covering 11,196 couples.
+The authors analyzed 43 longitudinal datasets covering 11,196 couples from several countries. Each Random Forest model combined the predictions of many decision trees. The researchers checked each tree’s predictions against data they had left out when building that tree (the out-of-bag sample).
 
 <!-- section:source-limitations -->
 ### Limitations
 
-The study relied on self-report questionnaires rather than behavioral observation or physiological tracking; the majority of samples were Western, educated, and demographically homogeneous; longitudinal waves varied in duration across datasets.
+Most measures came from participants’ own reports. Follow-up intervals varied across studies. A single sample (dataset 38) accounted for 6,298 of the 11,196 couples. We cannot assume that the results apply equally to other populations.
 
 <!-- section:bwb-accepts -->
 ### What BWB Accepts

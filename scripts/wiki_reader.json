@@ -1,0 +1,375 @@
+{
+  "policy": {
+    "question": {
+      "en": "Try the rule on a sentence of your own. Which qualification should stay?",
+      "ru": "Примените правило к своей фразе. Какую оговорку важно сохранить?",
+      "uk": "Застосуйте правило до власної фрази. Яке застереження важливо зберегти?"
+    },
+    "articles": {
+      "christian-entity-renaming-audit": [
+        "purpose",
+        "first-doorway-decisions",
+        "final-recommendation"
+      ],
+      "biblical-grounding-policy": [
+        "scope",
+        "minimal-format",
+        "limits"
+      ],
+      "multilingual-translation-policy": [
+        "purpose",
+        "review",
+        "caveat"
+      ],
+      "public-language-boundaries": [
+        "1-public-language-posture",
+        "4-phrase-level-boundaries",
+        "8-reviewer-checklist"
+      ],
+      "report-caveat-standard": [
+        "standard-caveat-block",
+        "what-the-caveat-must-protect",
+        "report-composer-implementation-rule"
+      ],
+      "glossary-audience-translation": [
+        "governing-rule",
+        "four-level-translation",
+        "editorial-workflow"
+      ]
+    }
+  },
+  "context": {
+    "question": {
+      "en": "Think of a disagreement. What would you ask both people before drawing a conclusion?",
+      "ru": "Вспомните разногласие. О чём вы спросите обоих, прежде чем делать вывод?",
+      "uk": "Згадайте суперечку. Про що ви запитаєте обох, перш ніж робити висновок?"
+    },
+    "articles": {
+      "adequate-compromise-relations-all-typologies": [
+        "1-unit-of-analysis",
+        "4-rival-explanations",
+        "5-practical-record"
+      ],
+      "adequate-compromise": [
+        "1-boundaries-before-form",
+        "5-illustrative-example",
+        "6-conversation-questions"
+      ],
+      "adequate-intertype-formats": [
+        "1-choosing-a-format",
+        "3-what-to-test-in-reality",
+        "5-limits-and-revision"
+      ],
+      "christian-foundation-of-family": [
+        "foundation",
+        "safety-and-counsel",
+        "conversation-questions"
+      ],
+      "intertype-relations-matrix": [
+        "overview",
+        "quick-reference-relation-classes-not-scores",
+        "scoring-status"
+      ],
+      "spiritual-foundation-levels": [
+        "1-biblical-frame",
+        "5-rival-explanations-and-risks",
+        "6-questions-before-a-serious-decision"
+      ],
+      "cognitive-complexity-relations": [
+        "overview",
+        "interaction-with-before-we-build-typologies",
+        "ethics-safeguards-and-prohibited-inferences"
+      ],
+      "psychosophy-intertype-relations": [
+        "1-status-and-caveat",
+        "8-examples",
+        "10-validation-needs"
+      ],
+      "temporistics-intertype-relations": [
+        "2-source-map",
+        "9-examples",
+        "11-risks-of-importing-socionics-names"
+      ]
+    }
+  },
+  "model": {
+    "question": {
+      "en": "Pick one idea in the model. What could you observe directly? What would still be a guess?",
+      "ru": "Выберите одну идею из модели. Что вы могли бы увидеть сами, а о чём пока можно лишь догадываться?",
+      "uk": "Виберіть одну ідею з моделі. Що ви могли б побачити самі, а про що поки можна лише здогадуватися?"
+    },
+    "articles": {
+      "afanasyev-model": [
+        "definition",
+        "observation-and-inference",
+        "non-inferences"
+      ],
+      "afanasyev-resource-distribution-model": [
+        "status-and-scope",
+        "what-can-be-observed",
+        "what-cannot-be-inferred"
+      ],
+      "afanasyev-syntax-of-love": [
+        "overview",
+        "key-concepts",
+        "see-also"
+      ],
+      "composite-intertype-combinatorics": [
+        "1-composite-profiles",
+        "3-objects-that-must-not-be-confused",
+        "4-inference-limits"
+      ],
+      "kalinauskas-steering-wheel": [
+        "attribution-and-source-base",
+        "core-schema",
+        "boundaries-and-non-claims"
+      ],
+      "music-styles-and-psychosophy-emotion": [
+        "status",
+        "empirical-evidence",
+        "boundary-with-other-systems"
+      ],
+      "psychology-of-everything": [
+        "definition",
+        "difference-from-before-we-build",
+        "caveats"
+      ],
+      "psychosophy-functions": [
+        "overview",
+        "function-expression-levels",
+        "shared-example"
+      ],
+      "socionics-function-positions": [
+        "position-by-position-summary",
+        "same-life-example",
+        "non-inferences"
+      ],
+      "socionics-information-elements": [
+        "overview",
+        "source-axis-audit",
+        "bwb-operation-map"
+      ],
+      "socionics-model-a-blocks": [
+        "block-map",
+        "observations-and-alternatives",
+        "caveats"
+      ],
+      "socionics-model-a": [
+        "before-we-build-interpretation",
+        "core-structure",
+        "boundaries-and-non-claims"
+      ],
+      "spiritual-maturity-models-comparison": [
+        "1-biblical-reference-points",
+        "3-what-may-be-observed",
+        "4-rival-explanations"
+      ],
+      "temporistics-model": [
+        "overview",
+        "type-structure",
+        "aspect-categories"
+      ],
+      "temporistics-third-aspect-sin-patterns": [
+        "map-of-attributed-motifs",
+        "research-hypothesis-painful-overgeneralization",
+        "safe-use"
+      ],
+      "third-present-exile-latent-process": [
+        "core-question",
+        "source-definition",
+        "how-the-distortion-looks"
+      ]
+    }
+  },
+  "case": {
+    "question": {
+      "en": "Pick a detail from a source. How else could you interpret it?",
+      "ru": "Выберите одну деталь из источника. Как ещё её можно истолковать?",
+      "uk": "Виберіть одну деталь із джерела. Як іще її можна витлумачити?"
+    },
+    "articles": {
+      "baptist-audience-public-figure-typing": [
+        "status-and-ethical-boundary",
+        "what-supports-and-weakens-the-table",
+        "non-inferences"
+      ],
+      "civilian-profile-sli-elvf-vpnb": [
+        "observed-evidence",
+        "alternative-explanations",
+        "real-world-checks"
+      ],
+      "composite-profile-sli-elvf-vpnb": [
+        "research-goal",
+        "system-boundaries",
+        "application-boundary"
+      ],
+      "prophetic-visionary-cognition": [
+        "status",
+        "alternative-temporistics-readings",
+        "methodological-boundary"
+      ],
+      "public-figure-typing-agent-pipeline": [
+        "status",
+        "sources-and-limitations",
+        "use-limits"
+      ],
+      "public-figure-typing-evidence-dossiers-batch-1": [
+        "status",
+        "ontology-supersession",
+        "shared-next-step"
+      ],
+      "public-figure-typing-evidence-protocol": [
+        "purpose",
+        "evidence-row",
+        "differentiating-questions"
+      ],
+      "public-figure-typing-methodology-audit": [
+        "conclusion",
+        "what-the-reviewed-approaches-show",
+        "permissible-use-matrix"
+      ],
+      "public-figure-typing-pipeline-run-2026-06-21": [
+        "status",
+        "errors-and-alternatives",
+        "non-inferences"
+      ]
+    }
+  },
+  "test": {
+    "question": {
+      "en": "Name one claim you could test. What result would make you reconsider it?",
+      "ru": "Выберите утверждение, которое можно проверить. Какой результат заставил бы вас пересмотреть его?",
+      "uk": "Виберіть твердження, яке можна перевірити. Який результат спонукав би вас його переглянути?"
+    },
+    "articles": {
+      "before-we-build-vs-big-five": [
+        "2-different-questions",
+        "4-where-big-five-is-stronger",
+        "8-validation-requirement"
+      ],
+      "cross-typology-mapping-framework": [
+        "overview",
+        "cross-system-mapping",
+        "validation-hypothesis-example"
+      ],
+      "esco-typology-mapping": [
+        "research-question",
+        "devops-example",
+        "non-inferences"
+      ],
+      "psychosophy-test-specification": [
+        "construct-frame",
+        "scenario-items",
+        "caveats"
+      ],
+      "socionics-test-specification": [
+        "construct-frame",
+        "validation",
+        "caveats"
+      ],
+      "temporistics-cognitive-resource-routing-creation-model": [
+        "status-and-boundaries",
+        "how-to-test-it",
+        "what-cannot-be-inferred"
+      ],
+      "temporistics-test-specification": [
+        "construct-frame",
+        "likert-items",
+        "caveats"
+      ],
+      "test-result-reading-guide": [
+        "level-separation",
+        "clarity-labels",
+        "practical-rule"
+      ],
+      "typology-test-design-protocol": [
+        "purpose",
+        "validation-framework",
+        "threats-to-validity"
+      ]
+    }
+  },
+  "name": {
+    "question": {
+      "en": "Explain one term without using its name. Which distinction must you keep?",
+      "ru": "Объясните один термин, не называя его. Какое различие важно сохранить?",
+      "uk": "Поясніть один термін, не називаючи його. Яку відмінність важливо зберегти?"
+    },
+    "articles": {
+      "canonical-typology-registry": [
+        "1-psychosophy-formulas-and-afanasyev-tradition-aliases",
+        "2-temporistics-formulas-tetrads-and-source-aliases",
+        "3-socionics-codes-and-attributed-aliases"
+      ],
+      "composite-quadra-tetrad-names": [
+        "2-status-of-names",
+        "4-composite-name-rule",
+        "6-checking-a-substantive-claim"
+      ],
+      "cross-typology-terminology-conflicts": [
+        "rationale",
+        "critical-conflicts",
+        "mapping-confidence-guidelines"
+      ],
+      "emotion-vs-ethics-boundary": [
+        "short-rule",
+        "boundary-table",
+        "1e-with-4fe-example"
+      ],
+      "intertype-relation-naming-audit": [
+        "2-evaluation-criteria",
+        "7-cross-system-false-equivalences-to-avoid",
+        "8-recommended-wiki-naming-format"
+      ],
+      "mbti-socionics-terminology-mapping": [
+        "core-rule",
+        "example-alias-table",
+        "strong-non-claim"
+      ],
+      "temporal-aspects": [
+        "overview",
+        "the-four-aspects",
+        "past-vs-eternity-distinction"
+      ],
+      "typology-code-conventions": [
+        "rule",
+        "socionics",
+        "position-codes"
+      ],
+      "typology-disambiguation-guide": [
+        "1-false-correspondences",
+        "2-illustrative-combinations",
+        "4-inference-limits"
+      ],
+      "socionics-intertype-relations": [
+        "overview",
+        "relation-types",
+        "canonical-label-policy"
+      ]
+    }
+  },
+  "analogy": {
+    "question": {
+      "en": "Choose one analogy. Where does the similarity end? What would need a separate test?",
+      "ru": "Выберите одну аналогию. Где заканчивается сходство? Что нужно проверить отдельно?",
+      "uk": "Виберіть одну аналогію. Де закінчується подібність? Що потрібно перевірити окремо?"
+    },
+    "articles": {
+      "neural-correlates-analysis-synthesis": [
+        "working-definitions",
+        "evidence-map-by-domain",
+        "analogies-to-bwb-levels"
+      ],
+      "neuroscience-compatibility-bridges": [
+        "core-mapping",
+        "strong-analogies",
+        "weak-analogies-and-caveats"
+      ],
+      "sociological-compatibility-analogues": [
+        "core-mapping",
+        "strong-analogies",
+        "weak-analogies-and-caveats"
+      ]
+    }
+  }
+}

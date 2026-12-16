@@ -3,7 +3,7 @@ title: Operational Compatibility
 type: concept
 tags: [compatibility, operational, psychosophy]
 created: 2026-08-30
-updated: 2026-12-15
+updated: 2026-12-16
 lang: en
 translation_group: operational-compatibility
 semantic_version: 4
@@ -30,6 +30,25 @@ English · [[operational-compatibility-ru|Русский]] · [[operational-comp
 Agreeing to renovate an apartment does not yet settle who chooses materials, checks costs, or deals with delays. Operational compatibility concerns how two people turn an intention into everyday decisions and shared work.
 
 Before We Build uses Psychosophy to ask how people combine two processes when they act. **Synthesis** brings the parts together into a decision. **Analysis** examines details and conditions. This account of how people organize action is a research hypothesis. It cannot measure competence or moral character.
+
+<details>
+<summary>A fictional conversation · Is it time to agree on a price?</summary>
+
+**Talk to the contractor** → **Check the estimate** → **Decide**
+
+— I’m calling the contractor today. Should I say we’re happy with the price?
+
+— Hang on, I haven’t checked whether that includes delivery.
+
+**What if you check the estimate only after you’ve agreed to pay?**
+
+<details>
+<summary>Compare your answer</summary>
+
+You might find out too late that delivery costs extra. Agree on who will check the estimate and who will then get back to the contractor. You can’t judge someone’s abilities from a single delay.
+
+</details>
+</details>
 
 <!-- section:definition-and-scope -->
 ## Definition and scope

@@ -3,7 +3,7 @@ title: Strategic Compatibility
 type: concept
 tags: [compatibility, strategic, temporistics]
 created: 2026-08-30
-updated: 2026-12-15
+updated: 2026-12-16
 lang: en
 translation_group: strategic-compatibility
 semantic_version: 2
@@ -30,6 +30,25 @@ English · [[strategic-compatibility-ru|Русский]] · [[strategic-compatib
 One person says, “Let's try living there for a year.” The other hears, “We are building our future there.” They agree to move but mean different things by it. Strategic compatibility asks whether two people can agree on where a shared decision leads and how long the commitment lasts.
 
 Temporistics offers a vocabulary for exploring how people connect Past, Present, Future, and Eternity. Here it helps formulate questions; it is not a validated measurement tool. Values and moral duties belong to the foundation.
+
+<details>
+<summary>A fictional conversation · Are we moving for good?</summary>
+
+**The move** → **The first year** → **What comes next?**
+
+— Let’s live there for a year, then decide whether to stay.
+
+— I thought we’d already decided to stay for good.
+
+**Would changing one year to two settle the disagreement?**
+
+<details>
+<summary>Compare your answer</summary>
+
+Changing the length of the stay won’t settle this on its own. One person wants to decide later. The other thinks they’ve already decided. Talk about what you’re promising each other now and what you’ll leave open.
+
+</details>
+</details>
 
 <!-- section:definition-and-scope -->
 ## Definition and scope

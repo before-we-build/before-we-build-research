@@ -3,11 +3,11 @@ title: Compatibility Level Boundaries
 type: concept
 tags: [compatibility, boundaries, disambiguation]
 created: 2026-07-26
-updated: 2026-12-15
+updated: 2026-12-16
 lang: en
 translation_group: compatibility-level-boundaries
-semantic_version: 2
-reviewed_semantic_version: 2
+semantic_version: 3
+reviewed_semantic_version: 3
 document_status: active
 page_role: explanation
 claim_status: [project-definition, normative-rule, research-hypothesis]
@@ -54,7 +54,7 @@ One disagreement about moving can involve all four levels.
 <!-- section:observations -->
 ## What can be observed
 
-Pick out the exact words, decision, action and outcome before choosing a level. In the example, the promise to provide care tells us what the two people owe their parent. Who will arrange the care is a question about dividing up the work. A single level rarely covers a whole person, relationship or conflict.
+Pick out the exact words, decision, action and outcome before choosing a level. In the example, the promise to provide care tells us what the two people owe their parent. Who will arrange the care is a question about dividing up the work. One disagreement can involve several levels.
 
 <!-- section:hypotheses -->
 ## What remains a hypothesis

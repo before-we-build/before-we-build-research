@@ -3,11 +3,11 @@ title: Границы уровней совместимости
 type: concept
 tags: [compatibility, boundaries, disambiguation]
 created: 2026-07-26
-updated: 2026-12-15
+updated: 2026-12-16
 lang: ru
 translation_group: compatibility-level-boundaries
-semantic_version: 2
-reviewed_semantic_version: 2
+semantic_version: 3
+reviewed_semantic_version: 3
 document_status: active
 page_role: explanation
 claim_status: [project-definition, normative-rule, research-hypothesis]
@@ -54,7 +54,7 @@ sources: [AGENTS.md]
 <!-- section:observations -->
 ## Что можно наблюдать
 
-Прежде чем выбрать уровень, выделите конкретную фразу, решение, поступок и результат. В примере обещание заботиться о родителе говорит о том, что двое обязались делать. Вопрос о том, кто организует уход, уже касается распределения работы. Одного уровня редко хватает, чтобы описать человека, отношения или конфликт целиком.
+Прежде чем выбрать уровень, выделите конкретную фразу, решение, поступок и результат. В примере обещание заботиться о родителе говорит о том, что двое обязались делать. Вопрос о том, кто организует уход, уже касается распределения работы. Один спор может затрагивать сразу несколько уровней.
 
 <!-- section:hypotheses -->
 ## Что остаётся гипотезой
