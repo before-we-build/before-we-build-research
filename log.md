@@ -2001,5 +2001,6 @@ Updated the scientific-narrative skill and architecture reference to require six
 ## [2026-12-22] research | Draft protocol for a rater agreement study
 
 - Added a draft, unregistered [protocol](research/studies/future-position-agreement/protocol-ru.md) and [rubric](research/studies/future-position-agreement/rubric-ru.md) to test whether trained raters agree on the proposed Future position. The migraine and ministry hypotheses depend on this measurement. No data have been collected.
+- Added English versions for reviewers and an unsent [letter](research/outreach/psychometrician-protocol-review.md) asking a psychometrician to criticize the protocol.
 - Added the analysis code with tests, and a simulation behind the proposed sample of 100 interviews and four raters.
 - Corrected the review and validation status in the READMEs, and added citation metadata and licenses.
