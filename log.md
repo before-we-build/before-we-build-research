@@ -1997,3 +1997,9 @@ Updated the scientific-narrative skill and architecture reference to require six
 - Added ten [illustrated stories](https://before-we-build.github.io/wiki/stories-en.html#episodes) in English, Russian and Ukrainian. Each of the twenty turns gives two choices with separate explanations. Readers can compare both, skip ahead or open the article. Four stories link to the original studies.
 - Added three optional sliders for the moving quote, the last bus and a pair’s mean change in switching delay. The stopwatch exercise uses invented numbers. The website stores only the IDs of explored turns for the browser tab.
 - Updated the [readability editor](.agents/roles/readability-editor.md) and its generated adapters. Reviewed the distinction between an observation and an inference. Tested the story navigation, disclosures, translations and calculations. Comprehension, recall and interest have not been measured with readers.
+
+## [2026-12-22] research | Draft protocol for a rater agreement study
+
+- Added a draft, unregistered [protocol](research/studies/future-position-agreement/protocol-ru.md) and [rubric](research/studies/future-position-agreement/rubric-ru.md) to test whether trained raters agree on the proposed Future position. The migraine and ministry hypotheses depend on this measurement. No data have been collected.
+- Added the analysis code with tests, and a simulation behind the proposed sample of 100 interviews and four raters.
+- Corrected the review and validation status in the READMEs, and added citation metadata and licenses.
