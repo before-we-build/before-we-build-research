@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: >-
+  If you refer to this repository, please cite it as below and add the commit
+  hash you used, because the content changes over time.
+title: Before We Build
+type: dataset
+authors:
+  - family-names: Protsenko
+    given-names: Oleh
+repository-code: https://github.com/before-we-build/before-we-build-research
+url: https://before-we-build.github.io/wiki/
+abstract: >-
+  Before We Build is a research framework for how two people decide and
+  coordinate together. It treats Socionics, Psychosophy and Temporistics as
+  sources of hypotheses about latent processes, alongside a value-moral
+  foundation. The hypotheses have not been empirically validated, the
+  instruments are exploratory, and the knowledge base has not undergone
+  independent peer review.
+keywords:
+  - interpersonal compatibility
+  - dyadic coordination
+  - latent processes
+  - socionics
+  - psychosophy
+  - temporistics

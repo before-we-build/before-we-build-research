@@ -24,8 +24,8 @@ for how the project preserves its sources.
 
 ## Repository Organization
 
-- **`wiki/`** is the peer-reviewed core knowledge base. Each active page has matching English, Russian, and Ukrainian versions.
-- **`raw/`**: Immutable primary source texts.
+- **`wiki/`** is the core knowledge base. It has been reviewed only within the project, not by independent peer reviewers. Each active page has matching English, Russian, and Ukrainian versions.
+- **`raw/`** preserves source material unchanged: source texts, secondary summaries, and project research notes. Inclusion is not endorsement, and summaries may contain errors.
 - **`applications/`**: Domain and worldview specializations (e.g., [applications/biblical-compatibility/README.md](applications/biblical-compatibility/README.md)).
 - **`research/`**: Empirical case studies, instruments, and academic outreach packets ([research/README.md](research/README.md)).
 - **`protocols/`**: Modular research and typological analysis protocols ([protocols/index.md](protocols/index.md)).
