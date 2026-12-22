@@ -9,6 +9,8 @@ authors:
     given-names: Oleh
 repository-code: https://github.com/before-we-build/before-we-build-research
 url: https://before-we-build.github.io/wiki/
+# Applies to text and data. Code is under MIT and raw/ is excluded; see README.md.
+license: CC-BY-4.0
 abstract: >-
   Before We Build is a research framework for how two people decide and
   coordinate together. It treats Socionics, Psychosophy and Temporistics as

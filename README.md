@@ -31,3 +31,12 @@ for how the project preserves its sources.
 - **`protocols/`**: Modular research and typological analysis protocols ([protocols/index.md](protocols/index.md)).
 - **`governance/`** holds ethics policies and legal review requirements ([governance/README.md](governance/README.md)).
 - **`scripts/` and `tests/`** contain automated tests and consistency checks.
+
+## License
+
+© 2026 Oleh Protsenko. Two licenses cover the project's own work:
+
+- **Text, data, and questionnaires:** [Creative Commons Attribution 4.0 International](LICENSE.txt) (CC BY 4.0). You may share and adapt them if you give credit and note your changes. See [CITATION.cff](CITATION.cff) for how to cite the project.
+- **Code:** [MIT](LICENSE-CODE.txt). This covers everything in `scripts/`, `tests/`, and `.github/`, and Python files elsewhere in the repository.
+
+**Neither license covers `raw/`.** That directory includes third-party material whose rights belong to its authors and publishers, so check the original source before reusing anything from it. The same applies to third-party quotations elsewhere in the repository.
