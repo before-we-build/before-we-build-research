@@ -9,12 +9,12 @@
     "phase": "before consolidation and language-path migration"
   },
   "current_summary": {
-    "pages": 651,
-    "translation_groups": 217,
-    "complete_triads": 217,
+    "pages": 654,
+    "translation_groups": 218,
+    "complete_triads": 218,
     "missing_language_files": 0,
     "document_statuses": {
-      "active": 648,
+      "active": 651,
       "historical": 3
     },
     "page_claim_statuses": {
@@ -23,9 +23,9 @@
       "evidence-informed": 6,
       "historical-proposal": 3,
       "normative-rule": 42,
-      "project-definition": 171,
-      "research-hypothesis": 477,
-      "source-attribution": 402
+      "project-definition": 174,
+      "research-hypothesis": 480,
+      "source-attribution": 405
     },
     "identified_claim_statuses": {
       "application-guidance": 45,
@@ -33,9 +33,9 @@
       "evidence-informed": 6,
       "historical-proposal": 6,
       "normative-rule": 36,
-      "project-definition": 81,
-      "research-hypothesis": 213,
-      "source-attribution": 108
+      "project-definition": 84,
+      "research-hypothesis": 219,
+      "source-attribution": 114
     },
     "groups_with_duplicate_locales": 0,
     "active_orphan_groups": 0
@@ -4077,7 +4077,7 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
-          "line": 130,
+          "line": 140,
           "raw_target": "compatibility-level-boundaries-en",
           "resolved": "wiki/concepts/compatibility-level-boundaries-en.md",
           "ambiguous": []
@@ -4511,7 +4511,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 131,
+          "line": 132,
           "raw_target": "compatibility-level-boundaries-en",
           "resolved": "wiki/concepts/compatibility-level-boundaries-en.md",
           "ambiguous": []
@@ -4890,7 +4890,7 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
-          "line": 130,
+          "line": 140,
           "raw_target": "compatibility-level-boundaries-ru",
           "resolved": "wiki/concepts/compatibility-level-boundaries-ru.md",
           "ambiguous": []
@@ -5324,7 +5324,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 131,
+          "line": 132,
           "raw_target": "compatibility-level-boundaries-ru",
           "resolved": "wiki/concepts/compatibility-level-boundaries-ru.md",
           "ambiguous": []
@@ -5703,7 +5703,7 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
-          "line": 130,
+          "line": 140,
           "raw_target": "compatibility-level-boundaries-uk",
           "resolved": "wiki/concepts/compatibility-level-boundaries-uk.md",
           "ambiguous": []
@@ -6137,7 +6137,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 131,
+          "line": 132,
           "raw_target": "compatibility-level-boundaries-uk",
           "resolved": "wiki/concepts/compatibility-level-boundaries-uk.md",
           "ambiguous": []
@@ -10188,6 +10188,13 @@
           "ambiguous": []
         },
         {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 174,
+          "raw_target": "epistemic-status-and-inference-limits-en",
+          "resolved": "wiki/concepts/epistemic-status-and-inference-limits-en.md",
+          "ambiguous": []
+        },
+        {
           "source": "wiki/start-here-en.md",
           "line": 118,
           "raw_target": "epistemic-status-and-inference-limits-en",
@@ -10471,6 +10478,13 @@
           "ambiguous": []
         },
         {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 174,
+          "raw_target": "epistemic-status-and-inference-limits-ru",
+          "resolved": "wiki/concepts/epistemic-status-and-inference-limits-ru.md",
+          "ambiguous": []
+        },
+        {
           "source": "wiki/start-here-ru.md",
           "line": 118,
           "raw_target": "epistemic-status-and-inference-limits-ru",
@@ -10749,6 +10763,13 @@
         {
           "source": "wiki/sources/temporistics-future-ministry-age-hypothesis-uk.md",
           "line": 165,
+          "raw_target": "epistemic-status-and-inference-limits-uk",
+          "resolved": "wiki/concepts/epistemic-status-and-inference-limits-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 174,
           "raw_target": "epistemic-status-and-inference-limits-uk",
           "resolved": "wiki/concepts/epistemic-status-and-inference-limits-uk.md",
           "ambiguous": []
@@ -26738,7 +26759,7 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
-          "line": 125,
+          "line": 135,
           "raw_target": "temporistics-cognitive-resource-routing-creation-model-en",
           "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-en.md",
           "ambiguous": []
@@ -26767,6 +26788,13 @@
         {
           "source": "wiki/sources/temporistics-future-ministry-age-hypothesis-en.md",
           "line": 165,
+          "raw_target": "temporistics-cognitive-resource-routing-creation-model-en",
+          "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 174,
           "raw_target": "temporistics-cognitive-resource-routing-creation-model-en",
           "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-en.md",
           "ambiguous": []
@@ -26859,7 +26887,7 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
-          "line": 125,
+          "line": 135,
           "raw_target": "temporistics-cognitive-resource-routing-creation-model-ru",
           "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-ru.md",
           "ambiguous": []
@@ -26888,6 +26916,13 @@
         {
           "source": "wiki/sources/temporistics-future-ministry-age-hypothesis-ru.md",
           "line": 165,
+          "raw_target": "temporistics-cognitive-resource-routing-creation-model-ru",
+          "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 174,
           "raw_target": "temporistics-cognitive-resource-routing-creation-model-ru",
           "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-ru.md",
           "ambiguous": []
@@ -26980,7 +27015,7 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
-          "line": 125,
+          "line": 135,
           "raw_target": "temporistics-cognitive-resource-routing-creation-model-uk",
           "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-uk.md",
           "ambiguous": []
@@ -27009,6 +27044,13 @@
         {
           "source": "wiki/sources/temporistics-future-ministry-age-hypothesis-uk.md",
           "line": 165,
+          "raw_target": "temporistics-cognitive-resource-routing-creation-model-uk",
+          "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 174,
           "raw_target": "temporistics-cognitive-resource-routing-creation-model-uk",
           "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-uk.md",
           "ambiguous": []
@@ -27059,8 +27101,8 @@
       "translation_group": "temporistics-future-technology-attitudes",
       "document_status": "active",
       "page_role": "explanation",
-      "semantic_version": 2,
-      "reviewed_semantic_version": 2,
+      "semantic_version": 3,
+      "reviewed_semantic_version": 3,
       "claim_status": [
         "project-definition",
         "research-hypothesis"
@@ -27073,10 +27115,16 @@
         "no-pair-verdict"
       ],
       "sources": [
-        "raw/temporistics",
+        "raw/temporistics/kapitan-captain.md",
+        "raw/temporistics/rulevoi-steversman.md",
+        "raw/temporistics/bezbiletnik-stowaway.md",
+        "raw/temporistics/passazhir-passenger.md",
+        "raw/temporistics/mystery-of-third-aspect.md",
         "wiki/entities/temporistics-overview-en.md",
         "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-en.md",
-        "wiki/concepts/compatibility-level-boundaries-en.md"
+        "wiki/concepts/compatibility-level-boundaries-en.md",
+        "wiki/concepts/typology-code-conventions-en.md",
+        "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md"
       ],
       "section_ids": [
         "in-90-seconds",
@@ -27107,14 +27155,14 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
-          "line": 21,
+          "line": 31,
           "raw_target": "temporistics-future-technology-attitudes-en",
           "resolved": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
-          "line": 21,
+          "line": 31,
           "raw_target": "temporistics-future-technology-attitudes-en",
           "resolved": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
           "ambiguous": []
@@ -27171,6 +27219,20 @@
         {
           "source": "wiki/entities/stowaway-bezbiletnik-en.md",
           "line": 61,
+          "raw_target": "temporistics-future-technology-attitudes-en",
+          "resolved": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 126,
+          "raw_target": "temporistics-future-technology-attitudes-en",
+          "resolved": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 174,
           "raw_target": "temporistics-future-technology-attitudes-en",
           "resolved": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
           "ambiguous": []
@@ -27179,63 +27241,84 @@
       "outbound_links": [
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
-          "line": 21,
+          "line": 31,
           "raw_target": "temporistics-future-technology-attitudes-ru",
           "resolved": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
-          "line": 21,
+          "line": 31,
           "raw_target": "temporistics-future-technology-attitudes-uk",
           "resolved": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
-          "line": 124,
+          "line": 90,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-en",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
+          "line": 108,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-en",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
+          "line": 133,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-en",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
+          "line": 134,
           "raw_target": "temporistics-overview-en",
           "resolved": "wiki/entities/temporistics-overview-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
-          "line": 125,
+          "line": 135,
           "raw_target": "temporistics-cognitive-resource-routing-creation-model-en",
           "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
-          "line": 126,
+          "line": 136,
           "raw_target": "captain-kapitan-en",
           "resolved": "wiki/entities/captain-kapitan-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
-          "line": 127,
+          "line": 137,
           "raw_target": "stewersman-rulevoi-en",
           "resolved": "wiki/entities/stewersman-rulevoi-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
-          "line": 128,
+          "line": 138,
           "raw_target": "stowaway-bezbiletnik-en",
           "resolved": "wiki/entities/stowaway-bezbiletnik-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
-          "line": 129,
+          "line": 139,
           "raw_target": "passenger-passazhir-en",
           "resolved": "wiki/entities/passenger-passazhir-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
-          "line": 130,
+          "line": 140,
           "raw_target": "compatibility-level-boundaries-en",
           "resolved": "wiki/concepts/compatibility-level-boundaries-en.md",
           "ambiguous": []
@@ -27249,8 +27332,8 @@
       "translation_group": "temporistics-future-technology-attitudes",
       "document_status": "active",
       "page_role": "explanation",
-      "semantic_version": 2,
-      "reviewed_semantic_version": 2,
+      "semantic_version": 3,
+      "reviewed_semantic_version": 3,
       "claim_status": [
         "project-definition",
         "research-hypothesis"
@@ -27263,10 +27346,16 @@
         "no-pair-verdict"
       ],
       "sources": [
-        "raw/temporistics",
+        "raw/temporistics/kapitan-captain.md",
+        "raw/temporistics/rulevoi-steversman.md",
+        "raw/temporistics/bezbiletnik-stowaway.md",
+        "raw/temporistics/passazhir-passenger.md",
+        "raw/temporistics/mystery-of-third-aspect.md",
         "wiki/entities/temporistics-overview-ru.md",
         "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-ru.md",
-        "wiki/concepts/compatibility-level-boundaries-ru.md"
+        "wiki/concepts/compatibility-level-boundaries-ru.md",
+        "wiki/concepts/typology-code-conventions-ru.md",
+        "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md"
       ],
       "section_ids": [
         "in-90-seconds",
@@ -27297,14 +27386,14 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
-          "line": 21,
+          "line": 31,
           "raw_target": "temporistics-future-technology-attitudes-ru",
           "resolved": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
-          "line": 21,
+          "line": 31,
           "raw_target": "temporistics-future-technology-attitudes-ru",
           "resolved": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
           "ambiguous": []
@@ -27361,6 +27450,20 @@
         {
           "source": "wiki/entities/stowaway-bezbiletnik-ru.md",
           "line": 61,
+          "raw_target": "temporistics-future-technology-attitudes-ru",
+          "resolved": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 126,
+          "raw_target": "temporistics-future-technology-attitudes-ru",
+          "resolved": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 174,
           "raw_target": "temporistics-future-technology-attitudes-ru",
           "resolved": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
           "ambiguous": []
@@ -27369,63 +27472,84 @@
       "outbound_links": [
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
-          "line": 21,
+          "line": 31,
           "raw_target": "temporistics-future-technology-attitudes-en",
           "resolved": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
-          "line": 21,
+          "line": 31,
           "raw_target": "temporistics-future-technology-attitudes-uk",
           "resolved": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
-          "line": 124,
+          "line": 90,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-ru",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
+          "line": 108,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-ru",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
+          "line": 133,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-ru",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
+          "line": 134,
           "raw_target": "temporistics-overview-ru",
           "resolved": "wiki/entities/temporistics-overview-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
-          "line": 125,
+          "line": 135,
           "raw_target": "temporistics-cognitive-resource-routing-creation-model-ru",
           "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
-          "line": 126,
+          "line": 136,
           "raw_target": "captain-kapitan-ru",
           "resolved": "wiki/entities/captain-kapitan-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
-          "line": 127,
+          "line": 137,
           "raw_target": "stewersman-rulevoi-ru",
           "resolved": "wiki/entities/stewersman-rulevoi-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
-          "line": 128,
+          "line": 138,
           "raw_target": "stowaway-bezbiletnik-ru",
           "resolved": "wiki/entities/stowaway-bezbiletnik-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
-          "line": 129,
+          "line": 139,
           "raw_target": "passenger-passazhir-ru",
           "resolved": "wiki/entities/passenger-passazhir-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
-          "line": 130,
+          "line": 140,
           "raw_target": "compatibility-level-boundaries-ru",
           "resolved": "wiki/concepts/compatibility-level-boundaries-ru.md",
           "ambiguous": []
@@ -27439,8 +27563,8 @@
       "translation_group": "temporistics-future-technology-attitudes",
       "document_status": "active",
       "page_role": "explanation",
-      "semantic_version": 2,
-      "reviewed_semantic_version": 2,
+      "semantic_version": 3,
+      "reviewed_semantic_version": 3,
       "claim_status": [
         "project-definition",
         "research-hypothesis"
@@ -27453,10 +27577,16 @@
         "no-pair-verdict"
       ],
       "sources": [
-        "raw/temporistics",
+        "raw/temporistics/kapitan-captain.md",
+        "raw/temporistics/rulevoi-steversman.md",
+        "raw/temporistics/bezbiletnik-stowaway.md",
+        "raw/temporistics/passazhir-passenger.md",
+        "raw/temporistics/mystery-of-third-aspect.md",
         "wiki/entities/temporistics-overview-uk.md",
         "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-uk.md",
-        "wiki/concepts/compatibility-level-boundaries-uk.md"
+        "wiki/concepts/compatibility-level-boundaries-uk.md",
+        "wiki/concepts/typology-code-conventions-uk.md",
+        "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md"
       ],
       "section_ids": [
         "in-90-seconds",
@@ -27487,14 +27617,14 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
-          "line": 21,
+          "line": 31,
           "raw_target": "temporistics-future-technology-attitudes-uk",
           "resolved": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
-          "line": 21,
+          "line": 31,
           "raw_target": "temporistics-future-technology-attitudes-uk",
           "resolved": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
           "ambiguous": []
@@ -27551,6 +27681,20 @@
         {
           "source": "wiki/entities/stowaway-bezbiletnik-uk.md",
           "line": 61,
+          "raw_target": "temporistics-future-technology-attitudes-uk",
+          "resolved": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 126,
+          "raw_target": "temporistics-future-technology-attitudes-uk",
+          "resolved": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 174,
           "raw_target": "temporistics-future-technology-attitudes-uk",
           "resolved": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
           "ambiguous": []
@@ -27559,63 +27703,84 @@
       "outbound_links": [
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
-          "line": 21,
+          "line": 31,
           "raw_target": "temporistics-future-technology-attitudes-en",
           "resolved": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
-          "line": 21,
+          "line": 31,
           "raw_target": "temporistics-future-technology-attitudes-ru",
           "resolved": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
-          "line": 124,
+          "line": 90,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-uk",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
+          "line": 108,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-uk",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
+          "line": 133,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-uk",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
+          "line": 134,
           "raw_target": "temporistics-overview-uk",
           "resolved": "wiki/entities/temporistics-overview-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
-          "line": 125,
+          "line": 135,
           "raw_target": "temporistics-cognitive-resource-routing-creation-model-uk",
           "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
-          "line": 126,
+          "line": 136,
           "raw_target": "captain-kapitan-uk",
           "resolved": "wiki/entities/captain-kapitan-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
-          "line": 127,
+          "line": 137,
           "raw_target": "stewersman-rulevoi-uk",
           "resolved": "wiki/entities/stewersman-rulevoi-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
-          "line": 128,
+          "line": 138,
           "raw_target": "stowaway-bezbiletnik-uk",
           "resolved": "wiki/entities/stowaway-bezbiletnik-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
-          "line": 129,
+          "line": 139,
           "raw_target": "passenger-passazhir-uk",
           "resolved": "wiki/entities/passenger-passazhir-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
-          "line": 130,
+          "line": 140,
           "raw_target": "compatibility-level-boundaries-uk",
           "resolved": "wiki/concepts/compatibility-level-boundaries-uk.md",
           "ambiguous": []
@@ -28206,7 +28371,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 230,
+          "line": 231,
           "raw_target": "wiki/concepts/test-result-reading-guide-en.md",
           "resolved": "wiki/concepts/test-result-reading-guide-en.md",
           "ambiguous": []
@@ -28898,7 +29063,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 230,
+          "line": 231,
           "raw_target": "wiki/concepts/test-result-reading-guide-ru.md",
           "resolved": "wiki/concepts/test-result-reading-guide-ru.md",
           "ambiguous": []
@@ -29590,7 +29755,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 230,
+          "line": 231,
           "raw_target": "wiki/concepts/test-result-reading-guide-uk.md",
           "resolved": "wiki/concepts/test-result-reading-guide-uk.md",
           "ambiguous": []
@@ -30288,7 +30453,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 231,
+          "line": 232,
           "raw_target": "wiki/concepts/third-present-exile-latent-process-en.md",
           "resolved": "wiki/concepts/third-present-exile-latent-process-en.md",
           "ambiguous": []
@@ -30391,7 +30556,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 231,
+          "line": 232,
           "raw_target": "wiki/concepts/third-present-exile-latent-process-ru.md",
           "resolved": "wiki/concepts/third-present-exile-latent-process-ru.md",
           "ambiguous": []
@@ -30494,7 +30659,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 231,
+          "line": 232,
           "raw_target": "wiki/concepts/third-present-exile-latent-process-uk.md",
           "resolved": "wiki/concepts/third-present-exile-latent-process-uk.md",
           "ambiguous": []
@@ -30601,7 +30766,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 232,
+          "line": 233,
           "raw_target": "wiki/concepts/typologies-as-supporting-tools-en.md",
           "resolved": "wiki/concepts/typologies-as-supporting-tools-en.md",
           "ambiguous": []
@@ -30715,7 +30880,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 232,
+          "line": 233,
           "raw_target": "wiki/concepts/typologies-as-supporting-tools-ru.md",
           "resolved": "wiki/concepts/typologies-as-supporting-tools-ru.md",
           "ambiguous": []
@@ -30829,7 +30994,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 232,
+          "line": 233,
           "raw_target": "wiki/concepts/typologies-as-supporting-tools-uk.md",
           "resolved": "wiki/concepts/typologies-as-supporting-tools-uk.md",
           "ambiguous": []
@@ -30930,7 +31095,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 235,
+          "line": 236,
           "raw_target": "wiki/concepts/typology-code-conventions-en.md",
           "resolved": "wiki/concepts/typology-code-conventions-en.md",
           "ambiguous": []
@@ -31031,7 +31196,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 235,
+          "line": 236,
           "raw_target": "wiki/concepts/typology-code-conventions-ru.md",
           "resolved": "wiki/concepts/typology-code-conventions-ru.md",
           "ambiguous": []
@@ -31132,7 +31297,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 235,
+          "line": 236,
           "raw_target": "wiki/concepts/typology-code-conventions-uk.md",
           "resolved": "wiki/concepts/typology-code-conventions-uk.md",
           "ambiguous": []
@@ -31234,7 +31399,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 236,
+          "line": 237,
           "raw_target": "wiki/concepts/typology-disambiguation-guide-en.md",
           "resolved": "wiki/concepts/typology-disambiguation-guide-en.md",
           "ambiguous": []
@@ -31315,7 +31480,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 236,
+          "line": 237,
           "raw_target": "wiki/concepts/typology-disambiguation-guide-ru.md",
           "resolved": "wiki/concepts/typology-disambiguation-guide-ru.md",
           "ambiguous": []
@@ -31389,7 +31554,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 236,
+          "line": 237,
           "raw_target": "wiki/concepts/typology-disambiguation-guide-uk.md",
           "resolved": "wiki/concepts/typology-disambiguation-guide-uk.md",
           "ambiguous": []
@@ -31480,7 +31645,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 237,
+          "line": 238,
           "raw_target": "wiki/concepts/typology-reconceptualization-en.md",
           "resolved": "wiki/concepts/typology-reconceptualization-en.md",
           "ambiguous": []
@@ -31662,7 +31827,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 237,
+          "line": 238,
           "raw_target": "wiki/concepts/typology-reconceptualization-ru.md",
           "resolved": "wiki/concepts/typology-reconceptualization-ru.md",
           "ambiguous": []
@@ -31844,7 +32009,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 237,
+          "line": 238,
           "raw_target": "wiki/concepts/typology-reconceptualization-uk.md",
           "resolved": "wiki/concepts/typology-reconceptualization-uk.md",
           "ambiguous": []
@@ -32027,7 +32192,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 239,
+          "line": 240,
           "raw_target": "wiki/concepts/typology-test-design-protocol-en.md",
           "resolved": "wiki/concepts/typology-test-design-protocol-en.md",
           "ambiguous": []
@@ -32210,7 +32375,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 239,
+          "line": 240,
           "raw_target": "wiki/concepts/typology-test-design-protocol-ru.md",
           "resolved": "wiki/concepts/typology-test-design-protocol-ru.md",
           "ambiguous": []
@@ -32393,7 +32558,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 239,
+          "line": 240,
           "raw_target": "wiki/concepts/typology-test-design-protocol-uk.md",
           "resolved": "wiki/concepts/typology-test-design-protocol-uk.md",
           "ambiguous": []
@@ -32568,7 +32733,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 240,
+          "line": 241,
           "raw_target": "wiki/concepts/validation-program-en.md",
           "resolved": "wiki/concepts/validation-program-en.md",
           "ambiguous": []
@@ -32736,7 +32901,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 240,
+          "line": 241,
           "raw_target": "wiki/concepts/validation-program-ru.md",
           "resolved": "wiki/concepts/validation-program-ru.md",
           "ambiguous": []
@@ -32904,7 +33069,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 240,
+          "line": 241,
           "raw_target": "wiki/concepts/validation-program-uk.md",
           "resolved": "wiki/concepts/validation-program-uk.md",
           "ambiguous": []
@@ -33079,7 +33244,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 241,
+          "line": 242,
           "raw_target": "wiki/concepts/value-moral-compatibility-en.md",
           "resolved": "wiki/concepts/value-moral-compatibility-en.md",
           "ambiguous": []
@@ -33226,7 +33391,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 241,
+          "line": 242,
           "raw_target": "wiki/concepts/value-moral-compatibility-ru.md",
           "resolved": "wiki/concepts/value-moral-compatibility-ru.md",
           "ambiguous": []
@@ -33373,7 +33538,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 241,
+          "line": 242,
           "raw_target": "wiki/concepts/value-moral-compatibility-uk.md",
           "resolved": "wiki/concepts/value-moral-compatibility-uk.md",
           "ambiguous": []
@@ -33782,7 +33947,7 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
-          "line": 126,
+          "line": 136,
           "raw_target": "captain-kapitan-en",
           "resolved": "wiki/entities/captain-kapitan-en.md",
           "ambiguous": []
@@ -33907,7 +34072,7 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
-          "line": 126,
+          "line": 136,
           "raw_target": "captain-kapitan-ru",
           "resolved": "wiki/entities/captain-kapitan-ru.md",
           "ambiguous": []
@@ -34032,7 +34197,7 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
-          "line": 126,
+          "line": 136,
           "raw_target": "captain-kapitan-uk",
           "resolved": "wiki/entities/captain-kapitan-uk.md",
           "ambiguous": []
@@ -40040,7 +40205,7 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
-          "line": 129,
+          "line": 139,
           "raw_target": "passenger-passazhir-en",
           "resolved": "wiki/entities/passenger-passazhir-en.md",
           "ambiguous": []
@@ -40151,7 +40316,7 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
-          "line": 129,
+          "line": 139,
           "raw_target": "passenger-passazhir-ru",
           "resolved": "wiki/entities/passenger-passazhir-ru.md",
           "ambiguous": []
@@ -40262,7 +40427,7 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
-          "line": 129,
+          "line": 139,
           "raw_target": "passenger-passazhir-uk",
           "resolved": "wiki/entities/passenger-passazhir-uk.md",
           "ambiguous": []
@@ -41121,7 +41286,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 132,
+          "line": 133,
           "raw_target": "psychosophy-overview-en",
           "resolved": "wiki/entities/psychosophy-overview-en.md",
           "ambiguous": []
@@ -41468,7 +41633,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 132,
+          "line": 133,
           "raw_target": "psychosophy-overview-ru",
           "resolved": "wiki/entities/psychosophy-overview-ru.md",
           "ambiguous": []
@@ -41815,7 +41980,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 132,
+          "line": 133,
           "raw_target": "psychosophy-overview-uk",
           "resolved": "wiki/entities/psychosophy-overview-uk.md",
           "ambiguous": []
@@ -50111,7 +50276,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 133,
+          "line": 134,
           "raw_target": "socionics-overview-en",
           "resolved": "wiki/entities/socionics-overview-en.md",
           "ambiguous": []
@@ -50398,7 +50563,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 133,
+          "line": 134,
           "raw_target": "socionics-overview-ru",
           "resolved": "wiki/entities/socionics-overview-ru.md",
           "ambiguous": []
@@ -50685,7 +50850,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 133,
+          "line": 134,
           "raw_target": "socionics-overview-uk",
           "resolved": "wiki/entities/socionics-overview-uk.md",
           "ambiguous": []
@@ -50810,7 +50975,7 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
-          "line": 127,
+          "line": 137,
           "raw_target": "stewersman-rulevoi-en",
           "resolved": "wiki/entities/stewersman-rulevoi-en.md",
           "ambiguous": []
@@ -50921,7 +51086,7 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
-          "line": 127,
+          "line": 137,
           "raw_target": "stewersman-rulevoi-ru",
           "resolved": "wiki/entities/stewersman-rulevoi-ru.md",
           "ambiguous": []
@@ -51032,7 +51197,7 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
-          "line": 127,
+          "line": 137,
           "raw_target": "stewersman-rulevoi-uk",
           "resolved": "wiki/entities/stewersman-rulevoi-uk.md",
           "ambiguous": []
@@ -51111,8 +51276,8 @@
       "translation_group": "stowaway-bezbiletnik",
       "document_status": "active",
       "page_role": "entity",
-      "semantic_version": 1,
-      "reviewed_semantic_version": 1,
+      "semantic_version": 2,
+      "reviewed_semantic_version": 2,
       "claim_status": [
         "source-attribution",
         "research-hypothesis"
@@ -51120,10 +51285,13 @@
       "claims": {},
       "caveat_ids": [],
       "sources": [
-        "raw/temporistics",
+        "raw/temporistics/bezbiletnik-stowaway.md",
+        "raw/temporistics/mystery-of-third-aspect.md",
         "wiki/entities/temporistics-overview-en.md",
         "wiki/concepts/compatibility-level-boundaries-en.md",
-        "wiki/concepts/test-result-reading-guide-en.md"
+        "wiki/concepts/test-result-reading-guide-en.md",
+        "wiki/concepts/temporistics-future-technology-attitudes-en.md",
+        "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md"
       ],
       "section_ids": [
         "definition",
@@ -51143,7 +51311,7 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
-          "line": 128,
+          "line": 138,
           "raw_target": "stowaway-bezbiletnik-en",
           "resolved": "wiki/entities/stowaway-bezbiletnik-en.md",
           "ambiguous": []
@@ -51158,6 +51326,13 @@
         {
           "source": "wiki/entities/stowaway-bezbiletnik-uk.md",
           "line": 20,
+          "raw_target": "stowaway-bezbiletnik-en",
+          "resolved": "wiki/entities/stowaway-bezbiletnik-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 174,
           "raw_target": "stowaway-bezbiletnik-en",
           "resolved": "wiki/entities/stowaway-bezbiletnik-en.md",
           "ambiguous": []
@@ -51183,6 +51358,13 @@
           "line": 36,
           "raw_target": "temporistics-future-technology-attitudes-en",
           "resolved": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/stowaway-bezbiletnik-en.md",
+          "line": 36,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-en",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
           "ambiguous": []
         },
         {
@@ -51212,18 +51394,25 @@
           "raw_target": "temporistics-future-technology-attitudes-en",
           "resolved": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
           "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/stowaway-bezbiletnik-en.md",
+          "line": 62,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-en",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "ambiguous": []
         }
       ]
     },
     {
       "path": "wiki/entities/stowaway-bezbiletnik-ru.md",
-      "title": "Темпористический архетип 3F — Безбилетник",
+      "title": "Темпористический архетип 3Б — Безбилетник",
       "lang": "ru",
       "translation_group": "stowaway-bezbiletnik",
       "document_status": "active",
       "page_role": "entity",
-      "semantic_version": 1,
-      "reviewed_semantic_version": 1,
+      "semantic_version": 2,
+      "reviewed_semantic_version": 2,
       "claim_status": [
         "source-attribution",
         "research-hypothesis"
@@ -51231,10 +51420,13 @@
       "claims": {},
       "caveat_ids": [],
       "sources": [
-        "raw/temporistics",
+        "raw/temporistics/bezbiletnik-stowaway.md",
+        "raw/temporistics/mystery-of-third-aspect.md",
         "wiki/entities/temporistics-overview-ru.md",
         "wiki/concepts/compatibility-level-boundaries-ru.md",
-        "wiki/concepts/test-result-reading-guide-ru.md"
+        "wiki/concepts/test-result-reading-guide-ru.md",
+        "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
+        "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md"
       ],
       "section_ids": [
         "definition",
@@ -51254,7 +51446,7 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
-          "line": 128,
+          "line": 138,
           "raw_target": "stowaway-bezbiletnik-ru",
           "resolved": "wiki/entities/stowaway-bezbiletnik-ru.md",
           "ambiguous": []
@@ -51269,6 +51461,13 @@
         {
           "source": "wiki/entities/stowaway-bezbiletnik-uk.md",
           "line": 20,
+          "raw_target": "stowaway-bezbiletnik-ru",
+          "resolved": "wiki/entities/stowaway-bezbiletnik-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 174,
           "raw_target": "stowaway-bezbiletnik-ru",
           "resolved": "wiki/entities/stowaway-bezbiletnik-ru.md",
           "ambiguous": []
@@ -51294,6 +51493,13 @@
           "line": 36,
           "raw_target": "temporistics-future-technology-attitudes-ru",
           "resolved": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/stowaway-bezbiletnik-ru.md",
+          "line": 36,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-ru",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
           "ambiguous": []
         },
         {
@@ -51323,18 +51529,25 @@
           "raw_target": "temporistics-future-technology-attitudes-ru",
           "resolved": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
           "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/stowaway-bezbiletnik-ru.md",
+          "line": 62,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-ru",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "ambiguous": []
         }
       ]
     },
     {
       "path": "wiki/entities/stowaway-bezbiletnik-uk.md",
-      "title": "Темпористичний архетип 3F — Безквитник",
+      "title": "Темпористичний архетип 3Мб — Безквитник",
       "lang": "uk",
       "translation_group": "stowaway-bezbiletnik",
       "document_status": "active",
       "page_role": "entity",
-      "semantic_version": 1,
-      "reviewed_semantic_version": 1,
+      "semantic_version": 2,
+      "reviewed_semantic_version": 2,
       "claim_status": [
         "source-attribution",
         "research-hypothesis"
@@ -51342,10 +51555,13 @@
       "claims": {},
       "caveat_ids": [],
       "sources": [
-        "raw/temporistics",
+        "raw/temporistics/bezbiletnik-stowaway.md",
+        "raw/temporistics/mystery-of-third-aspect.md",
         "wiki/entities/temporistics-overview-uk.md",
         "wiki/concepts/compatibility-level-boundaries-uk.md",
-        "wiki/concepts/test-result-reading-guide-uk.md"
+        "wiki/concepts/test-result-reading-guide-uk.md",
+        "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
+        "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md"
       ],
       "section_ids": [
         "definition",
@@ -51365,7 +51581,7 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
-          "line": 128,
+          "line": 138,
           "raw_target": "stowaway-bezbiletnik-uk",
           "resolved": "wiki/entities/stowaway-bezbiletnik-uk.md",
           "ambiguous": []
@@ -51380,6 +51596,13 @@
         {
           "source": "wiki/entities/stowaway-bezbiletnik-ru.md",
           "line": 20,
+          "raw_target": "stowaway-bezbiletnik-uk",
+          "resolved": "wiki/entities/stowaway-bezbiletnik-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 174,
           "raw_target": "stowaway-bezbiletnik-uk",
           "resolved": "wiki/entities/stowaway-bezbiletnik-uk.md",
           "ambiguous": []
@@ -51409,6 +51632,13 @@
         },
         {
           "source": "wiki/entities/stowaway-bezbiletnik-uk.md",
+          "line": 36,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-uk",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/stowaway-bezbiletnik-uk.md",
           "line": 58,
           "raw_target": "temporistics-overview-uk",
           "resolved": "wiki/entities/temporistics-overview-uk.md",
@@ -51433,6 +51663,13 @@
           "line": 61,
           "raw_target": "temporistics-future-technology-attitudes-uk",
           "resolved": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/stowaway-bezbiletnik-uk.md",
+          "line": 62,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-uk",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
           "ambiguous": []
         }
       ]
@@ -51758,7 +51995,7 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
-          "line": 124,
+          "line": 134,
           "raw_target": "temporistics-overview-en",
           "resolved": "wiki/entities/temporistics-overview-en.md",
           "ambiguous": []
@@ -52070,6 +52307,13 @@
           "raw_target": "temporistics-overview-en",
           "resolved": "wiki/entities/temporistics-overview-en.md",
           "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 174,
+          "raw_target": "temporistics-overview-en",
+          "resolved": "wiki/entities/temporistics-overview-en.md",
+          "ambiguous": []
         }
       ],
       "outbound_links": [
@@ -52104,27 +52348,34 @@
         {
           "source": "wiki/entities/temporistics-overview-en.md",
           "line": 130,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-en",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/temporistics-overview-en.md",
+          "line": 131,
           "raw_target": "temporistics-intertype-relations-en",
           "resolved": "wiki/relations/temporistics-intertype-relations-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 131,
+          "line": 132,
           "raw_target": "compatibility-level-boundaries-en",
           "resolved": "wiki/concepts/compatibility-level-boundaries-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 132,
+          "line": 133,
           "raw_target": "psychosophy-overview-en",
           "resolved": "wiki/entities/psychosophy-overview-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 133,
+          "line": 134,
           "raw_target": "socionics-overview-en",
           "resolved": "wiki/entities/socionics-overview-en.md",
           "ambiguous": []
@@ -52182,7 +52433,7 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
-          "line": 124,
+          "line": 134,
           "raw_target": "temporistics-overview-ru",
           "resolved": "wiki/entities/temporistics-overview-ru.md",
           "ambiguous": []
@@ -52494,6 +52745,13 @@
           "raw_target": "temporistics-overview-ru",
           "resolved": "wiki/entities/temporistics-overview-ru.md",
           "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 174,
+          "raw_target": "temporistics-overview-ru",
+          "resolved": "wiki/entities/temporistics-overview-ru.md",
+          "ambiguous": []
         }
       ],
       "outbound_links": [
@@ -52528,27 +52786,34 @@
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
           "line": 130,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-ru",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/temporistics-overview-ru.md",
+          "line": 131,
           "raw_target": "temporistics-intertype-relations-ru",
           "resolved": "wiki/relations/temporistics-intertype-relations-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 131,
+          "line": 132,
           "raw_target": "compatibility-level-boundaries-ru",
           "resolved": "wiki/concepts/compatibility-level-boundaries-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 132,
+          "line": 133,
           "raw_target": "psychosophy-overview-ru",
           "resolved": "wiki/entities/psychosophy-overview-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 133,
+          "line": 134,
           "raw_target": "socionics-overview-ru",
           "resolved": "wiki/entities/socionics-overview-ru.md",
           "ambiguous": []
@@ -52606,7 +52871,7 @@
         },
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
-          "line": 124,
+          "line": 134,
           "raw_target": "temporistics-overview-uk",
           "resolved": "wiki/entities/temporistics-overview-uk.md",
           "ambiguous": []
@@ -52918,6 +53183,13 @@
           "raw_target": "temporistics-overview-uk",
           "resolved": "wiki/entities/temporistics-overview-uk.md",
           "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 174,
+          "raw_target": "temporistics-overview-uk",
+          "resolved": "wiki/entities/temporistics-overview-uk.md",
+          "ambiguous": []
         }
       ],
       "outbound_links": [
@@ -52952,27 +53224,34 @@
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
           "line": 130,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-uk",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/temporistics-overview-uk.md",
+          "line": 131,
           "raw_target": "temporistics-intertype-relations-uk",
           "resolved": "wiki/relations/temporistics-intertype-relations-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 131,
+          "line": 132,
           "raw_target": "compatibility-level-boundaries-uk",
           "resolved": "wiki/concepts/compatibility-level-boundaries-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 132,
+          "line": 133,
           "raw_target": "psychosophy-overview-uk",
           "resolved": "wiki/entities/psychosophy-overview-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 133,
+          "line": 134,
           "raw_target": "socionics-overview-uk",
           "resolved": "wiki/entities/socionics-overview-uk.md",
           "ambiguous": []
@@ -53010,7 +53289,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 206,
+          "line": 207,
           "raw_target": "wiki/entities/temporistics-type-efnp-en.md",
           "resolved": "wiki/entities/temporistics-type-efnp-en.md",
           "ambiguous": []
@@ -53099,7 +53378,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 206,
+          "line": 207,
           "raw_target": "wiki/entities/temporistics-type-efnp-ru.md",
           "resolved": "wiki/entities/temporistics-type-efnp-ru.md",
           "ambiguous": []
@@ -53188,7 +53467,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 206,
+          "line": 207,
           "raw_target": "wiki/entities/temporistics-type-efnp-uk.md",
           "resolved": "wiki/entities/temporistics-type-efnp-uk.md",
           "ambiguous": []
@@ -53277,7 +53556,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 207,
+          "line": 208,
           "raw_target": "wiki/entities/temporistics-type-efpn-en.md",
           "resolved": "wiki/entities/temporistics-type-efpn-en.md",
           "ambiguous": []
@@ -53366,7 +53645,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 207,
+          "line": 208,
           "raw_target": "wiki/entities/temporistics-type-efpn-ru.md",
           "resolved": "wiki/entities/temporistics-type-efpn-ru.md",
           "ambiguous": []
@@ -53455,7 +53734,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 207,
+          "line": 208,
           "raw_target": "wiki/entities/temporistics-type-efpn-uk.md",
           "resolved": "wiki/entities/temporistics-type-efpn-uk.md",
           "ambiguous": []
@@ -53544,7 +53823,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 208,
+          "line": 209,
           "raw_target": "wiki/entities/temporistics-type-enfp-en.md",
           "resolved": "wiki/entities/temporistics-type-enfp-en.md",
           "ambiguous": []
@@ -53633,7 +53912,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 208,
+          "line": 209,
           "raw_target": "wiki/entities/temporistics-type-enfp-ru.md",
           "resolved": "wiki/entities/temporistics-type-enfp-ru.md",
           "ambiguous": []
@@ -53722,7 +54001,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 208,
+          "line": 209,
           "raw_target": "wiki/entities/temporistics-type-enfp-uk.md",
           "resolved": "wiki/entities/temporistics-type-enfp-uk.md",
           "ambiguous": []
@@ -53811,7 +54090,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 209,
+          "line": 210,
           "raw_target": "wiki/entities/temporistics-type-enpf-en.md",
           "resolved": "wiki/entities/temporistics-type-enpf-en.md",
           "ambiguous": []
@@ -53900,7 +54179,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 209,
+          "line": 210,
           "raw_target": "wiki/entities/temporistics-type-enpf-ru.md",
           "resolved": "wiki/entities/temporistics-type-enpf-ru.md",
           "ambiguous": []
@@ -53989,7 +54268,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 209,
+          "line": 210,
           "raw_target": "wiki/entities/temporistics-type-enpf-uk.md",
           "resolved": "wiki/entities/temporistics-type-enpf-uk.md",
           "ambiguous": []
@@ -54078,7 +54357,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 210,
+          "line": 211,
           "raw_target": "wiki/entities/temporistics-type-epfn-en.md",
           "resolved": "wiki/entities/temporistics-type-epfn-en.md",
           "ambiguous": []
@@ -54167,7 +54446,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 210,
+          "line": 211,
           "raw_target": "wiki/entities/temporistics-type-epfn-ru.md",
           "resolved": "wiki/entities/temporistics-type-epfn-ru.md",
           "ambiguous": []
@@ -54256,7 +54535,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 210,
+          "line": 211,
           "raw_target": "wiki/entities/temporistics-type-epfn-uk.md",
           "resolved": "wiki/entities/temporistics-type-epfn-uk.md",
           "ambiguous": []
@@ -54345,7 +54624,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 211,
+          "line": 212,
           "raw_target": "wiki/entities/temporistics-type-epnf-en.md",
           "resolved": "wiki/entities/temporistics-type-epnf-en.md",
           "ambiguous": []
@@ -54434,7 +54713,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 211,
+          "line": 212,
           "raw_target": "wiki/entities/temporistics-type-epnf-ru.md",
           "resolved": "wiki/entities/temporistics-type-epnf-ru.md",
           "ambiguous": []
@@ -54523,7 +54802,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 211,
+          "line": 212,
           "raw_target": "wiki/entities/temporistics-type-epnf-uk.md",
           "resolved": "wiki/entities/temporistics-type-epnf-uk.md",
           "ambiguous": []
@@ -54612,7 +54891,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 212,
+          "line": 213,
           "raw_target": "wiki/entities/temporistics-type-fenp-en.md",
           "resolved": "wiki/entities/temporistics-type-fenp-en.md",
           "ambiguous": []
@@ -54701,7 +54980,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 212,
+          "line": 213,
           "raw_target": "wiki/entities/temporistics-type-fenp-ru.md",
           "resolved": "wiki/entities/temporistics-type-fenp-ru.md",
           "ambiguous": []
@@ -54790,7 +55069,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 212,
+          "line": 213,
           "raw_target": "wiki/entities/temporistics-type-fenp-uk.md",
           "resolved": "wiki/entities/temporistics-type-fenp-uk.md",
           "ambiguous": []
@@ -54879,7 +55158,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 213,
+          "line": 214,
           "raw_target": "wiki/entities/temporistics-type-fepn-en.md",
           "resolved": "wiki/entities/temporistics-type-fepn-en.md",
           "ambiguous": []
@@ -54968,7 +55247,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 213,
+          "line": 214,
           "raw_target": "wiki/entities/temporistics-type-fepn-ru.md",
           "resolved": "wiki/entities/temporistics-type-fepn-ru.md",
           "ambiguous": []
@@ -55057,7 +55336,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 213,
+          "line": 214,
           "raw_target": "wiki/entities/temporistics-type-fepn-uk.md",
           "resolved": "wiki/entities/temporistics-type-fepn-uk.md",
           "ambiguous": []
@@ -55146,7 +55425,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 214,
+          "line": 215,
           "raw_target": "wiki/entities/temporistics-type-fnep-en.md",
           "resolved": "wiki/entities/temporistics-type-fnep-en.md",
           "ambiguous": []
@@ -55235,7 +55514,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 214,
+          "line": 215,
           "raw_target": "wiki/entities/temporistics-type-fnep-ru.md",
           "resolved": "wiki/entities/temporistics-type-fnep-ru.md",
           "ambiguous": []
@@ -55324,7 +55603,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 214,
+          "line": 215,
           "raw_target": "wiki/entities/temporistics-type-fnep-uk.md",
           "resolved": "wiki/entities/temporistics-type-fnep-uk.md",
           "ambiguous": []
@@ -55413,7 +55692,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 215,
+          "line": 216,
           "raw_target": "wiki/entities/temporistics-type-fnpe-en.md",
           "resolved": "wiki/entities/temporistics-type-fnpe-en.md",
           "ambiguous": []
@@ -55502,7 +55781,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 215,
+          "line": 216,
           "raw_target": "wiki/entities/temporistics-type-fnpe-ru.md",
           "resolved": "wiki/entities/temporistics-type-fnpe-ru.md",
           "ambiguous": []
@@ -55591,7 +55870,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 215,
+          "line": 216,
           "raw_target": "wiki/entities/temporistics-type-fnpe-uk.md",
           "resolved": "wiki/entities/temporistics-type-fnpe-uk.md",
           "ambiguous": []
@@ -55680,7 +55959,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 216,
+          "line": 217,
           "raw_target": "wiki/entities/temporistics-type-fpen-en.md",
           "resolved": "wiki/entities/temporistics-type-fpen-en.md",
           "ambiguous": []
@@ -55769,7 +56048,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 216,
+          "line": 217,
           "raw_target": "wiki/entities/temporistics-type-fpen-ru.md",
           "resolved": "wiki/entities/temporistics-type-fpen-ru.md",
           "ambiguous": []
@@ -55858,7 +56137,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 216,
+          "line": 217,
           "raw_target": "wiki/entities/temporistics-type-fpen-uk.md",
           "resolved": "wiki/entities/temporistics-type-fpen-uk.md",
           "ambiguous": []
@@ -55947,7 +56226,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 217,
+          "line": 218,
           "raw_target": "wiki/entities/temporistics-type-fpne-en.md",
           "resolved": "wiki/entities/temporistics-type-fpne-en.md",
           "ambiguous": []
@@ -56036,7 +56315,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 217,
+          "line": 218,
           "raw_target": "wiki/entities/temporistics-type-fpne-ru.md",
           "resolved": "wiki/entities/temporistics-type-fpne-ru.md",
           "ambiguous": []
@@ -56125,7 +56404,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 217,
+          "line": 218,
           "raw_target": "wiki/entities/temporistics-type-fpne-uk.md",
           "resolved": "wiki/entities/temporistics-type-fpne-uk.md",
           "ambiguous": []
@@ -56214,7 +56493,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 218,
+          "line": 219,
           "raw_target": "wiki/entities/temporistics-type-nefp-en.md",
           "resolved": "wiki/entities/temporistics-type-nefp-en.md",
           "ambiguous": []
@@ -56303,7 +56582,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 218,
+          "line": 219,
           "raw_target": "wiki/entities/temporistics-type-nefp-ru.md",
           "resolved": "wiki/entities/temporistics-type-nefp-ru.md",
           "ambiguous": []
@@ -56392,7 +56671,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 218,
+          "line": 219,
           "raw_target": "wiki/entities/temporistics-type-nefp-uk.md",
           "resolved": "wiki/entities/temporistics-type-nefp-uk.md",
           "ambiguous": []
@@ -56481,7 +56760,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 219,
+          "line": 220,
           "raw_target": "wiki/entities/temporistics-type-nepf-en.md",
           "resolved": "wiki/entities/temporistics-type-nepf-en.md",
           "ambiguous": []
@@ -56570,7 +56849,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 219,
+          "line": 220,
           "raw_target": "wiki/entities/temporistics-type-nepf-ru.md",
           "resolved": "wiki/entities/temporistics-type-nepf-ru.md",
           "ambiguous": []
@@ -56659,7 +56938,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 219,
+          "line": 220,
           "raw_target": "wiki/entities/temporistics-type-nepf-uk.md",
           "resolved": "wiki/entities/temporistics-type-nepf-uk.md",
           "ambiguous": []
@@ -56748,7 +57027,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 220,
+          "line": 221,
           "raw_target": "wiki/entities/temporistics-type-nfep-en.md",
           "resolved": "wiki/entities/temporistics-type-nfep-en.md",
           "ambiguous": []
@@ -56837,7 +57116,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 220,
+          "line": 221,
           "raw_target": "wiki/entities/temporistics-type-nfep-ru.md",
           "resolved": "wiki/entities/temporistics-type-nfep-ru.md",
           "ambiguous": []
@@ -56926,7 +57205,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 220,
+          "line": 221,
           "raw_target": "wiki/entities/temporistics-type-nfep-uk.md",
           "resolved": "wiki/entities/temporistics-type-nfep-uk.md",
           "ambiguous": []
@@ -57015,7 +57294,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 221,
+          "line": 222,
           "raw_target": "wiki/entities/temporistics-type-nfpe-en.md",
           "resolved": "wiki/entities/temporistics-type-nfpe-en.md",
           "ambiguous": []
@@ -57104,7 +57383,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 221,
+          "line": 222,
           "raw_target": "wiki/entities/temporistics-type-nfpe-ru.md",
           "resolved": "wiki/entities/temporistics-type-nfpe-ru.md",
           "ambiguous": []
@@ -57193,7 +57472,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 221,
+          "line": 222,
           "raw_target": "wiki/entities/temporistics-type-nfpe-uk.md",
           "resolved": "wiki/entities/temporistics-type-nfpe-uk.md",
           "ambiguous": []
@@ -57282,7 +57561,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 222,
+          "line": 223,
           "raw_target": "wiki/entities/temporistics-type-npef-en.md",
           "resolved": "wiki/entities/temporistics-type-npef-en.md",
           "ambiguous": []
@@ -57371,7 +57650,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 222,
+          "line": 223,
           "raw_target": "wiki/entities/temporistics-type-npef-ru.md",
           "resolved": "wiki/entities/temporistics-type-npef-ru.md",
           "ambiguous": []
@@ -57460,7 +57739,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 222,
+          "line": 223,
           "raw_target": "wiki/entities/temporistics-type-npef-uk.md",
           "resolved": "wiki/entities/temporistics-type-npef-uk.md",
           "ambiguous": []
@@ -57549,7 +57828,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 223,
+          "line": 224,
           "raw_target": "wiki/entities/temporistics-type-npfe-en.md",
           "resolved": "wiki/entities/temporistics-type-npfe-en.md",
           "ambiguous": []
@@ -57638,7 +57917,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 223,
+          "line": 224,
           "raw_target": "wiki/entities/temporistics-type-npfe-ru.md",
           "resolved": "wiki/entities/temporistics-type-npfe-ru.md",
           "ambiguous": []
@@ -57727,7 +58006,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 223,
+          "line": 224,
           "raw_target": "wiki/entities/temporistics-type-npfe-uk.md",
           "resolved": "wiki/entities/temporistics-type-npfe-uk.md",
           "ambiguous": []
@@ -57816,7 +58095,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 224,
+          "line": 225,
           "raw_target": "wiki/entities/temporistics-type-pefn-en.md",
           "resolved": "wiki/entities/temporistics-type-pefn-en.md",
           "ambiguous": []
@@ -57905,7 +58184,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 224,
+          "line": 225,
           "raw_target": "wiki/entities/temporistics-type-pefn-ru.md",
           "resolved": "wiki/entities/temporistics-type-pefn-ru.md",
           "ambiguous": []
@@ -57994,7 +58273,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 224,
+          "line": 225,
           "raw_target": "wiki/entities/temporistics-type-pefn-uk.md",
           "resolved": "wiki/entities/temporistics-type-pefn-uk.md",
           "ambiguous": []
@@ -58083,7 +58362,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 225,
+          "line": 226,
           "raw_target": "wiki/entities/temporistics-type-penf-en.md",
           "resolved": "wiki/entities/temporistics-type-penf-en.md",
           "ambiguous": []
@@ -58172,7 +58451,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 225,
+          "line": 226,
           "raw_target": "wiki/entities/temporistics-type-penf-ru.md",
           "resolved": "wiki/entities/temporistics-type-penf-ru.md",
           "ambiguous": []
@@ -58261,7 +58540,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 225,
+          "line": 226,
           "raw_target": "wiki/entities/temporistics-type-penf-uk.md",
           "resolved": "wiki/entities/temporistics-type-penf-uk.md",
           "ambiguous": []
@@ -58350,7 +58629,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 226,
+          "line": 227,
           "raw_target": "wiki/entities/temporistics-type-pfen-en.md",
           "resolved": "wiki/entities/temporistics-type-pfen-en.md",
           "ambiguous": []
@@ -58439,7 +58718,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 226,
+          "line": 227,
           "raw_target": "wiki/entities/temporistics-type-pfen-ru.md",
           "resolved": "wiki/entities/temporistics-type-pfen-ru.md",
           "ambiguous": []
@@ -58528,7 +58807,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 226,
+          "line": 227,
           "raw_target": "wiki/entities/temporistics-type-pfen-uk.md",
           "resolved": "wiki/entities/temporistics-type-pfen-uk.md",
           "ambiguous": []
@@ -58617,7 +58896,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 227,
+          "line": 228,
           "raw_target": "wiki/entities/temporistics-type-pfne-en.md",
           "resolved": "wiki/entities/temporistics-type-pfne-en.md",
           "ambiguous": []
@@ -58706,7 +58985,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 227,
+          "line": 228,
           "raw_target": "wiki/entities/temporistics-type-pfne-ru.md",
           "resolved": "wiki/entities/temporistics-type-pfne-ru.md",
           "ambiguous": []
@@ -58795,7 +59074,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 227,
+          "line": 228,
           "raw_target": "wiki/entities/temporistics-type-pfne-uk.md",
           "resolved": "wiki/entities/temporistics-type-pfne-uk.md",
           "ambiguous": []
@@ -58884,7 +59163,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 228,
+          "line": 229,
           "raw_target": "wiki/entities/temporistics-type-pnef-en.md",
           "resolved": "wiki/entities/temporistics-type-pnef-en.md",
           "ambiguous": []
@@ -58973,7 +59252,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 228,
+          "line": 229,
           "raw_target": "wiki/entities/temporistics-type-pnef-ru.md",
           "resolved": "wiki/entities/temporistics-type-pnef-ru.md",
           "ambiguous": []
@@ -59062,7 +59341,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 228,
+          "line": 229,
           "raw_target": "wiki/entities/temporistics-type-pnef-uk.md",
           "resolved": "wiki/entities/temporistics-type-pnef-uk.md",
           "ambiguous": []
@@ -59151,7 +59430,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 229,
+          "line": 230,
           "raw_target": "wiki/entities/temporistics-type-pnfe-en.md",
           "resolved": "wiki/entities/temporistics-type-pnfe-en.md",
           "ambiguous": []
@@ -59240,7 +59519,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 229,
+          "line": 230,
           "raw_target": "wiki/entities/temporistics-type-pnfe-ru.md",
           "resolved": "wiki/entities/temporistics-type-pnfe-ru.md",
           "ambiguous": []
@@ -59329,7 +59608,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 229,
+          "line": 230,
           "raw_target": "wiki/entities/temporistics-type-pnfe-uk.md",
           "resolved": "wiki/entities/temporistics-type-pnfe-uk.md",
           "ambiguous": []
@@ -61855,7 +62134,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 130,
+          "line": 131,
           "raw_target": "temporistics-intertype-relations-en",
           "resolved": "wiki/relations/temporistics-intertype-relations-en.md",
           "ambiguous": []
@@ -61964,7 +62243,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 130,
+          "line": 131,
           "raw_target": "temporistics-intertype-relations-ru",
           "resolved": "wiki/relations/temporistics-intertype-relations-ru.md",
           "ambiguous": []
@@ -62080,7 +62359,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 130,
+          "line": 131,
           "raw_target": "temporistics-intertype-relations-uk",
           "resolved": "wiki/relations/temporistics-intertype-relations-uk.md",
           "ambiguous": []
@@ -76427,6 +76706,712 @@
       ]
     },
     {
+      "path": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+      "title": "Luddism, neo-Luddism, and third Future in Temporistics",
+      "lang": "en",
+      "translation_group": "temporistics-third-future-luddism-hypothesis",
+      "document_status": "active",
+      "page_role": "source-summary",
+      "semantic_version": 1,
+      "reviewed_semantic_version": 1,
+      "claim_status": [
+        "source-attribution",
+        "research-hypothesis",
+        "project-definition"
+      ],
+      "claims": {
+        "luddism-third-future-user-hypothesis": "source-attribution",
+        "temporistics-archive-no-technology-claim": "source-attribution",
+        "luddism-distinct-constructs": "project-definition",
+        "third-future-agency-refusal-hypothesis": "research-hypothesis",
+        "third-future-bidirectional-response": "research-hypothesis"
+      },
+      "caveat_ids": [
+        "untested-conceptual-hypothesis",
+        "no-direct-study-found",
+        "distinct-constructs",
+        "sociological-and-economic-confounding",
+        "no-typing-by-tech-stance",
+        "no-workplace-screening"
+      ],
+      "sources": [
+        "raw/general/2026-12-23-luddism-third-future-source-register.md",
+        "raw/temporistics/bezbiletnik-stowaway.md",
+        "raw/temporistics/mystery-of-third-aspect.md",
+        "raw/temporistics/how-to-distinguish-author-from-critic.md",
+        "raw/temporistics/kapitan-captain.md",
+        "raw/temporistics/rulevoi-steversman.md",
+        "raw/temporistics/passazhir-passenger.md",
+        "wiki/concepts/temporistics-future-technology-attitudes-en.md",
+        "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-en.md",
+        "https://doi.org/10.1093/past/1.1.57",
+        "https://doi.org/10.1080/17439884.2025.2452199",
+        "https://doi.org/10.5465/annals.2018.0174",
+        "https://doi.org/10.1037/xge0000033",
+        "https://doi.org/10.1287/mnsc.2016.2643",
+        "https://doi.org/10.1080/10494820.2019.1674887",
+        "https://doi.org/10.1038/s41562-019-0670-y"
+      ],
+      "section_ids": [
+        "in-90-seconds",
+        "source-claims",
+        "shared-example",
+        "source-evidence",
+        "source-limitations",
+        "bwb-accepts",
+        "bwb-contested",
+        "counterexamples-and-predictions",
+        "bwb-rejected-or-historical",
+        "researcher-route",
+        "next-reading"
+      ],
+      "inbound_links": [
+        {
+          "source": "index.md",
+          "line": 206,
+          "raw_target": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
+          "line": 90,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-en",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
+          "line": 108,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-en",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
+          "line": 133,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-en",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/stowaway-bezbiletnik-en.md",
+          "line": 36,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-en",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/stowaway-bezbiletnik-en.md",
+          "line": 62,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-en",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/temporistics-overview-en.md",
+          "line": 130,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-en",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 47,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-en",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 47,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-en",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "ambiguous": []
+        }
+      ],
+      "outbound_links": [
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 47,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-ru",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 47,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-uk",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 88,
+          "raw_target": "https://doi.org/10.1093/past/1.1.57",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 89,
+          "raw_target": "https://doi.org/10.1080/17439884.2025.2452199",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 90,
+          "raw_target": "https://doi.org/10.5465/annals.2018.0174",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 96,
+          "raw_target": "https://doi.org/10.1037/xge0000033",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 97,
+          "raw_target": "https://doi.org/10.1287/mnsc.2016.2643",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 98,
+          "raw_target": "https://doi.org/10.1080/10494820.2019.1674887",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 99,
+          "raw_target": "https://doi.org/10.1038/s41562-019-0670-y",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 126,
+          "raw_target": "temporistics-future-technology-attitudes-en",
+          "resolved": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 174,
+          "raw_target": "epistemic-status-and-inference-limits-en",
+          "resolved": "wiki/concepts/epistemic-status-and-inference-limits-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 174,
+          "raw_target": "stowaway-bezbiletnik-en",
+          "resolved": "wiki/entities/stowaway-bezbiletnik-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 174,
+          "raw_target": "temporistics-cognitive-resource-routing-creation-model-en",
+          "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 174,
+          "raw_target": "temporistics-future-technology-attitudes-en",
+          "resolved": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 174,
+          "raw_target": "temporistics-overview-en",
+          "resolved": "wiki/entities/temporistics-overview-en.md",
+          "ambiguous": []
+        }
+      ]
+    },
+    {
+      "path": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+      "title": "Луддизм, неолуддизм и третье Будущее в темпористике",
+      "lang": "ru",
+      "translation_group": "temporistics-third-future-luddism-hypothesis",
+      "document_status": "active",
+      "page_role": "source-summary",
+      "semantic_version": 1,
+      "reviewed_semantic_version": 1,
+      "claim_status": [
+        "source-attribution",
+        "research-hypothesis",
+        "project-definition"
+      ],
+      "claims": {
+        "luddism-third-future-user-hypothesis": "source-attribution",
+        "temporistics-archive-no-technology-claim": "source-attribution",
+        "luddism-distinct-constructs": "project-definition",
+        "third-future-agency-refusal-hypothesis": "research-hypothesis",
+        "third-future-bidirectional-response": "research-hypothesis"
+      },
+      "caveat_ids": [
+        "untested-conceptual-hypothesis",
+        "no-direct-study-found",
+        "distinct-constructs",
+        "sociological-and-economic-confounding",
+        "no-typing-by-tech-stance",
+        "no-workplace-screening"
+      ],
+      "sources": [
+        "raw/general/2026-12-23-luddism-third-future-source-register.md",
+        "raw/temporistics/bezbiletnik-stowaway.md",
+        "raw/temporistics/mystery-of-third-aspect.md",
+        "raw/temporistics/how-to-distinguish-author-from-critic.md",
+        "raw/temporistics/kapitan-captain.md",
+        "raw/temporistics/rulevoi-steversman.md",
+        "raw/temporistics/passazhir-passenger.md",
+        "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
+        "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-ru.md",
+        "https://doi.org/10.1093/past/1.1.57",
+        "https://doi.org/10.1080/17439884.2025.2452199",
+        "https://doi.org/10.5465/annals.2018.0174",
+        "https://doi.org/10.1037/xge0000033",
+        "https://doi.org/10.1287/mnsc.2016.2643",
+        "https://doi.org/10.1080/10494820.2019.1674887",
+        "https://doi.org/10.1038/s41562-019-0670-y"
+      ],
+      "section_ids": [
+        "in-90-seconds",
+        "source-claims",
+        "shared-example",
+        "source-evidence",
+        "source-limitations",
+        "bwb-accepts",
+        "bwb-contested",
+        "counterexamples-and-predictions",
+        "bwb-rejected-or-historical",
+        "researcher-route",
+        "next-reading"
+      ],
+      "inbound_links": [
+        {
+          "source": "index.md",
+          "line": 206,
+          "raw_target": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "research/instruments/luddism-third-future-hypothesis-2026-12-23.md",
+          "line": 3,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-ru",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
+          "line": 90,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-ru",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
+          "line": 108,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-ru",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
+          "line": 133,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-ru",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/stowaway-bezbiletnik-ru.md",
+          "line": 36,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-ru",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/stowaway-bezbiletnik-ru.md",
+          "line": 62,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-ru",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/temporistics-overview-ru.md",
+          "line": 130,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-ru",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 47,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-ru",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 47,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-ru",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "ambiguous": []
+        }
+      ],
+      "outbound_links": [
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 47,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-en",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 47,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-uk",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 88,
+          "raw_target": "https://doi.org/10.1093/past/1.1.57",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 89,
+          "raw_target": "https://doi.org/10.1080/17439884.2025.2452199",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 90,
+          "raw_target": "https://doi.org/10.5465/annals.2018.0174",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 96,
+          "raw_target": "https://doi.org/10.1037/xge0000033",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 97,
+          "raw_target": "https://doi.org/10.1287/mnsc.2016.2643",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 98,
+          "raw_target": "https://doi.org/10.1080/10494820.2019.1674887",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 99,
+          "raw_target": "https://doi.org/10.1038/s41562-019-0670-y",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 126,
+          "raw_target": "temporistics-future-technology-attitudes-ru",
+          "resolved": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 174,
+          "raw_target": "epistemic-status-and-inference-limits-ru",
+          "resolved": "wiki/concepts/epistemic-status-and-inference-limits-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 174,
+          "raw_target": "stowaway-bezbiletnik-ru",
+          "resolved": "wiki/entities/stowaway-bezbiletnik-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 174,
+          "raw_target": "temporistics-cognitive-resource-routing-creation-model-ru",
+          "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 174,
+          "raw_target": "temporistics-future-technology-attitudes-ru",
+          "resolved": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 174,
+          "raw_target": "temporistics-overview-ru",
+          "resolved": "wiki/entities/temporistics-overview-ru.md",
+          "ambiguous": []
+        }
+      ]
+    },
+    {
+      "path": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+      "title": "Луддизм, неолуддизм і третє Майбутнє в темпористиці",
+      "lang": "uk",
+      "translation_group": "temporistics-third-future-luddism-hypothesis",
+      "document_status": "active",
+      "page_role": "source-summary",
+      "semantic_version": 1,
+      "reviewed_semantic_version": 1,
+      "claim_status": [
+        "source-attribution",
+        "research-hypothesis",
+        "project-definition"
+      ],
+      "claims": {
+        "luddism-third-future-user-hypothesis": "source-attribution",
+        "temporistics-archive-no-technology-claim": "source-attribution",
+        "luddism-distinct-constructs": "project-definition",
+        "third-future-agency-refusal-hypothesis": "research-hypothesis",
+        "third-future-bidirectional-response": "research-hypothesis"
+      },
+      "caveat_ids": [
+        "untested-conceptual-hypothesis",
+        "no-direct-study-found",
+        "distinct-constructs",
+        "sociological-and-economic-confounding",
+        "no-typing-by-tech-stance",
+        "no-workplace-screening"
+      ],
+      "sources": [
+        "raw/general/2026-12-23-luddism-third-future-source-register.md",
+        "raw/temporistics/bezbiletnik-stowaway.md",
+        "raw/temporistics/mystery-of-third-aspect.md",
+        "raw/temporistics/how-to-distinguish-author-from-critic.md",
+        "raw/temporistics/kapitan-captain.md",
+        "raw/temporistics/rulevoi-steversman.md",
+        "raw/temporistics/passazhir-passenger.md",
+        "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
+        "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-uk.md",
+        "https://doi.org/10.1093/past/1.1.57",
+        "https://doi.org/10.1080/17439884.2025.2452199",
+        "https://doi.org/10.5465/annals.2018.0174",
+        "https://doi.org/10.1037/xge0000033",
+        "https://doi.org/10.1287/mnsc.2016.2643",
+        "https://doi.org/10.1080/10494820.2019.1674887",
+        "https://doi.org/10.1038/s41562-019-0670-y"
+      ],
+      "section_ids": [
+        "in-90-seconds",
+        "source-claims",
+        "shared-example",
+        "source-evidence",
+        "source-limitations",
+        "bwb-accepts",
+        "bwb-contested",
+        "counterexamples-and-predictions",
+        "bwb-rejected-or-historical",
+        "researcher-route",
+        "next-reading"
+      ],
+      "inbound_links": [
+        {
+          "source": "index.md",
+          "line": 206,
+          "raw_target": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
+          "line": 90,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-uk",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
+          "line": 108,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-uk",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
+          "line": 133,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-uk",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/stowaway-bezbiletnik-uk.md",
+          "line": 36,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-uk",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/stowaway-bezbiletnik-uk.md",
+          "line": 62,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-uk",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/temporistics-overview-uk.md",
+          "line": 130,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-uk",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "line": 47,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-uk",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "line": 47,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-uk",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "ambiguous": []
+        }
+      ],
+      "outbound_links": [
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 47,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-en",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 47,
+          "raw_target": "temporistics-third-future-luddism-hypothesis-ru",
+          "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 88,
+          "raw_target": "https://doi.org/10.1093/past/1.1.57",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 89,
+          "raw_target": "https://doi.org/10.1080/17439884.2025.2452199",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 90,
+          "raw_target": "https://doi.org/10.5465/annals.2018.0174",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 96,
+          "raw_target": "https://doi.org/10.1037/xge0000033",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 97,
+          "raw_target": "https://doi.org/10.1287/mnsc.2016.2643",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 98,
+          "raw_target": "https://doi.org/10.1080/10494820.2019.1674887",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 99,
+          "raw_target": "https://doi.org/10.1038/s41562-019-0670-y",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 126,
+          "raw_target": "temporistics-future-technology-attitudes-uk",
+          "resolved": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 174,
+          "raw_target": "epistemic-status-and-inference-limits-uk",
+          "resolved": "wiki/concepts/epistemic-status-and-inference-limits-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 174,
+          "raw_target": "stowaway-bezbiletnik-uk",
+          "resolved": "wiki/entities/stowaway-bezbiletnik-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 174,
+          "raw_target": "temporistics-cognitive-resource-routing-creation-model-uk",
+          "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 174,
+          "raw_target": "temporistics-future-technology-attitudes-uk",
+          "resolved": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
+          "line": 174,
+          "raw_target": "temporistics-overview-uk",
+          "resolved": "wiki/entities/temporistics-overview-uk.md",
+          "ambiguous": []
+        }
+      ]
+    },
+    {
       "path": "wiki/sources/typology-activity-theory-mapping-en.md",
       "title": "Typology to Activity Theory Level Mapping",
       "lang": "en",
@@ -76469,7 +77454,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 233,
+          "line": 234,
           "raw_target": "wiki/sources/typology-activity-theory-mapping-en.md",
           "resolved": "wiki/sources/typology-activity-theory-mapping-en.md",
           "ambiguous": []
@@ -76541,7 +77526,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 233,
+          "line": 234,
           "raw_target": "wiki/sources/typology-activity-theory-mapping-ru.md",
           "resolved": "wiki/sources/typology-activity-theory-mapping-ru.md",
           "ambiguous": []
@@ -76613,7 +77598,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 233,
+          "line": 234,
           "raw_target": "wiki/sources/typology-activity-theory-mapping-uk.md",
           "resolved": "wiki/sources/typology-activity-theory-mapping-uk.md",
           "ambiguous": []
@@ -76683,7 +77668,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 234,
+          "line": 235,
           "raw_target": "wiki/sources/typology-authors-timeline-en.md",
           "resolved": "wiki/sources/typology-authors-timeline-en.md",
           "ambiguous": []
@@ -76782,7 +77767,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 234,
+          "line": 235,
           "raw_target": "wiki/sources/typology-authors-timeline-ru.md",
           "resolved": "wiki/sources/typology-authors-timeline-ru.md",
           "ambiguous": []
@@ -76881,7 +77866,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 234,
+          "line": 235,
           "raw_target": "wiki/sources/typology-authors-timeline-uk.md",
           "resolved": "wiki/sources/typology-authors-timeline-uk.md",
           "ambiguous": []
@@ -76984,7 +77969,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 238,
+          "line": 239,
           "raw_target": "wiki/sources/typology-researchers-en.md",
           "resolved": "wiki/sources/typology-researchers-en.md",
           "ambiguous": []
@@ -77073,7 +78058,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 238,
+          "line": 239,
           "raw_target": "wiki/sources/typology-researchers-ru.md",
           "resolved": "wiki/sources/typology-researchers-ru.md",
           "ambiguous": []
@@ -77162,7 +78147,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 238,
+          "line": 239,
           "raw_target": "wiki/sources/typology-researchers-uk.md",
           "resolved": "wiki/sources/typology-researchers-uk.md",
           "ambiguous": []
@@ -77243,7 +78228,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 242,
+          "line": 243,
           "raw_target": "wiki/sources/volkov-voloskova-gladkikh-multilevel-compatibility-2025-en.md",
           "resolved": "wiki/sources/volkov-voloskova-gladkikh-multilevel-compatibility-2025-en.md",
           "ambiguous": []
@@ -77324,7 +78309,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 242,
+          "line": 243,
           "raw_target": "wiki/sources/volkov-voloskova-gladkikh-multilevel-compatibility-2025-ru.md",
           "resolved": "wiki/sources/volkov-voloskova-gladkikh-multilevel-compatibility-2025-ru.md",
           "ambiguous": []
@@ -77405,7 +78390,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 242,
+          "line": 243,
           "raw_target": "wiki/sources/volkov-voloskova-gladkikh-multilevel-compatibility-2025-uk.md",
           "resolved": "wiki/sources/volkov-voloskova-gladkikh-multilevel-compatibility-2025-uk.md",
           "ambiguous": []
@@ -82781,6 +83766,33 @@
         "wiki/concepts/temporistics-third-aspect-sin-patterns-en.md",
         "wiki/concepts/temporistics-third-aspect-sin-patterns-ru.md",
         "wiki/concepts/temporistics-third-aspect-sin-patterns-uk.md"
+      ]
+    },
+    {
+      "translation_group": "temporistics-third-future-luddism-hypothesis",
+      "locales": [
+        "en",
+        "ru",
+        "uk"
+      ],
+      "missing_locales": [],
+      "complete_triad": true,
+      "locale_counts": {
+        "en": 1,
+        "ru": 1,
+        "uk": 1
+      },
+      "duplicate_locales": {},
+      "statuses": [
+        "active"
+      ],
+      "roles": [
+        "source-summary"
+      ],
+      "members": [
+        "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
+        "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
+        "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md"
       ]
     },
     {

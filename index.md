@@ -6,12 +6,12 @@ This is the generated, language-neutral catalog. Reader entrypoints are the loca
 
 ## Inventory
 
-- Markdown pages: **651**
-- Translation groups: **217**
-- Complete EN/RU/UK triads: **217**
+- Markdown pages: **654**
+- Translation groups: **218**
+- Complete EN/RU/UK triads: **218**
 - Missing language files: **0**
-- Document statuses: active=648, historical=3
-- Page roles: application=24, entity=249, explanation=129, hub=18, relation=12, research-appendix=84, source-summary=135
+- Document statuses: active=651, historical=3
+- Page roles: application=24, entity=249, explanation=129, hub=18, relation=12, research-appendix=84, source-summary=138
 
 ## Reader entrypoints
 
@@ -188,7 +188,7 @@ This is the generated, language-neutral catalog. Reader entrypoints are the loca
 | spiritual-maturity-models-comparison | [Comparison of Christian Spiritual-Maturity Models](wiki/concepts/spiritual-maturity-models-comparison-en.md) | [Сравнение христианских моделей духовной зрелости](wiki/concepts/spiritual-maturity-models-comparison-ru.md) | [Порівняння християнських моделей духовної зрілості](wiki/concepts/spiritual-maturity-models-comparison-uk.md) | active | application | 1 |
 | start-here | [Start Here](wiki/start-here-en.md) | [Начать здесь](wiki/start-here-ru.md) | [Почати тут](wiki/start-here-uk.md) | active | hub | 2 |
 | stewersman-rulevoi | [Steersman (Rulevoi)](wiki/entities/stewersman-rulevoi-en.md) | [Темпористический архетип 2F — Рулевой](wiki/entities/stewersman-rulevoi-ru.md) | [Темпористичний архетип 2F — Керманич](wiki/entities/stewersman-rulevoi-uk.md) | active | entity | 1 |
-| stowaway-bezbiletnik | [Stowaway (Bezbiletnik)](wiki/entities/stowaway-bezbiletnik-en.md) | [Темпористический архетип 3F — Безбилетник](wiki/entities/stowaway-bezbiletnik-ru.md) | [Темпористичний архетип 3F — Безквитник](wiki/entities/stowaway-bezbiletnik-uk.md) | active | entity | 1 |
+| stowaway-bezbiletnik | [Stowaway (Bezbiletnik)](wiki/entities/stowaway-bezbiletnik-en.md) | [Темпористический архетип 3Б — Безбилетник](wiki/entities/stowaway-bezbiletnik-ru.md) | [Темпористичний архетип 3Мб — Безквитник](wiki/entities/stowaway-bezbiletnik-uk.md) | active | entity | 2 |
 | strategic-compatibility | [Strategic Compatibility](wiki/concepts/strategic-compatibility-en.md) | [Стратегическая совместимость](wiki/concepts/strategic-compatibility-ru.md) | [Стратегічна сумісність](wiki/concepts/strategic-compatibility-uk.md) | active | explanation | 2 |
 | student-uchenik | [Student (Uchenik)](wiki/entities/student-uchenik-en.md) | [Темпористический архетип 4E — Ученик](wiki/entities/student-uchenik-ru.md) | [Темпористичний архетип 4E — Учень](wiki/entities/student-uchenik-uk.md) | active | entity | 1 |
 | tactical-compatibility | [Tactical Compatibility](wiki/concepts/tactical-compatibility-en.md) | [Тактическая совместимость](wiki/concepts/tactical-compatibility-ru.md) | [Тактична сумісність](wiki/concepts/tactical-compatibility-uk.md) | active | explanation | 2 |
@@ -197,12 +197,13 @@ This is the generated, language-neutral catalog. Reader entrypoints are the loca
 | temporistics-detailed | [Temporistics Detailed](wiki/sources/temporistics-detailed-en.md) | [Подробный обзор Temporistics](wiki/sources/temporistics-detailed-ru.md) | [Докладний огляд Temporistics](wiki/sources/temporistics-detailed-uk.md) | active | source-summary | 1 |
 | temporistics-eternity-altruism-hypothesis | [Temporistics Eternity Position — Altruism Hypothesis](wiki/sources/temporistics-eternity-altruism-hypothesis-en.md) | [Позиция Eternity в Temporistics — гипотеза об альтруизме](wiki/sources/temporistics-eternity-altruism-hypothesis-ru.md) | [Позиція Eternity у Temporistics — гіпотеза про альтруїзм](wiki/sources/temporistics-eternity-altruism-hypothesis-uk.md) | active | source-summary | 1 |
 | temporistics-future-ministry-age-hypothesis | [Future positions and the age of people served in church ministry](wiki/sources/temporistics-future-ministry-age-hypothesis-en.md) | [Позиции Будущего и возраст адресатов церковного служения](wiki/sources/temporistics-future-ministry-age-hypothesis-ru.md) | [Позиції Майбутнього та вік адресатів церковного служіння](wiki/sources/temporistics-future-ministry-age-hypothesis-uk.md) | active | source-summary | 2 |
-| temporistics-future-technology-attitudes | [Attitudes Toward Technology and Future Positions in Temporistics](wiki/concepts/temporistics-future-technology-attitudes-en.md) | [Отношение к технологиям и позиции Будущего в темпористике](wiki/concepts/temporistics-future-technology-attitudes-ru.md) | [Ставлення до технологій та позиції Майбутнього в темпористиці](wiki/concepts/temporistics-future-technology-attitudes-uk.md) | active | explanation | 2 |
+| temporistics-future-technology-attitudes | [Attitudes Toward Technology and Future Positions in Temporistics](wiki/concepts/temporistics-future-technology-attitudes-en.md) | [Отношение к технологиям и позиции Будущего в темпористике](wiki/concepts/temporistics-future-technology-attitudes-ru.md) | [Ставлення до технологій та позиції Майбутнього в темпористиці](wiki/concepts/temporistics-future-technology-attitudes-uk.md) | active | explanation | 3 |
 | temporistics-intertype-relations | [Proposed Temporistics Intertype Relations](wiki/relations/temporistics-intertype-relations-en.md) | [Предлагаемые интертипные отношения в Temporistics](wiki/relations/temporistics-intertype-relations-ru.md) | [Запропоновані інтертипні відносини в Temporistics](wiki/relations/temporistics-intertype-relations-uk.md) | active | relation | 1 |
 | temporistics-model | [Temporistics Model](wiki/concepts/temporistics-model-en.md) | [Модель темпористики](wiki/concepts/temporistics-model-ru.md) | [Модель темпористики](wiki/concepts/temporistics-model-uk.md) | active | explanation | 1 |
 | temporistics-overview | [Temporistics Overview](wiki/entities/temporistics-overview-en.md) | [Обзор темпористики](wiki/entities/temporistics-overview-ru.md) | [Огляд темпористики](wiki/entities/temporistics-overview-uk.md) | active | entity | 3 |
 | temporistics-test-specification | [Temporistics Test Specification](wiki/concepts/temporistics-test-specification-en.md) | [Спецификация теста по темпористике](wiki/concepts/temporistics-test-specification-ru.md) | [Специфікація тесту з темпористики](wiki/concepts/temporistics-test-specification-uk.md) | active | research-appendix | 2 |
 | temporistics-third-aspect-sin-patterns | [The Third Temporal Aspect: Source Motifs and Christian Discernment](wiki/concepts/temporistics-third-aspect-sin-patterns-en.md) | [Третий временной аспект: мотивы источника и христианское рассуждение](wiki/concepts/temporistics-third-aspect-sin-patterns-ru.md) | [Третій часовий аспект: мотиви джерела й християнське розпізнавання](wiki/concepts/temporistics-third-aspect-sin-patterns-uk.md) | active | explanation | 1 |
+| temporistics-third-future-luddism-hypothesis | [Luddism, neo-Luddism, and third Future in Temporistics](wiki/sources/temporistics-third-future-luddism-hypothesis-en.md) | [Луддизм, неолуддизм и третье Будущее в темпористике](wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md) | [Луддизм, неолуддизм і третє Майбутнє в темпористиці](wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md) | active | source-summary | 1 |
 | temporistics-type-efnp | [Temporistics Type EFNP](wiki/entities/temporistics-type-efnp-en.md) | [Темпористический тип ВБНП (EFNP)](wiki/entities/temporistics-type-efnp-ru.md) | [Темпористичний тип Вч-Мб-Тп-Ми (EFNP)](wiki/entities/temporistics-type-efnp-uk.md) | active | entity | 1 |
 | temporistics-type-efpn | [Temporistics Type EFPN](wiki/entities/temporistics-type-efpn-en.md) | [Темпористический тип ВБПН (EFPN)](wiki/entities/temporistics-type-efpn-ru.md) | [Темпористичний тип Вч-Мб-Ми-Тп (EFPN)](wiki/entities/temporistics-type-efpn-uk.md) | active | entity | 1 |
 | temporistics-type-enfp | [Temporistics Type ENFP](wiki/entities/temporistics-type-enfp-en.md) | [Темпористический тип ВНБП (ENFP)](wiki/entities/temporistics-type-enfp-ru.md) | [Темпористичний тип Вч-Тп-Мб-Ми (ENFP)](wiki/entities/temporistics-type-enfp-uk.md) | active | entity | 1 |

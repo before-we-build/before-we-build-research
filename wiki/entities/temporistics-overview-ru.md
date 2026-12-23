@@ -3,7 +3,7 @@ title: Обзор темпористики
 type: entity
 tags: [temporistics, strategic-level, overview, russian]
 created: 2026-04-26
-updated: 2026-12-15
+updated: 2026-12-23
 lang: ru
 claim_status: [project-definition, source-attribution, research-hypothesis]
 claims:
@@ -127,6 +127,7 @@ page_role: entity
 - [[strategic-compatibility-ru]]
 - [[temporistics-detailed-ru]]
 - [[temporistics-future-ministry-age-hypothesis-ru]] — исследовательская гипотеза о возрасте адресатов церковного служения.
+- [[temporistics-third-future-luddism-hypothesis-ru]] — концептуальная гипотеза о луддизме, неолуддизме и третьем Будущем.
 - [[temporistics-intertype-relations-ru]]
 - [[compatibility-level-boundaries-ru]]
 - [[psychosophy-overview-ru]]

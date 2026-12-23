@@ -1,31 +1,31 @@
 ---
-title: Темпористический архетип 3F — Безбилетник
+title: Темпористический архетип 3Б — Безбилетник
 type: entity
 tags: [temporistics, future, aspect-position, 3f, ru]
 created: 2026-04-30
-updated: 2026-12-15
+updated: 2026-12-23
 lang: ru
-sources: ["raw/temporistics", "wiki/entities/temporistics-overview-ru.md", "wiki/concepts/compatibility-level-boundaries-ru.md", "wiki/concepts/test-result-reading-guide-ru.md"]
+sources: ["raw/temporistics/bezbiletnik-stowaway.md", "raw/temporistics/mystery-of-third-aspect.md", "wiki/entities/temporistics-overview-ru.md", "wiki/concepts/compatibility-level-boundaries-ru.md", "wiki/concepts/test-result-reading-guide-ru.md", "wiki/concepts/temporistics-future-technology-attitudes-ru.md", "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md"]
 translation_group: stowaway-bezbiletnik
-semantic_version: 1
-reviewed_semantic_version: 1
+semantic_version: 2
+reviewed_semantic_version: 2
 document_status: active
 page_role: entity
 claim_status: [source-attribution, research-hypothesis]
 claims: []
 caveat_ids: []
 ---
-# Темпористический архетип 3F — Безбилетник
+# Темпористический архетип 3Б — Безбилетник
 
 [[stowaway-bezbiletnik-en|English]] · Русский · [[stowaway-bezbiletnik-uk|Українська]]
 
 <!-- section:definition -->
-В темпористике **3F** означает, что аспект **Будущее** занимает позицию 3. Это гипотеза стратегического уровня о том, как человек воспринимает время и смысл событий. По коду нельзя ставить диагноз, судить о духовном статусе или сущности человека и предсказывать будущее.
+В темпористике **3Б** (EN: `3F`, UK: `3Мб`) означает, что аспект **Будущее** занимает позицию 3. Это гипотеза стратегического уровня о том, как человек воспринимает время и смысл событий. По коду нельзя ставить диагноз, судить о духовном статусе или сущности человека и предсказывать будущее.
 
 <!-- section:meaning -->
 ## Краткий смысл
 
-**Безбилетник** — традиционное рабочее название для **3F / Будущее**. Оно помогает запомнить сочетание аспекта и позиции. Это название не выделяет категорию людей, которую можно установить наблюдением.
+**Безбилетник** — традиционное рабочее название для **3Б / Будущее**. Оно помогает запомнить сочетание аспекта и позиции. Это название не выделяет категорию людей, которую можно установить наблюдением.
 
 По этой гипотезе человек может особенно внимательно относиться к возможным ошибкам, перепроверять себя и менять подход.
 
@@ -33,7 +33,7 @@ caveat_ids: []
 
 Если соседа специально попросили об этом, его действия могут объясняться поручением. Чтобы проверить гипотезу, посмотрите, как он поступает, когда такого поручения нет.
 
-Одна из гипотез об отношении к техническому прогрессу — **экзистенциальный техноскептицизм**. Человек может особенно внимательно оценивать риски, опасаться, что последствия нововведений выйдут из-под контроля, и заботиться о сохранении возможности действовать самостоятельно (см. [[temporistics-future-technology-attitudes-ru]]).
+Одна из гипотез об отношении к техническому прогрессу — **экзистенциальный техноскептицизм**. Человек может особенно внимательно оценивать риски и опасаться, что последствия нововведений выйдут из-под контроля. В зависимости от давления среды и сохранения ручного контроля такая чувствительность может побуждать к защитному технологическому отказу (неолуддитской позиции) либо к тревожному конформному освоению (см. [[temporistics-future-technology-attitudes-ru]] и [[temporistics-third-future-luddism-hypothesis-ru]]). Отказ от технологии не указывает на `3Б`, а код `3Б` нельзя использовать для обесценивания трудовых или этических возражений.
 
 <!-- section:reading -->
 ## Как читать
@@ -59,3 +59,4 @@ caveat_ids: []
 - [[compatibility-level-boundaries-ru]]
 - [[test-result-reading-guide-ru]]
 - [[temporistics-future-technology-attitudes-ru]]
+- [[temporistics-third-future-luddism-hypothesis-ru]]
