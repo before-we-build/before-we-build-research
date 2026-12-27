@@ -3,17 +3,28 @@ title: Фізика в психософії — 1Ф, 2Ф, 3Ф, 4Ф
 type: source
 tags: [psychosophy, physics, body, material-life, operational-level, project-hypothesis, ukrainian]
 created: 2026-06-07
-updated: 2026-12-15
+updated: 2026-12-27
 lang: uk
-sources: [wiki/sources/psychosophy-detailed-uk.md, wiki/sources/fourth-physics-deep-research-uk.md, raw/general/fourth-physics-deep-research.md, raw/psychosophy/what-is-psychosophy.md, raw/psychosophy/psychosophy-accentuations.md]
+sources:
+  - "wiki/sources/psychosophy-detailed-uk.md"
+  - "wiki/sources/fourth-physics-deep-research-uk.md"
+  - "raw/general/fourth-physics-deep-research.md"
+  - "raw/psychosophy/what-is-psychosophy.md"
+  - "raw/psychosophy/psychosophy-accentuations.md"
+  - "raw/psychosophy/aspects.md"
+  - "raw/psychosophy/second-function.md"
+  - "raw/general/2026-12-27-high-physics-bodily-experience.md"
+  - "https://dictionary.apa.org/kinesthesis"
 translation_group: psychosophy-physics-functions
-semantic_version: 1
-reviewed_semantic_version: 1
+semantic_version: 2
+reviewed_semantic_version: 2
 document_status: active
 page_role: source-summary
-claim_status: [source-attribution]
-claims: []
-caveat_ids: []
+claim_status: [source-attribution, research-hypothesis]
+claims:
+  - id: high-physics-bodily-feedback
+    status: research-hypothesis
+caveat_ids: [untested-conceptual-hypothesis, context-required, no-typing-from-bodily-feedback]
 ---
 
 # Фізика в психософії — 1Ф, 2Ф, 3Ф, 4Ф
@@ -63,6 +74,22 @@ caveat_ids: []
 | **2Ф** | Спільний матеріальний організатор | “Давай влаштуємо комфорт і ресурси так, щоб працювало для нас обох.” | Реальний спільний процес і місце для практичної турботи |
 | **3Ф** | Тривожний матеріальний обробник | “Чи достатньо це, чи безпечно, чи гарно, чи пристойно, чи здорово?” | Терпляче підтвердження, сталі рутини, відсутність сорому |
 | **4Ф** | Той, хто приймає матеріальну рамку | “Дай мені робочу матеріальну рамку — я адаптуюся.” | Зовнішня структура, нагадування, турбота без інфантилізації |
+
+<!-- section:high-physics-bodily-feedback -->
+## Висока Фізика й пізнання через дію
+
+**Гіпотеза BWB.** За високої Фізики (1Ф або 2Ф) людина, можливо, частіше спирається на власний тілесний досвід, щоб зрозуміти, чи працює рішення на практиці. Особливо показові випадки, коли відчуття змінюють перше враження.
+
+У дворі прохід між рядами стільців на око здається досить широким. Ви пробуєте пройти, зачіпаєте стегном спинку стільця й помічаєте, що доводиться повертатися боком. На дотик ви відчуваєте, що зачепили стілець. Сам поворот відчуваєте завдяки [кінестезії](https://dictionary.apa.org/kinesthesis) — відчуттю руху власного тіла.
+
+Що ви дізналися, коли самі пройшли між рядами? Як це вплинуло на рішення? Ось дві можливі відповіді.
+
+- **1Ф.** Власної спроби може вистачити для вибору. «Я розсунув ряди ще на пів кроку. Тепер проходжу вільно. Так і залишимо».
+- **2Ф.** Після спроби можна разом підібрати зручну відстань. «Мені довелося повернутися боком. Давай розсунемо ряди. Спробуй і ти. Як тобі тепер?»
+
+Так можна вчинити й за 3Ф або 4Ф. За такою спробою не можна визначити позицію Фізики, назвати людину «кінестетиком» чи зробити висновок, що вона краще вчиться через рух.
+
+**Як перевірити гіпотезу.** Для попередньої оцінки позиції Фізики візьмемо дані, не пов’язані з цими спробами. У кількох подібних завданнях дамо всім однакову можливість спробувати. Як часто людина змінює рішення через те, що відчула? Порівняємо 1Ф і 2Ф окремо з 3Ф і 4Ф, враховуючи досвід учасників у таких завданнях. Якщо відмінностей немає або вони помітні лише за 1Ф, гіпотеза про обидві високі позиції стає менш переконливою.
 
 <!-- section:1f-first-physics-primary-material-organization -->
 ## 1Ф — Перша Фізика: первинна матеріальна організація
@@ -613,6 +640,8 @@ caveat_ids: []
 
 <!-- section:source-evidence -->
 ### Які дані або свідчення наведено
+
+У викладі Psychosophy Library довіру до власного досвіду згадано в описі 1Ф. В описі другої функції загалом ідеться про гнучкість і діалог. Припущення про роль тілесного досвіду за обох високих позицій виникло під час обговорення в BWB. Учасники обговорення не навели порівняльних даних.
 
 Сторінка зводить атрибутовані описи функцій і приклади; валідованої шкали здоров'я, сенсорики або поведінки вона не надає.
 

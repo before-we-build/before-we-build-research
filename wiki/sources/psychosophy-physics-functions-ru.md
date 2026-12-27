@@ -3,17 +3,28 @@ title: Физика в психософии — 1Ф, 2Ф, 3Ф, 4Ф
 type: source
 tags: [psychosophy, physics, body, material-life, operational-level, project-hypothesis, russian]
 created: 2026-06-07
-updated: 2026-12-15
+updated: 2026-12-27
 lang: ru
-sources: [wiki/sources/psychosophy-detailed-ru.md, wiki/sources/fourth-physics-deep-research-ru.md, raw/general/fourth-physics-deep-research.md, raw/psychosophy/what-is-psychosophy.md, raw/psychosophy/psychosophy-accentuations.md]
+sources:
+  - "wiki/sources/psychosophy-detailed-ru.md"
+  - "wiki/sources/fourth-physics-deep-research-ru.md"
+  - "raw/general/fourth-physics-deep-research.md"
+  - "raw/psychosophy/what-is-psychosophy.md"
+  - "raw/psychosophy/psychosophy-accentuations.md"
+  - "raw/psychosophy/aspects.md"
+  - "raw/psychosophy/second-function.md"
+  - "raw/general/2026-12-27-high-physics-bodily-experience.md"
+  - "https://dictionary.apa.org/kinesthesis"
 translation_group: psychosophy-physics-functions
-semantic_version: 1
-reviewed_semantic_version: 1
+semantic_version: 2
+reviewed_semantic_version: 2
 document_status: active
 page_role: source-summary
-claim_status: [source-attribution]
-claims: []
-caveat_ids: []
+claim_status: [source-attribution, research-hypothesis]
+claims:
+  - id: high-physics-bodily-feedback
+    status: research-hypothesis
+caveat_ids: [untested-conceptual-hypothesis, context-required, no-typing-from-bodily-feedback]
 ---
 
 # Физика в психософии — 1Ф, 2Ф, 3Ф, 4Ф
@@ -63,6 +74,22 @@ caveat_ids: []
 | **2Ф** | Совместный материальный организатор | “Давай устроим комфорт и ресурсы так, чтобы работало для нас обоих.” | Реальный совместный процесс и место для практической заботы |
 | **3Ф** | Тревожный материальный обработчик | “Достаточно ли это, безопасно ли, красиво ли, прилично ли, здорово ли?” | Терпеливое подтверждение, устойчивые рутины, отсутствие стыда |
 | **4Ф** | Принимающий материальную рамку | “Дай мне рабочую материальную рамку — я адаптируюсь.” | Внешняя структура, напоминания, забота без инфантилизации |
+
+<!-- section:high-physics-bodily-feedback -->
+## Высокая Физика и познание через действие
+
+**Гипотеза BWB.** При высокой Физике (1Ф или 2Ф) человек, возможно, чаще опирается на собственный телесный опыт, чтобы понять, работает ли решение на практике. Особенно показательно, когда ощущения меняют первое впечатление.
+
+Во дворе проход между рядами стульев на глаз кажется достаточно широким. Вы пробуете пройти, задеваете бедром спинку стула и замечаете, что приходится поворачиваться боком. Осязание подсказывает, что вы коснулись стула. Сам поворот вы чувствуете благодаря [кинестезии](https://dictionary.apa.org/kinesthesis) — ощущению движения собственного тела.
+
+Что вы узнали, когда прошли сами? Как это повлияло на решение? Вот два возможных ответа.
+
+- **1Ф.** Собственной пробы может хватить для выбора. «Я раздвинул ряды ещё на полшага. Теперь прохожу свободно. Так и оставим».
+- **2Ф.** Проба может дать повод вместе подобрать расстояние. «Мне пришлось повернуться боком. Давай раздвинем ряды. Попробуй и ты. Как тебе теперь?»
+
+Так можно поступить и при 3Ф или 4Ф. По такой пробе нельзя определить позицию Физики, назвать человека «кинестетиком» или заключить, что он лучше учится через движение.
+
+**Как проверить гипотезу.** Для предварительной оценки позиции Физики возьмём данные, не связанные с этими пробами. В нескольких сходных задачах дадим всем равную возможность попробовать. Как часто человек меняет решение из-за того, что почувствовал? Сравним 1Ф и 2Ф по отдельности с 3Ф и 4Ф, учитывая опыт участников в таких задачах. Если различий нет или они заметны только при 1Ф, гипотеза об обеих высоких позициях теряет опору.
 
 <!-- section:1f-first-physics-primary-material-organization -->
 ## 1Ф — Первая Физика: первичная материальная организация
@@ -613,6 +640,8 @@ caveat_ids: []
 
 <!-- section:source-evidence -->
 ### Какие данные или свидетельства приведены
+
+В изложении Psychosophy Library доверие к личному опыту упоминается у 1Ф. В описании второй функции в целом подчёркнуты гибкость и диалог. Предположение о роли телесного опыта при обеих высоких позициях возникло в обсуждении BWB. Участники обсуждения не приводили сравнительных данных.
 
 Страница сводит атрибутированные описания функций и примеры; валидированной шкалы здоровья, сенсорики или поведения она не предоставляет.
 

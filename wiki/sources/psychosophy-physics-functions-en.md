@@ -3,17 +3,28 @@ title: Psychosophy Physics Functions — 1F, 2F, 3F, 4F
 type: source
 tags: [psychosophy, physics, body, material-life, operational-level, project-hypothesis]
 created: 2026-06-07
-updated: 2026-12-15
+updated: 2026-12-27
 lang: en
-sources: [wiki/sources/psychosophy-detailed-en.md, wiki/sources/fourth-physics-deep-research-en.md, raw/general/fourth-physics-deep-research.md, raw/psychosophy/what-is-psychosophy.md, raw/psychosophy/psychosophy-accentuations.md]
+sources:
+  - "wiki/sources/psychosophy-detailed-en.md"
+  - "wiki/sources/fourth-physics-deep-research-en.md"
+  - "raw/general/fourth-physics-deep-research.md"
+  - "raw/psychosophy/what-is-psychosophy.md"
+  - "raw/psychosophy/psychosophy-accentuations.md"
+  - "raw/psychosophy/aspects.md"
+  - "raw/psychosophy/second-function.md"
+  - "raw/general/2026-12-27-high-physics-bodily-experience.md"
+  - "https://dictionary.apa.org/kinesthesis"
 translation_group: psychosophy-physics-functions
-semantic_version: 1
-reviewed_semantic_version: 1
+semantic_version: 2
+reviewed_semantic_version: 2
 document_status: active
 page_role: source-summary
-claim_status: [source-attribution]
-claims: []
-caveat_ids: []
+claim_status: [source-attribution, research-hypothesis]
+claims:
+  - id: high-physics-bodily-feedback
+    status: research-hypothesis
+caveat_ids: [untested-conceptual-hypothesis, context-required, no-typing-from-bodily-feedback]
 ---
 
 # Psychosophy Physics Functions — 1F, 2F, 3F, 4F
@@ -63,6 +74,22 @@ Physics here tells us nothing about bodily strength. What does a person notice a
 | **2F** | Cooperative material organizer | “Let's arrange comfort and resources so it works for both.” | Real shared process and room to care practically |
 | **3F** | Anxious material processor | “Is this enough, safe, attractive, decent, healthy?” | Patient reassurance, stable routines, no shaming |
 | **4F** | Material frame-taker | “Give me a working material frame; I will adapt.” | External structure, reminders, care without infantilizing |
+
+<!-- section:high-physics-bodily-feedback -->
+## High Physics and learning through action
+
+**BWB hypothesis.** People with high Physics (1F or 2F) may rely more often on their own bodily experience to judge whether a solution works in practice. One useful case to look for is when what they feel changes their first impression.
+
+In the courtyard, the aisle between two rows of chairs looks wide enough. You try walking through, brush your hip against the back of a chair and notice you have to turn sideways. Touch tells you that your hip brushed the chair. The sense of your own body moving is called [kinesthesia](https://dictionary.apa.org/kinesthesis).
+
+What did you learn by walking through the aisle yourself? How did that affect your decision? Here are two possible answers.
+
+- **1F.** Trying it yourself may be enough to make a choice. “I moved the rows another half step apart. Now I can walk straight through. Let's leave it like this.”
+- **2F.** Trying it yourself may prompt you to work out the spacing together. “I had to turn sideways. Let's move the rows apart. Try walking through. How does it feel now?”
+
+Someone with 3F or 4F could do the same. A trial like this cannot establish a Physics position, identify a “kinesthetic learner” or show that someone learns better through movement.
+
+**How to test the hypothesis.** Use evidence independent of these trials to propose a Physics position. Give everyone the same opportunity to try things out across several similar tasks. How often does someone change their decision because of what they felt? Compare 1F and 2F separately with 3F and 4F, taking prior experience with similar tasks into account. Finding no difference or a difference only for 1F would weaken the hypothesis about both high positions.
 
 <!-- section:1f-first-physics-primary-material-organization -->
 ## 1F — First Physics: primary material organization
@@ -613,6 +640,8 @@ Psychosophy sources claim that the four Physics positions differ in confidence, 
 
 <!-- section:source-evidence -->
 ### Data or Evidence Provided
+
+Psychosophy Library mentions trust in personal experience in its account of 1F. Its general description of the second function emphasizes flexibility and dialogue. The proposal about bodily experience in both high positions arose in a BWB discussion. No comparative data accompanied it.
 
 The page summarizes attributed function descriptions and examples; it does not provide a validated health, sensory, or behavior scale.
 

@@ -2022,3 +2022,8 @@ Updated the scientific-narrative skill and architecture reference to require six
 
 - Recorded the [original proposal and its extension to both positions](raw/general/2026-12-27-high-eternity-unifying-principle.md). The [new article](wiki/concepts/temporistics-high-eternity-unifying-principle-en.md) distinguishes noticing shared structure, choosing what it means and testing whether the pattern holds in a new case. No comparative results accompanied the proposal.
 - Linked the hypothesis from the Temporistics overview and both archetype entries, [Guru](wiki/entities/guru-en.md) and [Philosopher](wiki/entities/philosopher-filosof-en.md), in English, Russian and Ukrainian. Regenerated the catalog and inventory.
+
+## [2026-12-27] research | High Physics and bodily experience
+
+- Recorded the [original observation](raw/general/2026-12-27-high-physics-bodily-experience.md) and added a hypothesis about both 1F and 2F to the [Physics overview](wiki/sources/psychosophy-physics-functions-en.md) in English, Russian and Ukrainian.
+- Used the courtyard example to show how touch and the feeling of movement can change a decision. The proposed comparison considers each high position separately. No comparative data accompanied the observation.

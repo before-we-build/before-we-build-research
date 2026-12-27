@@ -24,7 +24,7 @@
       "historical-proposal": 3,
       "normative-rule": 42,
       "project-definition": 180,
-      "research-hypothesis": 486,
+      "research-hypothesis": 489,
       "source-attribution": 411
     },
     "identified_claim_statuses": {
@@ -34,7 +34,7 @@
       "historical-proposal": 6,
       "normative-rule": 36,
       "project-definition": 90,
-      "research-hypothesis": 243,
+      "research-hypothesis": 246,
       "source-attribution": 126
     },
     "groups_with_duplicate_locales": 0,
@@ -10658,7 +10658,7 @@
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-en.md",
-          "line": 604,
+          "line": 631,
           "raw_target": "epistemic-status-and-inference-limits-en",
           "resolved": "wiki/concepts/epistemic-status-and-inference-limits-en.md",
           "ambiguous": []
@@ -10948,7 +10948,7 @@
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-ru.md",
-          "line": 604,
+          "line": 631,
           "raw_target": "epistemic-status-and-inference-limits-ru",
           "resolved": "wiki/concepts/epistemic-status-and-inference-limits-ru.md",
           "ambiguous": []
@@ -11238,7 +11238,7 @@
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-uk.md",
-          "line": 604,
+          "line": 631,
           "raw_target": "epistemic-status-and-inference-limits-uk",
           "resolved": "wiki/concepts/epistemic-status-and-inference-limits-uk.md",
           "ambiguous": []
@@ -18754,7 +18754,7 @@
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-en.md",
-          "line": 603,
+          "line": 630,
           "raw_target": "psychosophy-functions-en",
           "resolved": "wiki/concepts/psychosophy-functions-en.md",
           "ambiguous": []
@@ -18855,7 +18855,7 @@
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-ru.md",
-          "line": 603,
+          "line": 630,
           "raw_target": "psychosophy-functions-ru",
           "resolved": "wiki/concepts/psychosophy-functions-ru.md",
           "ambiguous": []
@@ -18956,7 +18956,7 @@
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-uk.md",
-          "line": 603,
+          "line": 630,
           "raw_target": "psychosophy-functions-uk",
           "resolved": "wiki/concepts/psychosophy-functions-uk.md",
           "ambiguous": []
@@ -42823,7 +42823,7 @@
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-en.md",
-          "line": 600,
+          "line": 627,
           "raw_target": "psychosophy-overview-en",
           "resolved": "wiki/entities/psychosophy-overview-en.md",
           "ambiguous": []
@@ -43170,7 +43170,7 @@
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-ru.md",
-          "line": 600,
+          "line": 627,
           "raw_target": "psychosophy-overview-ru",
           "resolved": "wiki/entities/psychosophy-overview-ru.md",
           "ambiguous": []
@@ -43517,7 +43517,7 @@
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-uk.md",
-          "line": 600,
+          "line": 627,
           "raw_target": "psychosophy-overview-uk",
           "resolved": "wiki/entities/psychosophy-overview-uk.md",
           "ambiguous": []
@@ -68662,7 +68662,7 @@
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-en.md",
-          "line": 602,
+          "line": 629,
           "raw_target": "fourth-physics-deep-research-en",
           "resolved": "wiki/sources/fourth-physics-deep-research-en.md",
           "ambiguous": []
@@ -68750,7 +68750,7 @@
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-ru.md",
-          "line": 602,
+          "line": 629,
           "raw_target": "fourth-physics-deep-research-ru",
           "resolved": "wiki/sources/fourth-physics-deep-research-ru.md",
           "ambiguous": []
@@ -68831,7 +68831,7 @@
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-uk.md",
-          "line": 602,
+          "line": 629,
           "raw_target": "fourth-physics-deep-research-uk",
           "resolved": "wiki/sources/fourth-physics-deep-research-uk.md",
           "ambiguous": []
@@ -71690,7 +71690,7 @@
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-en.md",
-          "line": 601,
+          "line": 628,
           "raw_target": "psychosophy-detailed-en",
           "resolved": "wiki/sources/psychosophy-detailed-en.md",
           "ambiguous": []
@@ -71837,7 +71837,7 @@
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-ru.md",
-          "line": 601,
+          "line": 628,
           "raw_target": "psychosophy-detailed-ru",
           "resolved": "wiki/sources/psychosophy-detailed-ru.md",
           "ambiguous": []
@@ -72012,7 +72012,7 @@
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-uk.md",
-          "line": 601,
+          "line": 628,
           "raw_target": "psychosophy-detailed-uk",
           "resolved": "wiki/sources/psychosophy-detailed-uk.md",
           "ambiguous": []
@@ -72973,25 +72973,37 @@
       "translation_group": "psychosophy-physics-functions",
       "document_status": "active",
       "page_role": "source-summary",
-      "semantic_version": 1,
-      "reviewed_semantic_version": 1,
+      "semantic_version": 2,
+      "reviewed_semantic_version": 2,
       "claim_status": [
-        "source-attribution"
+        "source-attribution",
+        "research-hypothesis"
       ],
-      "claims": {},
-      "caveat_ids": [],
+      "claims": {
+        "high-physics-bodily-feedback": "research-hypothesis"
+      },
+      "caveat_ids": [
+        "untested-conceptual-hypothesis",
+        "context-required",
+        "no-typing-from-bodily-feedback"
+      ],
       "sources": [
         "wiki/sources/psychosophy-detailed-en.md",
         "wiki/sources/fourth-physics-deep-research-en.md",
         "raw/general/fourth-physics-deep-research.md",
         "raw/psychosophy/what-is-psychosophy.md",
-        "raw/psychosophy/psychosophy-accentuations.md"
+        "raw/psychosophy/psychosophy-accentuations.md",
+        "raw/psychosophy/aspects.md",
+        "raw/psychosophy/second-function.md",
+        "raw/general/2026-12-27-high-physics-bodily-experience.md",
+        "https://dictionary.apa.org/kinesthesis"
       ],
       "section_ids": [
         "status-and-boundary",
         "what-physics-means-here",
         "safety-and-interpretation-rules",
         "quick-comparison",
+        "high-physics-bodily-feedback",
         "1f-first-physics-primary-material-organization",
         "core-pattern",
         "what-1f-tends-to-notice",
@@ -73080,14 +73092,14 @@
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-ru.md",
-          "line": 21,
+          "line": 32,
           "raw_target": "psychosophy-physics-functions-en",
           "resolved": "wiki/sources/psychosophy-physics-functions-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-uk.md",
-          "line": 21,
+          "line": 32,
           "raw_target": "psychosophy-physics-functions-en",
           "resolved": "wiki/sources/psychosophy-physics-functions-en.md",
           "ambiguous": []
@@ -73103,49 +73115,56 @@
       "outbound_links": [
         {
           "source": "wiki/sources/psychosophy-physics-functions-en.md",
-          "line": 21,
+          "line": 32,
           "raw_target": "psychosophy-physics-functions-ru",
           "resolved": "wiki/sources/psychosophy-physics-functions-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-en.md",
-          "line": 21,
+          "line": 32,
           "raw_target": "psychosophy-physics-functions-uk",
           "resolved": "wiki/sources/psychosophy-physics-functions-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-en.md",
-          "line": 600,
+          "line": 83,
+          "raw_target": "https://dictionary.apa.org/kinesthesis",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/psychosophy-physics-functions-en.md",
+          "line": 627,
           "raw_target": "psychosophy-overview-en",
           "resolved": "wiki/entities/psychosophy-overview-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-en.md",
-          "line": 601,
+          "line": 628,
           "raw_target": "psychosophy-detailed-en",
           "resolved": "wiki/sources/psychosophy-detailed-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-en.md",
-          "line": 602,
+          "line": 629,
           "raw_target": "fourth-physics-deep-research-en",
           "resolved": "wiki/sources/fourth-physics-deep-research-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-en.md",
-          "line": 603,
+          "line": 630,
           "raw_target": "psychosophy-functions-en",
           "resolved": "wiki/concepts/psychosophy-functions-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-en.md",
-          "line": 604,
+          "line": 631,
           "raw_target": "epistemic-status-and-inference-limits-en",
           "resolved": "wiki/concepts/epistemic-status-and-inference-limits-en.md",
           "ambiguous": []
@@ -73159,25 +73178,37 @@
       "translation_group": "psychosophy-physics-functions",
       "document_status": "active",
       "page_role": "source-summary",
-      "semantic_version": 1,
-      "reviewed_semantic_version": 1,
+      "semantic_version": 2,
+      "reviewed_semantic_version": 2,
       "claim_status": [
-        "source-attribution"
+        "source-attribution",
+        "research-hypothesis"
       ],
-      "claims": {},
-      "caveat_ids": [],
+      "claims": {
+        "high-physics-bodily-feedback": "research-hypothesis"
+      },
+      "caveat_ids": [
+        "untested-conceptual-hypothesis",
+        "context-required",
+        "no-typing-from-bodily-feedback"
+      ],
       "sources": [
         "wiki/sources/psychosophy-detailed-ru.md",
         "wiki/sources/fourth-physics-deep-research-ru.md",
         "raw/general/fourth-physics-deep-research.md",
         "raw/psychosophy/what-is-psychosophy.md",
-        "raw/psychosophy/psychosophy-accentuations.md"
+        "raw/psychosophy/psychosophy-accentuations.md",
+        "raw/psychosophy/aspects.md",
+        "raw/psychosophy/second-function.md",
+        "raw/general/2026-12-27-high-physics-bodily-experience.md",
+        "https://dictionary.apa.org/kinesthesis"
       ],
       "section_ids": [
         "status-and-boundary",
         "what-physics-means-here",
         "safety-and-interpretation-rules",
         "quick-comparison",
+        "high-physics-bodily-feedback",
         "1f-first-physics-primary-material-organization",
         "core-pattern",
         "what-1f-tends-to-notice",
@@ -73273,14 +73304,14 @@
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-en.md",
-          "line": 21,
+          "line": 32,
           "raw_target": "psychosophy-physics-functions-ru",
           "resolved": "wiki/sources/psychosophy-physics-functions-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-uk.md",
-          "line": 21,
+          "line": 32,
           "raw_target": "psychosophy-physics-functions-ru",
           "resolved": "wiki/sources/psychosophy-physics-functions-ru.md",
           "ambiguous": []
@@ -73296,49 +73327,56 @@
       "outbound_links": [
         {
           "source": "wiki/sources/psychosophy-physics-functions-ru.md",
-          "line": 21,
+          "line": 32,
           "raw_target": "psychosophy-physics-functions-en",
           "resolved": "wiki/sources/psychosophy-physics-functions-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-ru.md",
-          "line": 21,
+          "line": 32,
           "raw_target": "psychosophy-physics-functions-uk",
           "resolved": "wiki/sources/psychosophy-physics-functions-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-ru.md",
-          "line": 600,
+          "line": 83,
+          "raw_target": "https://dictionary.apa.org/kinesthesis",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/psychosophy-physics-functions-ru.md",
+          "line": 627,
           "raw_target": "psychosophy-overview-ru",
           "resolved": "wiki/entities/psychosophy-overview-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-ru.md",
-          "line": 601,
+          "line": 628,
           "raw_target": "psychosophy-detailed-ru",
           "resolved": "wiki/sources/psychosophy-detailed-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-ru.md",
-          "line": 602,
+          "line": 629,
           "raw_target": "fourth-physics-deep-research-ru",
           "resolved": "wiki/sources/fourth-physics-deep-research-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-ru.md",
-          "line": 603,
+          "line": 630,
           "raw_target": "psychosophy-functions-ru",
           "resolved": "wiki/concepts/psychosophy-functions-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-ru.md",
-          "line": 604,
+          "line": 631,
           "raw_target": "epistemic-status-and-inference-limits-ru",
           "resolved": "wiki/concepts/epistemic-status-and-inference-limits-ru.md",
           "ambiguous": []
@@ -73352,25 +73390,37 @@
       "translation_group": "psychosophy-physics-functions",
       "document_status": "active",
       "page_role": "source-summary",
-      "semantic_version": 1,
-      "reviewed_semantic_version": 1,
+      "semantic_version": 2,
+      "reviewed_semantic_version": 2,
       "claim_status": [
-        "source-attribution"
+        "source-attribution",
+        "research-hypothesis"
       ],
-      "claims": {},
-      "caveat_ids": [],
+      "claims": {
+        "high-physics-bodily-feedback": "research-hypothesis"
+      },
+      "caveat_ids": [
+        "untested-conceptual-hypothesis",
+        "context-required",
+        "no-typing-from-bodily-feedback"
+      ],
       "sources": [
         "wiki/sources/psychosophy-detailed-uk.md",
         "wiki/sources/fourth-physics-deep-research-uk.md",
         "raw/general/fourth-physics-deep-research.md",
         "raw/psychosophy/what-is-psychosophy.md",
-        "raw/psychosophy/psychosophy-accentuations.md"
+        "raw/psychosophy/psychosophy-accentuations.md",
+        "raw/psychosophy/aspects.md",
+        "raw/psychosophy/second-function.md",
+        "raw/general/2026-12-27-high-physics-bodily-experience.md",
+        "https://dictionary.apa.org/kinesthesis"
       ],
       "section_ids": [
         "status-and-boundary",
         "what-physics-means-here",
         "safety-and-interpretation-rules",
         "quick-comparison",
+        "high-physics-bodily-feedback",
         "1f-first-physics-primary-material-organization",
         "core-pattern",
         "what-1f-tends-to-notice",
@@ -73466,14 +73516,14 @@
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-en.md",
-          "line": 21,
+          "line": 32,
           "raw_target": "psychosophy-physics-functions-uk",
           "resolved": "wiki/sources/psychosophy-physics-functions-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-ru.md",
-          "line": 21,
+          "line": 32,
           "raw_target": "psychosophy-physics-functions-uk",
           "resolved": "wiki/sources/psychosophy-physics-functions-uk.md",
           "ambiguous": []
@@ -73489,49 +73539,56 @@
       "outbound_links": [
         {
           "source": "wiki/sources/psychosophy-physics-functions-uk.md",
-          "line": 21,
+          "line": 32,
           "raw_target": "psychosophy-physics-functions-en",
           "resolved": "wiki/sources/psychosophy-physics-functions-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-uk.md",
-          "line": 21,
+          "line": 32,
           "raw_target": "psychosophy-physics-functions-ru",
           "resolved": "wiki/sources/psychosophy-physics-functions-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-uk.md",
-          "line": 600,
+          "line": 83,
+          "raw_target": "https://dictionary.apa.org/kinesthesis",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/sources/psychosophy-physics-functions-uk.md",
+          "line": 627,
           "raw_target": "psychosophy-overview-uk",
           "resolved": "wiki/entities/psychosophy-overview-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-uk.md",
-          "line": 601,
+          "line": 628,
           "raw_target": "psychosophy-detailed-uk",
           "resolved": "wiki/sources/psychosophy-detailed-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-uk.md",
-          "line": 602,
+          "line": 629,
           "raw_target": "fourth-physics-deep-research-uk",
           "resolved": "wiki/sources/fourth-physics-deep-research-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-uk.md",
-          "line": 603,
+          "line": 630,
           "raw_target": "psychosophy-functions-uk",
           "resolved": "wiki/concepts/psychosophy-functions-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/sources/psychosophy-physics-functions-uk.md",
-          "line": 604,
+          "line": 631,
           "raw_target": "epistemic-status-and-inference-limits-uk",
           "resolved": "wiki/concepts/epistemic-status-and-inference-limits-uk.md",
           "ambiguous": []
