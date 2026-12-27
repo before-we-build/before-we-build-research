@@ -3,7 +3,7 @@ title: Огляд темпористики
 type: entity
 tags: [temporistics, strategic-level, overview, ukrainian]
 created: 2026-04-26
-updated: 2026-12-23
+updated: 2026-12-27
 lang: uk
 claim_status: [project-definition, source-attribution, research-hypothesis]
 claims:
@@ -128,6 +128,7 @@ page_role: entity
 - [[temporistics-detailed-uk]]
 - [[temporistics-future-ministry-age-hypothesis-uk]] — дослідницька гіпотеза про вік адресатів церковного служіння.
 - [[temporistics-third-future-luddism-hypothesis-uk]] — концептуальна гіпотеза про луддизм, неолуддизм і третє Майбутнє.
+- [[temporistics-high-eternity-unifying-principle-uk|Високі Вічності й пошук спільного принципу]]
 - [[temporistics-intertype-relations-uk]]
 - [[compatibility-level-boundaries-uk]]
 - [[psychosophy-overview-uk]]

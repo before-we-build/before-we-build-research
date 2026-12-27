@@ -6,12 +6,12 @@ This is the generated, language-neutral catalog. Reader entrypoints are the loca
 
 ## Inventory
 
-- Markdown pages: **657**
-- Translation groups: **219**
-- Complete EN/RU/UK triads: **219**
+- Markdown pages: **660**
+- Translation groups: **220**
+- Complete EN/RU/UK triads: **220**
 - Missing language files: **0**
-- Document statuses: active=654, historical=3
-- Page roles: application=24, entity=249, explanation=129, hub=18, relation=12, research-appendix=87, source-summary=138
+- Document statuses: active=657, historical=3
+- Page roles: application=24, entity=249, explanation=129, hub=18, relation=12, research-appendix=90, source-summary=138
 
 ## Reader entrypoints
 
@@ -82,7 +82,7 @@ This is the generated, language-neutral catalog. Reader entrypoints are the loca
 | glossary-extended | [Extended Research Glossary](wiki/glossary-extended-en.md) | [Расширенный исследовательский глоссарий](wiki/glossary-extended-ru.md) | [Розширений дослідницький глосарій](wiki/glossary-extended-uk.md) | active | research-appendix | 4 |
 | guest-gost | [Guest (Gost)](wiki/entities/guest-gost-en.md) | [Темпористический архетип 4N — Гость](wiki/entities/guest-gost-ru.md) | [Темпористичний архетип 4N — Гість](wiki/entities/guest-gost-uk.md) | active | entity | 1 |
 | guo-gong-yang-executive-social-hyperscanning-2026 | [Acute Stress Impacts Executive-Social Function: Evidence From Prefrontal Activation and fNIRS-Based Hyperscanning](wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-en.md) | [Влияние острого стресса на исполнительно-социальные функции: данные префронтальной активации и fNIRS-гиперсканирования](wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-ru.md) | [Вплив гострого стресу на виконавчо-соціальні функції: дані префронтальної активації та fNIRS-гіперсканування](wiki/sources/guo-gong-yang-executive-social-hyperscanning-2026-uk.md) | active | source-summary | 3 |
-| guru | [Temporistics archetype 1E — Guru (Гуру)](wiki/entities/guru-en.md) | [Темпористический архетип 1E — Гуру](wiki/entities/guru-ru.md) | [Темпористичний архетип 1E — Гуру](wiki/entities/guru-uk.md) | active | entity | 1 |
+| guru | [Temporistics archetype 1E — Guru (Гуру)](wiki/entities/guru-en.md) | [Темпористический архетип 1В — Гуру](wiki/entities/guru-ru.md) | [Темпористичний архетип 1Вч — Гуру](wiki/entities/guru-uk.md) | active | entity | 2 |
 | host-khozyain | [Host (Khozyain)](wiki/entities/host-khozyain-en.md) | [Темпористический архетип 1N — Хозяин](wiki/entities/host-khozyain-ru.md) | [Темпористичний архетип 1N — Хазяїн](wiki/entities/host-khozyain-uk.md) | active | entity | 1 |
 | human-compatibility-history | [A History of Attempts to Solve Human Compatibility](wiki/concepts/human-compatibility-history-en.md) | [История попыток решить проблему человеческой совместимости](wiki/concepts/human-compatibility-history-ru.md) | [Історія спроб розв’язати проблему людської сумісності](wiki/concepts/human-compatibility-history-uk.md) | active | research-appendix | 3 |
 | iee-intuitive-ethical-extrovert | [IEE — Intuitive Ethical Extrovert (Huxley / the Journalist)](wiki/entities/iee-intuitive-ethical-extrovert-en.md) | [Соционический тип IEE — Гексли](wiki/entities/iee-intuitive-ethical-extrovert-ru.md) | [Соціонічний тип IEE — Гекслі](wiki/entities/iee-intuitive-ethical-extrovert-uk.md) | active | entity | 2 |
@@ -114,7 +114,7 @@ This is the generated, language-neutral catalog. Reader entrypoints are the loca
 | operational-compatibility | [Operational Compatibility](wiki/concepts/operational-compatibility-en.md) | [Операционная совместимость](wiki/concepts/operational-compatibility-ru.md) | [Операційна сумісність](wiki/concepts/operational-compatibility-uk.md) | active | explanation | 4 |
 | passenger-passazhir | [Passenger (Passazhir)](wiki/entities/passenger-passazhir-en.md) | [Темпористический архетип 4F — Пассажир](wiki/entities/passenger-passazhir-ru.md) | [Темпористичний архетип 4F — Пасажир](wiki/entities/passenger-passazhir-uk.md) | active | entity | 1 |
 | philistine-obyvatel | [Philistine (Obyvatel)](wiki/entities/philistine-obyvatel-en.md) | [Темпористический архетип 3E — Обыватель](wiki/entities/philistine-obyvatel-ru.md) | [Темпористичний архетип 3E — Міщанин](wiki/entities/philistine-obyvatel-uk.md) | active | entity | 1 |
-| philosopher-filosof | [Philosopher (Filosof)](wiki/entities/philosopher-filosof-en.md) | [Темпористический архетип 2E — Философ](wiki/entities/philosopher-filosof-ru.md) | [Темпористичний архетип 2E — Філософ](wiki/entities/philosopher-filosof-uk.md) | active | entity | 1 |
+| philosopher-filosof | [Temporistics archetype 2E — Philosopher (Философ)](wiki/entities/philosopher-filosof-en.md) | [Темпористический архетип 2В — Философ](wiki/entities/philosopher-filosof-ru.md) | [Темпористичний архетип 2Вч — Філософ](wiki/entities/philosopher-filosof-uk.md) | active | entity | 2 |
 | project-positioning | [Project Positioning](wiki/concepts/project-positioning-en.md) | [Позиционирование проекта](wiki/concepts/project-positioning-ru.md) | [Позиціонування проєкту](wiki/concepts/project-positioning-uk.md) | active | explanation | 3 |
 | prophetic-visionary-cognition | [Prophetic and Visionary Cognition](wiki/concepts/prophetic-visionary-cognition-en.md) | [Пророческое и визионерское мышление](wiki/concepts/prophetic-visionary-cognition-ru.md) | [Пророче й візіонерське мислення](wiki/concepts/prophetic-visionary-cognition-uk.md) | active | explanation | 1 |
 | psychology-of-everything | [Psychology of Everything](wiki/concepts/psychology-of-everything-en.md) | [Психология всего](wiki/concepts/psychology-of-everything-ru.md) | [Психологія всього](wiki/concepts/psychology-of-everything-uk.md) | active | explanation | 4 |
@@ -199,6 +199,7 @@ This is the generated, language-neutral catalog. Reader entrypoints are the loca
 | temporistics-eternity-altruism-hypothesis | [Temporistics Eternity Position — Altruism Hypothesis](wiki/sources/temporistics-eternity-altruism-hypothesis-en.md) | [Позиция Eternity в Temporistics — гипотеза об альтруизме](wiki/sources/temporistics-eternity-altruism-hypothesis-ru.md) | [Позиція Eternity у Temporistics — гіпотеза про альтруїзм](wiki/sources/temporistics-eternity-altruism-hypothesis-uk.md) | active | source-summary | 1 |
 | temporistics-future-ministry-age-hypothesis | [Future positions and the age of people served in church ministry](wiki/sources/temporistics-future-ministry-age-hypothesis-en.md) | [Позиции Будущего и возраст адресатов церковного служения](wiki/sources/temporistics-future-ministry-age-hypothesis-ru.md) | [Позиції Майбутнього та вік адресатів церковного служіння](wiki/sources/temporistics-future-ministry-age-hypothesis-uk.md) | active | source-summary | 2 |
 | temporistics-future-technology-attitudes | [Attitudes Toward Technology and Future Positions in Temporistics](wiki/concepts/temporistics-future-technology-attitudes-en.md) | [Отношение к технологиям и позиции Будущего в темпористике](wiki/concepts/temporistics-future-technology-attitudes-ru.md) | [Ставлення до технологій та позиції Майбутнього в темпористиці](wiki/concepts/temporistics-future-technology-attitudes-uk.md) | active | explanation | 3 |
+| temporistics-high-eternity-unifying-principle | [Eternity in the first two positions and the search for a unifying principle](wiki/concepts/temporistics-high-eternity-unifying-principle-en.md) | [Высокие Вечности и поиск общего принципа](wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md) | [Високі Вічності й пошук спільного принципу](wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md) | active | research-appendix | 1 |
 | temporistics-intertype-relations | [Proposed Temporistics Intertype Relations](wiki/relations/temporistics-intertype-relations-en.md) | [Предлагаемые интертипные отношения в Temporistics](wiki/relations/temporistics-intertype-relations-ru.md) | [Запропоновані інтертипні відносини в Temporistics](wiki/relations/temporistics-intertype-relations-uk.md) | active | relation | 1 |
 | temporistics-model | [Temporistics Model](wiki/concepts/temporistics-model-en.md) | [Модель темпористики](wiki/concepts/temporistics-model-ru.md) | [Модель темпористики](wiki/concepts/temporistics-model-uk.md) | active | explanation | 1 |
 | temporistics-overview | [Temporistics Overview](wiki/entities/temporistics-overview-en.md) | [Обзор темпористики](wiki/entities/temporistics-overview-ru.md) | [Огляд темпористики](wiki/entities/temporistics-overview-uk.md) | active | entity | 3 |

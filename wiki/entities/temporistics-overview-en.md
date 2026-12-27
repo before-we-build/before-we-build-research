@@ -3,7 +3,7 @@ title: Temporistics Overview
 type: entity
 tags: [temporistics, strategic-level, overview]
 created: 2026-04-15
-updated: 2026-12-23
+updated: 2026-12-27
 claim_status: [project-definition, source-attribution, research-hypothesis]
 claims:
   - id: temporistics-strategic-model
@@ -128,6 +128,7 @@ These sources document the definitions, codes, archetypes and tetrads used in Te
 - [[temporistics-detailed-en]]
 - [[temporistics-future-ministry-age-hypothesis-en]] — research hypothesis about the age of people served in church ministry.
 - [[temporistics-third-future-luddism-hypothesis-en]] — conceptual hypothesis on Luddism, neo-Luddism, and third Future.
+- [[temporistics-high-eternity-unifying-principle-en|Eternity in the first two positions and the search for a unifying principle]]
 - [[temporistics-intertype-relations-en]]
 - [[compatibility-level-boundaries-en]]
 - [[psychosophy-overview-en]]

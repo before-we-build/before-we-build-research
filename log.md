@@ -2017,3 +2017,8 @@ Updated the scientific-narrative skill and architecture reference to require six
 - Recorded the [original observation](raw/general/2026-12-27-third-function-theorizing-hypothesis.md) from Psychosophy and Temporistics. The proposed scope covers all typologies that preserve the meaning of Afanasyev’s four positions.
 - Added the [hypothesis](wiki/concepts/afanasyev-third-function-theorizing-hypothesis-en.md) in English, Russian and Ukrainian. The article distinguishes building a general explanation from delaying action and describes how to compare the third position with the other three. No participant data accompanied the proposal.
 - Linked all three versions from the discussions of attention in both systems and regenerated the catalog and inventory.
+
+## [2026-12-27] research | Eternity in the first two positions and the search for a unifying principle
+
+- Recorded the [original proposal and its extension to both positions](raw/general/2026-12-27-high-eternity-unifying-principle.md). The [new article](wiki/concepts/temporistics-high-eternity-unifying-principle-en.md) distinguishes noticing shared structure, choosing what it means and testing whether the pattern holds in a new case. No comparative results accompanied the proposal.
+- Linked the hypothesis from the Temporistics overview and both archetype entries, [Guru](wiki/entities/guru-en.md) and [Philosopher](wiki/entities/philosopher-filosof-en.md), in English, Russian and Ukrainian. Regenerated the catalog and inventory.

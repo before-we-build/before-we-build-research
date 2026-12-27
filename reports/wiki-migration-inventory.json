@@ -9,12 +9,12 @@
     "phase": "before consolidation and language-path migration"
   },
   "current_summary": {
-    "pages": 657,
-    "translation_groups": 219,
-    "complete_triads": 219,
+    "pages": 660,
+    "translation_groups": 220,
+    "complete_triads": 220,
     "missing_language_files": 0,
     "document_statuses": {
-      "active": 654,
+      "active": 657,
       "historical": 3
     },
     "page_claim_statuses": {
@@ -23,9 +23,9 @@
       "evidence-informed": 6,
       "historical-proposal": 3,
       "normative-rule": 42,
-      "project-definition": 177,
-      "research-hypothesis": 483,
-      "source-attribution": 408
+      "project-definition": 180,
+      "research-hypothesis": 486,
+      "source-attribution": 411
     },
     "identified_claim_statuses": {
       "application-guidance": 45,
@@ -33,9 +33,9 @@
       "evidence-informed": 6,
       "historical-proposal": 6,
       "normative-rule": 36,
-      "project-definition": 87,
-      "research-hypothesis": 228,
-      "source-attribution": 117
+      "project-definition": 90,
+      "research-hypothesis": 243,
+      "source-attribution": 126
     },
     "groups_with_duplicate_locales": 0,
     "active_orphan_groups": 0
@@ -4672,7 +4672,7 @@
         },
         {
           "source": "wiki/entities/guru-en.md",
-          "line": 57,
+          "line": 72,
           "raw_target": "compatibility-level-boundaries-en",
           "resolved": "wiki/concepts/compatibility-level-boundaries-en.md",
           "ambiguous": []
@@ -4770,7 +4770,7 @@
         },
         {
           "source": "wiki/entities/philosopher-filosof-en.md",
-          "line": 57,
+          "line": 72,
           "raw_target": "compatibility-level-boundaries-en",
           "resolved": "wiki/concepts/compatibility-level-boundaries-en.md",
           "ambiguous": []
@@ -5015,7 +5015,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 132,
+          "line": 133,
           "raw_target": "compatibility-level-boundaries-en",
           "resolved": "wiki/concepts/compatibility-level-boundaries-en.md",
           "ambiguous": []
@@ -5485,7 +5485,7 @@
         },
         {
           "source": "wiki/entities/guru-ru.md",
-          "line": 57,
+          "line": 72,
           "raw_target": "compatibility-level-boundaries-ru",
           "resolved": "wiki/concepts/compatibility-level-boundaries-ru.md",
           "ambiguous": []
@@ -5583,7 +5583,7 @@
         },
         {
           "source": "wiki/entities/philosopher-filosof-ru.md",
-          "line": 57,
+          "line": 72,
           "raw_target": "compatibility-level-boundaries-ru",
           "resolved": "wiki/concepts/compatibility-level-boundaries-ru.md",
           "ambiguous": []
@@ -5828,7 +5828,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 132,
+          "line": 133,
           "raw_target": "compatibility-level-boundaries-ru",
           "resolved": "wiki/concepts/compatibility-level-boundaries-ru.md",
           "ambiguous": []
@@ -6298,7 +6298,7 @@
         },
         {
           "source": "wiki/entities/guru-uk.md",
-          "line": 57,
+          "line": 72,
           "raw_target": "compatibility-level-boundaries-uk",
           "resolved": "wiki/concepts/compatibility-level-boundaries-uk.md",
           "ambiguous": []
@@ -6396,7 +6396,7 @@
         },
         {
           "source": "wiki/entities/philosopher-filosof-uk.md",
-          "line": 57,
+          "line": 72,
           "raw_target": "compatibility-level-boundaries-uk",
           "resolved": "wiki/concepts/compatibility-level-boundaries-uk.md",
           "ambiguous": []
@@ -6641,7 +6641,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 132,
+          "line": 133,
           "raw_target": "compatibility-level-boundaries-uk",
           "resolved": "wiki/concepts/compatibility-level-boundaries-uk.md",
           "ambiguous": []
@@ -26699,6 +26699,13 @@
           "ambiguous": []
         },
         {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 47,
+          "raw_target": "temporal-aspects-en",
+          "resolved": "wiki/concepts/temporal-aspects-en.md",
+          "ambiguous": []
+        },
+        {
           "source": "wiki/concepts/temporistics-model-en.md",
           "line": 49,
           "raw_target": "temporal-aspects-en",
@@ -26885,6 +26892,13 @@
           "ambiguous": []
         },
         {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 47,
+          "raw_target": "temporal-aspects-ru",
+          "resolved": "wiki/concepts/temporal-aspects-ru.md",
+          "ambiguous": []
+        },
+        {
           "source": "wiki/concepts/temporistics-model-ru.md",
           "line": 50,
           "raw_target": "temporal-aspects-ru",
@@ -27066,6 +27080,13 @@
         {
           "source": "wiki/concepts/prophetic-visionary-cognition-uk.md",
           "line": 246,
+          "raw_target": "temporal-aspects-uk",
+          "resolved": "wiki/concepts/temporal-aspects-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 47,
           "raw_target": "temporal-aspects-uk",
           "resolved": "wiki/concepts/temporal-aspects-uk.md",
           "ambiguous": []
@@ -27276,6 +27297,13 @@
           "ambiguous": []
         },
         {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 124,
+          "raw_target": "temporistics-cognitive-resource-routing-creation-model-en",
+          "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-en.md",
+          "ambiguous": []
+        },
+        {
           "source": "wiki/concepts/temporistics-third-aspect-sin-patterns-en.md",
           "line": 86,
           "raw_target": "temporistics-cognitive-resource-routing-creation-model-en",
@@ -27418,6 +27446,13 @@
           "ambiguous": []
         },
         {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 124,
+          "raw_target": "temporistics-cognitive-resource-routing-creation-model-ru",
+          "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-ru.md",
+          "ambiguous": []
+        },
+        {
           "source": "wiki/concepts/temporistics-third-aspect-sin-patterns-ru.md",
           "line": 84,
           "raw_target": "temporistics-cognitive-resource-routing-creation-model-ru",
@@ -27555,6 +27590,13 @@
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
           "line": 135,
+          "raw_target": "temporistics-cognitive-resource-routing-creation-model-uk",
+          "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 124,
           "raw_target": "temporistics-cognitive-resource-routing-creation-model-uk",
           "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-uk.md",
           "ambiguous": []
@@ -28334,6 +28376,609 @@
       ]
     },
     {
+      "path": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+      "title": "Eternity in the first two positions and the search for a unifying principle",
+      "lang": "en",
+      "translation_group": "temporistics-high-eternity-unifying-principle",
+      "document_status": "active",
+      "page_role": "research-appendix",
+      "semantic_version": 1,
+      "reviewed_semantic_version": 1,
+      "claim_status": [
+        "research-hypothesis",
+        "project-definition",
+        "source-attribution"
+      ],
+      "claims": {
+        "high-eternity-unifying-principle": "research-hypothesis",
+        "high-eternity-position-shorthand": "project-definition",
+        "eternity-source-perspective-and-meaning": "source-attribution",
+        "eternity-principle-formation-and-dialogue": "research-hypothesis",
+        "high-eternity-structural-transfer-accuracy": "research-hypothesis"
+      },
+      "caveat_ids": [
+        "untested-conceptual-hypothesis",
+        "type-is-not-person",
+        "initiative-is-not-accuracy",
+        "no-typing-from-pattern-recognition"
+      ],
+      "sources": [
+        "raw/general/2026-12-27-high-eternity-unifying-principle.md",
+        "raw/temporistics/theory-description.md",
+        "raw/temporistics/guru.md",
+        "raw/temporistics/filosof-philosopher.md",
+        "raw/temporistics/obyvatel-philistine.md",
+        "raw/temporistics/uchenik-student.md",
+        "wiki/concepts/temporal-aspects-en.md",
+        "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-en.md"
+      ],
+      "section_ids": [
+        "in-90-seconds",
+        "life-example",
+        "observations",
+        "source-and-interpretation",
+        "analogies",
+        "alternatives",
+        "conversation-questions",
+        "researcher-route",
+        "non-inferences",
+        "next-reading"
+      ],
+      "inbound_links": [
+        {
+          "source": "index.md",
+          "line": 202,
+          "raw_target": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 39,
+          "raw_target": "temporistics-high-eternity-unifying-principle-en",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 39,
+          "raw_target": "temporistics-high-eternity-unifying-principle-en",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/guru-en.md",
+          "line": 69,
+          "raw_target": "temporistics-high-eternity-unifying-principle-en",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/philosopher-filosof-en.md",
+          "line": 69,
+          "raw_target": "temporistics-high-eternity-unifying-principle-en",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/temporistics-overview-en.md",
+          "line": 131,
+          "raw_target": "temporistics-high-eternity-unifying-principle-en",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "ambiguous": []
+        }
+      ],
+      "outbound_links": [
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 39,
+          "raw_target": "temporistics-high-eternity-unifying-principle-ru",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 39,
+          "raw_target": "temporistics-high-eternity-unifying-principle-uk",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 47,
+          "raw_target": "temporal-aspects-en",
+          "resolved": "wiki/concepts/temporal-aspects-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 71,
+          "raw_target": "https://temporistics.space/theory_description",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 71,
+          "raw_target": "https://temporistics.space/types/eternity1",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 71,
+          "raw_target": "https://temporistics.space/types/eternity2",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 76,
+          "raw_target": "guru-en",
+          "resolved": "wiki/entities/guru-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 77,
+          "raw_target": "philosopher-filosof-en",
+          "resolved": "wiki/entities/philosopher-filosof-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 79,
+          "raw_target": "https://temporistics.space/types/eternity3",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 79,
+          "raw_target": "student-uchenik-en",
+          "resolved": "wiki/entities/student-uchenik-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 86,
+          "raw_target": "https://doi.org/10.1207/s15516709cog0702_3",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 87,
+          "raw_target": "https://plato.stanford.edu/entries/quantum-field-theory/",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 88,
+          "raw_target": "https://plato.stanford.edu/entries/aristotle-logic/",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 124,
+          "raw_target": "temporistics-cognitive-resource-routing-creation-model-en",
+          "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 124,
+          "raw_target": "temporistics-overview-en",
+          "resolved": "wiki/entities/temporistics-overview-en.md",
+          "ambiguous": []
+        }
+      ]
+    },
+    {
+      "path": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+      "title": "Высокие Вечности и поиск общего принципа",
+      "lang": "ru",
+      "translation_group": "temporistics-high-eternity-unifying-principle",
+      "document_status": "active",
+      "page_role": "research-appendix",
+      "semantic_version": 1,
+      "reviewed_semantic_version": 1,
+      "claim_status": [
+        "research-hypothesis",
+        "project-definition",
+        "source-attribution"
+      ],
+      "claims": {
+        "high-eternity-unifying-principle": "research-hypothesis",
+        "high-eternity-position-shorthand": "project-definition",
+        "eternity-source-perspective-and-meaning": "source-attribution",
+        "eternity-principle-formation-and-dialogue": "research-hypothesis",
+        "high-eternity-structural-transfer-accuracy": "research-hypothesis"
+      },
+      "caveat_ids": [
+        "untested-conceptual-hypothesis",
+        "type-is-not-person",
+        "initiative-is-not-accuracy",
+        "no-typing-from-pattern-recognition"
+      ],
+      "sources": [
+        "raw/general/2026-12-27-high-eternity-unifying-principle.md",
+        "raw/temporistics/theory-description.md",
+        "raw/temporistics/guru.md",
+        "raw/temporistics/filosof-philosopher.md",
+        "raw/temporistics/obyvatel-philistine.md",
+        "raw/temporistics/uchenik-student.md",
+        "wiki/concepts/temporal-aspects-ru.md",
+        "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-ru.md"
+      ],
+      "section_ids": [
+        "in-90-seconds",
+        "life-example",
+        "observations",
+        "source-and-interpretation",
+        "analogies",
+        "alternatives",
+        "conversation-questions",
+        "researcher-route",
+        "non-inferences",
+        "next-reading"
+      ],
+      "inbound_links": [
+        {
+          "source": "index.md",
+          "line": 202,
+          "raw_target": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 39,
+          "raw_target": "temporistics-high-eternity-unifying-principle-ru",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 39,
+          "raw_target": "temporistics-high-eternity-unifying-principle-ru",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/guru-ru.md",
+          "line": 69,
+          "raw_target": "temporistics-high-eternity-unifying-principle-ru",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/philosopher-filosof-ru.md",
+          "line": 69,
+          "raw_target": "temporistics-high-eternity-unifying-principle-ru",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/temporistics-overview-ru.md",
+          "line": 131,
+          "raw_target": "temporistics-high-eternity-unifying-principle-ru",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "ambiguous": []
+        }
+      ],
+      "outbound_links": [
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 39,
+          "raw_target": "temporistics-high-eternity-unifying-principle-en",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 39,
+          "raw_target": "temporistics-high-eternity-unifying-principle-uk",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 47,
+          "raw_target": "temporal-aspects-ru",
+          "resolved": "wiki/concepts/temporal-aspects-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 71,
+          "raw_target": "https://temporistics.space/theory_description",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 71,
+          "raw_target": "https://temporistics.space/types/eternity1",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 71,
+          "raw_target": "https://temporistics.space/types/eternity2",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 76,
+          "raw_target": "guru-ru",
+          "resolved": "wiki/entities/guru-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 77,
+          "raw_target": "philosopher-filosof-ru",
+          "resolved": "wiki/entities/philosopher-filosof-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 79,
+          "raw_target": "https://temporistics.space/types/eternity3",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 79,
+          "raw_target": "student-uchenik-ru",
+          "resolved": "wiki/entities/student-uchenik-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 86,
+          "raw_target": "https://doi.org/10.1207/s15516709cog0702_3",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 87,
+          "raw_target": "https://plato.stanford.edu/entries/quantum-field-theory/",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 88,
+          "raw_target": "https://plato.stanford.edu/entries/aristotle-logic/",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 124,
+          "raw_target": "temporistics-cognitive-resource-routing-creation-model-ru",
+          "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 124,
+          "raw_target": "temporistics-overview-ru",
+          "resolved": "wiki/entities/temporistics-overview-ru.md",
+          "ambiguous": []
+        }
+      ]
+    },
+    {
+      "path": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+      "title": "Високі Вічності й пошук спільного принципу",
+      "lang": "uk",
+      "translation_group": "temporistics-high-eternity-unifying-principle",
+      "document_status": "active",
+      "page_role": "research-appendix",
+      "semantic_version": 1,
+      "reviewed_semantic_version": 1,
+      "claim_status": [
+        "research-hypothesis",
+        "project-definition",
+        "source-attribution"
+      ],
+      "claims": {
+        "high-eternity-unifying-principle": "research-hypothesis",
+        "high-eternity-position-shorthand": "project-definition",
+        "eternity-source-perspective-and-meaning": "source-attribution",
+        "eternity-principle-formation-and-dialogue": "research-hypothesis",
+        "high-eternity-structural-transfer-accuracy": "research-hypothesis"
+      },
+      "caveat_ids": [
+        "untested-conceptual-hypothesis",
+        "type-is-not-person",
+        "initiative-is-not-accuracy",
+        "no-typing-from-pattern-recognition"
+      ],
+      "sources": [
+        "raw/general/2026-12-27-high-eternity-unifying-principle.md",
+        "raw/temporistics/theory-description.md",
+        "raw/temporistics/guru.md",
+        "raw/temporistics/filosof-philosopher.md",
+        "raw/temporistics/obyvatel-philistine.md",
+        "raw/temporistics/uchenik-student.md",
+        "wiki/concepts/temporal-aspects-uk.md",
+        "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-uk.md"
+      ],
+      "section_ids": [
+        "in-90-seconds",
+        "life-example",
+        "observations",
+        "source-and-interpretation",
+        "analogies",
+        "alternatives",
+        "conversation-questions",
+        "researcher-route",
+        "non-inferences",
+        "next-reading"
+      ],
+      "inbound_links": [
+        {
+          "source": "index.md",
+          "line": 202,
+          "raw_target": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 39,
+          "raw_target": "temporistics-high-eternity-unifying-principle-uk",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 39,
+          "raw_target": "temporistics-high-eternity-unifying-principle-uk",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/guru-uk.md",
+          "line": 69,
+          "raw_target": "temporistics-high-eternity-unifying-principle-uk",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/philosopher-filosof-uk.md",
+          "line": 69,
+          "raw_target": "temporistics-high-eternity-unifying-principle-uk",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/temporistics-overview-uk.md",
+          "line": 131,
+          "raw_target": "temporistics-high-eternity-unifying-principle-uk",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "ambiguous": []
+        }
+      ],
+      "outbound_links": [
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 39,
+          "raw_target": "temporistics-high-eternity-unifying-principle-en",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 39,
+          "raw_target": "temporistics-high-eternity-unifying-principle-ru",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 47,
+          "raw_target": "temporal-aspects-uk",
+          "resolved": "wiki/concepts/temporal-aspects-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 71,
+          "raw_target": "https://temporistics.space/theory_description",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 71,
+          "raw_target": "https://temporistics.space/types/eternity1",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 71,
+          "raw_target": "https://temporistics.space/types/eternity2",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 76,
+          "raw_target": "guru-uk",
+          "resolved": "wiki/entities/guru-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 77,
+          "raw_target": "philosopher-filosof-uk",
+          "resolved": "wiki/entities/philosopher-filosof-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 79,
+          "raw_target": "https://temporistics.space/types/eternity3",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 79,
+          "raw_target": "student-uchenik-uk",
+          "resolved": "wiki/entities/student-uchenik-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 86,
+          "raw_target": "https://doi.org/10.1207/s15516709cog0702_3",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 87,
+          "raw_target": "https://plato.stanford.edu/entries/quantum-field-theory/",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 88,
+          "raw_target": "https://plato.stanford.edu/entries/aristotle-logic/",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 124,
+          "raw_target": "temporistics-cognitive-resource-routing-creation-model-uk",
+          "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 124,
+          "raw_target": "temporistics-overview-uk",
+          "resolved": "wiki/entities/temporistics-overview-uk.md",
+          "ambiguous": []
+        }
+      ]
+    },
+    {
       "path": "wiki/concepts/temporistics-model-en.md",
       "title": "Temporistics Model",
       "lang": "en",
@@ -28360,7 +29005,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 203,
+          "line": 204,
           "raw_target": "wiki/concepts/temporistics-model-en.md",
           "resolved": "wiki/concepts/temporistics-model-en.md",
           "ambiguous": []
@@ -28438,7 +29083,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 203,
+          "line": 204,
           "raw_target": "wiki/concepts/temporistics-model-ru.md",
           "resolved": "wiki/concepts/temporistics-model-ru.md",
           "ambiguous": []
@@ -28516,7 +29161,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 203,
+          "line": 204,
           "raw_target": "wiki/concepts/temporistics-model-uk.md",
           "resolved": "wiki/concepts/temporistics-model-uk.md",
           "ambiguous": []
@@ -28600,7 +29245,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 205,
+          "line": 206,
           "raw_target": "wiki/concepts/temporistics-test-specification-en.md",
           "resolved": "wiki/concepts/temporistics-test-specification-en.md",
           "ambiguous": []
@@ -28649,7 +29294,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 205,
+          "line": 206,
           "raw_target": "wiki/concepts/temporistics-test-specification-ru.md",
           "resolved": "wiki/concepts/temporistics-test-specification-ru.md",
           "ambiguous": []
@@ -28698,7 +29343,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 205,
+          "line": 206,
           "raw_target": "wiki/concepts/temporistics-test-specification-uk.md",
           "resolved": "wiki/concepts/temporistics-test-specification-uk.md",
           "ambiguous": []
@@ -28748,7 +29393,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 206,
+          "line": 207,
           "raw_target": "wiki/concepts/temporistics-third-aspect-sin-patterns-en.md",
           "resolved": "wiki/concepts/temporistics-third-aspect-sin-patterns-en.md",
           "ambiguous": []
@@ -28812,7 +29457,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 206,
+          "line": 207,
           "raw_target": "wiki/concepts/temporistics-third-aspect-sin-patterns-ru.md",
           "resolved": "wiki/concepts/temporistics-third-aspect-sin-patterns-ru.md",
           "ambiguous": []
@@ -28876,7 +29521,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 206,
+          "line": 207,
           "raw_target": "wiki/concepts/temporistics-third-aspect-sin-patterns-uk.md",
           "resolved": "wiki/concepts/temporistics-third-aspect-sin-patterns-uk.md",
           "ambiguous": []
@@ -28938,7 +29583,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 232,
+          "line": 233,
           "raw_target": "wiki/concepts/test-result-reading-guide-en.md",
           "resolved": "wiki/concepts/test-result-reading-guide-en.md",
           "ambiguous": []
@@ -29043,7 +29688,7 @@
         },
         {
           "source": "wiki/entities/guru-en.md",
-          "line": 58,
+          "line": 73,
           "raw_target": "test-result-reading-guide-en",
           "resolved": "wiki/concepts/test-result-reading-guide-en.md",
           "ambiguous": []
@@ -29141,7 +29786,7 @@
         },
         {
           "source": "wiki/entities/philosopher-filosof-en.md",
-          "line": 58,
+          "line": 73,
           "raw_target": "test-result-reading-guide-en",
           "resolved": "wiki/concepts/test-result-reading-guide-en.md",
           "ambiguous": []
@@ -29630,7 +30275,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 232,
+          "line": 233,
           "raw_target": "wiki/concepts/test-result-reading-guide-ru.md",
           "resolved": "wiki/concepts/test-result-reading-guide-ru.md",
           "ambiguous": []
@@ -29735,7 +30380,7 @@
         },
         {
           "source": "wiki/entities/guru-ru.md",
-          "line": 58,
+          "line": 73,
           "raw_target": "test-result-reading-guide-ru",
           "resolved": "wiki/concepts/test-result-reading-guide-ru.md",
           "ambiguous": []
@@ -29833,7 +30478,7 @@
         },
         {
           "source": "wiki/entities/philosopher-filosof-ru.md",
-          "line": 58,
+          "line": 73,
           "raw_target": "test-result-reading-guide-ru",
           "resolved": "wiki/concepts/test-result-reading-guide-ru.md",
           "ambiguous": []
@@ -30322,7 +30967,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 232,
+          "line": 233,
           "raw_target": "wiki/concepts/test-result-reading-guide-uk.md",
           "resolved": "wiki/concepts/test-result-reading-guide-uk.md",
           "ambiguous": []
@@ -30427,7 +31072,7 @@
         },
         {
           "source": "wiki/entities/guru-uk.md",
-          "line": 58,
+          "line": 73,
           "raw_target": "test-result-reading-guide-uk",
           "resolved": "wiki/concepts/test-result-reading-guide-uk.md",
           "ambiguous": []
@@ -30525,7 +31170,7 @@
         },
         {
           "source": "wiki/entities/philosopher-filosof-uk.md",
-          "line": 58,
+          "line": 73,
           "raw_target": "test-result-reading-guide-uk",
           "resolved": "wiki/concepts/test-result-reading-guide-uk.md",
           "ambiguous": []
@@ -31020,7 +31665,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 233,
+          "line": 234,
           "raw_target": "wiki/concepts/third-present-exile-latent-process-en.md",
           "resolved": "wiki/concepts/third-present-exile-latent-process-en.md",
           "ambiguous": []
@@ -31123,7 +31768,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 233,
+          "line": 234,
           "raw_target": "wiki/concepts/third-present-exile-latent-process-ru.md",
           "resolved": "wiki/concepts/third-present-exile-latent-process-ru.md",
           "ambiguous": []
@@ -31226,7 +31871,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 233,
+          "line": 234,
           "raw_target": "wiki/concepts/third-present-exile-latent-process-uk.md",
           "resolved": "wiki/concepts/third-present-exile-latent-process-uk.md",
           "ambiguous": []
@@ -31333,7 +31978,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 234,
+          "line": 235,
           "raw_target": "wiki/concepts/typologies-as-supporting-tools-en.md",
           "resolved": "wiki/concepts/typologies-as-supporting-tools-en.md",
           "ambiguous": []
@@ -31447,7 +32092,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 234,
+          "line": 235,
           "raw_target": "wiki/concepts/typologies-as-supporting-tools-ru.md",
           "resolved": "wiki/concepts/typologies-as-supporting-tools-ru.md",
           "ambiguous": []
@@ -31561,7 +32206,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 234,
+          "line": 235,
           "raw_target": "wiki/concepts/typologies-as-supporting-tools-uk.md",
           "resolved": "wiki/concepts/typologies-as-supporting-tools-uk.md",
           "ambiguous": []
@@ -31662,7 +32307,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 237,
+          "line": 238,
           "raw_target": "wiki/concepts/typology-code-conventions-en.md",
           "resolved": "wiki/concepts/typology-code-conventions-en.md",
           "ambiguous": []
@@ -31763,7 +32408,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 237,
+          "line": 238,
           "raw_target": "wiki/concepts/typology-code-conventions-ru.md",
           "resolved": "wiki/concepts/typology-code-conventions-ru.md",
           "ambiguous": []
@@ -31864,7 +32509,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 237,
+          "line": 238,
           "raw_target": "wiki/concepts/typology-code-conventions-uk.md",
           "resolved": "wiki/concepts/typology-code-conventions-uk.md",
           "ambiguous": []
@@ -31966,7 +32611,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 238,
+          "line": 239,
           "raw_target": "wiki/concepts/typology-disambiguation-guide-en.md",
           "resolved": "wiki/concepts/typology-disambiguation-guide-en.md",
           "ambiguous": []
@@ -32047,7 +32692,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 238,
+          "line": 239,
           "raw_target": "wiki/concepts/typology-disambiguation-guide-ru.md",
           "resolved": "wiki/concepts/typology-disambiguation-guide-ru.md",
           "ambiguous": []
@@ -32121,7 +32766,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 238,
+          "line": 239,
           "raw_target": "wiki/concepts/typology-disambiguation-guide-uk.md",
           "resolved": "wiki/concepts/typology-disambiguation-guide-uk.md",
           "ambiguous": []
@@ -32212,7 +32857,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 239,
+          "line": 240,
           "raw_target": "wiki/concepts/typology-reconceptualization-en.md",
           "resolved": "wiki/concepts/typology-reconceptualization-en.md",
           "ambiguous": []
@@ -32394,7 +33039,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 239,
+          "line": 240,
           "raw_target": "wiki/concepts/typology-reconceptualization-ru.md",
           "resolved": "wiki/concepts/typology-reconceptualization-ru.md",
           "ambiguous": []
@@ -32576,7 +33221,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 239,
+          "line": 240,
           "raw_target": "wiki/concepts/typology-reconceptualization-uk.md",
           "resolved": "wiki/concepts/typology-reconceptualization-uk.md",
           "ambiguous": []
@@ -32759,7 +33404,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 241,
+          "line": 242,
           "raw_target": "wiki/concepts/typology-test-design-protocol-en.md",
           "resolved": "wiki/concepts/typology-test-design-protocol-en.md",
           "ambiguous": []
@@ -32942,7 +33587,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 241,
+          "line": 242,
           "raw_target": "wiki/concepts/typology-test-design-protocol-ru.md",
           "resolved": "wiki/concepts/typology-test-design-protocol-ru.md",
           "ambiguous": []
@@ -33125,7 +33770,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 241,
+          "line": 242,
           "raw_target": "wiki/concepts/typology-test-design-protocol-uk.md",
           "resolved": "wiki/concepts/typology-test-design-protocol-uk.md",
           "ambiguous": []
@@ -33300,7 +33945,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 242,
+          "line": 243,
           "raw_target": "wiki/concepts/validation-program-en.md",
           "resolved": "wiki/concepts/validation-program-en.md",
           "ambiguous": []
@@ -33468,7 +34113,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 242,
+          "line": 243,
           "raw_target": "wiki/concepts/validation-program-ru.md",
           "resolved": "wiki/concepts/validation-program-ru.md",
           "ambiguous": []
@@ -33636,7 +34281,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 242,
+          "line": 243,
           "raw_target": "wiki/concepts/validation-program-uk.md",
           "resolved": "wiki/concepts/validation-program-uk.md",
           "ambiguous": []
@@ -33811,7 +34456,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 243,
+          "line": 244,
           "raw_target": "wiki/concepts/value-moral-compatibility-en.md",
           "resolved": "wiki/concepts/value-moral-compatibility-en.md",
           "ambiguous": []
@@ -33958,7 +34603,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 243,
+          "line": 244,
           "raw_target": "wiki/concepts/value-moral-compatibility-ru.md",
           "resolved": "wiki/concepts/value-moral-compatibility-ru.md",
           "ambiguous": []
@@ -34105,7 +34750,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 243,
+          "line": 244,
           "raw_target": "wiki/concepts/value-moral-compatibility-uk.md",
           "resolved": "wiki/concepts/value-moral-compatibility-uk.md",
           "ambiguous": []
@@ -36984,16 +37629,27 @@
       "translation_group": "guru",
       "document_status": "active",
       "page_role": "entity",
-      "semantic_version": 1,
-      "reviewed_semantic_version": 1,
+      "semantic_version": 2,
+      "reviewed_semantic_version": 2,
       "claim_status": [
         "source-attribution",
         "research-hypothesis"
       ],
-      "claims": {},
-      "caveat_ids": [],
+      "claims": {
+        "first-eternity-source-description": "source-attribution",
+        "first-eternity-principle-formulation": "research-hypothesis"
+      },
+      "caveat_ids": [
+        "typology-is-heuristic",
+        "type-is-not-person",
+        "untested-conceptual-hypothesis",
+        "no-typing-from-pattern-recognition"
+      ],
       "sources": [
-        "raw/temporistics",
+        "raw/general/2026-12-27-high-eternity-unifying-principle.md",
+        "raw/temporistics/theory-description.md",
+        "raw/temporistics/guru.md",
+        "raw/temporistics/filosof-philosopher.md",
         "wiki/entities/temporistics-overview-en.md",
         "wiki/concepts/compatibility-level-boundaries-en.md",
         "wiki/concepts/test-result-reading-guide-en.md"
@@ -37036,15 +37692,29 @@
           "ambiguous": []
         },
         {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 76,
+          "raw_target": "guru-en",
+          "resolved": "wiki/entities/guru-en.md",
+          "ambiguous": []
+        },
+        {
           "source": "wiki/entities/guru-ru.md",
-          "line": 20,
+          "line": 31,
           "raw_target": "guru-en",
           "resolved": "wiki/entities/guru-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/guru-uk.md",
-          "line": 20,
+          "line": 31,
+          "raw_target": "guru-en",
+          "resolved": "wiki/entities/guru-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/philosopher-filosof-en.md",
+          "line": 70,
           "raw_target": "guru-en",
           "resolved": "wiki/entities/guru-en.md",
           "ambiguous": []
@@ -37053,35 +37723,56 @@
       "outbound_links": [
         {
           "source": "wiki/entities/guru-en.md",
-          "line": 20,
+          "line": 31,
           "raw_target": "guru-ru",
           "resolved": "wiki/entities/guru-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/guru-en.md",
-          "line": 20,
+          "line": 31,
           "raw_target": "guru-uk",
           "resolved": "wiki/entities/guru-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/guru-en.md",
-          "line": 56,
+          "line": 40,
+          "raw_target": "https://temporistics.space/types/eternity1",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/guru-en.md",
+          "line": 69,
+          "raw_target": "temporistics-high-eternity-unifying-principle-en",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/guru-en.md",
+          "line": 70,
+          "raw_target": "philosopher-filosof-en",
+          "resolved": "wiki/entities/philosopher-filosof-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/guru-en.md",
+          "line": 71,
           "raw_target": "temporistics-overview-en",
           "resolved": "wiki/entities/temporistics-overview-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/guru-en.md",
-          "line": 57,
+          "line": 72,
           "raw_target": "compatibility-level-boundaries-en",
           "resolved": "wiki/concepts/compatibility-level-boundaries-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/guru-en.md",
-          "line": 58,
+          "line": 73,
           "raw_target": "test-result-reading-guide-en",
           "resolved": "wiki/concepts/test-result-reading-guide-en.md",
           "ambiguous": []
@@ -37090,21 +37781,32 @@
     },
     {
       "path": "wiki/entities/guru-ru.md",
-      "title": "Темпористический архетип 1E — Гуру",
+      "title": "Темпористический архетип 1В — Гуру",
       "lang": "ru",
       "translation_group": "guru",
       "document_status": "active",
       "page_role": "entity",
-      "semantic_version": 1,
-      "reviewed_semantic_version": 1,
+      "semantic_version": 2,
+      "reviewed_semantic_version": 2,
       "claim_status": [
         "source-attribution",
         "research-hypothesis"
       ],
-      "claims": {},
-      "caveat_ids": [],
+      "claims": {
+        "first-eternity-source-description": "source-attribution",
+        "first-eternity-principle-formulation": "research-hypothesis"
+      },
+      "caveat_ids": [
+        "typology-is-heuristic",
+        "type-is-not-person",
+        "untested-conceptual-hypothesis",
+        "no-typing-from-pattern-recognition"
+      ],
       "sources": [
-        "raw/temporistics",
+        "raw/general/2026-12-27-high-eternity-unifying-principle.md",
+        "raw/temporistics/theory-description.md",
+        "raw/temporistics/guru.md",
+        "raw/temporistics/filosof-philosopher.md",
         "wiki/entities/temporistics-overview-ru.md",
         "wiki/concepts/compatibility-level-boundaries-ru.md",
         "wiki/concepts/test-result-reading-guide-ru.md"
@@ -37147,15 +37849,29 @@
           "ambiguous": []
         },
         {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 76,
+          "raw_target": "guru-ru",
+          "resolved": "wiki/entities/guru-ru.md",
+          "ambiguous": []
+        },
+        {
           "source": "wiki/entities/guru-en.md",
-          "line": 20,
+          "line": 31,
           "raw_target": "guru-ru",
           "resolved": "wiki/entities/guru-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/guru-uk.md",
-          "line": 20,
+          "line": 31,
+          "raw_target": "guru-ru",
+          "resolved": "wiki/entities/guru-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/philosopher-filosof-ru.md",
+          "line": 70,
           "raw_target": "guru-ru",
           "resolved": "wiki/entities/guru-ru.md",
           "ambiguous": []
@@ -37164,35 +37880,56 @@
       "outbound_links": [
         {
           "source": "wiki/entities/guru-ru.md",
-          "line": 20,
+          "line": 31,
           "raw_target": "guru-en",
           "resolved": "wiki/entities/guru-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/guru-ru.md",
-          "line": 20,
+          "line": 31,
           "raw_target": "guru-uk",
           "resolved": "wiki/entities/guru-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/guru-ru.md",
-          "line": 56,
+          "line": 40,
+          "raw_target": "https://temporistics.space/types/eternity1",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/guru-ru.md",
+          "line": 69,
+          "raw_target": "temporistics-high-eternity-unifying-principle-ru",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/guru-ru.md",
+          "line": 70,
+          "raw_target": "philosopher-filosof-ru",
+          "resolved": "wiki/entities/philosopher-filosof-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/guru-ru.md",
+          "line": 71,
           "raw_target": "temporistics-overview-ru",
           "resolved": "wiki/entities/temporistics-overview-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/guru-ru.md",
-          "line": 57,
+          "line": 72,
           "raw_target": "compatibility-level-boundaries-ru",
           "resolved": "wiki/concepts/compatibility-level-boundaries-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/guru-ru.md",
-          "line": 58,
+          "line": 73,
           "raw_target": "test-result-reading-guide-ru",
           "resolved": "wiki/concepts/test-result-reading-guide-ru.md",
           "ambiguous": []
@@ -37201,21 +37938,32 @@
     },
     {
       "path": "wiki/entities/guru-uk.md",
-      "title": "Темпористичний архетип 1E — Гуру",
+      "title": "Темпористичний архетип 1Вч — Гуру",
       "lang": "uk",
       "translation_group": "guru",
       "document_status": "active",
       "page_role": "entity",
-      "semantic_version": 1,
-      "reviewed_semantic_version": 1,
+      "semantic_version": 2,
+      "reviewed_semantic_version": 2,
       "claim_status": [
         "source-attribution",
         "research-hypothesis"
       ],
-      "claims": {},
-      "caveat_ids": [],
+      "claims": {
+        "first-eternity-source-description": "source-attribution",
+        "first-eternity-principle-formulation": "research-hypothesis"
+      },
+      "caveat_ids": [
+        "typology-is-heuristic",
+        "type-is-not-person",
+        "untested-conceptual-hypothesis",
+        "no-typing-from-pattern-recognition"
+      ],
       "sources": [
-        "raw/temporistics",
+        "raw/general/2026-12-27-high-eternity-unifying-principle.md",
+        "raw/temporistics/theory-description.md",
+        "raw/temporistics/guru.md",
+        "raw/temporistics/filosof-philosopher.md",
         "wiki/entities/temporistics-overview-uk.md",
         "wiki/concepts/compatibility-level-boundaries-uk.md",
         "wiki/concepts/test-result-reading-guide-uk.md"
@@ -37258,15 +38006,29 @@
           "ambiguous": []
         },
         {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 76,
+          "raw_target": "guru-uk",
+          "resolved": "wiki/entities/guru-uk.md",
+          "ambiguous": []
+        },
+        {
           "source": "wiki/entities/guru-en.md",
-          "line": 20,
+          "line": 31,
           "raw_target": "guru-uk",
           "resolved": "wiki/entities/guru-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/guru-ru.md",
-          "line": 20,
+          "line": 31,
+          "raw_target": "guru-uk",
+          "resolved": "wiki/entities/guru-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/philosopher-filosof-uk.md",
+          "line": 70,
           "raw_target": "guru-uk",
           "resolved": "wiki/entities/guru-uk.md",
           "ambiguous": []
@@ -37275,35 +38037,56 @@
       "outbound_links": [
         {
           "source": "wiki/entities/guru-uk.md",
-          "line": 20,
+          "line": 31,
           "raw_target": "guru-en",
           "resolved": "wiki/entities/guru-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/guru-uk.md",
-          "line": 20,
+          "line": 31,
           "raw_target": "guru-ru",
           "resolved": "wiki/entities/guru-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/guru-uk.md",
-          "line": 56,
+          "line": 40,
+          "raw_target": "https://temporistics.space/types/eternity1",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/guru-uk.md",
+          "line": 69,
+          "raw_target": "temporistics-high-eternity-unifying-principle-uk",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/guru-uk.md",
+          "line": 70,
+          "raw_target": "philosopher-filosof-uk",
+          "resolved": "wiki/entities/philosopher-filosof-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/guru-uk.md",
+          "line": 71,
           "raw_target": "temporistics-overview-uk",
           "resolved": "wiki/entities/temporistics-overview-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/guru-uk.md",
-          "line": 57,
+          "line": 72,
           "raw_target": "compatibility-level-boundaries-uk",
           "resolved": "wiki/concepts/compatibility-level-boundaries-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/guru-uk.md",
-          "line": 58,
+          "line": 73,
           "raw_target": "test-result-reading-guide-uk",
           "resolved": "wiki/concepts/test-result-reading-guide-uk.md",
           "ambiguous": []
@@ -41359,21 +42142,32 @@
     },
     {
       "path": "wiki/entities/philosopher-filosof-en.md",
-      "title": "Philosopher (Filosof)",
+      "title": "Temporistics archetype 2E — Philosopher (Философ)",
       "lang": "en",
       "translation_group": "philosopher-filosof",
       "document_status": "active",
       "page_role": "entity",
-      "semantic_version": 1,
-      "reviewed_semantic_version": 1,
+      "semantic_version": 2,
+      "reviewed_semantic_version": 2,
       "claim_status": [
         "source-attribution",
         "research-hypothesis"
       ],
-      "claims": {},
-      "caveat_ids": [],
+      "claims": {
+        "second-eternity-source-description": "source-attribution",
+        "second-eternity-principle-dialogue": "research-hypothesis"
+      },
+      "caveat_ids": [
+        "typology-is-heuristic",
+        "type-is-not-person",
+        "untested-conceptual-hypothesis",
+        "no-typing-from-pattern-recognition"
+      ],
       "sources": [
-        "raw/temporistics",
+        "raw/general/2026-12-27-high-eternity-unifying-principle.md",
+        "raw/temporistics/theory-description.md",
+        "raw/temporistics/guru.md",
+        "raw/temporistics/filosof-philosopher.md",
         "wiki/entities/temporistics-overview-en.md",
         "wiki/concepts/compatibility-level-boundaries-en.md",
         "wiki/concepts/test-result-reading-guide-en.md"
@@ -41395,15 +42189,29 @@
           "ambiguous": []
         },
         {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 77,
+          "raw_target": "philosopher-filosof-en",
+          "resolved": "wiki/entities/philosopher-filosof-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/guru-en.md",
+          "line": 70,
+          "raw_target": "philosopher-filosof-en",
+          "resolved": "wiki/entities/philosopher-filosof-en.md",
+          "ambiguous": []
+        },
+        {
           "source": "wiki/entities/philosopher-filosof-ru.md",
-          "line": 20,
+          "line": 31,
           "raw_target": "philosopher-filosof-en",
           "resolved": "wiki/entities/philosopher-filosof-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/philosopher-filosof-uk.md",
-          "line": 20,
+          "line": 31,
           "raw_target": "philosopher-filosof-en",
           "resolved": "wiki/entities/philosopher-filosof-en.md",
           "ambiguous": []
@@ -41412,35 +42220,56 @@
       "outbound_links": [
         {
           "source": "wiki/entities/philosopher-filosof-en.md",
-          "line": 20,
+          "line": 31,
           "raw_target": "philosopher-filosof-ru",
           "resolved": "wiki/entities/philosopher-filosof-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/philosopher-filosof-en.md",
-          "line": 20,
+          "line": 31,
           "raw_target": "philosopher-filosof-uk",
           "resolved": "wiki/entities/philosopher-filosof-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/philosopher-filosof-en.md",
-          "line": 56,
+          "line": 40,
+          "raw_target": "https://temporistics.space/types/eternity2",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/philosopher-filosof-en.md",
+          "line": 69,
+          "raw_target": "temporistics-high-eternity-unifying-principle-en",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/philosopher-filosof-en.md",
+          "line": 70,
+          "raw_target": "guru-en",
+          "resolved": "wiki/entities/guru-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/philosopher-filosof-en.md",
+          "line": 71,
           "raw_target": "temporistics-overview-en",
           "resolved": "wiki/entities/temporistics-overview-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/philosopher-filosof-en.md",
-          "line": 57,
+          "line": 72,
           "raw_target": "compatibility-level-boundaries-en",
           "resolved": "wiki/concepts/compatibility-level-boundaries-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/philosopher-filosof-en.md",
-          "line": 58,
+          "line": 73,
           "raw_target": "test-result-reading-guide-en",
           "resolved": "wiki/concepts/test-result-reading-guide-en.md",
           "ambiguous": []
@@ -41449,21 +42278,32 @@
     },
     {
       "path": "wiki/entities/philosopher-filosof-ru.md",
-      "title": "Темпористический архетип 2E — Философ",
+      "title": "Темпористический архетип 2В — Философ",
       "lang": "ru",
       "translation_group": "philosopher-filosof",
       "document_status": "active",
       "page_role": "entity",
-      "semantic_version": 1,
-      "reviewed_semantic_version": 1,
+      "semantic_version": 2,
+      "reviewed_semantic_version": 2,
       "claim_status": [
         "source-attribution",
         "research-hypothesis"
       ],
-      "claims": {},
-      "caveat_ids": [],
+      "claims": {
+        "second-eternity-source-description": "source-attribution",
+        "second-eternity-principle-dialogue": "research-hypothesis"
+      },
+      "caveat_ids": [
+        "typology-is-heuristic",
+        "type-is-not-person",
+        "untested-conceptual-hypothesis",
+        "no-typing-from-pattern-recognition"
+      ],
       "sources": [
-        "raw/temporistics",
+        "raw/general/2026-12-27-high-eternity-unifying-principle.md",
+        "raw/temporistics/theory-description.md",
+        "raw/temporistics/guru.md",
+        "raw/temporistics/filosof-philosopher.md",
         "wiki/entities/temporistics-overview-ru.md",
         "wiki/concepts/compatibility-level-boundaries-ru.md",
         "wiki/concepts/test-result-reading-guide-ru.md"
@@ -41485,15 +42325,29 @@
           "ambiguous": []
         },
         {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 77,
+          "raw_target": "philosopher-filosof-ru",
+          "resolved": "wiki/entities/philosopher-filosof-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/guru-ru.md",
+          "line": 70,
+          "raw_target": "philosopher-filosof-ru",
+          "resolved": "wiki/entities/philosopher-filosof-ru.md",
+          "ambiguous": []
+        },
+        {
           "source": "wiki/entities/philosopher-filosof-en.md",
-          "line": 20,
+          "line": 31,
           "raw_target": "philosopher-filosof-ru",
           "resolved": "wiki/entities/philosopher-filosof-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/philosopher-filosof-uk.md",
-          "line": 20,
+          "line": 31,
           "raw_target": "philosopher-filosof-ru",
           "resolved": "wiki/entities/philosopher-filosof-ru.md",
           "ambiguous": []
@@ -41502,35 +42356,56 @@
       "outbound_links": [
         {
           "source": "wiki/entities/philosopher-filosof-ru.md",
-          "line": 20,
+          "line": 31,
           "raw_target": "philosopher-filosof-en",
           "resolved": "wiki/entities/philosopher-filosof-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/philosopher-filosof-ru.md",
-          "line": 20,
+          "line": 31,
           "raw_target": "philosopher-filosof-uk",
           "resolved": "wiki/entities/philosopher-filosof-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/philosopher-filosof-ru.md",
-          "line": 56,
+          "line": 40,
+          "raw_target": "https://temporistics.space/types/eternity2",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/philosopher-filosof-ru.md",
+          "line": 69,
+          "raw_target": "temporistics-high-eternity-unifying-principle-ru",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/philosopher-filosof-ru.md",
+          "line": 70,
+          "raw_target": "guru-ru",
+          "resolved": "wiki/entities/guru-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/philosopher-filosof-ru.md",
+          "line": 71,
           "raw_target": "temporistics-overview-ru",
           "resolved": "wiki/entities/temporistics-overview-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/philosopher-filosof-ru.md",
-          "line": 57,
+          "line": 72,
           "raw_target": "compatibility-level-boundaries-ru",
           "resolved": "wiki/concepts/compatibility-level-boundaries-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/philosopher-filosof-ru.md",
-          "line": 58,
+          "line": 73,
           "raw_target": "test-result-reading-guide-ru",
           "resolved": "wiki/concepts/test-result-reading-guide-ru.md",
           "ambiguous": []
@@ -41539,21 +42414,32 @@
     },
     {
       "path": "wiki/entities/philosopher-filosof-uk.md",
-      "title": "Темпористичний архетип 2E — Філософ",
+      "title": "Темпористичний архетип 2Вч — Філософ",
       "lang": "uk",
       "translation_group": "philosopher-filosof",
       "document_status": "active",
       "page_role": "entity",
-      "semantic_version": 1,
-      "reviewed_semantic_version": 1,
+      "semantic_version": 2,
+      "reviewed_semantic_version": 2,
       "claim_status": [
         "source-attribution",
         "research-hypothesis"
       ],
-      "claims": {},
-      "caveat_ids": [],
+      "claims": {
+        "second-eternity-source-description": "source-attribution",
+        "second-eternity-principle-dialogue": "research-hypothesis"
+      },
+      "caveat_ids": [
+        "typology-is-heuristic",
+        "type-is-not-person",
+        "untested-conceptual-hypothesis",
+        "no-typing-from-pattern-recognition"
+      ],
       "sources": [
-        "raw/temporistics",
+        "raw/general/2026-12-27-high-eternity-unifying-principle.md",
+        "raw/temporistics/theory-description.md",
+        "raw/temporistics/guru.md",
+        "raw/temporistics/filosof-philosopher.md",
         "wiki/entities/temporistics-overview-uk.md",
         "wiki/concepts/compatibility-level-boundaries-uk.md",
         "wiki/concepts/test-result-reading-guide-uk.md"
@@ -41575,15 +42461,29 @@
           "ambiguous": []
         },
         {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 77,
+          "raw_target": "philosopher-filosof-uk",
+          "resolved": "wiki/entities/philosopher-filosof-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/guru-uk.md",
+          "line": 70,
+          "raw_target": "philosopher-filosof-uk",
+          "resolved": "wiki/entities/philosopher-filosof-uk.md",
+          "ambiguous": []
+        },
+        {
           "source": "wiki/entities/philosopher-filosof-en.md",
-          "line": 20,
+          "line": 31,
           "raw_target": "philosopher-filosof-uk",
           "resolved": "wiki/entities/philosopher-filosof-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/philosopher-filosof-ru.md",
-          "line": 20,
+          "line": 31,
           "raw_target": "philosopher-filosof-uk",
           "resolved": "wiki/entities/philosopher-filosof-uk.md",
           "ambiguous": []
@@ -41592,35 +42492,56 @@
       "outbound_links": [
         {
           "source": "wiki/entities/philosopher-filosof-uk.md",
-          "line": 20,
+          "line": 31,
           "raw_target": "philosopher-filosof-en",
           "resolved": "wiki/entities/philosopher-filosof-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/philosopher-filosof-uk.md",
-          "line": 20,
+          "line": 31,
           "raw_target": "philosopher-filosof-ru",
           "resolved": "wiki/entities/philosopher-filosof-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/philosopher-filosof-uk.md",
-          "line": 56,
+          "line": 40,
+          "raw_target": "https://temporistics.space/types/eternity2",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/philosopher-filosof-uk.md",
+          "line": 69,
+          "raw_target": "temporistics-high-eternity-unifying-principle-uk",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/philosopher-filosof-uk.md",
+          "line": 70,
+          "raw_target": "guru-uk",
+          "resolved": "wiki/entities/guru-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/philosopher-filosof-uk.md",
+          "line": 71,
           "raw_target": "temporistics-overview-uk",
           "resolved": "wiki/entities/temporistics-overview-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/philosopher-filosof-uk.md",
-          "line": 57,
+          "line": 72,
           "raw_target": "compatibility-level-boundaries-uk",
           "resolved": "wiki/concepts/compatibility-level-boundaries-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/philosopher-filosof-uk.md",
-          "line": 58,
+          "line": 73,
           "raw_target": "test-result-reading-guide-uk",
           "resolved": "wiki/concepts/test-result-reading-guide-uk.md",
           "ambiguous": []
@@ -41874,7 +42795,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 133,
+          "line": 134,
           "raw_target": "psychosophy-overview-en",
           "resolved": "wiki/entities/psychosophy-overview-en.md",
           "ambiguous": []
@@ -42221,7 +43142,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 133,
+          "line": 134,
           "raw_target": "psychosophy-overview-ru",
           "resolved": "wiki/entities/psychosophy-overview-ru.md",
           "ambiguous": []
@@ -42568,7 +43489,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 133,
+          "line": 134,
           "raw_target": "psychosophy-overview-uk",
           "resolved": "wiki/entities/psychosophy-overview-uk.md",
           "ambiguous": []
@@ -50864,7 +51785,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 134,
+          "line": 135,
           "raw_target": "socionics-overview-en",
           "resolved": "wiki/entities/socionics-overview-en.md",
           "ambiguous": []
@@ -51151,7 +52072,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 134,
+          "line": 135,
           "raw_target": "socionics-overview-ru",
           "resolved": "wiki/entities/socionics-overview-ru.md",
           "ambiguous": []
@@ -51438,7 +52359,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 134,
+          "line": 135,
           "raw_target": "socionics-overview-uk",
           "resolved": "wiki/entities/socionics-overview-uk.md",
           "ambiguous": []
@@ -52321,6 +53242,13 @@
           "ambiguous": []
         },
         {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 79,
+          "raw_target": "student-uchenik-en",
+          "resolved": "wiki/entities/student-uchenik-en.md",
+          "ambiguous": []
+        },
+        {
           "source": "wiki/entities/student-uchenik-ru.md",
           "line": 20,
           "raw_target": "student-uchenik-en",
@@ -52411,6 +53339,13 @@
           "ambiguous": []
         },
         {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 79,
+          "raw_target": "student-uchenik-ru",
+          "resolved": "wiki/entities/student-uchenik-ru.md",
+          "ambiguous": []
+        },
+        {
           "source": "wiki/entities/student-uchenik-en.md",
           "line": 20,
           "raw_target": "student-uchenik-ru",
@@ -52497,6 +53432,13 @@
           "source": "index.md",
           "line": 194,
           "raw_target": "wiki/entities/student-uchenik-uk.md",
+          "resolved": "wiki/entities/student-uchenik-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 79,
+          "raw_target": "student-uchenik-uk",
           "resolved": "wiki/entities/student-uchenik-uk.md",
           "ambiguous": []
         },
@@ -52597,7 +53539,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 204,
+          "line": 205,
           "raw_target": "wiki/entities/temporistics-overview-en.md",
           "resolved": "wiki/entities/temporistics-overview-en.md",
           "ambiguous": []
@@ -52605,6 +53547,13 @@
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-en.md",
           "line": 134,
+          "raw_target": "temporistics-overview-en",
+          "resolved": "wiki/entities/temporistics-overview-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "line": 124,
           "raw_target": "temporistics-overview-en",
           "resolved": "wiki/entities/temporistics-overview-en.md",
           "ambiguous": []
@@ -52646,7 +53595,7 @@
         },
         {
           "source": "wiki/entities/guru-en.md",
-          "line": 56,
+          "line": 71,
           "raw_target": "temporistics-overview-en",
           "resolved": "wiki/entities/temporistics-overview-en.md",
           "ambiguous": []
@@ -52688,7 +53637,7 @@
         },
         {
           "source": "wiki/entities/philosopher-filosof-en.md",
-          "line": 56,
+          "line": 71,
           "raw_target": "temporistics-overview-en",
           "resolved": "wiki/entities/temporistics-overview-en.md",
           "ambiguous": []
@@ -52964,27 +53913,34 @@
         {
           "source": "wiki/entities/temporistics-overview-en.md",
           "line": 131,
+          "raw_target": "temporistics-high-eternity-unifying-principle-en",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/temporistics-overview-en.md",
+          "line": 132,
           "raw_target": "temporistics-intertype-relations-en",
           "resolved": "wiki/relations/temporistics-intertype-relations-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 132,
+          "line": 133,
           "raw_target": "compatibility-level-boundaries-en",
           "resolved": "wiki/concepts/compatibility-level-boundaries-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 133,
+          "line": 134,
           "raw_target": "psychosophy-overview-en",
           "resolved": "wiki/entities/psychosophy-overview-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 134,
+          "line": 135,
           "raw_target": "socionics-overview-en",
           "resolved": "wiki/entities/socionics-overview-en.md",
           "ambiguous": []
@@ -53035,7 +53991,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 204,
+          "line": 205,
           "raw_target": "wiki/entities/temporistics-overview-ru.md",
           "resolved": "wiki/entities/temporistics-overview-ru.md",
           "ambiguous": []
@@ -53043,6 +53999,13 @@
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
           "line": 134,
+          "raw_target": "temporistics-overview-ru",
+          "resolved": "wiki/entities/temporistics-overview-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "line": 124,
           "raw_target": "temporistics-overview-ru",
           "resolved": "wiki/entities/temporistics-overview-ru.md",
           "ambiguous": []
@@ -53084,7 +54047,7 @@
         },
         {
           "source": "wiki/entities/guru-ru.md",
-          "line": 56,
+          "line": 71,
           "raw_target": "temporistics-overview-ru",
           "resolved": "wiki/entities/temporistics-overview-ru.md",
           "ambiguous": []
@@ -53126,7 +54089,7 @@
         },
         {
           "source": "wiki/entities/philosopher-filosof-ru.md",
-          "line": 56,
+          "line": 71,
           "raw_target": "temporistics-overview-ru",
           "resolved": "wiki/entities/temporistics-overview-ru.md",
           "ambiguous": []
@@ -53402,27 +54365,34 @@
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
           "line": 131,
+          "raw_target": "temporistics-high-eternity-unifying-principle-ru",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/temporistics-overview-ru.md",
+          "line": 132,
           "raw_target": "temporistics-intertype-relations-ru",
           "resolved": "wiki/relations/temporistics-intertype-relations-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 132,
+          "line": 133,
           "raw_target": "compatibility-level-boundaries-ru",
           "resolved": "wiki/concepts/compatibility-level-boundaries-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 133,
+          "line": 134,
           "raw_target": "psychosophy-overview-ru",
           "resolved": "wiki/entities/psychosophy-overview-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 134,
+          "line": 135,
           "raw_target": "socionics-overview-ru",
           "resolved": "wiki/entities/socionics-overview-ru.md",
           "ambiguous": []
@@ -53473,7 +54443,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 204,
+          "line": 205,
           "raw_target": "wiki/entities/temporistics-overview-uk.md",
           "resolved": "wiki/entities/temporistics-overview-uk.md",
           "ambiguous": []
@@ -53481,6 +54451,13 @@
         {
           "source": "wiki/concepts/temporistics-future-technology-attitudes-uk.md",
           "line": 134,
+          "raw_target": "temporistics-overview-uk",
+          "resolved": "wiki/entities/temporistics-overview-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "line": 124,
           "raw_target": "temporistics-overview-uk",
           "resolved": "wiki/entities/temporistics-overview-uk.md",
           "ambiguous": []
@@ -53522,7 +54499,7 @@
         },
         {
           "source": "wiki/entities/guru-uk.md",
-          "line": 56,
+          "line": 71,
           "raw_target": "temporistics-overview-uk",
           "resolved": "wiki/entities/temporistics-overview-uk.md",
           "ambiguous": []
@@ -53564,7 +54541,7 @@
         },
         {
           "source": "wiki/entities/philosopher-filosof-uk.md",
-          "line": 56,
+          "line": 71,
           "raw_target": "temporistics-overview-uk",
           "resolved": "wiki/entities/temporistics-overview-uk.md",
           "ambiguous": []
@@ -53840,27 +54817,34 @@
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
           "line": 131,
+          "raw_target": "temporistics-high-eternity-unifying-principle-uk",
+          "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/temporistics-overview-uk.md",
+          "line": 132,
           "raw_target": "temporistics-intertype-relations-uk",
           "resolved": "wiki/relations/temporistics-intertype-relations-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 132,
+          "line": 133,
           "raw_target": "compatibility-level-boundaries-uk",
           "resolved": "wiki/concepts/compatibility-level-boundaries-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 133,
+          "line": 134,
           "raw_target": "psychosophy-overview-uk",
           "resolved": "wiki/entities/psychosophy-overview-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 134,
+          "line": 135,
           "raw_target": "socionics-overview-uk",
           "resolved": "wiki/entities/socionics-overview-uk.md",
           "ambiguous": []
@@ -53898,7 +54882,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 208,
+          "line": 209,
           "raw_target": "wiki/entities/temporistics-type-efnp-en.md",
           "resolved": "wiki/entities/temporistics-type-efnp-en.md",
           "ambiguous": []
@@ -53987,7 +54971,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 208,
+          "line": 209,
           "raw_target": "wiki/entities/temporistics-type-efnp-ru.md",
           "resolved": "wiki/entities/temporistics-type-efnp-ru.md",
           "ambiguous": []
@@ -54076,7 +55060,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 208,
+          "line": 209,
           "raw_target": "wiki/entities/temporistics-type-efnp-uk.md",
           "resolved": "wiki/entities/temporistics-type-efnp-uk.md",
           "ambiguous": []
@@ -54165,7 +55149,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 209,
+          "line": 210,
           "raw_target": "wiki/entities/temporistics-type-efpn-en.md",
           "resolved": "wiki/entities/temporistics-type-efpn-en.md",
           "ambiguous": []
@@ -54254,7 +55238,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 209,
+          "line": 210,
           "raw_target": "wiki/entities/temporistics-type-efpn-ru.md",
           "resolved": "wiki/entities/temporistics-type-efpn-ru.md",
           "ambiguous": []
@@ -54343,7 +55327,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 209,
+          "line": 210,
           "raw_target": "wiki/entities/temporistics-type-efpn-uk.md",
           "resolved": "wiki/entities/temporistics-type-efpn-uk.md",
           "ambiguous": []
@@ -54432,7 +55416,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 210,
+          "line": 211,
           "raw_target": "wiki/entities/temporistics-type-enfp-en.md",
           "resolved": "wiki/entities/temporistics-type-enfp-en.md",
           "ambiguous": []
@@ -54521,7 +55505,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 210,
+          "line": 211,
           "raw_target": "wiki/entities/temporistics-type-enfp-ru.md",
           "resolved": "wiki/entities/temporistics-type-enfp-ru.md",
           "ambiguous": []
@@ -54610,7 +55594,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 210,
+          "line": 211,
           "raw_target": "wiki/entities/temporistics-type-enfp-uk.md",
           "resolved": "wiki/entities/temporistics-type-enfp-uk.md",
           "ambiguous": []
@@ -54699,7 +55683,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 211,
+          "line": 212,
           "raw_target": "wiki/entities/temporistics-type-enpf-en.md",
           "resolved": "wiki/entities/temporistics-type-enpf-en.md",
           "ambiguous": []
@@ -54788,7 +55772,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 211,
+          "line": 212,
           "raw_target": "wiki/entities/temporistics-type-enpf-ru.md",
           "resolved": "wiki/entities/temporistics-type-enpf-ru.md",
           "ambiguous": []
@@ -54877,7 +55861,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 211,
+          "line": 212,
           "raw_target": "wiki/entities/temporistics-type-enpf-uk.md",
           "resolved": "wiki/entities/temporistics-type-enpf-uk.md",
           "ambiguous": []
@@ -54966,7 +55950,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 212,
+          "line": 213,
           "raw_target": "wiki/entities/temporistics-type-epfn-en.md",
           "resolved": "wiki/entities/temporistics-type-epfn-en.md",
           "ambiguous": []
@@ -55055,7 +56039,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 212,
+          "line": 213,
           "raw_target": "wiki/entities/temporistics-type-epfn-ru.md",
           "resolved": "wiki/entities/temporistics-type-epfn-ru.md",
           "ambiguous": []
@@ -55144,7 +56128,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 212,
+          "line": 213,
           "raw_target": "wiki/entities/temporistics-type-epfn-uk.md",
           "resolved": "wiki/entities/temporistics-type-epfn-uk.md",
           "ambiguous": []
@@ -55233,7 +56217,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 213,
+          "line": 214,
           "raw_target": "wiki/entities/temporistics-type-epnf-en.md",
           "resolved": "wiki/entities/temporistics-type-epnf-en.md",
           "ambiguous": []
@@ -55322,7 +56306,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 213,
+          "line": 214,
           "raw_target": "wiki/entities/temporistics-type-epnf-ru.md",
           "resolved": "wiki/entities/temporistics-type-epnf-ru.md",
           "ambiguous": []
@@ -55411,7 +56395,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 213,
+          "line": 214,
           "raw_target": "wiki/entities/temporistics-type-epnf-uk.md",
           "resolved": "wiki/entities/temporistics-type-epnf-uk.md",
           "ambiguous": []
@@ -55500,7 +56484,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 214,
+          "line": 215,
           "raw_target": "wiki/entities/temporistics-type-fenp-en.md",
           "resolved": "wiki/entities/temporistics-type-fenp-en.md",
           "ambiguous": []
@@ -55589,7 +56573,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 214,
+          "line": 215,
           "raw_target": "wiki/entities/temporistics-type-fenp-ru.md",
           "resolved": "wiki/entities/temporistics-type-fenp-ru.md",
           "ambiguous": []
@@ -55678,7 +56662,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 214,
+          "line": 215,
           "raw_target": "wiki/entities/temporistics-type-fenp-uk.md",
           "resolved": "wiki/entities/temporistics-type-fenp-uk.md",
           "ambiguous": []
@@ -55767,7 +56751,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 215,
+          "line": 216,
           "raw_target": "wiki/entities/temporistics-type-fepn-en.md",
           "resolved": "wiki/entities/temporistics-type-fepn-en.md",
           "ambiguous": []
@@ -55856,7 +56840,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 215,
+          "line": 216,
           "raw_target": "wiki/entities/temporistics-type-fepn-ru.md",
           "resolved": "wiki/entities/temporistics-type-fepn-ru.md",
           "ambiguous": []
@@ -55945,7 +56929,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 215,
+          "line": 216,
           "raw_target": "wiki/entities/temporistics-type-fepn-uk.md",
           "resolved": "wiki/entities/temporistics-type-fepn-uk.md",
           "ambiguous": []
@@ -56034,7 +57018,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 216,
+          "line": 217,
           "raw_target": "wiki/entities/temporistics-type-fnep-en.md",
           "resolved": "wiki/entities/temporistics-type-fnep-en.md",
           "ambiguous": []
@@ -56123,7 +57107,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 216,
+          "line": 217,
           "raw_target": "wiki/entities/temporistics-type-fnep-ru.md",
           "resolved": "wiki/entities/temporistics-type-fnep-ru.md",
           "ambiguous": []
@@ -56212,7 +57196,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 216,
+          "line": 217,
           "raw_target": "wiki/entities/temporistics-type-fnep-uk.md",
           "resolved": "wiki/entities/temporistics-type-fnep-uk.md",
           "ambiguous": []
@@ -56301,7 +57285,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 217,
+          "line": 218,
           "raw_target": "wiki/entities/temporistics-type-fnpe-en.md",
           "resolved": "wiki/entities/temporistics-type-fnpe-en.md",
           "ambiguous": []
@@ -56390,7 +57374,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 217,
+          "line": 218,
           "raw_target": "wiki/entities/temporistics-type-fnpe-ru.md",
           "resolved": "wiki/entities/temporistics-type-fnpe-ru.md",
           "ambiguous": []
@@ -56479,7 +57463,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 217,
+          "line": 218,
           "raw_target": "wiki/entities/temporistics-type-fnpe-uk.md",
           "resolved": "wiki/entities/temporistics-type-fnpe-uk.md",
           "ambiguous": []
@@ -56568,7 +57552,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 218,
+          "line": 219,
           "raw_target": "wiki/entities/temporistics-type-fpen-en.md",
           "resolved": "wiki/entities/temporistics-type-fpen-en.md",
           "ambiguous": []
@@ -56657,7 +57641,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 218,
+          "line": 219,
           "raw_target": "wiki/entities/temporistics-type-fpen-ru.md",
           "resolved": "wiki/entities/temporistics-type-fpen-ru.md",
           "ambiguous": []
@@ -56746,7 +57730,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 218,
+          "line": 219,
           "raw_target": "wiki/entities/temporistics-type-fpen-uk.md",
           "resolved": "wiki/entities/temporistics-type-fpen-uk.md",
           "ambiguous": []
@@ -56835,7 +57819,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 219,
+          "line": 220,
           "raw_target": "wiki/entities/temporistics-type-fpne-en.md",
           "resolved": "wiki/entities/temporistics-type-fpne-en.md",
           "ambiguous": []
@@ -56924,7 +57908,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 219,
+          "line": 220,
           "raw_target": "wiki/entities/temporistics-type-fpne-ru.md",
           "resolved": "wiki/entities/temporistics-type-fpne-ru.md",
           "ambiguous": []
@@ -57013,7 +57997,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 219,
+          "line": 220,
           "raw_target": "wiki/entities/temporistics-type-fpne-uk.md",
           "resolved": "wiki/entities/temporistics-type-fpne-uk.md",
           "ambiguous": []
@@ -57102,7 +58086,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 220,
+          "line": 221,
           "raw_target": "wiki/entities/temporistics-type-nefp-en.md",
           "resolved": "wiki/entities/temporistics-type-nefp-en.md",
           "ambiguous": []
@@ -57191,7 +58175,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 220,
+          "line": 221,
           "raw_target": "wiki/entities/temporistics-type-nefp-ru.md",
           "resolved": "wiki/entities/temporistics-type-nefp-ru.md",
           "ambiguous": []
@@ -57280,7 +58264,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 220,
+          "line": 221,
           "raw_target": "wiki/entities/temporistics-type-nefp-uk.md",
           "resolved": "wiki/entities/temporistics-type-nefp-uk.md",
           "ambiguous": []
@@ -57369,7 +58353,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 221,
+          "line": 222,
           "raw_target": "wiki/entities/temporistics-type-nepf-en.md",
           "resolved": "wiki/entities/temporistics-type-nepf-en.md",
           "ambiguous": []
@@ -57458,7 +58442,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 221,
+          "line": 222,
           "raw_target": "wiki/entities/temporistics-type-nepf-ru.md",
           "resolved": "wiki/entities/temporistics-type-nepf-ru.md",
           "ambiguous": []
@@ -57547,7 +58531,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 221,
+          "line": 222,
           "raw_target": "wiki/entities/temporistics-type-nepf-uk.md",
           "resolved": "wiki/entities/temporistics-type-nepf-uk.md",
           "ambiguous": []
@@ -57636,7 +58620,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 222,
+          "line": 223,
           "raw_target": "wiki/entities/temporistics-type-nfep-en.md",
           "resolved": "wiki/entities/temporistics-type-nfep-en.md",
           "ambiguous": []
@@ -57725,7 +58709,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 222,
+          "line": 223,
           "raw_target": "wiki/entities/temporistics-type-nfep-ru.md",
           "resolved": "wiki/entities/temporistics-type-nfep-ru.md",
           "ambiguous": []
@@ -57814,7 +58798,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 222,
+          "line": 223,
           "raw_target": "wiki/entities/temporistics-type-nfep-uk.md",
           "resolved": "wiki/entities/temporistics-type-nfep-uk.md",
           "ambiguous": []
@@ -57903,7 +58887,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 223,
+          "line": 224,
           "raw_target": "wiki/entities/temporistics-type-nfpe-en.md",
           "resolved": "wiki/entities/temporistics-type-nfpe-en.md",
           "ambiguous": []
@@ -57992,7 +58976,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 223,
+          "line": 224,
           "raw_target": "wiki/entities/temporistics-type-nfpe-ru.md",
           "resolved": "wiki/entities/temporistics-type-nfpe-ru.md",
           "ambiguous": []
@@ -58081,7 +59065,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 223,
+          "line": 224,
           "raw_target": "wiki/entities/temporistics-type-nfpe-uk.md",
           "resolved": "wiki/entities/temporistics-type-nfpe-uk.md",
           "ambiguous": []
@@ -58170,7 +59154,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 224,
+          "line": 225,
           "raw_target": "wiki/entities/temporistics-type-npef-en.md",
           "resolved": "wiki/entities/temporistics-type-npef-en.md",
           "ambiguous": []
@@ -58259,7 +59243,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 224,
+          "line": 225,
           "raw_target": "wiki/entities/temporistics-type-npef-ru.md",
           "resolved": "wiki/entities/temporistics-type-npef-ru.md",
           "ambiguous": []
@@ -58348,7 +59332,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 224,
+          "line": 225,
           "raw_target": "wiki/entities/temporistics-type-npef-uk.md",
           "resolved": "wiki/entities/temporistics-type-npef-uk.md",
           "ambiguous": []
@@ -58437,7 +59421,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 225,
+          "line": 226,
           "raw_target": "wiki/entities/temporistics-type-npfe-en.md",
           "resolved": "wiki/entities/temporistics-type-npfe-en.md",
           "ambiguous": []
@@ -58526,7 +59510,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 225,
+          "line": 226,
           "raw_target": "wiki/entities/temporistics-type-npfe-ru.md",
           "resolved": "wiki/entities/temporistics-type-npfe-ru.md",
           "ambiguous": []
@@ -58615,7 +59599,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 225,
+          "line": 226,
           "raw_target": "wiki/entities/temporistics-type-npfe-uk.md",
           "resolved": "wiki/entities/temporistics-type-npfe-uk.md",
           "ambiguous": []
@@ -58704,7 +59688,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 226,
+          "line": 227,
           "raw_target": "wiki/entities/temporistics-type-pefn-en.md",
           "resolved": "wiki/entities/temporistics-type-pefn-en.md",
           "ambiguous": []
@@ -58793,7 +59777,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 226,
+          "line": 227,
           "raw_target": "wiki/entities/temporistics-type-pefn-ru.md",
           "resolved": "wiki/entities/temporistics-type-pefn-ru.md",
           "ambiguous": []
@@ -58882,7 +59866,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 226,
+          "line": 227,
           "raw_target": "wiki/entities/temporistics-type-pefn-uk.md",
           "resolved": "wiki/entities/temporistics-type-pefn-uk.md",
           "ambiguous": []
@@ -58971,7 +59955,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 227,
+          "line": 228,
           "raw_target": "wiki/entities/temporistics-type-penf-en.md",
           "resolved": "wiki/entities/temporistics-type-penf-en.md",
           "ambiguous": []
@@ -59060,7 +60044,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 227,
+          "line": 228,
           "raw_target": "wiki/entities/temporistics-type-penf-ru.md",
           "resolved": "wiki/entities/temporistics-type-penf-ru.md",
           "ambiguous": []
@@ -59149,7 +60133,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 227,
+          "line": 228,
           "raw_target": "wiki/entities/temporistics-type-penf-uk.md",
           "resolved": "wiki/entities/temporistics-type-penf-uk.md",
           "ambiguous": []
@@ -59238,7 +60222,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 228,
+          "line": 229,
           "raw_target": "wiki/entities/temporistics-type-pfen-en.md",
           "resolved": "wiki/entities/temporistics-type-pfen-en.md",
           "ambiguous": []
@@ -59327,7 +60311,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 228,
+          "line": 229,
           "raw_target": "wiki/entities/temporistics-type-pfen-ru.md",
           "resolved": "wiki/entities/temporistics-type-pfen-ru.md",
           "ambiguous": []
@@ -59416,7 +60400,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 228,
+          "line": 229,
           "raw_target": "wiki/entities/temporistics-type-pfen-uk.md",
           "resolved": "wiki/entities/temporistics-type-pfen-uk.md",
           "ambiguous": []
@@ -59505,7 +60489,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 229,
+          "line": 230,
           "raw_target": "wiki/entities/temporistics-type-pfne-en.md",
           "resolved": "wiki/entities/temporistics-type-pfne-en.md",
           "ambiguous": []
@@ -59594,7 +60578,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 229,
+          "line": 230,
           "raw_target": "wiki/entities/temporistics-type-pfne-ru.md",
           "resolved": "wiki/entities/temporistics-type-pfne-ru.md",
           "ambiguous": []
@@ -59683,7 +60667,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 229,
+          "line": 230,
           "raw_target": "wiki/entities/temporistics-type-pfne-uk.md",
           "resolved": "wiki/entities/temporistics-type-pfne-uk.md",
           "ambiguous": []
@@ -59772,7 +60756,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 230,
+          "line": 231,
           "raw_target": "wiki/entities/temporistics-type-pnef-en.md",
           "resolved": "wiki/entities/temporistics-type-pnef-en.md",
           "ambiguous": []
@@ -59861,7 +60845,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 230,
+          "line": 231,
           "raw_target": "wiki/entities/temporistics-type-pnef-ru.md",
           "resolved": "wiki/entities/temporistics-type-pnef-ru.md",
           "ambiguous": []
@@ -59950,7 +60934,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 230,
+          "line": 231,
           "raw_target": "wiki/entities/temporistics-type-pnef-uk.md",
           "resolved": "wiki/entities/temporistics-type-pnef-uk.md",
           "ambiguous": []
@@ -60039,7 +61023,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 231,
+          "line": 232,
           "raw_target": "wiki/entities/temporistics-type-pnfe-en.md",
           "resolved": "wiki/entities/temporistics-type-pnfe-en.md",
           "ambiguous": []
@@ -60128,7 +61112,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 231,
+          "line": 232,
           "raw_target": "wiki/entities/temporistics-type-pnfe-ru.md",
           "resolved": "wiki/entities/temporistics-type-pnfe-ru.md",
           "ambiguous": []
@@ -60217,7 +61201,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 231,
+          "line": 232,
           "raw_target": "wiki/entities/temporistics-type-pnfe-uk.md",
           "resolved": "wiki/entities/temporistics-type-pnfe-uk.md",
           "ambiguous": []
@@ -62715,7 +63699,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 202,
+          "line": 203,
           "raw_target": "wiki/relations/temporistics-intertype-relations-en.md",
           "resolved": "wiki/relations/temporistics-intertype-relations-en.md",
           "ambiguous": []
@@ -62743,7 +63727,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 131,
+          "line": 132,
           "raw_target": "temporistics-intertype-relations-en",
           "resolved": "wiki/relations/temporistics-intertype-relations-en.md",
           "ambiguous": []
@@ -62824,7 +63808,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 202,
+          "line": 203,
           "raw_target": "wiki/relations/temporistics-intertype-relations-ru.md",
           "resolved": "wiki/relations/temporistics-intertype-relations-ru.md",
           "ambiguous": []
@@ -62852,7 +63836,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 131,
+          "line": 132,
           "raw_target": "temporistics-intertype-relations-ru",
           "resolved": "wiki/relations/temporistics-intertype-relations-ru.md",
           "ambiguous": []
@@ -62940,7 +63924,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 202,
+          "line": 203,
           "raw_target": "wiki/relations/temporistics-intertype-relations-uk.md",
           "resolved": "wiki/relations/temporistics-intertype-relations-uk.md",
           "ambiguous": []
@@ -62968,7 +63952,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 131,
+          "line": 132,
           "raw_target": "temporistics-intertype-relations-uk",
           "resolved": "wiki/relations/temporistics-intertype-relations-uk.md",
           "ambiguous": []
@@ -77377,7 +78361,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 207,
+          "line": 208,
           "raw_target": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
           "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
           "ambiguous": []
@@ -77610,7 +78594,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 207,
+          "line": 208,
           "raw_target": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
           "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
           "ambiguous": []
@@ -77850,7 +78834,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 207,
+          "line": 208,
           "raw_target": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
           "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
           "ambiguous": []
@@ -78063,7 +79047,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 235,
+          "line": 236,
           "raw_target": "wiki/sources/typology-activity-theory-mapping-en.md",
           "resolved": "wiki/sources/typology-activity-theory-mapping-en.md",
           "ambiguous": []
@@ -78135,7 +79119,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 235,
+          "line": 236,
           "raw_target": "wiki/sources/typology-activity-theory-mapping-ru.md",
           "resolved": "wiki/sources/typology-activity-theory-mapping-ru.md",
           "ambiguous": []
@@ -78207,7 +79191,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 235,
+          "line": 236,
           "raw_target": "wiki/sources/typology-activity-theory-mapping-uk.md",
           "resolved": "wiki/sources/typology-activity-theory-mapping-uk.md",
           "ambiguous": []
@@ -78277,7 +79261,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 236,
+          "line": 237,
           "raw_target": "wiki/sources/typology-authors-timeline-en.md",
           "resolved": "wiki/sources/typology-authors-timeline-en.md",
           "ambiguous": []
@@ -78376,7 +79360,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 236,
+          "line": 237,
           "raw_target": "wiki/sources/typology-authors-timeline-ru.md",
           "resolved": "wiki/sources/typology-authors-timeline-ru.md",
           "ambiguous": []
@@ -78475,7 +79459,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 236,
+          "line": 237,
           "raw_target": "wiki/sources/typology-authors-timeline-uk.md",
           "resolved": "wiki/sources/typology-authors-timeline-uk.md",
           "ambiguous": []
@@ -78578,7 +79562,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 240,
+          "line": 241,
           "raw_target": "wiki/sources/typology-researchers-en.md",
           "resolved": "wiki/sources/typology-researchers-en.md",
           "ambiguous": []
@@ -78667,7 +79651,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 240,
+          "line": 241,
           "raw_target": "wiki/sources/typology-researchers-ru.md",
           "resolved": "wiki/sources/typology-researchers-ru.md",
           "ambiguous": []
@@ -78756,7 +79740,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 240,
+          "line": 241,
           "raw_target": "wiki/sources/typology-researchers-uk.md",
           "resolved": "wiki/sources/typology-researchers-uk.md",
           "ambiguous": []
@@ -78837,7 +79821,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 244,
+          "line": 245,
           "raw_target": "wiki/sources/volkov-voloskova-gladkikh-multilevel-compatibility-2025-en.md",
           "resolved": "wiki/sources/volkov-voloskova-gladkikh-multilevel-compatibility-2025-en.md",
           "ambiguous": []
@@ -78918,7 +79902,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 244,
+          "line": 245,
           "raw_target": "wiki/sources/volkov-voloskova-gladkikh-multilevel-compatibility-2025-ru.md",
           "resolved": "wiki/sources/volkov-voloskova-gladkikh-multilevel-compatibility-2025-ru.md",
           "ambiguous": []
@@ -78999,7 +79983,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 244,
+          "line": 245,
           "raw_target": "wiki/sources/volkov-voloskova-gladkikh-multilevel-compatibility-2025-uk.md",
           "resolved": "wiki/sources/volkov-voloskova-gladkikh-multilevel-compatibility-2025-uk.md",
           "ambiguous": []
@@ -84267,6 +85251,33 @@
         "wiki/concepts/temporistics-future-technology-attitudes-en.md",
         "wiki/concepts/temporistics-future-technology-attitudes-ru.md",
         "wiki/concepts/temporistics-future-technology-attitudes-uk.md"
+      ]
+    },
+    {
+      "translation_group": "temporistics-high-eternity-unifying-principle",
+      "locales": [
+        "en",
+        "ru",
+        "uk"
+      ],
+      "missing_locales": [],
+      "complete_triad": true,
+      "locale_counts": {
+        "en": 1,
+        "ru": 1,
+        "uk": 1
+      },
+      "duplicate_locales": {},
+      "statuses": [
+        "active"
+      ],
+      "roles": [
+        "research-appendix"
+      ],
+      "members": [
+        "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
+        "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
+        "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md"
       ]
     },
     {

@@ -1,58 +1,73 @@
 ---
-title: Philosopher (Filosof)
+title: Temporistics archetype 2E — Philosopher (Философ)
 type: entity
 tags: [temporistics, eternity, second-aspect, temporistics-type]
 created: 2025-01-15
-updated: 2026-12-15
+updated: 2026-12-27
 lang: en
-sources: ["raw/temporistics", "wiki/entities/temporistics-overview-en.md", "wiki/concepts/compatibility-level-boundaries-en.md", "wiki/concepts/test-result-reading-guide-en.md"]
+sources:
+  - "raw/general/2026-12-27-high-eternity-unifying-principle.md"
+  - "raw/temporistics/theory-description.md"
+  - "raw/temporistics/guru.md"
+  - "raw/temporistics/filosof-philosopher.md"
+  - "wiki/entities/temporistics-overview-en.md"
+  - "wiki/concepts/compatibility-level-boundaries-en.md"
+  - "wiki/concepts/test-result-reading-guide-en.md"
 translation_group: philosopher-filosof
-semantic_version: 1
-reviewed_semantic_version: 1
+semantic_version: 2
+reviewed_semantic_version: 2
 document_status: active
 page_role: entity
 claim_status: [source-attribution, research-hypothesis]
-claims: []
-caveat_ids: []
+claims:
+  - id: second-eternity-source-description
+    status: source-attribution
+  - id: second-eternity-principle-dialogue
+    status: research-hypothesis
+caveat_ids: [typology-is-heuristic, type-is-not-person, untested-conceptual-hypothesis, no-typing-from-pattern-recognition]
 ---
-# Philosopher (Философ)
+# Temporistics archetype 2E — Philosopher (Философ)
 
 English · [[philosopher-filosof-ru|Русский]] · [[philosopher-filosof-uk|Українська]]
 
 <!-- section:definition -->
-In Temporistics, **2E** puts **Eternity** in position 2. This combination expresses a strategic hypothesis about how a person experiences time and interprets the meaning of events. It cannot diagnose anyone, establish spiritual status, define the essence of a person or predict what will happen.
+In Temporistics, **Eternity in the second position** (2E, Russian 2В, Ukrainian 2Вч) traditionally goes by the name Philosopher. Eternity concerns what remains meaningful to someone over time.
 
 <!-- section:meaning -->
-## Compact meaning
+## What the source describes
 
-**Philosopher** is the traditional working name for **2E / Eternity**. It helps you remember this combination. It does not identify an observable category of people.
-
-The hypothesis is that someone may develop a view with others and revise it as circumstances change.
-
-Imagine neighbors planning a gathering in their courtyard. One organizer talks with the neighbors about why they gather and refines their shared sense of what matters across meetings.
-
-If someone specifically asked the organizer to do this, the request itself might explain the behavior. Check what happens when nobody asks.
+<!-- claim:second-eternity-source-description -->
+The [Philosopher](https://temporistics.space/types/eternity2) notices connections between events and welcomes discussion. The account describes someone who tries out different interpretations of what those events mean.
 
 <!-- section:reading -->
-## How to read it
+## How the hypothesis might look in practice
 
-Compare several decisions and stories. Look for recurring patterns and for counterexamples. Could another code fit better? Check whether the pattern persists when the person’s role, skills, health, culture or circumstances differ. A crisis may also explain what you see.
+<!-- claim:second-eternity-principle-dialogue -->
+Before We Build links both 1E and 2E to the search for a principle that gives different events a common meaning. This hypothesis remains untested.
+
+After a courtyard cleanup, Pavel asked to borrow a drill from the neighbor he had painted a bench with. After a tea party, Vera asked the neighbor she had set the table with to water her plants while she was away. Anton noticed that in both cases two people worked together and then one asked the other for a favor.
+
+Anton wonders whether the gathering would still have been worthwhile if nobody had asked for help. Maybe what mattered was doing something together. He suggests asking the neighbors what they value. They might value both. This illustrates the proposed role of 2E.
+
+Someone may have asked Anton to lead the discussion as part of his role as organizer. Compare several decisions he made in other circumstances and look for counterexamples.
 
 <!-- section:caveat -->
-## Important
+## Limits of interpretation
 
-The archetype does not determine morality, dignity, calling, profession, safety, or relationship outcome.
+Both the Guru and the Philosopher may notice a pattern. That observation alone cannot establish a person’s Eternity position. The code cannot define a person or measure intelligence. It gives no basis for a diagnosis or for judging spiritual standing, morality, dignity, calling or profession. It cannot establish whether a relationship is safe or predict its outcome.
 
 <!-- section:questions -->
-## Questions for verification
+## Questions to ask
 
-- How does the person’s attitude to questions of lasting meaning show up in different situations?
-- What would you have to observe to favor a different position?
-- Does the pattern persist when the pressure lifts or the person steps out of a particular role?
+- What stood out to you at these gatherings?
+- How did you decide what to do next time?
+- What might change your decision?
 
 <!-- section:see-also -->
 ## See also
 
+- [[temporistics-high-eternity-unifying-principle-en|Eternity in the first two positions and the search for a unifying principle]]
+- [[guru-en|Eternity in the first position (1E) — Guru]]
 - [[temporistics-overview-en]]
 - [[compatibility-level-boundaries-en]]
 - [[test-result-reading-guide-en]]
