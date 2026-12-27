@@ -3,7 +3,7 @@ title: Темпористика як гіпотеза маршрутизації
 type: concept
 tags: [temporistics, cognitive-resources, temporal-routing, neuroscience-analogy, christian-application, uk]
 created: 2026-06-27
-updated: 2026-12-15
+updated: 2026-12-27
 lang: uk
 status: research-hypothesis
 sources: [wiki/sources/temporistics-detailed-uk.md, wiki/concepts/latent-process-uk.md, wiki/concepts/temporistics-third-aspect-sin-patterns-uk.md, wiki/concepts/neuroscience-compatibility-bridges-uk.md, wiki/sources/brain-typology-neuroscience-uk.md, wiki/concepts/compatibility-level-boundaries-uk.md]
@@ -92,4 +92,4 @@ caveat_ids: []
 
 З профілю не випливають цінність людини, мозковий тип, моральність, безпека, доля, покликання, придатність до шлюбу чи результат стосунків. Сторінка не пропонує числового бюджету, коефіцієнтів або вердикту для пари.
 
-Див. також: [[strategic-compatibility-uk]], [[latent-process-uk]], [[compatibility-level-boundaries-uk]], [[neuroscience-compatibility-bridges-uk]], [[temporistics-future-technology-attitudes-uk]].
+Див. також: [[strategic-compatibility-uk]], [[latent-process-uk]], [[compatibility-level-boundaries-uk]], [[neuroscience-compatibility-bridges-uk]], [[temporistics-future-technology-attitudes-uk]], [[afanasyev-third-function-theorizing-hypothesis-uk|Гіпотеза про схильність до теоретизування за третьою функцією]].

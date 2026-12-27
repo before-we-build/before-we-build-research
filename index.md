@@ -6,12 +6,12 @@ This is the generated, language-neutral catalog. Reader entrypoints are the loca
 
 ## Inventory
 
-- Markdown pages: **654**
-- Translation groups: **218**
-- Complete EN/RU/UK triads: **218**
+- Markdown pages: **657**
+- Translation groups: **219**
+- Complete EN/RU/UK triads: **219**
 - Missing language files: **0**
-- Document statuses: active=651, historical=3
-- Page roles: application=24, entity=249, explanation=129, hub=18, relation=12, research-appendix=84, source-summary=138
+- Document statuses: active=654, historical=3
+- Page roles: application=24, entity=249, explanation=129, hub=18, relation=12, research-appendix=87, source-summary=138
 
 ## Reader entrypoints
 
@@ -29,6 +29,7 @@ This is the generated, language-neutral catalog. Reader entrypoints are the loca
 | afanasyev-model | [Afanasyev's Psychosophy Model](wiki/concepts/afanasyev-model-en.md) | [Модель психософии Афанасьева](wiki/concepts/afanasyev-model-ru.md) | [Модель психософії Афанасьєва](wiki/concepts/afanasyev-model-uk.md) | active | explanation | 3 |
 | afanasyev-resource-distribution-model | [A Resource Reading of Afanasyev's Model](wiki/concepts/afanasyev-resource-distribution-model-en.md) | [Ресурсное прочтение модели Афанасьева](wiki/concepts/afanasyev-resource-distribution-model-ru.md) | [Ресурсне прочитання моделі Афанасьєва](wiki/concepts/afanasyev-resource-distribution-model-uk.md) | active | research-appendix | 1 |
 | afanasyev-syntax-of-love | [Afanasyev's Syntax of Love](wiki/concepts/afanasyev-syntax-of-love-en.md) | [«Синтаксис любви» Афанасьева](wiki/concepts/afanasyev-syntax-of-love-ru.md) | [«Синтаксис кохання» Афанасьєва](wiki/concepts/afanasyev-syntax-of-love-uk.md) | active | explanation | 1 |
+| afanasyev-third-function-theorizing-hypothesis | [The third function and the tendency to theorize across Afanasyev-based typologies](wiki/concepts/afanasyev-third-function-theorizing-hypothesis-en.md) | [Гипотеза о склонности третьей функции к теоретизированию](wiki/concepts/afanasyev-third-function-theorizing-hypothesis-ru.md) | [Гіпотеза про схильність третьої функції до теоретизування](wiki/concepts/afanasyev-third-function-theorizing-hypothesis-uk.md) | active | research-appendix | 1 |
 | ai-text-style-evidence | [AI text style: evidence and editorial limits](wiki/sources/ai-text-style-evidence-en.md) | [«Нейронность» текста: исследования и границы редактуры](wiki/sources/ai-text-style-evidence-ru.md) | [«Нейронність» тексту: дослідження та межі редагування](wiki/sources/ai-text-style-evidence-uk.md) | active | source-summary | 1 |
 | augustinaviciute-information-metabolism-foundations | [Augustinavičiūtė — Information-Metabolism Foundations for the Aspect Audit](wiki/sources/augustinaviciute-information-metabolism-foundations-en.md) | [Аугустинавичюте — основания информационного метаболизма для аудита аспектов](wiki/sources/augustinaviciute-information-metabolism-foundations-ru.md) | [Аугустінавічюте — засади інформаційного метаболізму для аудиту аспектів](wiki/sources/augustinaviciute-information-metabolism-foundations-uk.md) | active | source-summary | 1 |
 | avtor-author | [Temporistics archetype 1P — Author (Автор)](wiki/entities/avtor-author-en.md) | [Темпористический архетип 1P — Автор](wiki/entities/avtor-author-ru.md) | [Темпористичний архетип 1P — Автор](wiki/entities/avtor-author-uk.md) | active | entity | 1 |

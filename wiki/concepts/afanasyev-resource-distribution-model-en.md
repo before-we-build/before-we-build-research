@@ -3,7 +3,7 @@ title: A Resource Reading of Afanasyev's Model
 type: concept
 tags: [psychosophy, afanasyev, resource-distribution, operational-level, project-hypothesis, en]
 created: 2026-06-07
-updated: 2026-12-15
+updated: 2026-12-27
 lang: en
 sources: [wiki/concepts/afanasyev-model-en.md, wiki/sources/psychosophy-detailed-en.md, raw/psychosophy/what-is-psychosophy.md, raw/psychosophy/aspects.md, raw/psychosophy/first-function.md, raw/psychosophy/second-function.md, raw/psychosophy/third-function.md, raw/psychosophy/fourth-function.md, wiki/sources/psychosophy-volition-functions-en.md, wiki/sources/psychosophy-logic-functions-en.md, wiki/sources/psychosophy-emotion-functions-en.md, wiki/sources/psychosophy-physics-functions-en.md]
 translation_group: afanasyev-resource-distribution-model
@@ -101,4 +101,4 @@ A Psychosophy code does not establish morality, dignity, faith, maturity, safety
 
 Until researchers test these questions, the resource reading remains a way to frame questions.
 
-See also: [[operational-compatibility-en]], [[latent-process-en]], [[compatibility-level-boundaries-en]].
+See also: [[operational-compatibility-en]], [[latent-process-en]], [[compatibility-level-boundaries-en]], [[afanasyev-third-function-theorizing-hypothesis-en|Hypothesis about the tendency to theorize in the third position]].

@@ -3,7 +3,7 @@ title: Temporistics as a Cognitive-Resource Routing Hypothesis
 type: concept
 tags: [temporistics, cognitive-resources, temporal-routing, neuroscience-analogy, christian-application, en]
 created: 2026-06-27
-updated: 2026-12-15
+updated: 2026-12-27
 lang: en
 status: research-hypothesis
 sources: [wiki/sources/temporistics-detailed-en.md, wiki/concepts/latent-process-en.md, wiki/concepts/temporistics-third-aspect-sin-patterns-en.md, wiki/concepts/neuroscience-compatibility-bridges-en.md, wiki/sources/brain-typology-neuroscience-en.md, wiki/concepts/compatibility-level-boundaries-en.md]
@@ -92,4 +92,4 @@ The hypothesis weakens if independent raters do not agree, predicted differences
 
 A profile does not establish human worth, brain type, morality, safety, destiny, vocation, suitability for marriage, or relationship outcome. This page offers no numerical budget, coefficient, or verdict for a pair.
 
-See also: [[strategic-compatibility-en]], [[latent-process-en]], [[compatibility-level-boundaries-en]], [[neuroscience-compatibility-bridges-en]], [[temporistics-future-technology-attitudes-en]].
+See also: [[strategic-compatibility-en]], [[latent-process-en]], [[compatibility-level-boundaries-en]], [[neuroscience-compatibility-bridges-en]], [[temporistics-future-technology-attitudes-en]], [[afanasyev-third-function-theorizing-hypothesis-en|Hypothesis about the tendency to theorize in the third position]].

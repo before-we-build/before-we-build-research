@@ -3,7 +3,7 @@ title: Ресурсне прочитання моделі Афанасьєва
 type: concept
 tags: [psychosophy, afanasyev, resource-distribution, operational-level, project-hypothesis, uk]
 created: 2026-06-07
-updated: 2026-12-15
+updated: 2026-12-27
 lang: uk
 sources: [wiki/concepts/afanasyev-model-uk.md, wiki/sources/psychosophy-detailed-uk.md, raw/psychosophy/what-is-psychosophy.md, raw/psychosophy/aspects.md, raw/psychosophy/first-function.md, raw/psychosophy/second-function.md, raw/psychosophy/third-function.md, raw/psychosophy/fourth-function.md, wiki/sources/psychosophy-volition-functions-uk.md, wiki/sources/psychosophy-logic-functions-uk.md, wiki/sources/psychosophy-emotion-functions-uk.md, wiki/sources/psychosophy-physics-functions-uk.md]
 translation_group: afanasyev-resource-distribution-model
@@ -101,4 +101,4 @@ caveat_ids: []
 
 Поки це не перевірено, ресурсне прочитання допомагає лише формулювати запитання.
 
-Див. також: [[operational-compatibility-uk]], [[latent-process-uk]], [[compatibility-level-boundaries-uk]].
+Див. також: [[operational-compatibility-uk]], [[latent-process-uk]], [[compatibility-level-boundaries-uk]], [[afanasyev-third-function-theorizing-hypothesis-uk|Гіпотеза про схильність до теоретизування за третьою функцією]].
