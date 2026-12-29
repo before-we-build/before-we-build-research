@@ -93,3 +93,5 @@ Both studies used the same summaries. Selection, wording, gaps and errors common
 ## How to check the results
 
 See the [report, protocol, lag table and code](https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/aspect-lags-1526-2025). With Python 3.11 or later and NumPy, run `python -B research/studies/aspect-lags-1526-2025/check.py` from the repository root.
+
+We returned to [[temporistics-science-religion-en|Past in science and Future in religion]] with 300 new summaries and separate ratings for each motif.

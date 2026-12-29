@@ -93,3 +93,5 @@ sources:
 ## Как проверить результаты
 
 См. [отчёт, протокол, таблицу сдвигов и код](https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/aspect-lags-1526-2025). Нужны Python 3.11 или новее и NumPy. Из корня репозитория запустите `python -B research/studies/aspect-lags-1526-2025/check.py`.
+
+Мы ещё раз сравнили [[temporistics-science-religion-ru|Прошлое в науке и Будущее в религии]]. Для этого мы добавили 300 новых пересказов и оценили каждый мотив отдельно.

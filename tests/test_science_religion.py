@@ -128,6 +128,23 @@ class ArchiveTests(unittest.TestCase):
             for i in range(10, 40, 10):
                 self.assertLessEqual(study.primary(profiles, range(i, i+10))["n"], 36)
 
+    def test_observed_leads_and_calendar_overlap(self):
+        results = study.report(0)
+        new, old, pooled = (results[s]["lags"][1] for s in study.SAMPLES)
+        self.assertEqual([row["n"] for row in (new, old, pooled)], [48, 48, 48])
+        self.assertEqual(new["joint"]["forward"],
+                         [[1566, 1576], [1736, 1746], [1826, 1836], [1856, 1866], [2006, 2016]])
+        self.assertEqual(new["joint"]["reverse"], [[1726, 1736]])
+        self.assertAlmostEqual(new["D"], .5445451941176956)
+        self.assertAlmostEqual(old["D"], -.0992224874663756)
+        self.assertEqual(pooled["D"], 0)
+        self.assertFalse(results["new"]["splits"]["early"]["eligible"])
+        self.assertTrue(results["new"]["splits"]["late"]["eligible"])
+        extra = results["all"]["exploratory"]
+        self.assertEqual(extra["overlap"]["science_P"]["shared"], [1566])
+        self.assertEqual(len(extra["overlap"]["religion_F"]["shared"]), 11)
+        self.assertEqual(extra["mixed"]["new_science_old_religion"]["forward"]["both"], 3)
+
     def test_tables_from_sources(self):
         for name, length in (("ratings", 800), ("decades", 900), ("lags", 198)):
             out = io.StringIO()

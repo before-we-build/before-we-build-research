@@ -162,6 +162,20 @@ def tests_of_order(point, splits, readings, controls):
                     for v in [*splits.values(), readings["11"], readings["22"]]))
 
 
+def sample_overlap(data):
+    """Exploratory check after seeing the estimates: do the samples capture the same rises?"""
+    sets = {name: profiles(data, name) for name in ("new", "old")}
+    overlap = {}
+    for index, label in enumerate(("science_P", "religion_F")):
+        a, b = (changes(rows[index]) for rows in sets.values())
+        common = [i for i, (x, y) in enumerate(zip(a, b, strict=True)) if None not in (x, y)]
+        overlap[label] = dict(observed=len(common), new=sum(a[i] > 0 for i in common),
+                              old=sum(b[i] > 0 for i in common),
+                              shared=[START+10*(i+1) for i in common if a[i] > 0 and b[i] > 0])
+    return dict(overlap=overlap, mixed={x+"_science_"+y+"_religion": primary((sets[x][0], sets[y][1]))
+                                        for x, y in (("new", "old"), ("old", "new"))})
+
+
 def report(trials=9999):
     data = read_data()
     result = {}
@@ -184,6 +198,7 @@ def report(trials=9999):
             if sample == "new":
                 item["stable"] = tests_of_order(search[1], splits, readings, checks["5"])
         result[sample] = item
+    result["all"]["exploratory"] = sample_overlap(data)
     return result
 
 

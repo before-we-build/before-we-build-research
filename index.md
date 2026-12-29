@@ -6,12 +6,12 @@ This is the generated, language-neutral catalog. Reader entrypoints are the loca
 
 ## Inventory
 
-- Markdown pages: **681**
-- Translation groups: **227**
-- Complete EN/RU/UK triads: **227**
+- Markdown pages: **684**
+- Translation groups: **228**
+- Complete EN/RU/UK triads: **228**
 - Missing language files: **0**
-- Document statuses: active=678, historical=3
-- Page roles: application=24, entity=249, explanation=129, hub=18, relation=12, research-appendix=111, source-summary=138
+- Document statuses: active=681, historical=3
+- Page roles: application=24, entity=249, explanation=129, hub=18, relation=12, research-appendix=114, source-summary=138
 
 ## Reader entrypoints
 
@@ -205,6 +205,7 @@ This is the generated, language-neutral catalog. Reader entrypoints are the loca
 | temporistics-intertype-relations | [Proposed Temporistics Intertype Relations](wiki/relations/temporistics-intertype-relations-en.md) | [Предлагаемые интертипные отношения в Temporistics](wiki/relations/temporistics-intertype-relations-ru.md) | [Запропоновані інтертипні відносини в Temporistics](wiki/relations/temporistics-intertype-relations-uk.md) | active | relation | 1 |
 | temporistics-model | [Temporistics Model](wiki/concepts/temporistics-model-en.md) | [Модель темпористики](wiki/concepts/temporistics-model-ru.md) | [Модель темпористики](wiki/concepts/temporistics-model-uk.md) | active | explanation | 1 |
 | temporistics-overview | [Temporistics Overview](wiki/entities/temporistics-overview-en.md) | [Обзор темпористики](wiki/entities/temporistics-overview-ru.md) | [Огляд темпористики](wiki/entities/temporistics-overview-uk.md) | active | entity | 4 |
+| temporistics-science-religion | [Which motif becomes more common first, Past in science or Future in religion? 1526–2025](wiki/concepts/temporistics-science-religion-en.md) | [Что растёт раньше — доля Прошлого в науке или доля Будущего в религии? 1526–2025 годы](wiki/concepts/temporistics-science-religion-ru.md) | [Що зростає раніше — частка Минулого в науці чи частка Майбутнього в релігії? 1526–2025 роки](wiki/concepts/temporistics-science-religion-uk.md) | active | research-appendix | 1 |
 | temporistics-test-specification | [Temporistics Test Specification](wiki/concepts/temporistics-test-specification-en.md) | [Спецификация теста по темпористике](wiki/concepts/temporistics-test-specification-ru.md) | [Специфікація тесту з темпористики](wiki/concepts/temporistics-test-specification-uk.md) | active | research-appendix | 2 |
 | temporistics-tetrad-decades | [Tetrad cycles and time lags across five fields by decade, 1526–2025](wiki/concepts/temporistics-tetrad-decades-en.md) | [Циклы тетрад и сдвиги между пятью областями по десятилетиям, 1526–2025 годы](wiki/concepts/temporistics-tetrad-decades-ru.md) | [Цикли тетрад і зсуви між п’ятьма галузями за десятиліттями, 1526–2025 роки](wiki/concepts/temporistics-tetrad-decades-uk.md) | active | research-appendix | 1 |
 | temporistics-tetrad-domains | [Testing the order of tetrads across five fields, 1526–2025](wiki/concepts/temporistics-tetrad-domains-en.md) | [Проверка порядка тетрад в пяти областях за 1526–2025 годы](wiki/concepts/temporistics-tetrad-domains-ru.md) | [Перевірка порядку тетрад у п’яти галузях за 1526–2025 роки](wiki/concepts/temporistics-tetrad-domains-uk.md) | active | research-appendix | 1 |
