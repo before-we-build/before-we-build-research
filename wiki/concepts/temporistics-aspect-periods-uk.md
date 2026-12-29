@@ -109,3 +109,5 @@ sources:
 ## Як перевірити результати
 
 Див. [звіт, протокол, таблицю періодів і код](https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/aspect-periods-1526-2025). Потрібні Python 3.11 або новіша версія та NumPy. З кореневої теки репозиторію запустіть `python -B research/studies/aspect-periods-1526-2025/check.py`.
+
+У наступному дослідженні ми перевірили, [[temporistics-aspect-lags-uk|чи зростала частка Майбутнього у філософії або релігії після зростання частки Минулого в науці]].

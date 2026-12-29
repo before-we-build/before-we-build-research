@@ -109,3 +109,5 @@ The [[temporistics-tetrad-periods-en|earlier tetrad study]] on these same summar
 ## How to check the results
 
 See the [report, protocol, period table and code](https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/aspect-periods-1526-2025). With Python 3.11 or later and NumPy, run `python -B research/studies/aspect-periods-1526-2025/check.py` from the repository root.
+
+In the next study we asked [[temporistics-aspect-lags-en|whether a rise in Past in science preceded a rise in Future in philosophy or religion]].

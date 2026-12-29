@@ -2060,3 +2060,8 @@ Updated the scientific-narrative skill and architecture reference to require six
 
 - Recorded the [plan](research/studies/aspect-periods-1526-2025/protocol.md) and split each of 589 agreed pairs into four dependent indicators. The [report](research/studies/aspect-periods-1526-2025/README.md) compares periods on held-out centuries and distinguishes omitted ratings from unselected motifs. Past in science improved all five folds, though none of the 20 searches met the joint criterion.
 - Added a [trilingual appendix](wiki/concepts/temporistics-aspect-periods-en.md), [period curves](research/studies/aspect-periods-1526-2025/periods.csv), and tests of the [aspect estimates](tests/test_aspect_periods.py) and [blocked controls](tests/test_aspect_controls.py).
+
+## [2026-12-29] research | Does one temporal motif rise before another in a different field?
+
+- Specified the [lag analysis](research/studies/aspect-lags-1526-2025/protocol.md) before comparing decade changes. The [report](research/studies/aspect-lags-1526-2025/README.md) documents 1,227 eligible comparisons out of 2,400, the missing technology coverage, two calendar controls and a split at 1776. Neither the full search nor the joint search for Past in science preceding Future in philosophy or religion cleared the planned threshold.
+- Added [all comparisons](research/studies/aspect-lags-1526-2025/lags.csv), a [trilingual appendix](wiki/concepts/temporistics-aspect-lags-en.md) and tests for the [observed changes](tests/test_aspect_lags.py) and [calendar controls](tests/test_aspect_lag_controls.py).
