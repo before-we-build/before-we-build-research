@@ -2040,3 +2040,8 @@ Updated the scientific-narrative skill and architecture reference to require six
 
 - Recorded a [plan before coding](research/studies/tetrad-domains-1526-2025/protocol.md) and compared [100 short descriptions](research/studies/tetrad-domains-1526-2025/cards.md) of philosophy, Western Christianity, visual art, science and technology. In 25 changes between adjacent coded examples, seven followed the proposed order and six went one step back.
 - Published the [timeline and reproducible comparisons](research/studies/tetrad-domains-1526-2025/README.md) and linked a [trilingual appendix](wiki/concepts/temporistics-tetrad-domains-en.md) to the earlier study. The additional comparison of overlapping eras came after coding. Selection, wording and missing observations limit historical interpretation.
+
+## [2026-12-29] research | Time offsets between five fields, 1526–2025
+
+- Reused the archived ratings in a [retrospective comparison](research/studies/tetrad-lags-1526-2025/README.md) across all 20 directions and four quarter-century offsets. Three of 84 comparisons with changes on both sides shared the same transition. The observed inventory allows at most one exact match per pair at a fixed offset.
+- Added a [trilingual appendix](wiki/concepts/temporistics-tetrad-lags-en.md) and [tests](tests/test_tetrad_lags.py). The report distinguishes shared destinations, exact transitions and dated examples, and compares the search with all independent rotations of the five lists of 19 adjacent slots.

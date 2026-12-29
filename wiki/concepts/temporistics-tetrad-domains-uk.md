@@ -97,3 +97,5 @@ sources:
 ## Як перевірити підрахунок
 
 У [звіті](https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-domains-1526-2025) зібрано план перевірки, оцінки й код. З кореневої теки репозиторію запустіть `python -B research/studies/tetrad-domains-1526-2025/check.py`. У розділі `strict` дивіться `series` для рядів і `synchrony` для порівнянь між галузями.
+
+Ми також перевірили, [[temporistics-tetrad-lags-uk|чи повторювалася зміна номера згодом в іншій галузі]].

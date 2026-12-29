@@ -97,3 +97,5 @@ sources:
 ## Как проверить подсчёт
 
 В [отчёте](https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-domains-1526-2025) собраны план проверки, оценки и код. Из корня репозитория запустите `python -B research/studies/tetrad-domains-1526-2025/check.py`. В разделе `strict` смотрите `series` для рядов и `synchrony` для сравнений между областями.
+
+Мы также проверили, [[temporistics-tetrad-lags-ru|повторялась ли смена номера позже в другой области]].

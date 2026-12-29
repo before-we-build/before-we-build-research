@@ -97,3 +97,5 @@ Which words on the card suggest the second theme? Would the pair hold if another
 ## How to check the counts
 
 The [report](https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-domains-1526-2025) includes the protocol, ratings and code. From the repository root, run `python -B research/studies/tetrad-domains-1526-2025/check.py`. Under `strict`, see `series` for the sequences and `synchrony` for comparisons across fields.
+
+We also checked [[temporistics-tetrad-lags-en|whether a change in one field recurred later in another]].
