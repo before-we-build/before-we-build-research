@@ -6,12 +6,12 @@ This is the generated, language-neutral catalog. Reader entrypoints are the loca
 
 ## Inventory
 
-- Markdown pages: **672**
-- Translation groups: **224**
-- Complete EN/RU/UK triads: **224**
+- Markdown pages: **675**
+- Translation groups: **225**
+- Complete EN/RU/UK triads: **225**
 - Missing language files: **0**
-- Document statuses: active=669, historical=3
-- Page roles: application=24, entity=249, explanation=129, hub=18, relation=12, research-appendix=102, source-summary=138
+- Document statuses: active=672, historical=3
+- Page roles: application=24, entity=249, explanation=129, hub=18, relation=12, research-appendix=105, source-summary=138
 
 ## Reader entrypoints
 
@@ -208,6 +208,7 @@ This is the generated, language-neutral catalog. Reader entrypoints are the loca
 | temporistics-tetrad-domains | [Testing the order of tetrads across five fields, 1526–2025](wiki/concepts/temporistics-tetrad-domains-en.md) | [Проверка порядка тетрад в пяти областях за 1526–2025 годы](wiki/concepts/temporistics-tetrad-domains-ru.md) | [Перевірка порядку тетрад у п’яти галузях за 1526–2025 роки](wiki/concepts/temporistics-tetrad-domains-uk.md) | active | research-appendix | 1 |
 | temporistics-tetrad-history | [Testing the order of tetrads in political documents, 1526–2025](wiki/concepts/temporistics-tetrad-history-en.md) | [Проверка порядка тетрад в политических документах 1526–2025 годов](wiki/concepts/temporistics-tetrad-history-ru.md) | [Перевірка порядку тетрад у політичних документах 1526–2025 років](wiki/concepts/temporistics-tetrad-history-uk.md) | active | research-appendix | 1 |
 | temporistics-tetrad-lags | [Do tetrads change at different times in five fields? 1526–2025](wiki/concepts/temporistics-tetrad-lags-en.md) | [Меняются ли тетрады в пяти областях в разное время? 1526–2025 годы](wiki/concepts/temporistics-tetrad-lags-ru.md) | [Чи змінюються тетради в п’яти галузях у різний час? 1526–2025 роки](wiki/concepts/temporistics-tetrad-lags-uk.md) | active | research-appendix | 1 |
+| temporistics-tetrad-periods | [Does each field have its own tetrad cycle? 1526–2025](wiki/concepts/temporistics-tetrad-periods-en.md) | [Есть ли у каждой области свой цикл смены тетрад? 1526–2025 годы](wiki/concepts/temporistics-tetrad-periods-ru.md) | [Чи має кожна галузь свій цикл зміни тетрад? 1526–2025 роки](wiki/concepts/temporistics-tetrad-periods-uk.md) | active | research-appendix | 1 |
 | temporistics-third-aspect-sin-patterns | [The Third Temporal Aspect: Source Motifs and Christian Discernment](wiki/concepts/temporistics-third-aspect-sin-patterns-en.md) | [Третий временной аспект: мотивы источника и христианское рассуждение](wiki/concepts/temporistics-third-aspect-sin-patterns-ru.md) | [Третій часовий аспект: мотиви джерела й християнське розпізнавання](wiki/concepts/temporistics-third-aspect-sin-patterns-uk.md) | active | explanation | 1 |
 | temporistics-third-future-luddism-hypothesis | [Luddism, neo-Luddism, and third Future in Temporistics](wiki/sources/temporistics-third-future-luddism-hypothesis-en.md) | [Луддизм, неолуддизм и третье Будущее в темпористике](wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md) | [Луддизм, неолуддизм і третє Майбутнє в темпористиці](wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md) | active | source-summary | 1 |
 | temporistics-type-efnp | [Temporistics Type EFNP](wiki/entities/temporistics-type-efnp-en.md) | [Темпористический тип ВБНП (EFNP)](wiki/entities/temporistics-type-efnp-ru.md) | [Темпористичний тип Вч-Мб-Тп-Ми (EFNP)](wiki/entities/temporistics-type-efnp-uk.md) | active | entity | 1 |

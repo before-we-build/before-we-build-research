@@ -2050,3 +2050,8 @@ Updated the scientific-narrative skill and architecture reference to require six
 
 - Recorded the [plan](research/studies/tetrad-decades-1526-2025/protocol.md) before coding and compiled 1,250 dated records across 50 decades and five fields. Two shuffled readings by the same model yielded 589 matching motif pairs. Only one adjacent pair of decades met the primary threshold for technology.
 - Added the [report and full chronology](research/studies/tetrad-decades-1526-2025/README.md), [trilingual appendix](wiki/concepts/temporistics-tetrad-decades-en.md), [analysis](research/studies/tetrad-decades-1526-2025/check.py) and [tests](tests/test_tetrad_decades.py). The proposed 70–90 year offset from science to philosophy did not recur consistently. The report separates the planned comparison from the search across fields and subsequent exclusions.
+
+## [2026-12-29] research | Periods within five fields, 1526–2025
+
+- Recorded a [secondary analysis plan](research/studies/tetrad-periods-1526-2025/protocol.md) and reused 589 agreed motif pairs. The [report](research/studies/tetrad-periods-1526-2025/README.md) compares separate and shared periods by holding out each century. It distinguishes a possible 76-year fluctuation in science from ordered changes of six tetrads.
+- Added a [trilingual appendix](wiki/concepts/temporistics-tetrad-periods-en.md), the [period scan](research/studies/tetrad-periods-1526-2025/periods.csv), and tests of [period selection](tests/test_tetrad_periods.py) and [ordered calendars](tests/test_tetrad_calendar_order.py). The no-trend sensitivity analysis and the illustration by quarters were added after seeing the main results.

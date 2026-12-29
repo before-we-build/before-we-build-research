@@ -97,3 +97,5 @@ sources:
 ## Как проверить подсчёты
 
 См. [отчёт, протокол, оценки и код](https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-decades-1526-2025). Из корня репозитория запустите `python -B research/studies/tetrad-decades-1526-2025/check.py`. Для примера с искусством взяты карточки `AR001–AR010`.
+
+[[temporistics-tetrad-periods-ru|Есть ли у каждой области свой цикл смены тетрад?]]

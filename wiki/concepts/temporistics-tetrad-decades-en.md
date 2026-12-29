@@ -97,3 +97,5 @@ The controls give reference points for an exploratory study. Selection, wording 
 ## How to check the counts
 
 See the [report, protocol, ratings and code](https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-decades-1526-2025). From the repository root, run `python -B research/studies/tetrad-decades-1526-2025/check.py`. The example uses cards `AR001–AR010`.
+
+[[temporistics-tetrad-periods-en|Does each field have its own tetrad cycle?]]

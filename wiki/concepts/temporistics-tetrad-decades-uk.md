@@ -97,3 +97,5 @@ sources:
 ## Як перевірити підрахунки
 
 Див. [звіт, протокол, оцінки й код](https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-decades-1526-2025). З кореневої теки репозиторію запустіть `python -B research/studies/tetrad-decades-1526-2025/check.py`. Для прикладу з мистецтвом узято картки `AR001–AR010`.
+
+[[temporistics-tetrad-periods-uk|Чи має кожна галузь свій цикл зміни тетрад?]]
