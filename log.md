@@ -2045,3 +2045,8 @@ Updated the scientific-narrative skill and architecture reference to require six
 
 - Reused the archived ratings in a [retrospective comparison](research/studies/tetrad-lags-1526-2025/README.md) across all 20 directions and four quarter-century offsets. Three of 84 comparisons with changes on both sides shared the same transition. The observed inventory allows at most one exact match per pair at a fixed offset.
 - Added a [trilingual appendix](wiki/concepts/temporistics-tetrad-lags-en.md) and [tests](tests/test_tetrad_lags.py). The report distinguishes shared destinations, exact transitions and dated examples, and compares the search with all independent rotations of the five lists of 19 adjacent slots.
+
+## [2026-12-29] research | Five examples per field and decade, 1526–2025
+
+- Recorded the [plan](research/studies/tetrad-decades-1526-2025/protocol.md) before coding and compiled 1,250 dated records across 50 decades and five fields. Two shuffled readings by the same model yielded 589 matching motif pairs. Only one adjacent pair of decades met the primary threshold for technology.
+- Added the [report and full chronology](research/studies/tetrad-decades-1526-2025/README.md), [trilingual appendix](wiki/concepts/temporistics-tetrad-decades-en.md), [analysis](research/studies/tetrad-decades-1526-2025/check.py) and [tests](tests/test_tetrad_decades.py). The proposed 70–90 year offset from science to philosophy did not recur consistently. The report separates the planned comparison from the search across fields and subsequent exclusions.

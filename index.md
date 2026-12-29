@@ -6,12 +6,12 @@ This is the generated, language-neutral catalog. Reader entrypoints are the loca
 
 ## Inventory
 
-- Markdown pages: **669**
-- Translation groups: **223**
-- Complete EN/RU/UK triads: **223**
+- Markdown pages: **672**
+- Translation groups: **224**
+- Complete EN/RU/UK triads: **224**
 - Missing language files: **0**
-- Document statuses: active=666, historical=3
-- Page roles: application=24, entity=249, explanation=129, hub=18, relation=12, research-appendix=99, source-summary=138
+- Document statuses: active=669, historical=3
+- Page roles: application=24, entity=249, explanation=129, hub=18, relation=12, research-appendix=102, source-summary=138
 
 ## Reader entrypoints
 
@@ -204,6 +204,7 @@ This is the generated, language-neutral catalog. Reader entrypoints are the loca
 | temporistics-model | [Temporistics Model](wiki/concepts/temporistics-model-en.md) | [Модель темпористики](wiki/concepts/temporistics-model-ru.md) | [Модель темпористики](wiki/concepts/temporistics-model-uk.md) | active | explanation | 1 |
 | temporistics-overview | [Temporistics Overview](wiki/entities/temporistics-overview-en.md) | [Обзор темпористики](wiki/entities/temporistics-overview-ru.md) | [Огляд темпористики](wiki/entities/temporistics-overview-uk.md) | active | entity | 4 |
 | temporistics-test-specification | [Temporistics Test Specification](wiki/concepts/temporistics-test-specification-en.md) | [Спецификация теста по темпористике](wiki/concepts/temporistics-test-specification-ru.md) | [Специфікація тесту з темпористики](wiki/concepts/temporistics-test-specification-uk.md) | active | research-appendix | 2 |
+| temporistics-tetrad-decades | [Tetrad cycles and time lags across five fields by decade, 1526–2025](wiki/concepts/temporistics-tetrad-decades-en.md) | [Циклы тетрад и сдвиги между пятью областями по десятилетиям, 1526–2025 годы](wiki/concepts/temporistics-tetrad-decades-ru.md) | [Цикли тетрад і зсуви між п’ятьма галузями за десятиліттями, 1526–2025 роки](wiki/concepts/temporistics-tetrad-decades-uk.md) | active | research-appendix | 1 |
 | temporistics-tetrad-domains | [Testing the order of tetrads across five fields, 1526–2025](wiki/concepts/temporistics-tetrad-domains-en.md) | [Проверка порядка тетрад в пяти областях за 1526–2025 годы](wiki/concepts/temporistics-tetrad-domains-ru.md) | [Перевірка порядку тетрад у п’яти галузях за 1526–2025 роки](wiki/concepts/temporistics-tetrad-domains-uk.md) | active | research-appendix | 1 |
 | temporistics-tetrad-history | [Testing the order of tetrads in political documents, 1526–2025](wiki/concepts/temporistics-tetrad-history-en.md) | [Проверка порядка тетрад в политических документах 1526–2025 годов](wiki/concepts/temporistics-tetrad-history-ru.md) | [Перевірка порядку тетрад у політичних документах 1526–2025 років](wiki/concepts/temporistics-tetrad-history-uk.md) | active | research-appendix | 1 |
 | temporistics-tetrad-lags | [Do tetrads change at different times in five fields? 1526–2025](wiki/concepts/temporistics-tetrad-lags-en.md) | [Меняются ли тетрады в пяти областях в разное время? 1526–2025 годы](wiki/concepts/temporistics-tetrad-lags-ru.md) | [Чи змінюються тетради в п’яти галузях у різний час? 1526–2025 роки](wiki/concepts/temporistics-tetrad-lags-uk.md) | active | research-appendix | 1 |

@@ -103,3 +103,5 @@ Would the same delay recur with several independently selected works per period?
 ## How to check the counts
 
 The [study report and code](https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-lags-1526-2025) describe the comparisons. From the repository root, run `python -B research/studies/tetrad-lags-1526-2025/check.py --rotations`.
+
+See the [[temporistics-tetrad-decades-en|follow-up with five examples per field per decade]].

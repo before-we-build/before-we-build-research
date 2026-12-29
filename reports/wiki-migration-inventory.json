@@ -9,32 +9,32 @@
     "phase": "before consolidation and language-path migration"
   },
   "current_summary": {
-    "pages": 669,
-    "translation_groups": 223,
-    "complete_triads": 223,
+    "pages": 672,
+    "translation_groups": 224,
+    "complete_triads": 224,
     "missing_language_files": 0,
     "document_statuses": {
-      "active": 666,
+      "active": 669,
       "historical": 3
     },
     "page_claim_statuses": {
       "application-guidance": 57,
       "contested": 12,
-      "evidence-informed": 15,
+      "evidence-informed": 18,
       "historical-proposal": 3,
       "normative-rule": 42,
       "project-definition": 180,
-      "research-hypothesis": 498,
+      "research-hypothesis": 501,
       "source-attribution": 417
     },
     "identified_claim_statuses": {
       "application-guidance": 45,
       "contested": 9,
-      "evidence-informed": 21,
+      "evidence-informed": 33,
       "historical-proposal": 6,
       "normative-rule": 36,
       "project-definition": 90,
-      "research-hypothesis": 255,
+      "research-hypothesis": 258,
       "source-attribution": 135
     },
     "groups_with_duplicate_locales": 0,
@@ -29360,6 +29360,354 @@
       ]
     },
     {
+      "path": "wiki/concepts/temporistics-tetrad-decades-en.md",
+      "title": "Tetrad cycles and time lags across five fields by decade, 1526–2025",
+      "lang": "en",
+      "translation_group": "temporistics-tetrad-decades",
+      "document_status": "active",
+      "page_role": "research-appendix",
+      "semantic_version": 1,
+      "reviewed_semantic_version": 1,
+      "claim_status": [
+        "research-hypothesis",
+        "evidence-informed"
+      ],
+      "claims": {
+        "tetrad-decades-order-and-lag": "research-hypothesis",
+        "tetrad-decades-coverage": "evidence-informed",
+        "tetrad-decades-steps": "evidence-informed",
+        "tetrad-decades-science-philosophy": "evidence-informed",
+        "tetrad-decades-search": "evidence-informed"
+      },
+      "caveat_ids": [
+        "exploratory-analysis",
+        "purposive-document-sample",
+        "dependent-observations",
+        "no-person-typing",
+        "no-generational-inference",
+        "no-causal-inference"
+      ],
+      "sources": [
+        "research/studies/tetrad-decades-1526-2025/README.md",
+        "research/studies/tetrad-decades-1526-2025/protocol.md",
+        "research/studies/tetrad-decades-1526-2025/ratings.csv",
+        "research/studies/tetrad-decades-1526-2025/check.py",
+        "raw/general/tetrad-decades-1526-2025/philosophy.csv",
+        "raw/general/tetrad-decades-1526-2025/religion.csv",
+        "raw/general/tetrad-decades-1526-2025/art.csv",
+        "raw/general/tetrad-decades-1526-2025/science.csv",
+        "raw/general/tetrad-decades-1526-2025/technology.csv"
+      ],
+      "section_ids": [
+        "question",
+        "method",
+        "example",
+        "order",
+        "lags",
+        "limits",
+        "researcher-route"
+      ],
+      "inbound_links": [
+        {
+          "source": "index.md",
+          "line": 207,
+          "raw_target": "wiki/concepts/temporistics-tetrad-decades-en.md",
+          "resolved": "wiki/concepts/temporistics-tetrad-decades-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-ru.md",
+          "line": 40,
+          "raw_target": "temporistics-tetrad-decades-en",
+          "resolved": "wiki/concepts/temporistics-tetrad-decades-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-uk.md",
+          "line": 40,
+          "raw_target": "temporistics-tetrad-decades-en",
+          "resolved": "wiki/concepts/temporistics-tetrad-decades-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-lags-en.md",
+          "line": 107,
+          "raw_target": "temporistics-tetrad-decades-en",
+          "resolved": "wiki/concepts/temporistics-tetrad-decades-en.md",
+          "ambiguous": []
+        }
+      ],
+      "outbound_links": [
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-en.md",
+          "line": 40,
+          "raw_target": "temporistics-tetrad-decades-ru",
+          "resolved": "wiki/concepts/temporistics-tetrad-decades-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-en.md",
+          "line": 40,
+          "raw_target": "temporistics-tetrad-decades-uk",
+          "resolved": "wiki/concepts/temporistics-tetrad-decades-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-en.md",
+          "line": 46,
+          "raw_target": "temporistics-tetrad-lags-en",
+          "resolved": "wiki/concepts/temporistics-tetrad-lags-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-en.md",
+          "line": 71,
+          "raw_target": "temporistics-tetrad-history-en",
+          "resolved": "wiki/concepts/temporistics-tetrad-history-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-en.md",
+          "line": 99,
+          "raw_target": "https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-decades-1526-2025",
+          "resolved": null,
+          "ambiguous": []
+        }
+      ]
+    },
+    {
+      "path": "wiki/concepts/temporistics-tetrad-decades-ru.md",
+      "title": "Циклы тетрад и сдвиги между пятью областями по десятилетиям, 1526–2025 годы",
+      "lang": "ru",
+      "translation_group": "temporistics-tetrad-decades",
+      "document_status": "active",
+      "page_role": "research-appendix",
+      "semantic_version": 1,
+      "reviewed_semantic_version": 1,
+      "claim_status": [
+        "research-hypothesis",
+        "evidence-informed"
+      ],
+      "claims": {
+        "tetrad-decades-order-and-lag": "research-hypothesis",
+        "tetrad-decades-coverage": "evidence-informed",
+        "tetrad-decades-steps": "evidence-informed",
+        "tetrad-decades-science-philosophy": "evidence-informed",
+        "tetrad-decades-search": "evidence-informed"
+      },
+      "caveat_ids": [
+        "exploratory-analysis",
+        "purposive-document-sample",
+        "dependent-observations",
+        "no-person-typing",
+        "no-generational-inference",
+        "no-causal-inference"
+      ],
+      "sources": [
+        "research/studies/tetrad-decades-1526-2025/README.md",
+        "research/studies/tetrad-decades-1526-2025/protocol.md",
+        "research/studies/tetrad-decades-1526-2025/ratings.csv",
+        "research/studies/tetrad-decades-1526-2025/check.py",
+        "raw/general/tetrad-decades-1526-2025/philosophy.csv",
+        "raw/general/tetrad-decades-1526-2025/religion.csv",
+        "raw/general/tetrad-decades-1526-2025/art.csv",
+        "raw/general/tetrad-decades-1526-2025/science.csv",
+        "raw/general/tetrad-decades-1526-2025/technology.csv"
+      ],
+      "section_ids": [
+        "question",
+        "method",
+        "example",
+        "order",
+        "lags",
+        "limits",
+        "researcher-route"
+      ],
+      "inbound_links": [
+        {
+          "source": "index.md",
+          "line": 207,
+          "raw_target": "wiki/concepts/temporistics-tetrad-decades-ru.md",
+          "resolved": "wiki/concepts/temporistics-tetrad-decades-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-en.md",
+          "line": 40,
+          "raw_target": "temporistics-tetrad-decades-ru",
+          "resolved": "wiki/concepts/temporistics-tetrad-decades-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-uk.md",
+          "line": 40,
+          "raw_target": "temporistics-tetrad-decades-ru",
+          "resolved": "wiki/concepts/temporistics-tetrad-decades-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-lags-ru.md",
+          "line": 107,
+          "raw_target": "temporistics-tetrad-decades-ru",
+          "resolved": "wiki/concepts/temporistics-tetrad-decades-ru.md",
+          "ambiguous": []
+        }
+      ],
+      "outbound_links": [
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-ru.md",
+          "line": 40,
+          "raw_target": "temporistics-tetrad-decades-en",
+          "resolved": "wiki/concepts/temporistics-tetrad-decades-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-ru.md",
+          "line": 40,
+          "raw_target": "temporistics-tetrad-decades-uk",
+          "resolved": "wiki/concepts/temporistics-tetrad-decades-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-ru.md",
+          "line": 46,
+          "raw_target": "temporistics-tetrad-lags-ru",
+          "resolved": "wiki/concepts/temporistics-tetrad-lags-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-ru.md",
+          "line": 71,
+          "raw_target": "temporistics-tetrad-history-ru",
+          "resolved": "wiki/concepts/temporistics-tetrad-history-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-ru.md",
+          "line": 99,
+          "raw_target": "https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-decades-1526-2025",
+          "resolved": null,
+          "ambiguous": []
+        }
+      ]
+    },
+    {
+      "path": "wiki/concepts/temporistics-tetrad-decades-uk.md",
+      "title": "Цикли тетрад і зсуви між п’ятьма галузями за десятиліттями, 1526–2025 роки",
+      "lang": "uk",
+      "translation_group": "temporistics-tetrad-decades",
+      "document_status": "active",
+      "page_role": "research-appendix",
+      "semantic_version": 1,
+      "reviewed_semantic_version": 1,
+      "claim_status": [
+        "research-hypothesis",
+        "evidence-informed"
+      ],
+      "claims": {
+        "tetrad-decades-order-and-lag": "research-hypothesis",
+        "tetrad-decades-coverage": "evidence-informed",
+        "tetrad-decades-steps": "evidence-informed",
+        "tetrad-decades-science-philosophy": "evidence-informed",
+        "tetrad-decades-search": "evidence-informed"
+      },
+      "caveat_ids": [
+        "exploratory-analysis",
+        "purposive-document-sample",
+        "dependent-observations",
+        "no-person-typing",
+        "no-generational-inference",
+        "no-causal-inference"
+      ],
+      "sources": [
+        "research/studies/tetrad-decades-1526-2025/README.md",
+        "research/studies/tetrad-decades-1526-2025/protocol.md",
+        "research/studies/tetrad-decades-1526-2025/ratings.csv",
+        "research/studies/tetrad-decades-1526-2025/check.py",
+        "raw/general/tetrad-decades-1526-2025/philosophy.csv",
+        "raw/general/tetrad-decades-1526-2025/religion.csv",
+        "raw/general/tetrad-decades-1526-2025/art.csv",
+        "raw/general/tetrad-decades-1526-2025/science.csv",
+        "raw/general/tetrad-decades-1526-2025/technology.csv"
+      ],
+      "section_ids": [
+        "question",
+        "method",
+        "example",
+        "order",
+        "lags",
+        "limits",
+        "researcher-route"
+      ],
+      "inbound_links": [
+        {
+          "source": "index.md",
+          "line": 207,
+          "raw_target": "wiki/concepts/temporistics-tetrad-decades-uk.md",
+          "resolved": "wiki/concepts/temporistics-tetrad-decades-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-en.md",
+          "line": 40,
+          "raw_target": "temporistics-tetrad-decades-uk",
+          "resolved": "wiki/concepts/temporistics-tetrad-decades-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-ru.md",
+          "line": 40,
+          "raw_target": "temporistics-tetrad-decades-uk",
+          "resolved": "wiki/concepts/temporistics-tetrad-decades-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-lags-uk.md",
+          "line": 107,
+          "raw_target": "temporistics-tetrad-decades-uk",
+          "resolved": "wiki/concepts/temporistics-tetrad-decades-uk.md",
+          "ambiguous": []
+        }
+      ],
+      "outbound_links": [
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-uk.md",
+          "line": 40,
+          "raw_target": "temporistics-tetrad-decades-en",
+          "resolved": "wiki/concepts/temporistics-tetrad-decades-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-uk.md",
+          "line": 40,
+          "raw_target": "temporistics-tetrad-decades-ru",
+          "resolved": "wiki/concepts/temporistics-tetrad-decades-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-uk.md",
+          "line": 46,
+          "raw_target": "temporistics-tetrad-lags-uk",
+          "resolved": "wiki/concepts/temporistics-tetrad-lags-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-uk.md",
+          "line": 71,
+          "raw_target": "temporistics-tetrad-history-uk",
+          "resolved": "wiki/concepts/temporistics-tetrad-history-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-uk.md",
+          "line": 99,
+          "raw_target": "https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-decades-1526-2025",
+          "resolved": null,
+          "ambiguous": []
+        }
+      ]
+    },
+    {
       "path": "wiki/concepts/temporistics-tetrad-domains-en.md",
       "title": "Testing the order of tetrads across five fields, 1526–2025",
       "lang": "en",
@@ -29409,7 +29757,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 207,
+          "line": 208,
           "raw_target": "wiki/concepts/temporistics-tetrad-domains-en.md",
           "resolved": "wiki/concepts/temporistics-tetrad-domains-en.md",
           "ambiguous": []
@@ -29580,7 +29928,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 207,
+          "line": 208,
           "raw_target": "wiki/concepts/temporistics-tetrad-domains-ru.md",
           "resolved": "wiki/concepts/temporistics-tetrad-domains-ru.md",
           "ambiguous": []
@@ -29751,7 +30099,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 207,
+          "line": 208,
           "raw_target": "wiki/concepts/temporistics-tetrad-domains-uk.md",
           "resolved": "wiki/concepts/temporistics-tetrad-domains-uk.md",
           "ambiguous": []
@@ -29917,8 +30265,15 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 208,
+          "line": 209,
           "raw_target": "wiki/concepts/temporistics-tetrad-history-en.md",
+          "resolved": "wiki/concepts/temporistics-tetrad-history-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-en.md",
+          "line": 71,
+          "raw_target": "temporistics-tetrad-history-en",
           "resolved": "wiki/concepts/temporistics-tetrad-history-en.md",
           "ambiguous": []
         },
@@ -30069,8 +30424,15 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 208,
+          "line": 209,
           "raw_target": "wiki/concepts/temporistics-tetrad-history-ru.md",
+          "resolved": "wiki/concepts/temporistics-tetrad-history-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-ru.md",
+          "line": 71,
+          "raw_target": "temporistics-tetrad-history-ru",
           "resolved": "wiki/concepts/temporistics-tetrad-history-ru.md",
           "ambiguous": []
         },
@@ -30221,8 +30583,15 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 208,
+          "line": 209,
           "raw_target": "wiki/concepts/temporistics-tetrad-history-uk.md",
+          "resolved": "wiki/concepts/temporistics-tetrad-history-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-uk.md",
+          "line": 71,
+          "raw_target": "temporistics-tetrad-history-uk",
           "resolved": "wiki/concepts/temporistics-tetrad-history-uk.md",
           "ambiguous": []
         },
@@ -30374,8 +30743,15 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 209,
+          "line": 210,
           "raw_target": "wiki/concepts/temporistics-tetrad-lags-en.md",
+          "resolved": "wiki/concepts/temporistics-tetrad-lags-en.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-en.md",
+          "line": 46,
+          "raw_target": "temporistics-tetrad-lags-en",
           "resolved": "wiki/concepts/temporistics-tetrad-lags-en.md",
           "ambiguous": []
         },
@@ -30429,6 +30805,13 @@
           "raw_target": "https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-lags-1526-2025",
           "resolved": null,
           "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-lags-en.md",
+          "line": 107,
+          "raw_target": "temporistics-tetrad-decades-en",
+          "resolved": "wiki/concepts/temporistics-tetrad-decades-en.md",
+          "ambiguous": []
         }
       ]
     },
@@ -30478,8 +30861,15 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 209,
+          "line": 210,
           "raw_target": "wiki/concepts/temporistics-tetrad-lags-ru.md",
+          "resolved": "wiki/concepts/temporistics-tetrad-lags-ru.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-ru.md",
+          "line": 46,
+          "raw_target": "temporistics-tetrad-lags-ru",
           "resolved": "wiki/concepts/temporistics-tetrad-lags-ru.md",
           "ambiguous": []
         },
@@ -30533,6 +30923,13 @@
           "raw_target": "https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-lags-1526-2025",
           "resolved": null,
           "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-lags-ru.md",
+          "line": 107,
+          "raw_target": "temporistics-tetrad-decades-ru",
+          "resolved": "wiki/concepts/temporistics-tetrad-decades-ru.md",
+          "ambiguous": []
         }
       ]
     },
@@ -30582,8 +30979,15 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 209,
+          "line": 210,
           "raw_target": "wiki/concepts/temporistics-tetrad-lags-uk.md",
+          "resolved": "wiki/concepts/temporistics-tetrad-lags-uk.md",
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-decades-uk.md",
+          "line": 46,
+          "raw_target": "temporistics-tetrad-lags-uk",
           "resolved": "wiki/concepts/temporistics-tetrad-lags-uk.md",
           "ambiguous": []
         },
@@ -30637,6 +31041,13 @@
           "raw_target": "https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-lags-1526-2025",
           "resolved": null,
           "ambiguous": []
+        },
+        {
+          "source": "wiki/concepts/temporistics-tetrad-lags-uk.md",
+          "line": 107,
+          "raw_target": "temporistics-tetrad-decades-uk",
+          "resolved": "wiki/concepts/temporistics-tetrad-decades-uk.md",
+          "ambiguous": []
         }
       ]
     },
@@ -30674,7 +31085,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 210,
+          "line": 211,
           "raw_target": "wiki/concepts/temporistics-third-aspect-sin-patterns-en.md",
           "resolved": "wiki/concepts/temporistics-third-aspect-sin-patterns-en.md",
           "ambiguous": []
@@ -30738,7 +31149,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 210,
+          "line": 211,
           "raw_target": "wiki/concepts/temporistics-third-aspect-sin-patterns-ru.md",
           "resolved": "wiki/concepts/temporistics-third-aspect-sin-patterns-ru.md",
           "ambiguous": []
@@ -30802,7 +31213,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 210,
+          "line": 211,
           "raw_target": "wiki/concepts/temporistics-third-aspect-sin-patterns-uk.md",
           "resolved": "wiki/concepts/temporistics-third-aspect-sin-patterns-uk.md",
           "ambiguous": []
@@ -30864,7 +31275,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 236,
+          "line": 237,
           "raw_target": "wiki/concepts/test-result-reading-guide-en.md",
           "resolved": "wiki/concepts/test-result-reading-guide-en.md",
           "ambiguous": []
@@ -31556,7 +31967,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 236,
+          "line": 237,
           "raw_target": "wiki/concepts/test-result-reading-guide-ru.md",
           "resolved": "wiki/concepts/test-result-reading-guide-ru.md",
           "ambiguous": []
@@ -32248,7 +32659,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 236,
+          "line": 237,
           "raw_target": "wiki/concepts/test-result-reading-guide-uk.md",
           "resolved": "wiki/concepts/test-result-reading-guide-uk.md",
           "ambiguous": []
@@ -32946,7 +33357,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 237,
+          "line": 238,
           "raw_target": "wiki/concepts/third-present-exile-latent-process-en.md",
           "resolved": "wiki/concepts/third-present-exile-latent-process-en.md",
           "ambiguous": []
@@ -33049,7 +33460,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 237,
+          "line": 238,
           "raw_target": "wiki/concepts/third-present-exile-latent-process-ru.md",
           "resolved": "wiki/concepts/third-present-exile-latent-process-ru.md",
           "ambiguous": []
@@ -33152,7 +33563,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 237,
+          "line": 238,
           "raw_target": "wiki/concepts/third-present-exile-latent-process-uk.md",
           "resolved": "wiki/concepts/third-present-exile-latent-process-uk.md",
           "ambiguous": []
@@ -33259,7 +33670,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 238,
+          "line": 239,
           "raw_target": "wiki/concepts/typologies-as-supporting-tools-en.md",
           "resolved": "wiki/concepts/typologies-as-supporting-tools-en.md",
           "ambiguous": []
@@ -33373,7 +33784,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 238,
+          "line": 239,
           "raw_target": "wiki/concepts/typologies-as-supporting-tools-ru.md",
           "resolved": "wiki/concepts/typologies-as-supporting-tools-ru.md",
           "ambiguous": []
@@ -33487,7 +33898,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 238,
+          "line": 239,
           "raw_target": "wiki/concepts/typologies-as-supporting-tools-uk.md",
           "resolved": "wiki/concepts/typologies-as-supporting-tools-uk.md",
           "ambiguous": []
@@ -33588,7 +33999,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 241,
+          "line": 242,
           "raw_target": "wiki/concepts/typology-code-conventions-en.md",
           "resolved": "wiki/concepts/typology-code-conventions-en.md",
           "ambiguous": []
@@ -33689,7 +34100,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 241,
+          "line": 242,
           "raw_target": "wiki/concepts/typology-code-conventions-ru.md",
           "resolved": "wiki/concepts/typology-code-conventions-ru.md",
           "ambiguous": []
@@ -33790,7 +34201,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 241,
+          "line": 242,
           "raw_target": "wiki/concepts/typology-code-conventions-uk.md",
           "resolved": "wiki/concepts/typology-code-conventions-uk.md",
           "ambiguous": []
@@ -33892,7 +34303,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 242,
+          "line": 243,
           "raw_target": "wiki/concepts/typology-disambiguation-guide-en.md",
           "resolved": "wiki/concepts/typology-disambiguation-guide-en.md",
           "ambiguous": []
@@ -33973,7 +34384,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 242,
+          "line": 243,
           "raw_target": "wiki/concepts/typology-disambiguation-guide-ru.md",
           "resolved": "wiki/concepts/typology-disambiguation-guide-ru.md",
           "ambiguous": []
@@ -34047,7 +34458,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 242,
+          "line": 243,
           "raw_target": "wiki/concepts/typology-disambiguation-guide-uk.md",
           "resolved": "wiki/concepts/typology-disambiguation-guide-uk.md",
           "ambiguous": []
@@ -34138,7 +34549,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 243,
+          "line": 244,
           "raw_target": "wiki/concepts/typology-reconceptualization-en.md",
           "resolved": "wiki/concepts/typology-reconceptualization-en.md",
           "ambiguous": []
@@ -34320,7 +34731,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 243,
+          "line": 244,
           "raw_target": "wiki/concepts/typology-reconceptualization-ru.md",
           "resolved": "wiki/concepts/typology-reconceptualization-ru.md",
           "ambiguous": []
@@ -34502,7 +34913,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 243,
+          "line": 244,
           "raw_target": "wiki/concepts/typology-reconceptualization-uk.md",
           "resolved": "wiki/concepts/typology-reconceptualization-uk.md",
           "ambiguous": []
@@ -34685,7 +35096,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 245,
+          "line": 246,
           "raw_target": "wiki/concepts/typology-test-design-protocol-en.md",
           "resolved": "wiki/concepts/typology-test-design-protocol-en.md",
           "ambiguous": []
@@ -34868,7 +35279,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 245,
+          "line": 246,
           "raw_target": "wiki/concepts/typology-test-design-protocol-ru.md",
           "resolved": "wiki/concepts/typology-test-design-protocol-ru.md",
           "ambiguous": []
@@ -35051,7 +35462,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 245,
+          "line": 246,
           "raw_target": "wiki/concepts/typology-test-design-protocol-uk.md",
           "resolved": "wiki/concepts/typology-test-design-protocol-uk.md",
           "ambiguous": []
@@ -35226,7 +35637,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 246,
+          "line": 247,
           "raw_target": "wiki/concepts/validation-program-en.md",
           "resolved": "wiki/concepts/validation-program-en.md",
           "ambiguous": []
@@ -35394,7 +35805,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 246,
+          "line": 247,
           "raw_target": "wiki/concepts/validation-program-ru.md",
           "resolved": "wiki/concepts/validation-program-ru.md",
           "ambiguous": []
@@ -35562,7 +35973,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 246,
+          "line": 247,
           "raw_target": "wiki/concepts/validation-program-uk.md",
           "resolved": "wiki/concepts/validation-program-uk.md",
           "ambiguous": []
@@ -35737,7 +36148,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 247,
+          "line": 248,
           "raw_target": "wiki/concepts/value-moral-compatibility-en.md",
           "resolved": "wiki/concepts/value-moral-compatibility-en.md",
           "ambiguous": []
@@ -35884,7 +36295,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 247,
+          "line": 248,
           "raw_target": "wiki/concepts/value-moral-compatibility-ru.md",
           "resolved": "wiki/concepts/value-moral-compatibility-ru.md",
           "ambiguous": []
@@ -36031,7 +36442,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 247,
+          "line": 248,
           "raw_target": "wiki/concepts/value-moral-compatibility-uk.md",
           "resolved": "wiki/concepts/value-moral-compatibility-uk.md",
           "ambiguous": []
@@ -56253,7 +56664,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 212,
+          "line": 213,
           "raw_target": "wiki/entities/temporistics-type-efnp-en.md",
           "resolved": "wiki/entities/temporistics-type-efnp-en.md",
           "ambiguous": []
@@ -56342,7 +56753,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 212,
+          "line": 213,
           "raw_target": "wiki/entities/temporistics-type-efnp-ru.md",
           "resolved": "wiki/entities/temporistics-type-efnp-ru.md",
           "ambiguous": []
@@ -56431,7 +56842,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 212,
+          "line": 213,
           "raw_target": "wiki/entities/temporistics-type-efnp-uk.md",
           "resolved": "wiki/entities/temporistics-type-efnp-uk.md",
           "ambiguous": []
@@ -56520,7 +56931,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 213,
+          "line": 214,
           "raw_target": "wiki/entities/temporistics-type-efpn-en.md",
           "resolved": "wiki/entities/temporistics-type-efpn-en.md",
           "ambiguous": []
@@ -56609,7 +57020,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 213,
+          "line": 214,
           "raw_target": "wiki/entities/temporistics-type-efpn-ru.md",
           "resolved": "wiki/entities/temporistics-type-efpn-ru.md",
           "ambiguous": []
@@ -56698,7 +57109,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 213,
+          "line": 214,
           "raw_target": "wiki/entities/temporistics-type-efpn-uk.md",
           "resolved": "wiki/entities/temporistics-type-efpn-uk.md",
           "ambiguous": []
@@ -56787,7 +57198,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 214,
+          "line": 215,
           "raw_target": "wiki/entities/temporistics-type-enfp-en.md",
           "resolved": "wiki/entities/temporistics-type-enfp-en.md",
           "ambiguous": []
@@ -56876,7 +57287,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 214,
+          "line": 215,
           "raw_target": "wiki/entities/temporistics-type-enfp-ru.md",
           "resolved": "wiki/entities/temporistics-type-enfp-ru.md",
           "ambiguous": []
@@ -56965,7 +57376,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 214,
+          "line": 215,
           "raw_target": "wiki/entities/temporistics-type-enfp-uk.md",
           "resolved": "wiki/entities/temporistics-type-enfp-uk.md",
           "ambiguous": []
@@ -57054,7 +57465,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 215,
+          "line": 216,
           "raw_target": "wiki/entities/temporistics-type-enpf-en.md",
           "resolved": "wiki/entities/temporistics-type-enpf-en.md",
           "ambiguous": []
@@ -57143,7 +57554,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 215,
+          "line": 216,
           "raw_target": "wiki/entities/temporistics-type-enpf-ru.md",
           "resolved": "wiki/entities/temporistics-type-enpf-ru.md",
           "ambiguous": []
@@ -57232,7 +57643,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 215,
+          "line": 216,
           "raw_target": "wiki/entities/temporistics-type-enpf-uk.md",
           "resolved": "wiki/entities/temporistics-type-enpf-uk.md",
           "ambiguous": []
@@ -57321,7 +57732,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 216,
+          "line": 217,
           "raw_target": "wiki/entities/temporistics-type-epfn-en.md",
           "resolved": "wiki/entities/temporistics-type-epfn-en.md",
           "ambiguous": []
@@ -57410,7 +57821,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 216,
+          "line": 217,
           "raw_target": "wiki/entities/temporistics-type-epfn-ru.md",
           "resolved": "wiki/entities/temporistics-type-epfn-ru.md",
           "ambiguous": []
@@ -57499,7 +57910,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 216,
+          "line": 217,
           "raw_target": "wiki/entities/temporistics-type-epfn-uk.md",
           "resolved": "wiki/entities/temporistics-type-epfn-uk.md",
           "ambiguous": []
@@ -57588,7 +57999,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 217,
+          "line": 218,
           "raw_target": "wiki/entities/temporistics-type-epnf-en.md",
           "resolved": "wiki/entities/temporistics-type-epnf-en.md",
           "ambiguous": []
@@ -57677,7 +58088,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 217,
+          "line": 218,
           "raw_target": "wiki/entities/temporistics-type-epnf-ru.md",
           "resolved": "wiki/entities/temporistics-type-epnf-ru.md",
           "ambiguous": []
@@ -57766,7 +58177,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 217,
+          "line": 218,
           "raw_target": "wiki/entities/temporistics-type-epnf-uk.md",
           "resolved": "wiki/entities/temporistics-type-epnf-uk.md",
           "ambiguous": []
@@ -57855,7 +58266,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 218,
+          "line": 219,
           "raw_target": "wiki/entities/temporistics-type-fenp-en.md",
           "resolved": "wiki/entities/temporistics-type-fenp-en.md",
           "ambiguous": []
@@ -57944,7 +58355,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 218,
+          "line": 219,
           "raw_target": "wiki/entities/temporistics-type-fenp-ru.md",
           "resolved": "wiki/entities/temporistics-type-fenp-ru.md",
           "ambiguous": []
@@ -58033,7 +58444,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 218,
+          "line": 219,
           "raw_target": "wiki/entities/temporistics-type-fenp-uk.md",
           "resolved": "wiki/entities/temporistics-type-fenp-uk.md",
           "ambiguous": []
@@ -58122,7 +58533,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 219,
+          "line": 220,
           "raw_target": "wiki/entities/temporistics-type-fepn-en.md",
           "resolved": "wiki/entities/temporistics-type-fepn-en.md",
           "ambiguous": []
@@ -58211,7 +58622,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 219,
+          "line": 220,
           "raw_target": "wiki/entities/temporistics-type-fepn-ru.md",
           "resolved": "wiki/entities/temporistics-type-fepn-ru.md",
           "ambiguous": []
@@ -58300,7 +58711,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 219,
+          "line": 220,
           "raw_target": "wiki/entities/temporistics-type-fepn-uk.md",
           "resolved": "wiki/entities/temporistics-type-fepn-uk.md",
           "ambiguous": []
@@ -58389,7 +58800,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 220,
+          "line": 221,
           "raw_target": "wiki/entities/temporistics-type-fnep-en.md",
           "resolved": "wiki/entities/temporistics-type-fnep-en.md",
           "ambiguous": []
@@ -58478,7 +58889,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 220,
+          "line": 221,
           "raw_target": "wiki/entities/temporistics-type-fnep-ru.md",
           "resolved": "wiki/entities/temporistics-type-fnep-ru.md",
           "ambiguous": []
@@ -58567,7 +58978,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 220,
+          "line": 221,
           "raw_target": "wiki/entities/temporistics-type-fnep-uk.md",
           "resolved": "wiki/entities/temporistics-type-fnep-uk.md",
           "ambiguous": []
@@ -58656,7 +59067,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 221,
+          "line": 222,
           "raw_target": "wiki/entities/temporistics-type-fnpe-en.md",
           "resolved": "wiki/entities/temporistics-type-fnpe-en.md",
           "ambiguous": []
@@ -58745,7 +59156,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 221,
+          "line": 222,
           "raw_target": "wiki/entities/temporistics-type-fnpe-ru.md",
           "resolved": "wiki/entities/temporistics-type-fnpe-ru.md",
           "ambiguous": []
@@ -58834,7 +59245,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 221,
+          "line": 222,
           "raw_target": "wiki/entities/temporistics-type-fnpe-uk.md",
           "resolved": "wiki/entities/temporistics-type-fnpe-uk.md",
           "ambiguous": []
@@ -58923,7 +59334,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 222,
+          "line": 223,
           "raw_target": "wiki/entities/temporistics-type-fpen-en.md",
           "resolved": "wiki/entities/temporistics-type-fpen-en.md",
           "ambiguous": []
@@ -59012,7 +59423,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 222,
+          "line": 223,
           "raw_target": "wiki/entities/temporistics-type-fpen-ru.md",
           "resolved": "wiki/entities/temporistics-type-fpen-ru.md",
           "ambiguous": []
@@ -59101,7 +59512,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 222,
+          "line": 223,
           "raw_target": "wiki/entities/temporistics-type-fpen-uk.md",
           "resolved": "wiki/entities/temporistics-type-fpen-uk.md",
           "ambiguous": []
@@ -59190,7 +59601,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 223,
+          "line": 224,
           "raw_target": "wiki/entities/temporistics-type-fpne-en.md",
           "resolved": "wiki/entities/temporistics-type-fpne-en.md",
           "ambiguous": []
@@ -59279,7 +59690,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 223,
+          "line": 224,
           "raw_target": "wiki/entities/temporistics-type-fpne-ru.md",
           "resolved": "wiki/entities/temporistics-type-fpne-ru.md",
           "ambiguous": []
@@ -59368,7 +59779,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 223,
+          "line": 224,
           "raw_target": "wiki/entities/temporistics-type-fpne-uk.md",
           "resolved": "wiki/entities/temporistics-type-fpne-uk.md",
           "ambiguous": []
@@ -59457,7 +59868,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 224,
+          "line": 225,
           "raw_target": "wiki/entities/temporistics-type-nefp-en.md",
           "resolved": "wiki/entities/temporistics-type-nefp-en.md",
           "ambiguous": []
@@ -59546,7 +59957,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 224,
+          "line": 225,
           "raw_target": "wiki/entities/temporistics-type-nefp-ru.md",
           "resolved": "wiki/entities/temporistics-type-nefp-ru.md",
           "ambiguous": []
@@ -59635,7 +60046,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 224,
+          "line": 225,
           "raw_target": "wiki/entities/temporistics-type-nefp-uk.md",
           "resolved": "wiki/entities/temporistics-type-nefp-uk.md",
           "ambiguous": []
@@ -59724,7 +60135,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 225,
+          "line": 226,
           "raw_target": "wiki/entities/temporistics-type-nepf-en.md",
           "resolved": "wiki/entities/temporistics-type-nepf-en.md",
           "ambiguous": []
@@ -59813,7 +60224,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 225,
+          "line": 226,
           "raw_target": "wiki/entities/temporistics-type-nepf-ru.md",
           "resolved": "wiki/entities/temporistics-type-nepf-ru.md",
           "ambiguous": []
@@ -59902,7 +60313,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 225,
+          "line": 226,
           "raw_target": "wiki/entities/temporistics-type-nepf-uk.md",
           "resolved": "wiki/entities/temporistics-type-nepf-uk.md",
           "ambiguous": []
@@ -59991,7 +60402,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 226,
+          "line": 227,
           "raw_target": "wiki/entities/temporistics-type-nfep-en.md",
           "resolved": "wiki/entities/temporistics-type-nfep-en.md",
           "ambiguous": []
@@ -60080,7 +60491,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 226,
+          "line": 227,
           "raw_target": "wiki/entities/temporistics-type-nfep-ru.md",
           "resolved": "wiki/entities/temporistics-type-nfep-ru.md",
           "ambiguous": []
@@ -60169,7 +60580,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 226,
+          "line": 227,
           "raw_target": "wiki/entities/temporistics-type-nfep-uk.md",
           "resolved": "wiki/entities/temporistics-type-nfep-uk.md",
           "ambiguous": []
@@ -60258,7 +60669,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 227,
+          "line": 228,
           "raw_target": "wiki/entities/temporistics-type-nfpe-en.md",
           "resolved": "wiki/entities/temporistics-type-nfpe-en.md",
           "ambiguous": []
@@ -60347,7 +60758,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 227,
+          "line": 228,
           "raw_target": "wiki/entities/temporistics-type-nfpe-ru.md",
           "resolved": "wiki/entities/temporistics-type-nfpe-ru.md",
           "ambiguous": []
@@ -60436,7 +60847,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 227,
+          "line": 228,
           "raw_target": "wiki/entities/temporistics-type-nfpe-uk.md",
           "resolved": "wiki/entities/temporistics-type-nfpe-uk.md",
           "ambiguous": []
@@ -60525,7 +60936,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 228,
+          "line": 229,
           "raw_target": "wiki/entities/temporistics-type-npef-en.md",
           "resolved": "wiki/entities/temporistics-type-npef-en.md",
           "ambiguous": []
@@ -60614,7 +61025,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 228,
+          "line": 229,
           "raw_target": "wiki/entities/temporistics-type-npef-ru.md",
           "resolved": "wiki/entities/temporistics-type-npef-ru.md",
           "ambiguous": []
@@ -60703,7 +61114,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 228,
+          "line": 229,
           "raw_target": "wiki/entities/temporistics-type-npef-uk.md",
           "resolved": "wiki/entities/temporistics-type-npef-uk.md",
           "ambiguous": []
@@ -60792,7 +61203,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 229,
+          "line": 230,
           "raw_target": "wiki/entities/temporistics-type-npfe-en.md",
           "resolved": "wiki/entities/temporistics-type-npfe-en.md",
           "ambiguous": []
@@ -60881,7 +61292,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 229,
+          "line": 230,
           "raw_target": "wiki/entities/temporistics-type-npfe-ru.md",
           "resolved": "wiki/entities/temporistics-type-npfe-ru.md",
           "ambiguous": []
@@ -60970,7 +61381,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 229,
+          "line": 230,
           "raw_target": "wiki/entities/temporistics-type-npfe-uk.md",
           "resolved": "wiki/entities/temporistics-type-npfe-uk.md",
           "ambiguous": []
@@ -61059,7 +61470,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 230,
+          "line": 231,
           "raw_target": "wiki/entities/temporistics-type-pefn-en.md",
           "resolved": "wiki/entities/temporistics-type-pefn-en.md",
           "ambiguous": []
@@ -61148,7 +61559,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 230,
+          "line": 231,
           "raw_target": "wiki/entities/temporistics-type-pefn-ru.md",
           "resolved": "wiki/entities/temporistics-type-pefn-ru.md",
           "ambiguous": []
@@ -61237,7 +61648,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 230,
+          "line": 231,
           "raw_target": "wiki/entities/temporistics-type-pefn-uk.md",
           "resolved": "wiki/entities/temporistics-type-pefn-uk.md",
           "ambiguous": []
@@ -61326,7 +61737,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 231,
+          "line": 232,
           "raw_target": "wiki/entities/temporistics-type-penf-en.md",
           "resolved": "wiki/entities/temporistics-type-penf-en.md",
           "ambiguous": []
@@ -61415,7 +61826,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 231,
+          "line": 232,
           "raw_target": "wiki/entities/temporistics-type-penf-ru.md",
           "resolved": "wiki/entities/temporistics-type-penf-ru.md",
           "ambiguous": []
@@ -61504,7 +61915,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 231,
+          "line": 232,
           "raw_target": "wiki/entities/temporistics-type-penf-uk.md",
           "resolved": "wiki/entities/temporistics-type-penf-uk.md",
           "ambiguous": []
@@ -61593,7 +62004,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 232,
+          "line": 233,
           "raw_target": "wiki/entities/temporistics-type-pfen-en.md",
           "resolved": "wiki/entities/temporistics-type-pfen-en.md",
           "ambiguous": []
@@ -61682,7 +62093,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 232,
+          "line": 233,
           "raw_target": "wiki/entities/temporistics-type-pfen-ru.md",
           "resolved": "wiki/entities/temporistics-type-pfen-ru.md",
           "ambiguous": []
@@ -61771,7 +62182,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 232,
+          "line": 233,
           "raw_target": "wiki/entities/temporistics-type-pfen-uk.md",
           "resolved": "wiki/entities/temporistics-type-pfen-uk.md",
           "ambiguous": []
@@ -61860,7 +62271,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 233,
+          "line": 234,
           "raw_target": "wiki/entities/temporistics-type-pfne-en.md",
           "resolved": "wiki/entities/temporistics-type-pfne-en.md",
           "ambiguous": []
@@ -61949,7 +62360,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 233,
+          "line": 234,
           "raw_target": "wiki/entities/temporistics-type-pfne-ru.md",
           "resolved": "wiki/entities/temporistics-type-pfne-ru.md",
           "ambiguous": []
@@ -62038,7 +62449,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 233,
+          "line": 234,
           "raw_target": "wiki/entities/temporistics-type-pfne-uk.md",
           "resolved": "wiki/entities/temporistics-type-pfne-uk.md",
           "ambiguous": []
@@ -62127,7 +62538,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 234,
+          "line": 235,
           "raw_target": "wiki/entities/temporistics-type-pnef-en.md",
           "resolved": "wiki/entities/temporistics-type-pnef-en.md",
           "ambiguous": []
@@ -62216,7 +62627,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 234,
+          "line": 235,
           "raw_target": "wiki/entities/temporistics-type-pnef-ru.md",
           "resolved": "wiki/entities/temporistics-type-pnef-ru.md",
           "ambiguous": []
@@ -62305,7 +62716,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 234,
+          "line": 235,
           "raw_target": "wiki/entities/temporistics-type-pnef-uk.md",
           "resolved": "wiki/entities/temporistics-type-pnef-uk.md",
           "ambiguous": []
@@ -62394,7 +62805,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 235,
+          "line": 236,
           "raw_target": "wiki/entities/temporistics-type-pnfe-en.md",
           "resolved": "wiki/entities/temporistics-type-pnfe-en.md",
           "ambiguous": []
@@ -62483,7 +62894,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 235,
+          "line": 236,
           "raw_target": "wiki/entities/temporistics-type-pnfe-ru.md",
           "resolved": "wiki/entities/temporistics-type-pnfe-ru.md",
           "ambiguous": []
@@ -62572,7 +62983,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 235,
+          "line": 236,
           "raw_target": "wiki/entities/temporistics-type-pnfe-uk.md",
           "resolved": "wiki/entities/temporistics-type-pnfe-uk.md",
           "ambiguous": []
@@ -79789,7 +80200,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 211,
+          "line": 212,
           "raw_target": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
           "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
           "ambiguous": []
@@ -80022,7 +80433,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 211,
+          "line": 212,
           "raw_target": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
           "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
           "ambiguous": []
@@ -80262,7 +80673,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 211,
+          "line": 212,
           "raw_target": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
           "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
           "ambiguous": []
@@ -80475,7 +80886,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 239,
+          "line": 240,
           "raw_target": "wiki/sources/typology-activity-theory-mapping-en.md",
           "resolved": "wiki/sources/typology-activity-theory-mapping-en.md",
           "ambiguous": []
@@ -80547,7 +80958,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 239,
+          "line": 240,
           "raw_target": "wiki/sources/typology-activity-theory-mapping-ru.md",
           "resolved": "wiki/sources/typology-activity-theory-mapping-ru.md",
           "ambiguous": []
@@ -80619,7 +81030,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 239,
+          "line": 240,
           "raw_target": "wiki/sources/typology-activity-theory-mapping-uk.md",
           "resolved": "wiki/sources/typology-activity-theory-mapping-uk.md",
           "ambiguous": []
@@ -80689,7 +81100,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 240,
+          "line": 241,
           "raw_target": "wiki/sources/typology-authors-timeline-en.md",
           "resolved": "wiki/sources/typology-authors-timeline-en.md",
           "ambiguous": []
@@ -80788,7 +81199,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 240,
+          "line": 241,
           "raw_target": "wiki/sources/typology-authors-timeline-ru.md",
           "resolved": "wiki/sources/typology-authors-timeline-ru.md",
           "ambiguous": []
@@ -80887,7 +81298,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 240,
+          "line": 241,
           "raw_target": "wiki/sources/typology-authors-timeline-uk.md",
           "resolved": "wiki/sources/typology-authors-timeline-uk.md",
           "ambiguous": []
@@ -80990,7 +81401,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 244,
+          "line": 245,
           "raw_target": "wiki/sources/typology-researchers-en.md",
           "resolved": "wiki/sources/typology-researchers-en.md",
           "ambiguous": []
@@ -81079,7 +81490,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 244,
+          "line": 245,
           "raw_target": "wiki/sources/typology-researchers-ru.md",
           "resolved": "wiki/sources/typology-researchers-ru.md",
           "ambiguous": []
@@ -81168,7 +81579,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 244,
+          "line": 245,
           "raw_target": "wiki/sources/typology-researchers-uk.md",
           "resolved": "wiki/sources/typology-researchers-uk.md",
           "ambiguous": []
@@ -81249,7 +81660,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 248,
+          "line": 249,
           "raw_target": "wiki/sources/volkov-voloskova-gladkikh-multilevel-compatibility-2025-en.md",
           "resolved": "wiki/sources/volkov-voloskova-gladkikh-multilevel-compatibility-2025-en.md",
           "ambiguous": []
@@ -81330,7 +81741,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 248,
+          "line": 249,
           "raw_target": "wiki/sources/volkov-voloskova-gladkikh-multilevel-compatibility-2025-ru.md",
           "resolved": "wiki/sources/volkov-voloskova-gladkikh-multilevel-compatibility-2025-ru.md",
           "ambiguous": []
@@ -81411,7 +81822,7 @@
       "inbound_links": [
         {
           "source": "index.md",
-          "line": 248,
+          "line": 249,
           "raw_target": "wiki/sources/volkov-voloskova-gladkikh-multilevel-compatibility-2025-uk.md",
           "resolved": "wiki/sources/volkov-voloskova-gladkikh-multilevel-compatibility-2025-uk.md",
           "ambiguous": []
@@ -86814,6 +87225,33 @@
         "wiki/concepts/temporistics-test-specification-en.md",
         "wiki/concepts/temporistics-test-specification-ru.md",
         "wiki/concepts/temporistics-test-specification-uk.md"
+      ]
+    },
+    {
+      "translation_group": "temporistics-tetrad-decades",
+      "locales": [
+        "en",
+        "ru",
+        "uk"
+      ],
+      "missing_locales": [],
+      "complete_triad": true,
+      "locale_counts": {
+        "en": 1,
+        "ru": 1,
+        "uk": 1
+      },
+      "duplicate_locales": {},
+      "statuses": [
+        "active"
+      ],
+      "roles": [
+        "research-appendix"
+      ],
+      "members": [
+        "wiki/concepts/temporistics-tetrad-decades-en.md",
+        "wiki/concepts/temporistics-tetrad-decades-ru.md",
+        "wiki/concepts/temporistics-tetrad-decades-uk.md"
       ]
     },
     {

@@ -103,3 +103,5 @@ sources:
 ## Как проверить подсчёт
 
 В [отчёте и коде](https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-lags-1526-2025) описан порядок сравнения. Из корня репозитория запустите `python -B research/studies/tetrad-lags-1526-2025/check.py --rotations`.
+
+См. также [[temporistics-tetrad-decades-ru|проверку с пятью примерами из каждой области за десятилетие]].
