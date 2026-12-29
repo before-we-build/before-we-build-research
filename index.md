@@ -6,12 +6,12 @@ This is the generated, language-neutral catalog. Reader entrypoints are the loca
 
 ## Inventory
 
-- Markdown pages: **663**
-- Translation groups: **221**
-- Complete EN/RU/UK triads: **221**
+- Markdown pages: **666**
+- Translation groups: **222**
+- Complete EN/RU/UK triads: **222**
 - Missing language files: **0**
-- Document statuses: active=660, historical=3
-- Page roles: application=24, entity=249, explanation=129, hub=18, relation=12, research-appendix=93, source-summary=138
+- Document statuses: active=663, historical=3
+- Page roles: application=24, entity=249, explanation=129, hub=18, relation=12, research-appendix=96, source-summary=138
 
 ## Reader entrypoints
 
@@ -204,6 +204,7 @@ This is the generated, language-neutral catalog. Reader entrypoints are the loca
 | temporistics-model | [Temporistics Model](wiki/concepts/temporistics-model-en.md) | [Модель темпористики](wiki/concepts/temporistics-model-ru.md) | [Модель темпористики](wiki/concepts/temporistics-model-uk.md) | active | explanation | 1 |
 | temporistics-overview | [Temporistics Overview](wiki/entities/temporistics-overview-en.md) | [Обзор темпористики](wiki/entities/temporistics-overview-ru.md) | [Огляд темпористики](wiki/entities/temporistics-overview-uk.md) | active | entity | 4 |
 | temporistics-test-specification | [Temporistics Test Specification](wiki/concepts/temporistics-test-specification-en.md) | [Спецификация теста по темпористике](wiki/concepts/temporistics-test-specification-ru.md) | [Специфікація тесту з темпористики](wiki/concepts/temporistics-test-specification-uk.md) | active | research-appendix | 2 |
+| temporistics-tetrad-domains | [Testing the order of tetrads across five fields, 1526–2025](wiki/concepts/temporistics-tetrad-domains-en.md) | [Проверка порядка тетрад в пяти областях за 1526–2025 годы](wiki/concepts/temporistics-tetrad-domains-ru.md) | [Перевірка порядку тетрад у п’яти галузях за 1526–2025 роки](wiki/concepts/temporistics-tetrad-domains-uk.md) | active | research-appendix | 1 |
 | temporistics-tetrad-history | [Testing the order of tetrads in political documents, 1526–2025](wiki/concepts/temporistics-tetrad-history-en.md) | [Проверка порядка тетрад в политических документах 1526–2025 годов](wiki/concepts/temporistics-tetrad-history-ru.md) | [Перевірка порядку тетрад у політичних документах 1526–2025 років](wiki/concepts/temporistics-tetrad-history-uk.md) | active | research-appendix | 1 |
 | temporistics-third-aspect-sin-patterns | [The Third Temporal Aspect: Source Motifs and Christian Discernment](wiki/concepts/temporistics-third-aspect-sin-patterns-en.md) | [Третий временной аспект: мотивы источника и христианское рассуждение](wiki/concepts/temporistics-third-aspect-sin-patterns-ru.md) | [Третій часовий аспект: мотиви джерела й християнське розпізнавання](wiki/concepts/temporistics-third-aspect-sin-patterns-uk.md) | active | explanation | 1 |
 | temporistics-third-future-luddism-hypothesis | [Luddism, neo-Luddism, and third Future in Temporistics](wiki/sources/temporistics-third-future-luddism-hypothesis-en.md) | [Луддизм, неолуддизм и третье Будущее в темпористике](wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md) | [Луддизм, неолуддизм і третє Майбутнє в темпористиці](wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md) | active | source-summary | 1 |

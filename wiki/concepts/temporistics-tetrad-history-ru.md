@@ -82,3 +82,5 @@ sources:
 ## Как проверить подсчёт
 
 В [отчёте](https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-history-1526-2025) описан отбор. [Таблица](https://github.com/before-we-build/before-we-build-research/blob/main/research/studies/tetrad-history-1526-2025/observations.csv) содержит резюме, ссылки и обе оценки. Из корня репозитория запустите `python research/studies/tetrad-history-1526-2025/check.py` и найдите строку `strict` для `UK+EU`.
+
+Эти предположения мы проверили на новом материале в [[temporistics-tetrad-domains-ru|исследовании пяти областей]].

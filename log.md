@@ -2035,3 +2035,8 @@ Updated the scientific-narrative skill and architecture reference to require six
 ## [2026-12-29] research | Historical order of tetrad motifs, 1526–2025
 
 - Added a [source register](raw/general/2026-12-29-tetrad-history-sources.md), [30 document summaries, analysis and reproducible checks](research/studies/tetrad-history-1526-2025/README.md) and a [trilingual research appendix](wiki/concepts/temporistics-tetrad-history-en.md). Only one of 14 observed changes followed the proposed six-step order. Political texts provide no direct measurements of generational experience.
+
+## [2026-12-29] research | Tetrad motifs across five fields, 1526–2025
+
+- Recorded a [plan before coding](research/studies/tetrad-domains-1526-2025/protocol.md) and compared [100 short descriptions](research/studies/tetrad-domains-1526-2025/cards.md) of philosophy, Western Christianity, visual art, science and technology. In 25 changes between adjacent coded examples, seven followed the proposed order and six went one step back.
+- Published the [timeline and reproducible comparisons](research/studies/tetrad-domains-1526-2025/README.md) and linked a [trilingual appendix](wiki/concepts/temporistics-tetrad-domains-en.md) to the earlier study. The additional comparison of overlapping eras came after coding. Selection, wording and missing observations limit historical interpretation.
