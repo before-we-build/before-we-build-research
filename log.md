@@ -2055,3 +2055,8 @@ Updated the scientific-narrative skill and architecture reference to require six
 
 - Recorded a [secondary analysis plan](research/studies/tetrad-periods-1526-2025/protocol.md) and reused 589 agreed motif pairs. The [report](research/studies/tetrad-periods-1526-2025/README.md) compares separate and shared periods by holding out each century. It distinguishes a possible 76-year fluctuation in science from ordered changes of six tetrads.
 - Added a [trilingual appendix](wiki/concepts/temporistics-tetrad-periods-en.md), the [period scan](research/studies/tetrad-periods-1526-2025/periods.csv), and tests of [period selection](tests/test_tetrad_periods.py) and [ordered calendars](tests/test_tetrad_calendar_order.py). The no-trend sensitivity analysis and the illustration by quarters were added after seeing the main results.
+
+## [2026-12-29] research | Four temporal motifs in five fields, 1526–2025
+
+- Recorded the [plan](research/studies/aspect-periods-1526-2025/protocol.md) and split each of 589 agreed pairs into four dependent indicators. The [report](research/studies/aspect-periods-1526-2025/README.md) compares periods on held-out centuries and distinguishes omitted ratings from unselected motifs. Past in science improved all five folds, though none of the 20 searches met the joint criterion.
+- Added a [trilingual appendix](wiki/concepts/temporistics-aspect-periods-en.md), [period curves](research/studies/aspect-periods-1526-2025/periods.csv), and tests of the [aspect estimates](tests/test_aspect_periods.py) and [blocked controls](tests/test_aspect_controls.py).

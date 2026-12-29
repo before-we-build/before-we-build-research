@@ -102,3 +102,5 @@ sources:
 ## Як перевірити результати
 
 Див. [звіт, протокол і код](https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-periods-1526-2025). Потрібні Python 3.11 або новіша версія та NumPy. З кореневої теки репозиторію запустіть `python -B research/studies/tetrad-periods-1526-2025/check.py`.
+
+Потім ми [[temporistics-aspect-periods-uk|перевірили кожен із чотирьох мотивів окремо]].

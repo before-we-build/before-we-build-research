@@ -102,3 +102,5 @@ The century tests can use later data to estimate earlier patterns. Selection, wo
 ## How to check the results
 
 See the [report, protocol and code](https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-periods-1526-2025). With Python 3.11 or later and NumPy, run `python -B research/studies/tetrad-periods-1526-2025/check.py` from the repository root.
+
+Next, we [[temporistics-aspect-periods-en|checked each of the four motifs separately]].

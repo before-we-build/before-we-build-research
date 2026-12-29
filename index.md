@@ -6,12 +6,12 @@ This is the generated, language-neutral catalog. Reader entrypoints are the loca
 
 ## Inventory
 
-- Markdown pages: **675**
-- Translation groups: **225**
-- Complete EN/RU/UK triads: **225**
+- Markdown pages: **678**
+- Translation groups: **226**
+- Complete EN/RU/UK triads: **226**
 - Missing language files: **0**
-- Document statuses: active=672, historical=3
-- Page roles: application=24, entity=249, explanation=129, hub=18, relation=12, research-appendix=105, source-summary=138
+- Document statuses: active=675, historical=3
+- Page roles: application=24, entity=249, explanation=129, hub=18, relation=12, research-appendix=108, source-summary=138
 
 ## Reader entrypoints
 
@@ -194,6 +194,7 @@ This is the generated, language-neutral catalog. Reader entrypoints are the loca
 | student-uchenik | [Student (Uchenik)](wiki/entities/student-uchenik-en.md) | [Темпористический архетип 4E — Ученик](wiki/entities/student-uchenik-ru.md) | [Темпористичний архетип 4E — Учень](wiki/entities/student-uchenik-uk.md) | active | entity | 1 |
 | tactical-compatibility | [Tactical Compatibility](wiki/concepts/tactical-compatibility-en.md) | [Тактическая совместимость](wiki/concepts/tactical-compatibility-ru.md) | [Тактична сумісність](wiki/concepts/tactical-compatibility-uk.md) | active | explanation | 2 |
 | temporal-aspects | [Temporal Aspects](wiki/concepts/temporal-aspects-en.md) | [Темпоральные аспекты](wiki/concepts/temporal-aspects-ru.md) | [Темпоральні аспекти](wiki/concepts/temporal-aspects-uk.md) | active | explanation | 1 |
+| temporistics-aspect-periods | [Do the four temporal motifs recur at regular intervals? 1526–2025](wiki/concepts/temporistics-aspect-periods-en.md) | [Повторяются ли четыре мотива темпористики через равные промежутки времени? 1526–2025 годы](wiki/concepts/temporistics-aspect-periods-ru.md) | [Чи повторюються чотири мотиви темпористики через рівні проміжки часу? 1526–2025 роки](wiki/concepts/temporistics-aspect-periods-uk.md) | active | research-appendix | 1 |
 | temporistics-cognitive-resource-routing-creation-model | [Temporistics as a Cognitive-Resource Routing Hypothesis](wiki/concepts/temporistics-cognitive-resource-routing-creation-model-en.md) | [Темпористика как гипотеза маршрутизации когнитивного ресурса](wiki/concepts/temporistics-cognitive-resource-routing-creation-model-ru.md) | [Темпористика як гіпотеза маршрутизації когнітивного ресурсу](wiki/concepts/temporistics-cognitive-resource-routing-creation-model-uk.md) | active | research-appendix | 1 |
 | temporistics-detailed | [Temporistics Detailed](wiki/sources/temporistics-detailed-en.md) | [Подробный обзор Temporistics](wiki/sources/temporistics-detailed-ru.md) | [Докладний огляд Temporistics](wiki/sources/temporistics-detailed-uk.md) | active | source-summary | 1 |
 | temporistics-eternity-altruism-hypothesis | [Temporistics Eternity Position — Altruism Hypothesis](wiki/sources/temporistics-eternity-altruism-hypothesis-en.md) | [Позиция Eternity в Temporistics — гипотеза об альтруизме](wiki/sources/temporistics-eternity-altruism-hypothesis-ru.md) | [Позиція Eternity у Temporistics — гіпотеза про альтруїзм](wiki/sources/temporistics-eternity-altruism-hypothesis-uk.md) | active | source-summary | 1 |
