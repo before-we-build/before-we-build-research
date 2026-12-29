@@ -2027,3 +2027,7 @@ Updated the scientific-narrative skill and architecture reference to require six
 
 - Recorded the [original observation](raw/general/2026-12-27-high-physics-bodily-experience.md) and added a hypothesis about both 1F and 2F to the [Physics overview](wiki/sources/psychosophy-physics-functions-en.md) in English, Russian and Ukrainian.
 - Used the courtyard example to show how touch and the feeling of movement can change a decision. The proposed comparison considers each high position separately. No comparative data accompanied the observation.
+
+## [2026-12-29] sources | Tetrads and overlapping eras in Temporistics
+
+- Recorded the [school’s outline of three eras](raw/temporistics/2026-12-29-tetrad-eras.md) and added it to the [Temporistics overview](wiki/entities/temporistics-overview-en.md) in English, Russian and Ukrainian. The outline gives no dates or rule for assigning generations to tetrads.

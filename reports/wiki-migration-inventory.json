@@ -35,7 +35,7 @@
       "normative-rule": 36,
       "project-definition": 90,
       "research-hypothesis": 246,
-      "source-attribution": 126
+      "source-attribution": 129
     },
     "groups_with_duplicate_locales": 0,
     "active_orphan_groups": 0
@@ -5015,7 +5015,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 133,
+          "line": 149,
           "raw_target": "compatibility-level-boundaries-en",
           "resolved": "wiki/concepts/compatibility-level-boundaries-en.md",
           "ambiguous": []
@@ -5828,7 +5828,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 133,
+          "line": 149,
           "raw_target": "compatibility-level-boundaries-ru",
           "resolved": "wiki/concepts/compatibility-level-boundaries-ru.md",
           "ambiguous": []
@@ -6641,7 +6641,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 133,
+          "line": 149,
           "raw_target": "compatibility-level-boundaries-uk",
           "resolved": "wiki/concepts/compatibility-level-boundaries-uk.md",
           "ambiguous": []
@@ -25933,7 +25933,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 127,
+          "line": 143,
           "raw_target": "strategic-compatibility-en",
           "resolved": "wiki/concepts/strategic-compatibility-en.md",
           "ambiguous": []
@@ -26060,7 +26060,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 127,
+          "line": 143,
           "raw_target": "strategic-compatibility-ru",
           "resolved": "wiki/concepts/strategic-compatibility-ru.md",
           "ambiguous": []
@@ -26187,7 +26187,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 127,
+          "line": 143,
           "raw_target": "strategic-compatibility-uk",
           "resolved": "wiki/concepts/strategic-compatibility-uk.md",
           "ambiguous": []
@@ -27312,7 +27312,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 70,
+          "line": 72,
           "raw_target": "temporistics-cognitive-resource-routing-creation-model-en",
           "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-en.md",
           "ambiguous": []
@@ -27461,7 +27461,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 70,
+          "line": 72,
           "raw_target": "temporistics-cognitive-resource-routing-creation-model-ru",
           "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-ru.md",
           "ambiguous": []
@@ -27610,7 +27610,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 70,
+          "line": 72,
           "raw_target": "temporistics-cognitive-resource-routing-creation-model-uk",
           "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-uk.md",
           "ambiguous": []
@@ -28462,7 +28462,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 131,
+          "line": 147,
           "raw_target": "temporistics-high-eternity-unifying-principle-en",
           "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
           "ambiguous": []
@@ -28663,7 +28663,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 131,
+          "line": 147,
           "raw_target": "temporistics-high-eternity-unifying-principle-ru",
           "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
           "ambiguous": []
@@ -28864,7 +28864,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 131,
+          "line": 147,
           "raw_target": "temporistics-high-eternity-unifying-principle-uk",
           "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
           "ambiguous": []
@@ -42795,7 +42795,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 134,
+          "line": 150,
           "raw_target": "psychosophy-overview-en",
           "resolved": "wiki/entities/psychosophy-overview-en.md",
           "ambiguous": []
@@ -43142,7 +43142,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 134,
+          "line": 150,
           "raw_target": "psychosophy-overview-ru",
           "resolved": "wiki/entities/psychosophy-overview-ru.md",
           "ambiguous": []
@@ -43489,7 +43489,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 134,
+          "line": 150,
           "raw_target": "psychosophy-overview-uk",
           "resolved": "wiki/entities/psychosophy-overview-uk.md",
           "ambiguous": []
@@ -51785,7 +51785,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 135,
+          "line": 151,
           "raw_target": "socionics-overview-en",
           "resolved": "wiki/entities/socionics-overview-en.md",
           "ambiguous": []
@@ -52072,7 +52072,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 135,
+          "line": 151,
           "raw_target": "socionics-overview-ru",
           "resolved": "wiki/entities/socionics-overview-ru.md",
           "ambiguous": []
@@ -52359,7 +52359,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 135,
+          "line": 151,
           "raw_target": "socionics-overview-uk",
           "resolved": "wiki/entities/socionics-overview-uk.md",
           "ambiguous": []
@@ -53502,8 +53502,8 @@
       "translation_group": "temporistics-overview",
       "document_status": "active",
       "page_role": "entity",
-      "semantic_version": 3,
-      "reviewed_semantic_version": 3,
+      "semantic_version": 4,
+      "reviewed_semantic_version": 4,
       "claim_status": [
         "project-definition",
         "source-attribution",
@@ -53512,6 +53512,7 @@
       "claims": {
         "temporistics-strategic-model": "research-hypothesis",
         "temporistics-reference-codes": "source-attribution",
+        "temporistics-tetrad-eras": "source-attribution",
         "natural-predisposition-is-hypothesis": "research-hypothesis"
       },
       "caveat_ids": [
@@ -53523,7 +53524,8 @@
       ],
       "sources": [
         "raw/temporistics/theory-description.md",
-        "raw/temporistics/types.md"
+        "raw/temporistics/types.md",
+        "raw/temporistics/2026-12-29-tetrad-eras.md"
       ],
       "section_ids": [
         "overview-and-scope",
@@ -53877,70 +53879,77 @@
       "outbound_links": [
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 70,
+          "line": 72,
           "raw_target": "temporistics-cognitive-resource-routing-creation-model-en",
           "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 127,
+          "line": 94,
+          "raw_target": "https://temporistics.space/types",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/temporistics-overview-en.md",
+          "line": 143,
           "raw_target": "strategic-compatibility-en",
           "resolved": "wiki/concepts/strategic-compatibility-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 128,
+          "line": 144,
           "raw_target": "temporistics-detailed-en",
           "resolved": "wiki/sources/temporistics-detailed-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 129,
+          "line": 145,
           "raw_target": "temporistics-future-ministry-age-hypothesis-en",
           "resolved": "wiki/sources/temporistics-future-ministry-age-hypothesis-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 130,
+          "line": 146,
           "raw_target": "temporistics-third-future-luddism-hypothesis-en",
           "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 131,
+          "line": 147,
           "raw_target": "temporistics-high-eternity-unifying-principle-en",
           "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 132,
+          "line": 148,
           "raw_target": "temporistics-intertype-relations-en",
           "resolved": "wiki/relations/temporistics-intertype-relations-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 133,
+          "line": 149,
           "raw_target": "compatibility-level-boundaries-en",
           "resolved": "wiki/concepts/compatibility-level-boundaries-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 134,
+          "line": 150,
           "raw_target": "psychosophy-overview-en",
           "resolved": "wiki/entities/psychosophy-overview-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 135,
+          "line": 151,
           "raw_target": "socionics-overview-en",
           "resolved": "wiki/entities/socionics-overview-en.md",
           "ambiguous": []
@@ -53954,8 +53963,8 @@
       "translation_group": "temporistics-overview",
       "document_status": "active",
       "page_role": "entity",
-      "semantic_version": 3,
-      "reviewed_semantic_version": 3,
+      "semantic_version": 4,
+      "reviewed_semantic_version": 4,
       "claim_status": [
         "project-definition",
         "source-attribution",
@@ -53964,6 +53973,7 @@
       "claims": {
         "temporistics-strategic-model": "research-hypothesis",
         "temporistics-reference-codes": "source-attribution",
+        "temporistics-tetrad-eras": "source-attribution",
         "natural-predisposition-is-hypothesis": "research-hypothesis"
       },
       "caveat_ids": [
@@ -53975,7 +53985,8 @@
       ],
       "sources": [
         "raw/temporistics/theory-description.md",
-        "raw/temporistics/types.md"
+        "raw/temporistics/types.md",
+        "raw/temporistics/2026-12-29-tetrad-eras.md"
       ],
       "section_ids": [
         "overview-and-scope",
@@ -54329,70 +54340,77 @@
       "outbound_links": [
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 70,
+          "line": 72,
           "raw_target": "temporistics-cognitive-resource-routing-creation-model-ru",
           "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 127,
+          "line": 94,
+          "raw_target": "https://temporistics.space/types",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/temporistics-overview-ru.md",
+          "line": 143,
           "raw_target": "strategic-compatibility-ru",
           "resolved": "wiki/concepts/strategic-compatibility-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 128,
+          "line": 144,
           "raw_target": "temporistics-detailed-ru",
           "resolved": "wiki/sources/temporistics-detailed-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 129,
+          "line": 145,
           "raw_target": "temporistics-future-ministry-age-hypothesis-ru",
           "resolved": "wiki/sources/temporistics-future-ministry-age-hypothesis-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 130,
+          "line": 146,
           "raw_target": "temporistics-third-future-luddism-hypothesis-ru",
           "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 131,
+          "line": 147,
           "raw_target": "temporistics-high-eternity-unifying-principle-ru",
           "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 132,
+          "line": 148,
           "raw_target": "temporistics-intertype-relations-ru",
           "resolved": "wiki/relations/temporistics-intertype-relations-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 133,
+          "line": 149,
           "raw_target": "compatibility-level-boundaries-ru",
           "resolved": "wiki/concepts/compatibility-level-boundaries-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 134,
+          "line": 150,
           "raw_target": "psychosophy-overview-ru",
           "resolved": "wiki/entities/psychosophy-overview-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 135,
+          "line": 151,
           "raw_target": "socionics-overview-ru",
           "resolved": "wiki/entities/socionics-overview-ru.md",
           "ambiguous": []
@@ -54406,8 +54424,8 @@
       "translation_group": "temporistics-overview",
       "document_status": "active",
       "page_role": "entity",
-      "semantic_version": 3,
-      "reviewed_semantic_version": 3,
+      "semantic_version": 4,
+      "reviewed_semantic_version": 4,
       "claim_status": [
         "project-definition",
         "source-attribution",
@@ -54416,6 +54434,7 @@
       "claims": {
         "temporistics-strategic-model": "research-hypothesis",
         "temporistics-reference-codes": "source-attribution",
+        "temporistics-tetrad-eras": "source-attribution",
         "natural-predisposition-is-hypothesis": "research-hypothesis"
       },
       "caveat_ids": [
@@ -54427,7 +54446,8 @@
       ],
       "sources": [
         "raw/temporistics/theory-description.md",
-        "raw/temporistics/types.md"
+        "raw/temporistics/types.md",
+        "raw/temporistics/2026-12-29-tetrad-eras.md"
       ],
       "section_ids": [
         "overview-and-scope",
@@ -54781,70 +54801,77 @@
       "outbound_links": [
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 70,
+          "line": 72,
           "raw_target": "temporistics-cognitive-resource-routing-creation-model-uk",
           "resolved": "wiki/concepts/temporistics-cognitive-resource-routing-creation-model-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 127,
+          "line": 94,
+          "raw_target": "https://temporistics.space/types",
+          "resolved": null,
+          "ambiguous": []
+        },
+        {
+          "source": "wiki/entities/temporistics-overview-uk.md",
+          "line": 143,
           "raw_target": "strategic-compatibility-uk",
           "resolved": "wiki/concepts/strategic-compatibility-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 128,
+          "line": 144,
           "raw_target": "temporistics-detailed-uk",
           "resolved": "wiki/sources/temporistics-detailed-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 129,
+          "line": 145,
           "raw_target": "temporistics-future-ministry-age-hypothesis-uk",
           "resolved": "wiki/sources/temporistics-future-ministry-age-hypothesis-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 130,
+          "line": 146,
           "raw_target": "temporistics-third-future-luddism-hypothesis-uk",
           "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 131,
+          "line": 147,
           "raw_target": "temporistics-high-eternity-unifying-principle-uk",
           "resolved": "wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 132,
+          "line": 148,
           "raw_target": "temporistics-intertype-relations-uk",
           "resolved": "wiki/relations/temporistics-intertype-relations-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 133,
+          "line": 149,
           "raw_target": "compatibility-level-boundaries-uk",
           "resolved": "wiki/concepts/compatibility-level-boundaries-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 134,
+          "line": 150,
           "raw_target": "psychosophy-overview-uk",
           "resolved": "wiki/entities/psychosophy-overview-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 135,
+          "line": 151,
           "raw_target": "socionics-overview-uk",
           "resolved": "wiki/entities/socionics-overview-uk.md",
           "ambiguous": []
@@ -63727,7 +63754,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 132,
+          "line": 148,
           "raw_target": "temporistics-intertype-relations-en",
           "resolved": "wiki/relations/temporistics-intertype-relations-en.md",
           "ambiguous": []
@@ -63836,7 +63863,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 132,
+          "line": 148,
           "raw_target": "temporistics-intertype-relations-ru",
           "resolved": "wiki/relations/temporistics-intertype-relations-ru.md",
           "ambiguous": []
@@ -63952,7 +63979,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 132,
+          "line": 148,
           "raw_target": "temporistics-intertype-relations-uk",
           "resolved": "wiki/relations/temporistics-intertype-relations-uk.md",
           "ambiguous": []
@@ -77304,7 +77331,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 128,
+          "line": 144,
           "raw_target": "temporistics-detailed-en",
           "resolved": "wiki/sources/temporistics-detailed-en.md",
           "ambiguous": []
@@ -77392,7 +77419,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 128,
+          "line": 144,
           "raw_target": "temporistics-detailed-ru",
           "resolved": "wiki/sources/temporistics-detailed-ru.md",
           "ambiguous": []
@@ -77488,7 +77515,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 128,
+          "line": 144,
           "raw_target": "temporistics-detailed-uk",
           "resolved": "wiki/sources/temporistics-detailed-uk.md",
           "ambiguous": []
@@ -77818,7 +77845,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 129,
+          "line": 145,
           "raw_target": "temporistics-future-ministry-age-hypothesis-en",
           "resolved": "wiki/sources/temporistics-future-ministry-age-hypothesis-en.md",
           "ambiguous": []
@@ -78026,7 +78053,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 129,
+          "line": 145,
           "raw_target": "temporistics-future-ministry-age-hypothesis-ru",
           "resolved": "wiki/sources/temporistics-future-ministry-age-hypothesis-ru.md",
           "ambiguous": []
@@ -78227,7 +78254,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 129,
+          "line": 145,
           "raw_target": "temporistics-future-ministry-age-hypothesis-uk",
           "resolved": "wiki/sources/temporistics-future-ministry-age-hypothesis-uk.md",
           "ambiguous": []
@@ -78460,7 +78487,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-en.md",
-          "line": 130,
+          "line": 146,
           "raw_target": "temporistics-third-future-luddism-hypothesis-en",
           "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-en.md",
           "ambiguous": []
@@ -78700,7 +78727,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-ru.md",
-          "line": 130,
+          "line": 146,
           "raw_target": "temporistics-third-future-luddism-hypothesis-ru",
           "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-ru.md",
           "ambiguous": []
@@ -78933,7 +78960,7 @@
         },
         {
           "source": "wiki/entities/temporistics-overview-uk.md",
-          "line": 130,
+          "line": 146,
           "raw_target": "temporistics-third-future-luddism-hypothesis-uk",
           "resolved": "wiki/sources/temporistics-third-future-luddism-hypothesis-uk.md",
           "ambiguous": []

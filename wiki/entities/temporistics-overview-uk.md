@@ -3,7 +3,7 @@ title: Огляд темпористики
 type: entity
 tags: [temporistics, strategic-level, overview, ukrainian]
 created: 2026-04-26
-updated: 2026-12-27
+updated: 2026-12-29
 lang: uk
 claim_status: [project-definition, source-attribution, research-hypothesis]
 claims:
@@ -11,13 +11,15 @@ claims:
     status: research-hypothesis
   - id: temporistics-reference-codes
     status: source-attribution
+  - id: temporistics-tetrad-eras
+    status: source-attribution
   - id: natural-predisposition-is-hypothesis
     status: research-hypothesis
 caveat_ids: [typology-is-heuristic, type-is-not-person, no-pair-verdict, context-and-safety-override-type, innateness-not-established]
-sources: [raw/temporistics/theory-description.md, raw/temporistics/types.md]
+sources: [raw/temporistics/theory-description.md, raw/temporistics/types.md, raw/temporistics/2026-12-29-tetrad-eras.md]
 translation_group: temporistics-overview
-semantic_version: 3
-reviewed_semantic_version: 3
+semantic_version: 4
+reviewed_semantic_version: 4
 document_status: active
 page_role: entity
 ---
@@ -75,16 +77,29 @@ page_role: entity
 <!-- claim:temporistics-reference-codes -->
 У стандартному довіднику зібрано всі 24 перестановки літер P, N, F і E. Читайте `EPNF` зліва направо — 1E (Вічність), 2P (Минуле), 3N (Теперішнє) і 4F (Майбутнє). Порядок літер стисло виражає гіпотезу про те, як людина може впорядковувати досвід. Він не поділяє людей на категорії.
 
-Кожна із шістнадцяти назв архетипів позначає один аспект в одній позиції. Так побудовано назви Автор (`1P`), Хазяїн (`1N`), Капітан (`1F`) і Гуру (`1E`). Вони не додають нових повних типів. У довіднику пари аспектів також об’єднано в шість формальних груп — тетрад.
+Кожна із шістнадцяти назв архетипів позначає один аспект в одній позиції. Так побудовано назви Автор (`1P`), Хазяїн (`1N`), Капітан (`1F`) і Гуру (`1E`). Вони не додають нових повних типів.
+
+У довіднику 24 коди поділено на шість **тетрад** по чотири коди. У межах тетради першу й четверту позиції посідають ті самі два аспекти в довільному порядку.
 
 | Тетрада | Парні аспекти |
 |---|---|
-| Antipodes | Present + Past |
-| Guardians | Eternity + Past |
-| Old-Timers | Present + Eternity |
-| Conductors | Future + Eternity |
-| Scouts | Present + Future |
-| Nomads | Past + Future |
+| 1. Антиподи | Теперішнє + Минуле |
+| 2. Вартові | Вічність + Минуле |
+| 3. Старожили | Теперішнє + Вічність |
+| 4. Провідники | Майбутнє + Вічність |
+| 5. Розвідники | Теперішнє + Майбутнє |
+| 6. Кочівники | Минуле + Майбутнє |
+
+<!-- claim:temporistics-tetrad-eras -->
+На [сайті темпористики](https://temporistics.space/types) є начерк трьох ер, що перетинаються. Наприклад, тетрада 4 належить і до ери порядку, і до ери руху.
+
+| Ера | Спільний аспект | Тетради | «Золота доба» (Теперішнє) |
+|---|---|---|---|
+| Індивідуальності | Минуле | 6, 1, 2 | 1 |
+| Порядку | Вічність | 2, 3, 4 | 3 |
+| Руху | Майбутнє | 4, 5, 6 | 5 |
+
+У кожній трійці «золота доба» припадає на тетраду, до якої входить Теперішнє. У начерку не вказано тривалості ер, років народження чи правила зміни поколінь.
 
 Назви тетрад і архетипів допомагають запам’ятати поєднання. За ними не можна ранжувати людей чи судити про спільну долю.
 
@@ -118,6 +133,7 @@ page_role: entity
 
 - `raw/temporistics/theory-description.md`
 - `raw/temporistics/types.md`
+- `raw/temporistics/2026-12-29-tetrad-eras.md`
 
 Ці джерела описують визначення, коди, архетипи й тетради темпористики. Самі по собі вони не підтверджують психометричну надійність, валідність конструкта або причинні механізми. За ними також не можна судити про результат взаємодії двох людей.
 

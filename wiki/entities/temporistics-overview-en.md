@@ -3,21 +3,23 @@ title: Temporistics Overview
 type: entity
 tags: [temporistics, strategic-level, overview]
 created: 2026-04-15
-updated: 2026-12-27
+updated: 2026-12-29
 claim_status: [project-definition, source-attribution, research-hypothesis]
 claims:
   - id: temporistics-strategic-model
     status: research-hypothesis
   - id: temporistics-reference-codes
     status: source-attribution
+  - id: temporistics-tetrad-eras
+    status: source-attribution
   - id: natural-predisposition-is-hypothesis
     status: research-hypothesis
 caveat_ids: [typology-is-heuristic, type-is-not-person, no-pair-verdict, context-and-safety-override-type, innateness-not-established]
-sources: [raw/temporistics/theory-description.md, raw/temporistics/types.md]
+sources: [raw/temporistics/theory-description.md, raw/temporistics/types.md, raw/temporistics/2026-12-29-tetrad-eras.md]
 lang: en
 translation_group: temporistics-overview
-semantic_version: 3
-reviewed_semantic_version: 3
+semantic_version: 4
+reviewed_semantic_version: 4
 document_status: active
 page_role: entity
 ---
@@ -75,16 +77,29 @@ BWB also explores analogies between positions and the basic motivational dimensi
 <!-- claim:temporistics-reference-codes -->
 The standard catalog lists all 24 permutations of P, N, F and E. Read `EPNF` from left to right as 1E (Eternity), 2P (Past), 3N (Present) and 4F (Future). This order summarizes a hypothesis about how someone might organize experience. It does not define a category of people.
 
-Each of the 16 archetype names refers to a single aspect in one position. Author (`1P`), Host (`1N`), Captain (`1F`) and Guru (`1E`) are examples. None adds another full type. The catalog also groups pairs of aspects into six tetrads.
+Each of the 16 archetype names refers to a single aspect in one position. Author (`1P`), Host (`1N`), Captain (`1F`) and Guru (`1E`) are examples. None adds another full type.
+
+The catalog groups the 24 codes into six **tetrads** of four codes each. In every code within a tetrad, the same two aspects occupy the first and fourth positions in either order.
 
 | Tetrad | Paired aspects |
 |---|---|
-| Antipodes | Present + Past |
-| Guardians | Eternity + Past |
-| Old-Timers | Present + Eternity |
-| Conductors | Future + Eternity |
-| Scouts | Present + Future |
-| Nomads | Past + Future |
+| 1. Antipodes | Present + Past |
+| 2. Guardians | Eternity + Past |
+| 3. Old-Timers | Present + Eternity |
+| 4. Conductors | Future + Eternity |
+| 5. Scouts | Present + Future |
+| 6. Nomads | Past + Future |
+
+<!-- claim:temporistics-tetrad-eras -->
+The [Temporistics site](https://temporistics.space/types) sketches three overlapping eras. For example, tetrad 4 belongs to both the era of order and the era of movement.
+
+| Era | Shared aspect | Tetrads | “Golden age” (Present) |
+|---|---|---|---|
+| Individuality | Past | 6, 1, 2 | 1 |
+| Order | Eternity | 2, 3, 4 | 3 |
+| Movement | Future | 4, 5, 6 | 5 |
+
+In each trio, the tetrad that includes the Present marks that era’s “golden age”. The sketch gives no duration for the eras, birth years or rule for how one generation succeeds another.
 
 Tetrad and archetype names help readers remember the groupings. They do not rank people or establish a shared destiny.
 
@@ -118,6 +133,7 @@ Look at explicit commitments, actual decisions, their context and how people rev
 
 - `raw/temporistics/theory-description.md`
 - `raw/temporistics/types.md`
+- `raw/temporistics/2026-12-29-tetrad-eras.md`
 
 These sources document the definitions, codes, archetypes and tetrads used in Temporistics. On their own they cannot establish psychometric reliability, construct validity or causal mechanisms. They also cannot tell us how a particular pair will fare.
 
