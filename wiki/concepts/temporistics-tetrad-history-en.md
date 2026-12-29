@@ -81,4 +81,4 @@ One further pattern emerged after counting. In nine changes both pairs included 
 <!-- section:researcher-route -->
 ## How to check the counts
 
-The [report](../../research/studies/tetrad-history-1526-2025/README.md) explains how we selected documents. The [table](../../research/studies/tetrad-history-1526-2025/observations.csv) contains the summaries, links and both sets of codes. From the repository root, run `python research/studies/tetrad-history-1526-2025/check.py` and find the `strict` row for `UK+EU`.
+The [report](https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-history-1526-2025) explains how we selected documents. The [table](https://github.com/before-we-build/before-we-build-research/blob/main/research/studies/tetrad-history-1526-2025/observations.csv) contains the summaries, links and both sets of codes. From the repository root, run `python research/studies/tetrad-history-1526-2025/check.py` and find the `strict` row for `UK+EU`.

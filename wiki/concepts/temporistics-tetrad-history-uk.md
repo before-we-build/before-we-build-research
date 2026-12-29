@@ -81,4 +81,4 @@ sources:
 <!-- section:researcher-route -->
 ## Як перевірити підрахунок
 
-У [звіті](../../research/studies/tetrad-history-1526-2025/README.md) описано добір документів. [Таблиця](../../research/studies/tetrad-history-1526-2025/observations.csv) містить резюме, посилання й обидві оцінки. З кореневої теки репозиторію запустіть `python research/studies/tetrad-history-1526-2025/check.py` і знайдіть рядок `strict` для `UK+EU`.
+У [звіті](https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-history-1526-2025) описано добір документів. [Таблиця](https://github.com/before-we-build/before-we-build-research/blob/main/research/studies/tetrad-history-1526-2025/observations.csv) містить резюме, посилання й обидві оцінки. З кореневої теки репозиторію запустіть `python research/studies/tetrad-history-1526-2025/check.py` і знайдіть рядок `strict` для `UK+EU`.
