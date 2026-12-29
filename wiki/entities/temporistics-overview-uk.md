@@ -142,6 +142,7 @@ page_role: entity
 
 - [[strategic-compatibility-uk]]
 - [[temporistics-detailed-uk]]
+- [[temporistics-tetrad-history-uk|Перевірка порядку тетрад на 30 політичних документах]]
 - [[temporistics-future-ministry-age-hypothesis-uk]] — дослідницька гіпотеза про вік адресатів церковного служіння.
 - [[temporistics-third-future-luddism-hypothesis-uk]] — концептуальна гіпотеза про луддизм, неолуддизм і третє Майбутнє.
 - [[temporistics-high-eternity-unifying-principle-uk|Високі Вічності й пошук спільного принципу]]

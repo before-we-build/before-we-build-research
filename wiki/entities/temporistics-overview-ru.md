@@ -142,6 +142,7 @@ page_role: entity
 
 - [[strategic-compatibility-ru]]
 - [[temporistics-detailed-ru]]
+- [[temporistics-tetrad-history-ru|Проверка порядка тетрад на 30 политических документах]]
 - [[temporistics-future-ministry-age-hypothesis-ru]] — исследовательская гипотеза о возрасте адресатов церковного служения.
 - [[temporistics-third-future-luddism-hypothesis-ru]] — концептуальная гипотеза о луддизме, неолуддизме и третьем Будущем.
 - [[temporistics-high-eternity-unifying-principle-ru|Высокие Вечности и поиск общего принципа]]

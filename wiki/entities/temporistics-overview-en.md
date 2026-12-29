@@ -142,6 +142,7 @@ These sources document the definitions, codes, archetypes and tetrads used in Te
 
 - [[strategic-compatibility-en]]
 - [[temporistics-detailed-en]]
+- [[temporistics-tetrad-history-en|Testing the order of tetrads in 30 political documents]]
 - [[temporistics-future-ministry-age-hypothesis-en]] — research hypothesis about the age of people served in church ministry.
 - [[temporistics-third-future-luddism-hypothesis-en]] — conceptual hypothesis on Luddism, neo-Luddism, and third Future.
 - [[temporistics-high-eternity-unifying-principle-en|Eternity in the first two positions and the search for a unifying principle]]
