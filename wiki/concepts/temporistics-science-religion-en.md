@@ -96,3 +96,5 @@ All 150 new religion summaries concern Christianity. The choice of events and th
 ## How to check the results
 
 See the [report, protocol, ratings and code](https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/science-religion-1526-2025). With Python 3.11 or later and NumPy, run `python -B research/studies/science-religion-1526-2025/check.py` from the repository root.
+
+The [[temporistics-historical-past-en|follow-up analysis]] asks which of the five matches remain when only historical reconstruction counts as Past.

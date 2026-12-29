@@ -96,3 +96,5 @@ sources:
 ## Как проверить результаты
 
 См. [отчёт, протокол, оценки и код](https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/science-religion-1526-2025). Нужны Python 3.11 или новее и NumPy. Из корня репозитория запустите `python -B research/studies/science-religion-1526-2025/check.py`.
+
+В [[temporistics-historical-past-ru|повторном анализе]] мы проверили, какие из пяти совпадений сохранятся, если к Прошлому относить только историческую реконструкцию.

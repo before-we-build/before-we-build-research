@@ -6,12 +6,12 @@ This is the generated, language-neutral catalog. Reader entrypoints are the loca
 
 ## Inventory
 
-- Markdown pages: **684**
-- Translation groups: **228**
-- Complete EN/RU/UK triads: **228**
+- Markdown pages: **687**
+- Translation groups: **229**
+- Complete EN/RU/UK triads: **229**
 - Missing language files: **0**
-- Document statuses: active=681, historical=3
-- Page roles: application=24, entity=249, explanation=129, hub=18, relation=12, research-appendix=114, source-summary=138
+- Document statuses: active=684, historical=3
+- Page roles: application=24, entity=249, explanation=129, hub=18, relation=12, research-appendix=117, source-summary=138
 
 ## Reader entrypoints
 
@@ -202,6 +202,7 @@ This is the generated, language-neutral catalog. Reader entrypoints are the loca
 | temporistics-future-ministry-age-hypothesis | [Future positions and the age of people served in church ministry](wiki/sources/temporistics-future-ministry-age-hypothesis-en.md) | [Позиции Будущего и возраст адресатов церковного служения](wiki/sources/temporistics-future-ministry-age-hypothesis-ru.md) | [Позиції Майбутнього та вік адресатів церковного служіння](wiki/sources/temporistics-future-ministry-age-hypothesis-uk.md) | active | source-summary | 2 |
 | temporistics-future-technology-attitudes | [Attitudes Toward Technology and Future Positions in Temporistics](wiki/concepts/temporistics-future-technology-attitudes-en.md) | [Отношение к технологиям и позиции Будущего в темпористике](wiki/concepts/temporistics-future-technology-attitudes-ru.md) | [Ставлення до технологій та позиції Майбутнього в темпористиці](wiki/concepts/temporistics-future-technology-attitudes-uk.md) | active | explanation | 3 |
 | temporistics-high-eternity-unifying-principle | [Eternity in the first two positions and the search for a unifying principle](wiki/concepts/temporistics-high-eternity-unifying-principle-en.md) | [Высокие Вечности и поиск общего принципа](wiki/concepts/temporistics-high-eternity-unifying-principle-ru.md) | [Високі Вічності й пошук спільного принципу](wiki/concepts/temporistics-high-eternity-unifying-principle-uk.md) | active | research-appendix | 1 |
+| temporistics-historical-past | [Historical reconstruction in science and Future in religion, 1526–2025](wiki/concepts/temporistics-historical-past-en.md) | [Историческая реконструкция в науке и Будущее в религии, 1526–2025 годы](wiki/concepts/temporistics-historical-past-ru.md) | [Історична реконструкція в науці й Майбутнє в релігії, 1526–2025 роки](wiki/concepts/temporistics-historical-past-uk.md) | active | research-appendix | 1 |
 | temporistics-intertype-relations | [Proposed Temporistics Intertype Relations](wiki/relations/temporistics-intertype-relations-en.md) | [Предлагаемые интертипные отношения в Temporistics](wiki/relations/temporistics-intertype-relations-ru.md) | [Запропоновані інтертипні відносини в Temporistics](wiki/relations/temporistics-intertype-relations-uk.md) | active | relation | 1 |
 | temporistics-model | [Temporistics Model](wiki/concepts/temporistics-model-en.md) | [Модель темпористики](wiki/concepts/temporistics-model-ru.md) | [Модель темпористики](wiki/concepts/temporistics-model-uk.md) | active | explanation | 1 |
 | temporistics-overview | [Temporistics Overview](wiki/entities/temporistics-overview-en.md) | [Обзор темпористики](wiki/entities/temporistics-overview-ru.md) | [Огляд темпористики](wiki/entities/temporistics-overview-uk.md) | active | entity | 4 |
