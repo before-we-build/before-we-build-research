@@ -29484,14 +29484,14 @@
         {
           "source": "wiki/concepts/temporistics-tetrad-history-en.md",
           "line": 84,
-          "raw_target": "../../research/studies/tetrad-history-1526-2025/README.md",
-          "resolved": "research/studies/tetrad-history-1526-2025/README.md",
+          "raw_target": "https://github.com/before-we-build/before-we-build-research/blob/main/research/studies/tetrad-history-1526-2025/observations.csv",
+          "resolved": null,
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-tetrad-history-en.md",
           "line": 84,
-          "raw_target": "../../research/studies/tetrad-history-1526-2025/observations.csv",
+          "raw_target": "https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-history-1526-2025",
           "resolved": null,
           "ambiguous": []
         }
@@ -29622,14 +29622,14 @@
         {
           "source": "wiki/concepts/temporistics-tetrad-history-ru.md",
           "line": 84,
-          "raw_target": "../../research/studies/tetrad-history-1526-2025/README.md",
-          "resolved": "research/studies/tetrad-history-1526-2025/README.md",
+          "raw_target": "https://github.com/before-we-build/before-we-build-research/blob/main/research/studies/tetrad-history-1526-2025/observations.csv",
+          "resolved": null,
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-tetrad-history-ru.md",
           "line": 84,
-          "raw_target": "../../research/studies/tetrad-history-1526-2025/observations.csv",
+          "raw_target": "https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-history-1526-2025",
           "resolved": null,
           "ambiguous": []
         }
@@ -29760,14 +29760,14 @@
         {
           "source": "wiki/concepts/temporistics-tetrad-history-uk.md",
           "line": 84,
-          "raw_target": "../../research/studies/tetrad-history-1526-2025/README.md",
-          "resolved": "research/studies/tetrad-history-1526-2025/README.md",
+          "raw_target": "https://github.com/before-we-build/before-we-build-research/blob/main/research/studies/tetrad-history-1526-2025/observations.csv",
+          "resolved": null,
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/temporistics-tetrad-history-uk.md",
           "line": 84,
-          "raw_target": "../../research/studies/tetrad-history-1526-2025/observations.csv",
+          "raw_target": "https://github.com/before-we-build/before-we-build-research/tree/main/research/studies/tetrad-history-1526-2025",
           "resolved": null,
           "ambiguous": []
         }
