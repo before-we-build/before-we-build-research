@@ -40,7 +40,7 @@ English · [[temporistics-tetrad-domains-ru|Русский]] · [[temporistics-t
 ## Do tetrads follow the same sequence across fields?
 
 <!-- claim:tetrad-domains-proposed-order -->
-**We found no common cycle in this sample.** Of 25 changes in number, seven followed one step around **1 → 2 → 3 → 4 → 5 → 6 → 1**, six went one step in reverse and 12 skipped one or more numbers. No field showed a full uninterrupted turn.
+**We found no common cycle in this sample.** Of 25 changes in number, seven followed one step around **1 → 2 → 3 → 4 → 5 → 6 → 1**. Six went one step in reverse and 12 skipped one or more numbers. No field showed a full uninterrupted turn.
 
 <!-- claim:tetrad-domains-era-source -->
 [[temporistics-overview-en|Temporistics]] groups six tetrads into three overlapping eras. The [school’s description](https://temporistics.space/types) gives no dates or durations. Our hypotheses about the sequence of themes and cycle length came from our [[temporistics-tetrad-history-en|earlier study of political documents]].
@@ -57,7 +57,7 @@ In Temporistics, the aspects in the first and fourth positions determine the tet
 <!-- section:example -->
 ## Where does the sequence break?
 
-Four consecutive philosophy cards (`PH04–PH07`) yielded **2 → 3 → 4 → 3**. Bacon’s account of the sources of error (1620) precedes Descartes’ argument for his own existence (1641) and Hobbes’s proposal to submit to a common authority to secure peace (1651). The next step would be 5. The card on Spinoza’s account of joy and sadness (1677) returned to 3.
+Four consecutive philosophy cards (`PH04–PH07`) yielded **2 → 3 → 4 → 3**. Bacon discussed the sources of error (1620). Descartes argued for his own existence (1641). Hobbes proposed submitting to a common authority to secure peace (1651). The next step would be 5. The card on Spinoza’s account of joy and sadness (1677) returned to 3.
 
 Two adjacent science cards shared neither theme. Halley used earlier observations to predict a comet’s return (`SC08`, 1705, number 6). Linnaeus proposed distinguishing groups of plants by the number and arrangement of stamens (`SC09`, 1735, number 3).
 

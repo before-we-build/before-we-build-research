@@ -87576,14 +87576,6 @@
     "numeric_scoring": [],
     "old_model": []
   },
-  "link_findings": [
-    {
-      "severity": "warning",
-      "code": "missing-link",
-      "message": "cannot resolve '../../../raw/general/tetrad-domains-1526-2025/'",
-      "path": "research/studies/tetrad-domains-1526-2025/README.md",
-      "line": 152
-    }
-  ],
+  "link_findings": [],
   "validation_findings": []
 }
