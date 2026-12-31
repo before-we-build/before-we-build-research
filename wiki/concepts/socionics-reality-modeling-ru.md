@@ -3,11 +3,11 @@ title: Соционика как гипотеза о латентном моде
 type: concept
 tags: [socionics, latent-process, reality-modeling, information-aspects, model-a, ru]
 created: 2026-08-30
-updated: 2026-12-15
+updated: 2026-12-31
 lang: ru
 translation_group: socionics-reality-modeling
-semantic_version: 1
-reviewed_semantic_version: 1
+semantic_version: 2
+reviewed_semantic_version: 2
 document_status: active
 page_role: explanation
 claim_status: [source-attribution, research-hypothesis]
@@ -17,6 +17,8 @@ claims:
   - id: socionics-aspects-are-partial-reality-model-hypotheses
     status: research-hypothesis
   - id: aspect-is-content-operation-pair
+    status: research-hypothesis
+  - id: ti-relational-modeling-five-operations
     status: research-hypothesis
   - id: model-a-position-is-distinct-mode
     status: research-hypothesis
@@ -87,6 +89,21 @@ sources: [raw/socionics/augustinaviciute-information-metabolism-provenance.md, r
 | Si | Интегрировать одновременные условия и их влияние на состояние, качество и соответствие среды | представленное состояние не совпадает с переживаемым или наблюдаемым |
 | Ti | Строить объективные структурные отношения, сравнения, классификации, ограничения и инварианты | структура стала противоречивой или нарушила собственное правило |
 | Fi | Представлять устойчивые субъективные отношения: притяжение, значимость, потребность, дистанцию и приемлемость | последующее взаимодействие противоречит представленной связи или дистанции |
+
+<!-- section:ti-five-operations -->
+### Пять операций структурной логики (БЛ, Ti)
+
+По рабочей гипотезе BWB, человек моделирует соотношения между объектами по разным признакам. В этом процессе мы предлагаем различать пять операций.
+
+- **Сравнение** — установление отдельного отношения.
+- **Упорядочивание** — организация множества объектов по характеристике.
+- **Классификация** — группировка объектов по общности характеристик.
+- **Иерархизация** — организация отношений подчинения и включения.
+- **Систематизация** — объединение множества отношений в целостную структуру.
+
+Например, автомобиль А тяжелее автомобиля Б, но стоит дешевле. Если изменилась только цена А, можно наблюдать, какие сравнения человек перепроверит без подсказки и сохранит ли прежний вывод о массе.
+
+Операции могут сочетаться в разном порядке. Остаётся проверить, насколько надёжно их можно различить по действиям человека и как они связаны между собой.
 
 <!-- section:aspect-position-boundary -->
 ## Аспект и позиция — не одно и то же

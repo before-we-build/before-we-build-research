@@ -2075,3 +2075,7 @@ Updated the scientific-narrative skill and architecture reference to require six
 
 - Recorded the [narrower definition](research/studies/historical-past-1526-2025/protocol.md) before two new masked readings of all 400 science summaries. Kept the prior religion ratings. The [comparison](research/studies/historical-past-1526-2025/README.md) tracks the two remaining cases out of five, the mixed ancestry case, and uncertainty about both orders on all 800 summaries.
 - Added [separate labels](research/studies/historical-past-1526-2025/ratings.csv), [decade profiles](research/studies/historical-past-1526-2025/decades.csv), [lag results](research/studies/historical-past-1526-2025/lags.csv), a [trilingual appendix](wiki/concepts/temporistics-historical-past-en.md), [recoding tests](tests/test_historical_past.py) and [paired resampling tests](tests/test_historical_past_paired.py).
+
+## [2026-12-31] wiki | Structural logic (Ti)
+
+- Added [five proposed operations of structural logic](wiki/concepts/socionics-reality-modeling-en.md#five-proposed-operations-of-structural-logic-ti) as a BWB working hypothesis in English, Russian and Ukrainian. The example asks which comparisons someone revisits when only one car’s price changes.

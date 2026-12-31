@@ -34,7 +34,7 @@
       "historical-proposal": 6,
       "normative-rule": 36,
       "project-definition": 90,
-      "research-hypothesis": 273,
+      "research-hypothesis": 276,
       "source-attribution": 138
     },
     "groups_with_duplicate_locales": 0,
@@ -21616,7 +21616,7 @@
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-en.md",
-          "line": 134,
+          "line": 151,
           "raw_target": "socionics-function-positions-en",
           "resolved": "wiki/concepts/socionics-function-positions-en.md",
           "ambiguous": []
@@ -21796,7 +21796,7 @@
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-ru.md",
-          "line": 134,
+          "line": 151,
           "raw_target": "socionics-function-positions-ru",
           "resolved": "wiki/concepts/socionics-function-positions-ru.md",
           "ambiguous": []
@@ -21976,7 +21976,7 @@
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-uk.md",
-          "line": 134,
+          "line": 151,
           "raw_target": "socionics-function-positions-uk",
           "resolved": "wiki/concepts/socionics-function-positions-uk.md",
           "ambiguous": []
@@ -22132,7 +22132,7 @@
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-en.md",
-          "line": 134,
+          "line": 151,
           "raw_target": "socionics-information-elements-en",
           "resolved": "wiki/concepts/socionics-information-elements-en.md",
           "ambiguous": []
@@ -22295,7 +22295,7 @@
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-ru.md",
-          "line": 134,
+          "line": 151,
           "raw_target": "socionics-information-elements-ru",
           "resolved": "wiki/concepts/socionics-information-elements-ru.md",
           "ambiguous": []
@@ -22458,7 +22458,7 @@
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-uk.md",
-          "line": 134,
+          "line": 151,
           "raw_target": "socionics-information-elements-uk",
           "resolved": "wiki/concepts/socionics-information-elements-uk.md",
           "ambiguous": []
@@ -23738,8 +23738,8 @@
       "translation_group": "socionics-reality-modeling",
       "document_status": "active",
       "page_role": "explanation",
-      "semantic_version": 1,
-      "reviewed_semantic_version": 1,
+      "semantic_version": 2,
+      "reviewed_semantic_version": 2,
       "claim_status": [
         "source-attribution",
         "research-hypothesis"
@@ -23748,6 +23748,7 @@
         "source-axis-framework-is-attributed": "source-attribution",
         "socionics-aspects-are-partial-reality-model-hypotheses": "research-hypothesis",
         "aspect-is-content-operation-pair": "research-hypothesis",
+        "ti-relational-modeling-five-operations": "research-hypothesis",
         "model-a-position-is-distinct-mode": "research-hypothesis",
         "natural-basis-remains-unestablished": "research-hypothesis"
       },
@@ -23770,6 +23771,7 @@
         "shared-example",
         "classical-axis-scaffold",
         "bwb-eight-operations",
+        "ti-five-operations",
         "aspect-position-boundary",
         "observations",
         "hypotheses",
@@ -23894,14 +23896,14 @@
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-ru.md",
-          "line": 31,
+          "line": 33,
           "raw_target": "socionics-reality-modeling-en",
           "resolved": "wiki/concepts/socionics-reality-modeling-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-uk.md",
-          "line": 31,
+          "line": 33,
           "raw_target": "socionics-reality-modeling-en",
           "resolved": "wiki/concepts/socionics-reality-modeling-en.md",
           "ambiguous": []
@@ -24120,42 +24122,42 @@
       "outbound_links": [
         {
           "source": "wiki/concepts/socionics-reality-modeling-en.md",
-          "line": 31,
+          "line": 33,
           "raw_target": "socionics-reality-modeling-ru",
           "resolved": "wiki/concepts/socionics-reality-modeling-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-en.md",
-          "line": 31,
+          "line": 33,
           "raw_target": "socionics-reality-modeling-uk",
           "resolved": "wiki/concepts/socionics-reality-modeling-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-en.md",
-          "line": 64,
+          "line": 66,
           "raw_target": "augustinaviciute-information-metabolism-foundations-en",
           "resolved": "wiki/sources/augustinaviciute-information-metabolism-foundations-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-en.md",
-          "line": 134,
+          "line": 151,
           "raw_target": "socionics-function-positions-en",
           "resolved": "wiki/concepts/socionics-function-positions-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-en.md",
-          "line": 134,
+          "line": 151,
           "raw_target": "socionics-information-elements-en",
           "resolved": "wiki/concepts/socionics-information-elements-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-en.md",
-          "line": 134,
+          "line": 151,
           "raw_target": "socionics-test-specification-en",
           "resolved": "wiki/concepts/socionics-test-specification-en.md",
           "ambiguous": []
@@ -24169,8 +24171,8 @@
       "translation_group": "socionics-reality-modeling",
       "document_status": "active",
       "page_role": "explanation",
-      "semantic_version": 1,
-      "reviewed_semantic_version": 1,
+      "semantic_version": 2,
+      "reviewed_semantic_version": 2,
       "claim_status": [
         "source-attribution",
         "research-hypothesis"
@@ -24179,6 +24181,7 @@
         "source-axis-framework-is-attributed": "source-attribution",
         "socionics-aspects-are-partial-reality-model-hypotheses": "research-hypothesis",
         "aspect-is-content-operation-pair": "research-hypothesis",
+        "ti-relational-modeling-five-operations": "research-hypothesis",
         "model-a-position-is-distinct-mode": "research-hypothesis",
         "natural-basis-remains-unestablished": "research-hypothesis"
       },
@@ -24201,6 +24204,7 @@
         "shared-example",
         "classical-axis-scaffold",
         "bwb-eight-operations",
+        "ti-five-operations",
         "aspect-position-boundary",
         "observations",
         "hypotheses",
@@ -24325,14 +24329,14 @@
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-en.md",
-          "line": 31,
+          "line": 33,
           "raw_target": "socionics-reality-modeling-ru",
           "resolved": "wiki/concepts/socionics-reality-modeling-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-uk.md",
-          "line": 31,
+          "line": 33,
           "raw_target": "socionics-reality-modeling-ru",
           "resolved": "wiki/concepts/socionics-reality-modeling-ru.md",
           "ambiguous": []
@@ -24551,42 +24555,42 @@
       "outbound_links": [
         {
           "source": "wiki/concepts/socionics-reality-modeling-ru.md",
-          "line": 31,
+          "line": 33,
           "raw_target": "socionics-reality-modeling-en",
           "resolved": "wiki/concepts/socionics-reality-modeling-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-ru.md",
-          "line": 31,
+          "line": 33,
           "raw_target": "socionics-reality-modeling-uk",
           "resolved": "wiki/concepts/socionics-reality-modeling-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-ru.md",
-          "line": 64,
+          "line": 66,
           "raw_target": "augustinaviciute-information-metabolism-foundations-ru",
           "resolved": "wiki/sources/augustinaviciute-information-metabolism-foundations-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-ru.md",
-          "line": 134,
+          "line": 151,
           "raw_target": "socionics-function-positions-ru",
           "resolved": "wiki/concepts/socionics-function-positions-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-ru.md",
-          "line": 134,
+          "line": 151,
           "raw_target": "socionics-information-elements-ru",
           "resolved": "wiki/concepts/socionics-information-elements-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-ru.md",
-          "line": 134,
+          "line": 151,
           "raw_target": "socionics-test-specification-ru",
           "resolved": "wiki/concepts/socionics-test-specification-ru.md",
           "ambiguous": []
@@ -24600,8 +24604,8 @@
       "translation_group": "socionics-reality-modeling",
       "document_status": "active",
       "page_role": "explanation",
-      "semantic_version": 1,
-      "reviewed_semantic_version": 1,
+      "semantic_version": 2,
+      "reviewed_semantic_version": 2,
       "claim_status": [
         "source-attribution",
         "research-hypothesis"
@@ -24610,6 +24614,7 @@
         "source-axis-framework-is-attributed": "source-attribution",
         "socionics-aspects-are-partial-reality-model-hypotheses": "research-hypothesis",
         "aspect-is-content-operation-pair": "research-hypothesis",
+        "ti-relational-modeling-five-operations": "research-hypothesis",
         "model-a-position-is-distinct-mode": "research-hypothesis",
         "natural-basis-remains-unestablished": "research-hypothesis"
       },
@@ -24632,6 +24637,7 @@
         "shared-example",
         "classical-axis-scaffold",
         "bwb-eight-operations",
+        "ti-five-operations",
         "aspect-position-boundary",
         "observations",
         "hypotheses",
@@ -24756,14 +24762,14 @@
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-en.md",
-          "line": 31,
+          "line": 33,
           "raw_target": "socionics-reality-modeling-uk",
           "resolved": "wiki/concepts/socionics-reality-modeling-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-ru.md",
-          "line": 31,
+          "line": 33,
           "raw_target": "socionics-reality-modeling-uk",
           "resolved": "wiki/concepts/socionics-reality-modeling-uk.md",
           "ambiguous": []
@@ -24982,42 +24988,42 @@
       "outbound_links": [
         {
           "source": "wiki/concepts/socionics-reality-modeling-uk.md",
-          "line": 31,
+          "line": 33,
           "raw_target": "socionics-reality-modeling-en",
           "resolved": "wiki/concepts/socionics-reality-modeling-en.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-uk.md",
-          "line": 31,
+          "line": 33,
           "raw_target": "socionics-reality-modeling-ru",
           "resolved": "wiki/concepts/socionics-reality-modeling-ru.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-uk.md",
-          "line": 64,
+          "line": 66,
           "raw_target": "augustinaviciute-information-metabolism-foundations-uk",
           "resolved": "wiki/sources/augustinaviciute-information-metabolism-foundations-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-uk.md",
-          "line": 134,
+          "line": 151,
           "raw_target": "socionics-function-positions-uk",
           "resolved": "wiki/concepts/socionics-function-positions-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-uk.md",
-          "line": 134,
+          "line": 151,
           "raw_target": "socionics-information-elements-uk",
           "resolved": "wiki/concepts/socionics-information-elements-uk.md",
           "ambiguous": []
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-uk.md",
-          "line": 134,
+          "line": 151,
           "raw_target": "socionics-test-specification-uk",
           "resolved": "wiki/concepts/socionics-test-specification-uk.md",
           "ambiguous": []
@@ -25086,7 +25092,7 @@
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-en.md",
-          "line": 134,
+          "line": 151,
           "raw_target": "socionics-test-specification-en",
           "resolved": "wiki/concepts/socionics-test-specification-en.md",
           "ambiguous": []
@@ -25220,7 +25226,7 @@
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-ru.md",
-          "line": 134,
+          "line": 151,
           "raw_target": "socionics-test-specification-ru",
           "resolved": "wiki/concepts/socionics-test-specification-ru.md",
           "ambiguous": []
@@ -25354,7 +25360,7 @@
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-uk.md",
-          "line": 134,
+          "line": 151,
           "raw_target": "socionics-test-specification-uk",
           "resolved": "wiki/concepts/socionics-test-specification-uk.md",
           "ambiguous": []
@@ -68213,7 +68219,7 @@
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-en.md",
-          "line": 64,
+          "line": 66,
           "raw_target": "augustinaviciute-information-metabolism-foundations-en",
           "resolved": "wiki/sources/augustinaviciute-information-metabolism-foundations-en.md",
           "ambiguous": []
@@ -68324,7 +68330,7 @@
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-ru.md",
-          "line": 64,
+          "line": 66,
           "raw_target": "augustinaviciute-information-metabolism-foundations-ru",
           "resolved": "wiki/sources/augustinaviciute-information-metabolism-foundations-ru.md",
           "ambiguous": []
@@ -68435,7 +68441,7 @@
         },
         {
           "source": "wiki/concepts/socionics-reality-modeling-uk.md",
-          "line": 64,
+          "line": 66,
           "raw_target": "augustinaviciute-information-metabolism-foundations-uk",
           "resolved": "wiki/sources/augustinaviciute-information-metabolism-foundations-uk.md",
           "ambiguous": []

@@ -3,11 +3,11 @@ title: Соціоніка як гіпотеза про латентне моде
 type: concept
 tags: [socionics, latent-process, reality-modeling, information-aspects, model-a, uk]
 created: 2026-08-30
-updated: 2026-12-15
+updated: 2026-12-31
 lang: uk
 translation_group: socionics-reality-modeling
-semantic_version: 1
-reviewed_semantic_version: 1
+semantic_version: 2
+reviewed_semantic_version: 2
 document_status: active
 page_role: explanation
 claim_status: [source-attribution, research-hypothesis]
@@ -17,6 +17,8 @@ claims:
   - id: socionics-aspects-are-partial-reality-model-hypotheses
     status: research-hypothesis
   - id: aspect-is-content-operation-pair
+    status: research-hypothesis
+  - id: ti-relational-modeling-five-operations
     status: research-hypothesis
   - id: model-a-position-is-distinct-mode
     status: research-hypothesis
@@ -87,6 +89,21 @@ sources: [raw/socionics/augustinaviciute-information-metabolism-provenance.md, r
 | Si | Інтегрувати одночасні умови та їхній вплив на стан, якість і відповідність середовища | представлене становище не збігається з пережитим або спостережуваним станом |
 | Ti | Будувати об'єктивні структурні відношення, порівняння, класифікації, обмеження та інваріанти | структура стала суперечливою або порушила власне правило |
 | Fi | Представляти стійкі суб'єктивні відношення: притягання, значущість, потребу, дистанцію та прийнятність | подальша взаємодія суперечить представленому зв'язку або дистанції |
+
+<!-- section:ti-five-operations -->
+### П’ять операцій структурної логіки (БЛ, Ti)
+
+За робочою гіпотезою BWB, людина моделює співвідношення між об’єктами за різними ознаками. У цьому процесі ми пропонуємо розрізняти п’ять операцій.
+
+- **Порівняння** — встановлення окремого відношення.
+- **Упорядкування** — розташування множини об’єктів за певною ознакою.
+- **Класифікація** — групування об’єктів за спільними ознаками.
+- **Ієрархізація** — організація відношень підпорядкування та включення.
+- **Систематизація** — об’єднання багатьох відношень у цілісну структуру.
+
+Наприклад, автомобіль А важчий за автомобіль Б, але коштує дешевше. Якщо змінилася лише ціна А, можна спостерігати, які порівняння людина перевірить повторно без підказки й чи збереже попередній висновок про масу.
+
+Операції можуть поєднуватися в різному порядку. Ще належить перевірити, наскільки надійно їх можна розрізнити за діями людини та як вони пов’язані між собою.
 
 <!-- section:aspect-position-boundary -->
 ## Аспект і позиція — не те саме

@@ -3,11 +3,11 @@ title: Socionics as a Hypothesis of Latent Reality Modeling
 type: concept
 tags: [socionics, latent-process, reality-modeling, information-aspects, model-a, en]
 created: 2026-08-30
-updated: 2026-12-15
+updated: 2026-12-31
 lang: en
 translation_group: socionics-reality-modeling
-semantic_version: 1
-reviewed_semantic_version: 1
+semantic_version: 2
+reviewed_semantic_version: 2
 document_status: active
 page_role: explanation
 claim_status: [source-attribution, research-hypothesis]
@@ -17,6 +17,8 @@ claims:
   - id: socionics-aspects-are-partial-reality-model-hypotheses
     status: research-hypothesis
   - id: aspect-is-content-operation-pair
+    status: research-hypothesis
+  - id: ti-relational-modeling-five-operations
     status: research-hypothesis
   - id: model-a-position-is-distinct-mode
     status: research-hypothesis
@@ -87,6 +89,21 @@ An audit of founder texts organizes the elements through object/field, static/dy
 | Si | Integrate concurrent conditions and their effects on state, quality, and environmental fit | the represented condition does not match experienced or observed state |
 | Ti | Construct objective structural relations, comparisons, classifications, constraints, and invariants | the structure becomes inconsistent or violates its rule |
 | Fi | Represent stable subjective relations: attraction, significance, need, distance, and acceptability | later interaction contradicts the represented relation or distance |
+
+<!-- section:ti-five-operations -->
+### Five proposed operations of structural logic (Ti)
+
+BWB’s working hypothesis is that people model how objects relate to one another across different attributes. We propose distinguishing five operations within this process.
+
+- **Comparison** — establishing a single relation.
+- **Ordering** — arranging a set of objects by one attribute.
+- **Classification** — grouping objects by shared attributes.
+- **Building a hierarchy** — organizing relations of subordination and inclusion.
+- **Systematization** — combining multiple relations into a coherent structure.
+
+For example, car A is heavier than car B but costs less. If only the price of A changes, we can observe which comparisons someone rechecks without prompting and whether they retain their earlier conclusion about weight.
+
+The operations may occur in different orders. How reliably we can distinguish them from observable actions and how they relate to one another remain open questions.
 
 <!-- section:aspect-position-boundary -->
 ## Aspect and position are not the same
